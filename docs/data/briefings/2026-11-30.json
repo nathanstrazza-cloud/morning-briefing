@@ -1,0 +1,585 @@
+{
+  "date": "2026-11-30",
+  "derniere_mise_a_jour": "2026-11-30T06:13:46.874611+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Teddy Riner entend « aller au bout » de sa candidature à la présidentielle : « Je n’ai jamais commencé un combat pour ne pas le finir »",
+          "resume": "Le judoka a traversé sa première polémique majeure d’homme politique la semaine dernière, quand il a suggéré de couper l’aide financière à l’Ukraine.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Libération",
+            "France Info",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Le porte-parole du PS affirme que Glucksmann serait prêt à soutenir François Hollande",
+          "resume": "Au micro de BFMTV, Romain Eskenazi a assuré que Raphaël Glucksmann soutiendrait François Hollande, si celui-ci entre en lice et « monte à 15 % » dans les sondages",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Les Suisses se disent prêts à alléger les règles encadrant les exportations d’armes dans un référendum",
+          "resume": "La réforme a été entamée au Parlement notamment pour des raisons économiques. La gauche et les ONG craignent qu’elle ne contribue à aider des Etats de non-droit, tandis que ses défenseurs assurent que la neutralité suisse sera préservée.",
+          "pourquoi_important": "Le référendum pourrait modifier le cadre légal des exportations d’armes suisses.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Los Angeles secoué par un séisme de magnitude 5",
+          "resume": "Le tremblement de terre n’a pas fait de victime mais les habitants sont appelés à se «préparer à des répliques».",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "La mobilisation sociale du 1er décembre n'aura \"pas d'impact\" sur les transports, selon la SNCF et la RATP",
+          "resume": "Une journée de manifestations de fonctionnaires et de salariés est prévue pour réclamer de meilleurs salaires.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "20 Minutes"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Ebola en République démocratique du Congo : l’épidémie fait plus de 6 000 morts",
+          "resume": "Les essais de deux vaccins expérimentaux doivent commencer lundi dans l’est du pays, dans un climat de défiance vis-à-vis des hôpitaux et d’insécurité persistante causée par des groupes armés.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Législatives en Espagne : la droite en tête, en route vers une majorité absolue en s'alliant avec l'extrême droite, selon des résultats quasi définitifs",
+          "resume": "Le Parti populaire d'Alberto Nunez Feijoo est arrivé en tête du scrutin, devant le Parti socialiste du chef du gouvernement sortant, Pedro Sanchez. Le parti d'extrême droite signe une forte progression et obtient 52 sièges.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "20 Minutes",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "En Espagne, la victoire des conservateurs aux législatives ouvre les portes du pouvoir au parti d’extrême droite Vox",
+          "resume": "Après avoir gouverné pendant huit ans, le premier ministre socialiste, Pedro Sanchez, a reconnu sa défaite aux élections anticipées du 29 novembre. Le Parti populaire d’Alberto Nuñez Feijoo dispose, avec l’extrême droite, d’une confortable majorité absolue au Parlement.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Libération",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : l’Estonie ferme sa frontière avec la Russie",
+          "resume": "Les postes-frontières routiers et piétonniers fermeront lundi à 19 heures (18 heures à Paris) pour au moins six mois.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Aux Philippines, les proches de victimes de la guerre contre la drogue face au procès Duterte : « Quand on est pauvres, c’est comme si on n’avait pas de droits »",
+          "resume": "L’ancien président doit comparaître à partir du lundi 30 novembre devant la Cour pénale internationale à La Haye. Il est poursuivi pour crimes contre l’humanité dans le cadre de sa sanglante campagne contre les toxicomanes et les dealers entre 2011 et 2019.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser sur le territoire palestinien",
+          "resume": "Prévue par le plan du président américain, cette force doit notamment contribuer à la démilitarisation du territoire palestinien, ravagé par la guerre destructrice menée par Israël depuis le 7 octobre 2023. Il n’était pas clair dans l’immédiat quand ce déploiement pilote aurait lieu.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "La facture de gaz s'alourdit encore en décembre, nouvelle conséquence de la guerre au Moyen-Orient et d'une bataille pour s'approvisionner avant l'hiver",
+          "resume": "Le prix de référence du gaz, sur lequel une partie des offres sont indexées, atteindra 206,26 euros du mégawattheure le 1er décembre, contre 140,10 quand les Etats-Unis et Israël ont lancé leurs premières frappes sur l'Iran.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : Zelensky restreint les informations sur l’impact des frappes russes",
+          "resume": "",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Synthèse rédigée indisponible (LLM hors service) — voir chiffres bruts.",
+      "mouvements_notables": [
+        {
+          "nom": "S&P 500",
+          "variation_pct": 1.6,
+          "explication": null
+        },
+        {
+          "nom": "Nasdaq",
+          "variation_pct": 2.31,
+          "explication": null
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "variation_pct": 1.24,
+          "explication": null
+        },
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -3.75,
+          "explication": null
+        },
+        {
+          "nom": "Or",
+          "variation_pct": 1.71,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "rugby",
+          "texte": "Les Bleus affrontent les Springboks à Twickenham sur terrain neutre, avec un titre inédit à conquérir en Championnat des nations."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Le XV de France remporte le Championnat des nations face à l'Afrique du Sud 40-34 à Twickenham grâce à un quatrième essai inscrit dans la dernière action."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Antoine Dupont reçoit un carton jaune à la 59e minute contre l'Afrique du Sud après un plaquage sans ballon sur Sacha Feinberg-Mngomezulu."
+        },
+        {
+          "sport": "football",
+          "texte": "Bournemouth bat Fulham, enchaîne six victoires consécutives en Premier League et se positionne comme candidat potentiel à la Ligue des champions."
+        },
+        {
+          "sport": "football",
+          "texte": "Manchester United échappe à la dernière place du championnat après la défaite de Crystal Palace contre Hull City."
+        },
+        {
+          "sport": "formule 1",
+          "texte": "Kimi Antonelli remporte le Grand Prix du Qatar, son dixième succès de la saison, alors qu'il était déjà champion des pilotes depuis quatre semaines."
+        },
+        {
+          "sport": "sports mécaniques",
+          "texte": "Marc Marquez termine deuxième du Grand Prix de Valence, derrière Raul Fernandez."
+        },
+        {
+          "sport": "autres",
+          "texte": "Matt Dawson analyse la défaite de l'Angleterre contre la Nouvelle-Zélande lors du Championnat des nations."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Barcelona – Manchester City",
+          "competition": "Ligue des champions",
+          "date_iso": "2026-12-08T20:00:00+00:00",
+          "date_texte": "mardi 8 décembre à 21h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Milwaukee Bucks – New York Knicks",
+          "competition": "NBA",
+          "date_iso": "2026-12-03T01:00:00+00:00",
+          "date_texte": "jeudi 3 décembre à 2h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "approfondi",
+      "titre": "Mitochondrie",
+      "contenu_markdown": "Synthèse rédigée indisponible pour le moment (LLM hors service). Article source : https://fr.wikipedia.org/wiki/Mitochondrie"
+    },
+    "citation": {
+      "texte": "L'essentiel est invisible pour les yeux.",
+      "auteur": "Antoine de Saint-Exupéry",
+      "source": "Le Petit Prince, chapitre XXI",
+      "annee": 1943
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 10.2,
+          "temperature_max": 15.4,
+          "temperature_min": 9.4,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 6.6,
+          "vent_max_kmh": 10.1,
+          "rafales_max_kmh": 17.3,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 10.2,
+              "temperature_max": 14.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 14.0,
+              "temperature_max": 15.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.0,
+              "temperature_max": 13.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 11.5,
+          "temperature_max": 14.9,
+          "temperature_min": 10.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 9.7,
+          "vent_max_kmh": 11.6,
+          "rafales_max_kmh": 21.2,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 11.5,
+              "temperature_max": 14.7,
+              "probabilite_pluie_pct": 8,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 14.1,
+              "temperature_max": 14.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.8,
+              "temperature_max": 13.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 8.2,
+          "temperature_max": 12.0,
+          "temperature_min": 7.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 5.6,
+          "vent_max_kmh": 6.9,
+          "rafales_max_kmh": 11.2,
+          "weather_code": 2,
+          "description": "partiellement nuageux",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 8.2,
+              "temperature_max": 10.7,
+              "probabilite_pluie_pct": 3,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.8,
+              "temperature_max": 12.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.3,
+              "temperature_max": 9.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 7.8,
+          "temperature_max": 11.2,
+          "temperature_min": 7.0,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 5.9,
+          "vent_max_kmh": 7.2,
+          "rafales_max_kmh": 12.6,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.8,
+              "temperature_max": 10.4,
+              "probabilite_pluie_pct": 2,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 9.7,
+              "temperature_max": 11.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.1,
+              "temperature_max": 9.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 15.4,
+      "temperature_min_zone": 7.0,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 11.6,
+      "description_dominante": "ciel dégagé",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 7.8,
+          "temperature_max": 14.7,
+          "probabilite_pluie_pct": 8,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 10,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 9.7,
+          "temperature_max": 15.4,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 7,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 7.1,
+          "temperature_max": 13.6,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 9,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        }
+      ],
+      "alertes": [],
+      "resume": "Ciel dégagé toute la journée, de 7° à 15°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "The Great Gatsby",
+      "auteur": "F. Scott Fitzgerald",
+      "annee": 1925,
+      "segments": [
+        {
+          "t": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind",
+          "g": "ruminer"
+        },
+        {
+          "t": " ever since. \"Whenever",
+          "g": "chaque fois que"
+        },
+        {
+          "t": " you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages",
+          "g": "privilèges"
+        },
+        {
+          "t": " that you've had.\" He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more",
+          "g": "bien davantage"
+        },
+        {
+          "t": " than that. In consequence",
+          "g": "par conséquent"
+        },
+        {
+          "t": ", I'm inclined",
+          "g": "enclin"
+        },
+        {
+          "t": " to reserve all judgments",
+          "g": "suspendre tout jugement"
+        },
+        {
+          "t": ", a habit that has opened up many curious natures to me and also made me the victim of not a few",
+          "g": "pas mal de"
+        },
+        {
+          "t": " veteran bores",
+          "g": "vieux raseurs"
+        },
+        {
+          "t": ".",
+          "g": null
+        }
+      ],
+      "texte_glose": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind (= ruminer) ever since. \"Whenever (= chaque fois que) you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages (= privilèges) that you've had.\" He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more (= bien davantage) than that. In consequence (= par conséquent), I'm inclined (= enclin) to reserve all judgments (= suspendre tout jugement), a habit that has opened up many curious natures to me and also made me the victim of not a few (= pas mal de) veteran bores (= vieux raseurs)."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Teddy Riner entend « aller au bout » de sa candidature à la présidentielle : « Je n’ai jamais commencé un combat pour ne pas le finir »."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq",
+    "_erreur_llm": "marches[nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t`  | mistral: 402 Payment Required (provider=mistral): {\"object\":] | science_a[mistral: 402 Payment Required (provider=mistral): {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"pa | nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"m]",
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 2
+      },
+      "marches": {
+        "genere_par_llm": false,
+        "provider": null,
+        "erreur": "nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t`  | mistral: 402 Payment Required (provider=mistral): {\"object\":",
+        "essais_echoues": 4
+      },
+      "science_a": {
+        "genere_par_llm": false,
+        "provider": null,
+        "erreur": "mistral: 402 Payment Required (provider=mistral): {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"pa | nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"m",
+        "essais_echoues": 4
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq",
+      "erreur": "marches[nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t`  | mistral: 402 Payment Required (provider=mistral): {\""
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq",
+      "erreur": "science_a[mistral: 402 Payment Required (provider=mistral): {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"pa | nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\""
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-11-30T06:10:42.704850+01:00"
+}
