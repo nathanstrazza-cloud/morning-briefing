@@ -1,0 +1,606 @@
+{
+  "date": "2026-12-01",
+  "derniere_mise_a_jour": "2026-12-01T06:13:48.133057+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" l'élection présidentielle",
+          "resume": "La cheffe de file des Ecologistes a annoncé, lundi au « 20 heures » de France 2, avoir négocié un accord avec La France insoumise. Ce texte de « coalition » qui surmonte les « irritants » programmatiques sera soumis au vote des militants entre le 10 et le 13 décembre.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Le dîner avec Larcher n’a pas fait avancer la question du départage à droite",
+          "resume": "",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Los Angeles se prépare à une violente tempête, inondations attendues",
+          "resume": "« Ne prêtez pas attention aux réseaux sociaux qui minimisent l’importance de cette tempête. Il s’agit d’une tempête très grave » dont les « répercussions seront nombreuses », alerte le service météorologique national.",
+          "pourquoi_important": "Selon Le Monde, une tempête très grave menace Los Angeles, avec des inondations attendues et de nombreuses répercussions.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : l’accord Ecologistes-LFI salué par Mélenchon mais étrillé par Jadot et Glucksmann",
+          "resume": "L’annonce de l’accord entre écologistes et insoumis par Marine Tondelier en soutien de Jean-Luc Mélenchon, lundi soir sur France 2, s’est attiré les vivats de la gauche de rupture et les lazzis du camp social-démocrate.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Présidentielle française : Les Écologistes annoncent avoir conclu un projet d'accord avec LFI",
+          "resume": "La secrétaire nationale des Écologistes Marine Tondelier s'est félicitée lundi soir d'avoir trouvé un \"accord de coalition autour de la candidature de Jean-Luc Mélenchon\". Elle a expliqué que le texte serait soumis au vote des adhérents, qui se prononceront entre le 10 et le 13 décembre.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Guerre en Ukraine : l’Italie et l’Allemagne appellent Kiev à éviter une extension du conflit",
+          "resume": "L’Italie et l’Allemagne ont mis en garde contre une extension du conflit en Méditerranée, après des frappes ukrainiennes contre des cibles russes dans cette région et en mer Baltique.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Victoire de la droite et l’extrême droite en Espagne : Pedro Sanchez démissionne de son poste à la tête du Parti socialiste",
+          "resume": "Selon les résultats quasi-définitifs, le Parti populaire et son allié Vox ont remporté plus des 176 sièges nécessaires lors des législatives, mettant fin à huit ans de gauche au pouvoir.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "En Israël, les négociations pour un gouvernement d’union avec le parti de Benyamin Nétanyahou sont dans une « impasse »",
+          "resume": "Le parlement israélien a voté l’abrogation d’un amendement clé de la réforme judiciaire controversée de Benyamin Nétanyahou, mais les négociations pour un gouvernement d’union restent bloquées.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International",
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Guerre à Gaza : Air, eau, sols… L’offensive d’Israël a transformé l’enclave en « désert toxique »",
+          "resume": "Un rapport d’Oxfam et de l’observatoire CEOBS indique que plus de 99 % de la bande de Gaza est exposée à un risque de contamination des sols, de l’eau et de l’air.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Emmanuel Macron appelle Donald Trump à ne pas « s’ingérer » dans l’élection",
+          "resume": "Alors que le président des États-Unis a commenté les élections en Espagne et en Israël, Emmanuel Macron appelle Donald Trump à ne pas « s’ingérer » dans la course vers l’Élysée",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "20 Minutes",
+            "Le Monde International",
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Guerre en Ukraine : Vive tension entre l’Estonie et la Russie, Zelensky se réjouit des dégâts causés aux raffineries",
+          "resume": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce lundi, l’Estonie a décidé de fermer sa frontière avec la Russie, signe de la tension grandissante entre le Kremlin et les pays baltes",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "20 Minutes",
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Nicolas Sarkozy se pourvoit en cassation dans le dossier libyen",
+          "resume": "⁠Nicolas Sarkozy ​va se pourvoir ​en cassation après sa condamnation en ​appel ‌à cinq ⁠ans de prison pour ‌le financement présumé par ⁠le régime libyen de sa campagne ​présidentielle de ‌2007, ont annoncé lundi les avocats de ‌l'ancien président de ​la République.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France 24 International",
+            "Libération"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon Libération, A Bruxelles, la victoire de la droite espagnole affaiblit le camp social-démocrate",
+          "resume": "La défaite aux législatives du 29 novembre de Pedro Sánchez, qui représentait une rare voix progressiste parmi les dirigeants européens, présage un changement de la position de Madrid, surtout sur les dossiers les plus sensibles, comme l’immigration et l’Ukraine. Mais au sein de la probable coalition entre conservateurs et extrême droite, plusieurs divergences existent sur les questions internationales.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "Nasdaq",
+          "variation_pct": 1.45,
+          "explication": null
+        },
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -6.37,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "basketball",
+          "texte": "Les New York Knicks n'iront pas à la Maison Blanche en décembre pour célébrer leur titre de champion NBA, selon The Athletic ; le club n’a pas confirmé l’information."
+        },
+        {
+          "sport": "football",
+          "texte": "Adrien Rabiot a inscrit un lob dès la 8e minute, offrant à l'AC Milan une victoire 1-0 à Cagliari et la quatrième place du championnat."
+        },
+        {
+          "sport": "football",
+          "texte": "L'Espagne, l'Argentine, le Brésil et le Maroc se sont qualifiés pour les huitièmes de finale de la Coupe du monde U17."
+        },
+        {
+          "sport": "football",
+          "texte": "Le tirage au sort des 32e de finale de la Coupe de France a été effectué à Lens, les clubs de Ligue 1 connaissant leurs adversaires pour les matchs du week‑end du 19‑20 décembre."
+        },
+        {
+          "sport": "football américain",
+          "texte": "Les San Francisco 49ers ont réalisé une remontée pour battre les Seattle Seahawks en semaine 12, mettant les champions du Super Bowl en danger de manquer les play‑offs."
+        },
+        {
+          "sport": "cyclisme",
+          "texte": "Wout Van Aert débutera le cyclo‑cross le 19 décembre à Anvers et poursuivra jusqu’au Championnat du monde d’Ostende le 31 janvier, la participation de Mathieu Van der Poel n’étant pas encore confirmée."
+        },
+        {
+          "sport": "athlétisme",
+          "texte": "Sabastian Sawe a réalisé un marathon en moins de deux heures au London Marathon, record nommé Moment of the Year par World Athletics."
+        },
+        {
+          "sport": "autres",
+          "texte": "Wu Yize a battu Michael Holt 6‑5 pour se qualifier parmi les 16 derniers du UK Championship au York Barbican."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Barcelona – Manchester City",
+          "competition": "Ligue des champions",
+          "date_iso": "2026-12-08T20:00:00+00:00",
+          "date_texte": "mardi 8 décembre à 21h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Milwaukee Bucks – New York Knicks",
+          "competition": "NBA",
+          "date_iso": "2026-12-03T01:00:00+00:00",
+          "date_texte": "jeudi 3 décembre à 2h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "decouverte",
+      "titre": "Comment une chimiste a transformé la biologie en explorant les \"lacunes\" de la nature",
+      "contenu_markdown": "Son travail repose sur l’idée que la nature n’a pas encore exploré toutes les possibilités de ces protéines, capables de catalyser des réactions chimiques.\n\n## Une méthode inspirée de l’évolution naturelle\nArnold a développé une technique appelée **évolution dirigée**, qui imite les mécanismes de l’évolution pour modifier des enzymes existantes. En soumettant ces protéines à des mutations aléatoires (similaires à celles qui surviennent naturellement), puis en sélectionnant celles qui accomplissent mieux une tâche spécifique, elle a pu créer des enzymes aux propriétés inédites. Par exemple, certaines enzymes modifiées sont aujourd’hui utilisées pour produire des biocarburants ou décomposer des déchets plastiques.\n\n## Pourquoi cette découverte est-elle importante ?\nCette approche a élargi les possibilités de la biologie synthétique, un domaine qui vise à concevoir de nouvelles fonctions biologiques. En exploitant la diversité naturelle des enzymes, Arnold a montré qu’il était possible de *\"lire\"* et *\"réécrire\"* des parties de cette bibliothèque biologique, ouvrant la voie à des applications industrielles et médicales. Son travail souligne aussi l’importance des idées transversales : ici, la littérature a servi de tremplin à une avancée scientifique majeure.\n\n## Des limites et des questions en suspens\nBien que prometteuse, cette méthode soulève des défis. Par exemple, prédire avec précision quelles mutations conduiront à une enzyme optimale reste complexe. De plus, les applications industrielles nécessitent souvent des enzymes stables et efficaces dans des conditions spécifiques, ce qui demande encore des recherches approfondies. Les détails techniques et les résultats concrets des études sont à consulter dans les publications scientifiques originales.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03883-6\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Mitochondrie\n\n## Introduction\nLes mitochondries sont des organites cellulaires essentiels, présents dans presque toutes les cellules des organismes eucaryotes, qu’il s’agisse d’animaux, de plantes ou de champignons. Décrites pour la première fois au XIXe siècle, elles jouent un rôle central dans le fonctionnement de la cellule, notamment en produisant l’énergie nécessaire à ses activités. Leur structure complexe et leur origine évolutive en font des éléments fascinants de la biologie cellulaire.\n\n## Pourquoi le sujet est important\nComprendre les mitochondries est crucial pour plusieurs raisons. D’abord, elles sont les principales productrices d’**adénosine triphosphate (ATP)**, la molécule énergétique utilisée par toutes les cellules pour alimenter leurs réactions métaboliques. Sans elles, les processus vitaux comme la contraction musculaire, la transmission nerveuse ou la synthèse des protéines ne pourraient pas avoir lieu. Ensuite, leur dysfonctionnement est lié à des maladies graves, comme certaines formes de retards mentaux, de troubles cardiaques ou de maladies neurodégénératives. Enfin, leur étude a permis de mieux saisir des mécanismes fondamentaux, comme la théorie de l’**endosymbiose**, qui explique leur origine à partir d’une bactérie primitive incorporée dans une cellule hôte il y a des milliards d’années.\n\n## Explication du phénomène\nLes mitochondries sont des organites de forme variable, généralement sphériques ou allongées, mesurant entre **0,75 et 3 micromètres** de diamètre. Leur structure est composée de **deux membranes** :\n- Une **membrane externe**, lisse et perméable à de nombreuses petites molécules.\n- Une **membrane interne**, repliée en crêtes, qui abrite la plupart des enzymes nécessaires à la production d’ATP.\n\nÀ l’intérieur, on trouve la **matrice mitochondriale**, un espace rempli de liquides où se déroulent des réactions clés du métabolisme. Les mitochondries sont souvent localisées près des zones de la cellule où l’énergie est particulièrement demandée, comme les muscles ou les neurones.\n\n## Fonctionnement et mécanismes\nLe rôle principal des mitochondries est de **convertir l’énergie chimique des nutriments en ATP**, grâce à un processus appelé **respiration cellulaire**. Ce mécanisme se déroule en trois étapes principales :\n1. **La β-oxydation** : les acides gras sont dégradés dans la matrice mitochondriale pour produire des molécules riches en énergie, comme le **NADH** et le **FADH₂**.\n2. **Le cycle de Krebs** (ou cycle de l’acide citrique) : ces molécules sont ensuite transformées en **CO₂** et en électrons, tout en générant d’autres porteurs d’énergie.\n3. **La chaîne respiratoire et la phosphorylation oxydative** : les électrons circulent le long de complexes protéiques situés dans la membrane interne, créant un gradient de protons qui active l’**ATP-synthase**.\n\nOutre cette fonction énergétique, les mitochondries interviennent dans :\n- La **régulation du cycle cellulaire** et de la croissance.\n- La **signalisation cellulaire**, notamment dans la différenciation des tissus.\n- L’**apoptose**, ou mort cellulaire programmée, un processus essentiel pour éliminer les cellules endommagées ou cancéreuses.\n- La **thermorégulation**, notamment dans les tissus comme le muscle brun, où elles génèrent de la chaleur.\n\nEnfin, leur **ADN propre**, distinct de celui du noyau, est transmis principalement par la mère, ce qui en fait un outil précieux en génétique et en médecine.\n\n## Données et résultats scientifiques\n\nLes études décrites dans les sources indiquent que les mitochondries mesurent généralement entre 0,75 µm et 3 µm de diamètre et que leur nombre varie fortement selon le type cellulaire : jusqu’à 2 000 par cellule dans les tissus à forte consommation d’énergie comme le muscle ou le foie, alors que les globules rouges matures en sont dépourvus. Leur localisation est préférentiellement proche des zones cellulaires où la demande en adénosine triphosphate (ATP) est élevée.  \n\nLes travaux historiques ont identifié les principales voies métaboliques se déroulant dans ces organites : la β‑oxydation des acides gras, le cycle de Krebs et la chaîne respiratoire menant à la phosphorylation oxydative. Les découvertes de la chimiosmose (Peter Mitchell, 1978) et de la structure de l’ATP‑synthase (Boyer et Walker) ont fourni les bases expérimentales de la production d’ATP.  \n\nDes études de protéomique ont montré que le protéome mitochondrial humain comprend au moins 615 types de protéines, tandis que chez le rat il en a été identifié 940, soulignant une diversité fonctionnelle importante.  \n\nLes données génomiques indiquent que l’ADN mitochondrial est distinct de l’ADN nucléaire et se transmet généralement par la mère.  \n\n## Ce que les scientifiques savent\n\n- **Fonction énergétique** : les mitochondries sont les principales sources d’ATP dans les cellules eucaryotes grâce à la respiration aérobie.  \n- **Rôle métabolique élargi** : elles participent à la production de cofacteurs métaboliques (NADH, FADH₂), à la biosynthèse d’acides gras, à la signalisation cellulaire, à la différenciation, à l’apoptose et à la régulation du cycle cellulaire.  \n- **Variabilité quantitative** : le nombre de mitochondries par cellule dépend de l’espèce, du tissu et du type cellulaire, pouvant atteindre plusieurs milliers dans les cellules très actives.  \n- **Origine évolutive** : la théorie endosymbiotique, largement acceptée, explique que les mitochondries dérivent d’une α‑protéobactérie incorporée il y a plusieurs milliards d’années.  \n- **Génétique** : l’ADN mitochondrial possède des caractéristiques similaires à celui des bactéries et est hérité maternellement.  \n- **Implication pathologique** : des altérations mitochondriales sont associées à des retards mentaux, des cardiopathies et à des processus de vieillissement.  \n\n## Ce qui reste incertain\n\n- **Mécanismes détaillés de la communication** : bien que les mitochondries soient impliquées dans la signalisation cellulaire, les voies précises par lesquelles elles interagissent avec le noyau et d’autres organites restent à préciser.  \n- **Rôle exact dans le vieillissement** : la contribution des mitochondries au processus de vieillissement est reconnue, mais les mécanismes causaux exacts (par ex. accumulation de dommages à l’ADN mitochondrial, dysfonction de la chaîne respiratoire) sont encore l’objet de recherches.  \n- **Variabilité inter‑individuelle** : la portée des différences de protéome mitochondrial entre individus humains et leurs conséquences fonctionnelles ne sont pas entièrement élucidées.  \n- **Évolution de la perte mitochondriale** : le cas unique d’un eucaryote dépourvu de mitochondries (Monocercomonoides sp. PA203) soulève des questions sur les conditions et les mécanismes permettant la perte complète de cet organite.  \n\n## Limites et controverses éventuelles\n\n- **Définition de « centrale énergétique »** : si les mitochondries sont essentielles à la production d’ATP, certaines cellules (ex. : globules rouges matures) fonctionnent sans elles, ce qui montre que le terme doit être nuancé selon le contexte cellulaire.  \n- **Interprétation des données protéomiques** : les chiffres du nombre de protéines mitochondriales varient selon les méthodes d’identification et les espèces étudiées, ce qui peut conduire à des estimations divergentes.  \n- **Lien causal entre dysfonction mitochondriale et maladies** : bien que des associations existent, établir une relation de cause à effet directe reste difficile, notamment pour les maladies neurodégénératives et cardiaques.  \n\n## Conclusion\n\nLes mitochondries constituent des organites essentiels à la vie des cellules eucaryotes, assurant la production d’énergie, la synthèse de métabolites clés et la régulation de nombreux processus cellulaires. Les connaissances actuelles reposent sur des décennies d’observations anatomiques, biochimiques et génétiques, consolidées par la théorie endosymbiotique. Malgré ces avancées, plusieurs aspects de leur fonction et de leur implication dans la santé et le vieillissement demeurent incomplets, invitant à de nouvelles investigations pour éclaircir les mécanismes de communication, les variations inter‑individuelles et les conditions permettant la perte totale de mitochondries.\n\n## Sources\n- Wikipédia (fr) — Mitochondrie — https://fr.wikipedia.org/wiki/Mitochondrie\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 2,
+      "nb_mots": 1495,
+      "matiere_source": "fine",
+      "textes_sources_audit": [
+        {
+          "source": "Nature News",
+          "titre": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+          "resume": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03883-6 An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery."
+        },
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Mitochondrie",
+          "resume": "Une mitochondrie  est un organite présent dans la plupart des cellules d'eucaryotes (dont les animaux, les plantes et les champignons). Les mitochondries possèdent une structure à double membrane et utilisent la respiration aérobie pour produire de l'adénosine triphosphate (ATP), utilisée dans toute la cellule comme source d'énergie chimique.\nLes mitochondries possèdent toutes les caractéristiques d'un organisme procaryote, entourées d'une double membrane composée chacune d'une double couche phospholipidique (absente dans les érythrocytes matures et chez certains parasites). Leur diamètre varie généralement entre 0,75 et 3 µm tandis que leur forme générale et leur structure sont extrêmement variables. On en retrouve jusqu'à 2 000 par cellule, et elles sont localisées préférentiellement au niveau des zones cellulaires consommatrices d'adénosine triphosphate (ATP). Elles permettent la production d'ATP, de divers cofacteurs métaboliques (NADH, FADH2) et sont impliquées dans différents processus tels que la communication, la différenciation, l'apoptose et la régulation du cycle cellulaire. Les mitochondries sont aussi liées à certaines maladies humaines telles que des retards mentaux, des problèmes cardiaques et jouent un rôle important dans le processus de vieillissement.\nLes mitochondries sont invisibles en microscopie optique lorsqu'elles ne sont pas teintées par des colorants biologiques (rhodamine 123 et vert Janus B). Leur étude détaillée fait appel au microscope électronique qui possède une bien meilleure résolution.\nLa théorie endosymbiotique explique la présence de mitochondries dans les cellules eucaryotes par l'incorporation ou endocytose d'une α-protéobactérie dans une cellule hôte, il y a plusieurs milliards d'années. L'ADN des mitochondries est ainsi différent de celui du noyau, et transmis généralement par la mère.\nLes mitochondries sont les centrales énergétiques des cellules. Elles produisent l’énergie nécessaire au fonctionnement cellulaire sous forme d’ATP (adénosine triphosphate) grâce au processus de la respiration cellulaire. Elles jouent également un rôle dans la régulation du métabolisme cellulaire et sont impliquées dans des processus comme l’apoptose (mort cellulaire programmée).\n\nHistoire\n\nEn 1857, Kölliker décrit les aspects de la mitochondrie dans le muscle. En 1890, Altmann décrit une technique de coloration des mitochondries qu'il appelle bioblastes et postule leur autonomie métabolique et génétique. En 1898, le microbiologiste et endocrinologue Carl Benda, reprenant ces observations sur des préparations colorées au violet de gentiane, propose  d'appeler ces structures mitochondria, du grec μίτος / mitos' (« fil ») et χόνδρος / chondros (« granule »).\nEn 1937, un scientifique allemand, Hans Adolf Krebs, élabore un modèle de voie métabolique connu sous le nom de cycle de Krebs qui se déroule, chez les eucaryotes, dans les mitochondries. En 1940-1943, Claude isole les mitochondries dans des cellules du foie. En 1948-1950, Kennedy et Lehninger montrent que le cycle de Krebs, la β-oxydation et la phosphorylation oxydative ont tous lieu dans les mitochondries. En 1978, Peter Mitchell obtient le prix Nobel pour sa théorie chimiosmotique. En 1981, Anderson et son équipe découvrent la structure génétique du génome mitochondrial humain. Finalement, Boyer et Walker obtiennent également le prix Nobel pour leurs études sur la structure et le fonctionnement de l'ATP-synthase.\nEn 2016, on ne connait qu'un seul eucaryote ayant perdu toutes ses mitochondries : Monocercomonoides sp. PA203.\n\nFonctions\n\nLes mitochondries sont souvent décrites comme les « centrales énergétiques » des cellules, dans la mesure où elles contribuent à l'essentiel de la production d'ATP cellulaire à travers la β-oxydation, le cycle de Krebs et la chaîne respiratoire dans le cadre de la phosphorylation oxydative, l'ATP étant la molécule énergétique ubiquitaire utilisée dans un très grand nombre de réactions chimiques du métabolisme, et notamment de l'anabolisme (biosynthèses). En outre, elles effectuent leur propre biosynthèse d'acides gras (mtFASII), qui est essentielle pour la biogenèse mitochondriale et la respiration cellulaire. Outre leur rôle dans le métabolisme énergétique cellulaire, les mitochondries interviennent également dans la signalisation, la différenciation et la mort des cellules, ainsi que dans le contrôle du cycle cellulaire et de la croissance de la cellule. Ces processus influencent en retour la biogenèse des mitochondries. Elles participent à l'apoptose des cellules cancéreuses, ainsi qu'à la thermorégulation du corps. Elles ont par ailleurs été associées à plusieurs maladies humaines, comme des maladies mitochondriales et diverses cardiopathies.\nPlusieurs propriétés des mitochondries en font des organites particuliers. Leur nombre par cellule varie considérablement par espèce, par tissu et par type cellulaire (l'ensemble des mitochondries est appelé le chondriome).\nAinsi, les globules rouges du sang (hématies) sont totalement dépourvus de mitochondries. Les plaquettes en contiennent très peu, tandis que les cellules du foie et les cellules musculaires peuvent en contenir plus de 2 000. Cet organite est composé de plusieurs compartiments spécialisés dans plusieurs fonctions physiologiques : la membrane mitochondriale externe, l'espace intermembranaire mitochondrial, la membrane mitochondriale interne, et la matrice mitochondriale. Les protéines mitochondriales dépendent des espèces et des tissus considérés. Chez l'humain, les mitochondries cardiaques contiennent au moins 615 types de protéines différents, tandis qu'on en a identifié 940 chez le rat ; le protéome mitochondrial est régulé de façon vraisemblablement dynamique.\nEnfin, les mitochondries possèdent leur propre génome, dit génome mitochondrial, dont l'ADN présente de nombreuses analogies avec le génome des bactéries.\n\nStructure"
+        }
+      ],
+      "nb_mots_decouverte": 284,
+      "nb_mots_approfondi": 1204,
+      "sujet_id": "mitochondrie",
+      "origine": "encyclopedie"
+    },
+    "citation": {
+      "texte": "Pour ce qui est de l'avenir, il ne s'agit pas de le prévoir, mais de le rendre possible.",
+      "auteur": "Antoine de Saint-Exupéry",
+      "source": "Citadelle",
+      "annee": 1948
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 9.3,
+          "temperature_max": 14.8,
+          "temperature_min": 9.2,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 2.2,
+          "vent_max_kmh": 8.9,
+          "rafales_max_kmh": 15.1,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.3,
+              "temperature_max": 13.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.6,
+              "temperature_max": 14.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.3,
+              "temperature_max": 13.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 10.7,
+          "temperature_max": 14.2,
+          "temperature_min": 10.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 8.7,
+          "vent_max_kmh": 10.5,
+          "rafales_max_kmh": 16.2,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 10.7,
+              "temperature_max": 13.7,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.5,
+              "temperature_max": 14.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.3,
+              "temperature_max": 13.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 7.7,
+          "temperature_max": 12.3,
+          "temperature_min": 6.2,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 5.1,
+          "vent_max_kmh": 6.9,
+          "rafales_max_kmh": 11.9,
+          "weather_code": 2,
+          "description": "partiellement nuageux",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.5,
+              "temperature_max": 11.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.0,
+              "temperature_max": 12.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.4,
+              "temperature_max": 8.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 7.3,
+          "temperature_max": 11.4,
+          "temperature_min": 6.2,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 5.9,
+          "vent_max_kmh": 7.9,
+          "rafales_max_kmh": 9.7,
+          "weather_code": 2,
+          "description": "partiellement nuageux",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.2,
+              "temperature_max": 10.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 8.9,
+              "temperature_max": 11.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.2,
+              "temperature_max": 8.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 14.8,
+      "temperature_min_zone": 6.2,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 10.5,
+      "description_dominante": "ciel dégagé",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 7.2,
+          "temperature_max": 13.7,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 9,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 8.9,
+          "temperature_max": 14.8,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 6.2,
+          "temperature_max": 13.2,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 10,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        }
+      ],
+      "alertes": [],
+      "resume": "Ciel dégagé toute la journée, de 6° à 15°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "The Fall of the House of Usher",
+      "auteur": "Edgar Allan Poe",
+      "annee": 1839,
+      "segments": [
+        {
+          "t": "During the whole of a dull",
+          "g": "terne"
+        },
+        {
+          "t": ", dark, and soundless",
+          "g": "sans un bruit"
+        },
+        {
+          "t": " day in the autumn of the year, when the clouds hung oppressively",
+          "g": "de façon oppressante"
+        },
+        {
+          "t": " low in the heavens, I had been passing alone, on horseback",
+          "g": "à cheval"
+        },
+        {
+          "t": ", through a singularly",
+          "g": "singulièrement"
+        },
+        {
+          "t": " dreary",
+          "g": "désolée"
+        },
+        {
+          "t": " tract",
+          "g": "l'étendue"
+        },
+        {
+          "t": " of country; and at length",
+          "g": "enfin"
+        },
+        {
+          "t": " found myself, as the shades of the evening drew on",
+          "g": "le crépuscule approchait"
+        },
+        {
+          "t": ", within view of the melancholy House of Usher. I know not how it was—but, with the first glimpse",
+          "g": "l'aperçu"
+        },
+        {
+          "t": " of the building, a sense of insufferable gloom",
+          "g": "la tristesse sombre"
+        },
+        {
+          "t": " pervaded",
+          "g": "envahissait"
+        },
+        {
+          "t": " my spirit.",
+          "g": null
+        }
+      ],
+      "texte_glose": "During the whole of a dull (= terne), dark, and soundless (= sans un bruit) day in the autumn of the year, when the clouds hung oppressively (= de façon oppressante) low in the heavens, I had been passing alone, on horseback (= à cheval), through a singularly (= singulièrement) dreary (= désolée) tract (= l'étendue) of country; and at length (= enfin) found myself, as the shades of the evening drew on (= le crépuscule approchait), within view of the melancholy House of Usher. I know not how it was—but, with the first glimpse (= l'aperçu) of the building, a sense of insufferable gloom (= la tristesse sombre) pervaded (= envahissait) my spirit."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" l'élection présidentielle."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-01T06:10:40.383316+01:00"
+}

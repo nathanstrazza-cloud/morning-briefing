@@ -1,6 +1,68 @@
 {
   "entries": [
     {
+      "derniere_execution": "2026-12-01T06:13:48.133057+01:00",
+      "date_visee": "2026-12-01",
+      "succes": true,
+      "erreur": null,
+      "synthese_llm": true,
+      "erreur_llm": null,
+      "llm_bloc": {
+        "genere_par_llm": true,
+        "provider": "groq+mistral",
+        "erreur": null
+      },
+      "llm_science": {
+        "genere_par_llm": true,
+        "provider": "groq+mistral",
+        "erreur": null
+      },
+      "llm_anglais": {
+        "genere_par_llm": false,
+        "provider": null,
+        "erreur": null
+      },
+      "sources_rss_en_erreur": [
+        {
+          "source": "L'Équipe Hand",
+          "categorie": "sport",
+          "statut": "vide",
+          "detail": null
+        },
+        {
+          "source": "L'Équipe Volley",
+          "categorie": "sport",
+          "statut": "vide",
+          "detail": null
+        },
+        {
+          "source": "ESPN NBA News",
+          "categorie": "sport",
+          "statut": "vide",
+          "detail": null
+        },
+        {
+          "source": "ESPN Top Headlines",
+          "categorie": "sport",
+          "statut": "vide",
+          "detail": null
+        }
+      ],
+      "sources_marches_en_erreur": [],
+      "funnel_actualite": {
+        "france": {
+          "bruts": 91,
+          "evenements_uniques": 70,
+          "retenus_apres_seuil": 35
+        },
+        "monde": {
+          "bruts": 96,
+          "evenements_uniques": 79,
+          "retenus_apres_seuil": 38
+        }
+      }
+    },
+    {
       "derniere_execution": "2026-11-30T06:13:46.874611+01:00",
       "date_visee": "2026-11-30",
       "succes": true,
@@ -3101,68 +3163,6 @@
           "bruts": 65,
           "evenements_uniques": 57,
           "retenus_apres_seuil": 27
-        }
-      }
-    },
-    {
-      "derniere_execution": "2026-09-28T12:09:23.646863+02:00",
-      "date_visee": "2026-09-28",
-      "succes": true,
-      "erreur": null,
-      "synthese_llm": true,
-      "erreur_llm": "science[groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t` service tier `on_demand` on tokens per m | mistral: 429 Too Many Requests (provider=mistral): {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}] | anglais[groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t` service tier `on_demand` on tokens per m | mistral: 429 Too Many Requests (provider=mistral): {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}]",
-      "llm_bloc": {
-        "genere_par_llm": true,
-        "provider": "groq",
-        "erreur": null
-      },
-      "llm_science": {
-        "genere_par_llm": false,
-        "provider": null,
-        "erreur": "groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t` service tier `on_demand` on tokens per m | mistral: 429 Too Many Requests (provider=mistral): {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}"
-      },
-      "llm_anglais": {
-        "genere_par_llm": false,
-        "provider": null,
-        "erreur": "groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t` service tier `on_demand` on tokens per m | mistral: 429 Too Many Requests (provider=mistral): {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}"
-      },
-      "sources_rss_en_erreur": [
-        {
-          "source": "CNRS Actualités",
-          "categorie": "sciences",
-          "statut": "erreur",
-          "detail": "<unknown>:14:391: not well-formed (invalid token)"
-        },
-        {
-          "source": "ESPN NBA News",
-          "categorie": "sport_basketball",
-          "statut": "vide",
-          "detail": null
-        },
-        {
-          "source": "L'Équipe Hand",
-          "categorie": "sport_autres",
-          "statut": "vide",
-          "detail": null
-        },
-        {
-          "source": "L'Équipe Volley",
-          "categorie": "sport_autres",
-          "statut": "vide",
-          "detail": null
-        }
-      ],
-      "sources_marches_en_erreur": [],
-      "funnel_actualite": {
-        "france": {
-          "bruts": 119,
-          "evenements_uniques": 106,
-          "retenus_apres_seuil": 62
-        },
-        "monde": {
-          "bruts": 82,
-          "evenements_uniques": 74,
-          "retenus_apres_seuil": 22
         }
       }
     }
