@@ -1,23 +1,12 @@
 {
-  "date": "2026-12-01",
-  "derniere_mise_a_jour": "2026-12-01T06:13:48.133057+01:00",
+  "date": "2026-12-02",
+  "derniere_mise_a_jour": "2026-12-02T06:14:19.932017+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" l'élection présidentielle",
-          "resume": "La cheffe de file des Ecologistes a annoncé, lundi au « 20 heures » de France 2, avoir négocié un accord avec La France insoumise. Ce texte de « coalition » qui surmonte les « irritants » programmatiques sera soumis au vote des militants entre le 10 et le 13 décembre.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde",
-            "France Info"
-          ]
-        },
-        {
-          "titre": "Présidentielle 2027 : Le dîner avec Larcher n’a pas fait avancer la question du départage à droite",
-          "resume": "",
+          "titre": "Présidentielle 2027 : La lettre ouverte de Teddy Riner aux Français serait rédigée avec l’IA",
+          "resume": "La lettre ouverte aux Français publiée par Teddy Riner sur son site de campagne aurait été entièrement rédigée par une intelligence artificielle, selon des analyses rapportées par Le Canard enchaîné et Le Figaro, une accusation que le candidat dément",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -26,18 +15,8 @@
           ]
         },
         {
-          "titre": "Los Angeles se prépare à une violente tempête, inondations attendues",
-          "resume": "« Ne prêtez pas attention aux réseaux sociaux qui minimisent l’importance de cette tempête. Il s’agit d’une tempête très grave » dont les « répercussions seront nombreuses », alerte le service météorologique national.",
-          "pourquoi_important": "Selon Le Monde, une tempête très grave menace Los Angeles, avec des inondations attendues et de nombreuses répercussions.",
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "Le Monde"
-          ]
-        },
-        {
-          "titre": "Présidentielle 2027 : l’accord Ecologistes-LFI salué par Mélenchon mais étrillé par Jadot et Glucksmann",
-          "resume": "L’annonce de l’accord entre écologistes et insoumis par Marine Tondelier en soutien de Jean-Luc Mélenchon, lundi soir sur France 2, s’est attiré les vivats de la gauche de rupture et les lazzis du camp social-démocrate.",
+          "titre": "Présidentielle 2027 : LFI plaide pour un droit de vote dès 16 ans, Sébastien Lecornu remet le débat à plus tard",
+          "resume": "Le Premier ministre considère le débat autour de l’âge du vote comme «noble» mais estime qu’il ne pourra être tranché avant le printemps 2027. A ce jour, seuls deux pays en Europe autorisent les jeunes de 16 ans à voter aux élections nationales.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -46,100 +25,119 @@
           ]
         },
         {
-          "titre": "Présidentielle française : Les Écologistes annoncent avoir conclu un projet d'accord avec LFI",
-          "resume": "La secrétaire nationale des Écologistes Marine Tondelier s'est félicitée lundi soir d'avoir trouvé un \"accord de coalition autour de la candidature de Jean-Luc Mélenchon\". Elle a expliqué que le texte serait soumis au vote des adhérents, qui se prononceront entre le 10 et le 13 décembre.",
+          "titre": "Présidentielle 2027 : entre les générations, la discorde Mélenchon",
+          "resume": "Les tensions entre les jeunes électeurs et leurs aînés, parents ou proches, sont plus électriques que jamais en cette fin d’année marquée par la mobilisation lycéenne et étudiante et face à l’ampleur des crises.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France 24 International"
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
+          "resume": "L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre.",
+          "pourquoi_important": "Sa nomination à Davos indique qu’elle ne se présentera pas à l’élection présidentielle française.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Présidentielle : à droite, Edouard Philippe bousculé par la surprise David Lisnard",
+          "resume": "Longtemps favori, le maire du Havre décline dans les sondages et ne peut plus ignorer son rival cannois. Les deux candidats aux styles radicalement contraires n’envisagent pour l’instant aucun compromis.",
+          "pourquoi_important": "Le déclin d’Edouard Philippe dans les sondages modifie les équilibres au sein de la droite française.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
           ]
         }
       ],
       "monde": [
         {
-          "titre": "Guerre en Ukraine : l’Italie et l’Allemagne appellent Kiev à éviter une extension du conflit",
-          "resume": "L’Italie et l’Allemagne ont mis en garde contre une extension du conflit en Méditerranée, après des frappes ukrainiennes contre des cibles russes dans cette région et en mer Baltique.",
+          "titre": "Guerre en Ukraine : La capitale Kiev attaquée en plein jour, l’Otan se considère « plus puissant » que la Russie",
+          "resume": "Le secrétaire général de l’Alliance atlantique a affirmé lors d’une conférence de presse à Bruxelles que l’Otan est « plus puissante que la Russie » et qu’elle ne peut vaincre ses forces armées.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "Le Monde International"
+            "20 Minutes",
+            "France 24 International"
           ]
         },
         {
-          "titre": "Victoire de la droite et l’extrême droite en Espagne : Pedro Sanchez démissionne de son poste à la tête du Parti socialiste",
-          "resume": "Selon les résultats quasi-définitifs, le Parti populaire et son allié Vox ont remporté plus des 176 sièges nécessaires lors des législatives, mettant fin à huit ans de gauche au pouvoir.",
+          "titre": "Crimes de guerre, possibles crimes contre l’humanité : au Liban, l’ONU fait l’inventaire de l’impunité israélienne",
+          "resume": "Un rapport de l’ONU recense les crimes présumés commis par Israël lors de la guerre au Liban et appelle la communauté internationale à agir contre cette impunité.",
           "pourquoi_important": null,
           "consequences": null,
-          "statut": "information_rapportee",
+          "statut": "fait_confirme",
           "sources": [
-            "Libération"
+            "Libération",
+            "France 24 International"
           ]
         },
         {
-          "titre": "En Israël, les négociations pour un gouvernement d’union avec le parti de Benyamin Nétanyahou sont dans une « impasse »",
-          "resume": "Le parlement israélien a voté l’abrogation d’un amendement clé de la réforme judiciaire controversée de Benyamin Nétanyahou, mais les négociations pour un gouvernement d’union restent bloquées.",
+          "titre": "Le Liban va livrer à la France l’ancien général syrien Bassam Al-Hassan, accusé d’être impliqué dans des attaques chimiques",
+          "resume": "Arrêté la semaine dernière à Beyrouth, Bassam Al-Hassan sera extradé vers la France pour complicité présumée de crimes contre l’humanité et de guerre.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »",
+          "resume": "Les intempéries ont poussé des sites touristiques et écoles du sud de la Californie à fermer en raison des risques d’inondations dangereuses.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "Le Monde International",
-            "France Info"
+            "Libération",
+            "France 24 International"
           ]
         },
         {
-          "titre": "Guerre à Gaza : Air, eau, sols… L’offensive d’Israël a transformé l’enclave en « désert toxique »",
-          "resume": "Un rapport d’Oxfam et de l’observatoire CEOBS indique que plus de 99 % de la bande de Gaza est exposée à un risque de contamination des sols, de l’eau et de l’air.",
+          "titre": "Réélu chef des démocrates au Sénat américain, Chuck Schumer se dit investi d'une \"lourde responsabilité\" face à Donald Trump",
+          "resume": "Chuck Schumer a été réélu à la tête des démocrates au Sénat américain, face à Chris Van Hollen, et évoque une responsabilité accrue face à Donald Trump.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Des médias houthis font état de frappes saoudiennes sur plusieurs villes du Yémen",
+          "resume": "Selon des médias houthis, l’Arabie saoudite aurait frappé des villes yéménites contrôlées par ce mouvement, dont Sanaa et Hodeida.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "20 Minutes"
+            "France 24 International"
           ]
         },
         {
-          "titre": "Présidentielle 2027 : Emmanuel Macron appelle Donald Trump à ne pas « s’ingérer » dans l’élection",
-          "resume": "Alors que le président des États-Unis a commenté les élections en Espagne et en Israël, Emmanuel Macron appelle Donald Trump à ne pas « s’ingérer » dans la course vers l’Élysée",
+          "titre": "L'Inserm a mené une modélisation du virus Ebola pour freiner l'épidémie en République démocratique du Congo",
+          "resume": "En croisant les données de mobilité aérienne et terrestre avec l'état des systèmes de santé, les chercheurs ont identifié onze pays africains à haut risque d'importation du virus. Ces travaux permettent d'orienter les priorités de surveillance sanitaire.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "20 Minutes",
-            "Le Monde International",
+            "France Info",
             "France 24 International"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Guerre en Ukraine : Vive tension entre l’Estonie et la Russie, Zelensky se réjouit des dégâts causés aux raffineries",
-          "resume": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce lundi, l’Estonie a décidé de fermer sa frontière avec la Russie, signe de la tension grandissante entre le Kremlin et les pays baltes",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "20 Minutes",
-            "France 24 International"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Nicolas Sarkozy se pourvoit en cassation dans le dossier libyen",
-          "resume": "⁠Nicolas Sarkozy ​va se pourvoir ​en cassation après sa condamnation en ​appel ‌à cinq ⁠ans de prison pour ‌le financement présumé par ⁠le régime libyen de sa campagne ​présidentielle de ‌2007, ont annoncé lundi les avocats de ‌l'ancien président de ​la République.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "France 24 International",
-            "Libération"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Selon Libération, A Bruxelles, la victoire de la droite espagnole affaiblit le camp social-démocrate",
-          "resume": "La défaite aux législatives du 29 novembre de Pedro Sánchez, qui représentait une rare voix progressiste parmi les dirigeants européens, présage un changement de la position de Madrid, surtout sur les dossiers les plus sensibles, comme l’immigration et l’Ukraine. Mais au sein de la probable coalition entre conservateurs et extrême droite, plusieurs divergences existent sur les questions internationales.",
+          "titre": "Selon Libération, Après les législatives en Espagne, Rabat testera Feijóo et la droite sur le Sahara-Occidental",
+          "resume": "Arrivé en tête des élections, Alberto Núñez Feijóo veut réserver au Maroc son premier déplacement hors de l’UE. Le Partido Popular avait combattu le soutien de Pedro Sánchez au plan d’autonomie marocain.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -155,12 +153,12 @@
       "mouvements_notables": [
         {
           "nom": "Nasdaq",
-          "variation_pct": 1.45,
+          "variation_pct": 1.31,
           "explication": null
         },
         {
           "nom": "Pétrole (Brent)",
-          "variation_pct": -6.37,
+          "variation_pct": -3.33,
           "explication": null
         }
       ]
@@ -168,36 +166,36 @@
     "sport": {
       "items": [
         {
-          "sport": "basketball",
-          "texte": "Les New York Knicks n'iront pas à la Maison Blanche en décembre pour célébrer leur titre de champion NBA, selon The Athletic ; le club n’a pas confirmé l’information."
+          "sport": "natation",
+          "texte": "Léon Marchand a remporté l’or du 200 m quatre nages aux Mondiaux en petit bassin à Pékin, pulvérisant son record du monde."
         },
         {
-          "sport": "football",
-          "texte": "Adrien Rabiot a inscrit un lob dès la 8e minute, offrant à l'AC Milan une victoire 1-0 à Cagliari et la quatrième place du championnat."
+          "sport": "natation",
+          "texte": "Maxime Grousset a explosé son record de France du 50 m papillon et, avec Moluh et Ndoye, s’est qualifié pour la finale du 100 m dos."
         },
         {
-          "sport": "football",
-          "texte": "L'Espagne, l'Argentine, le Brésil et le Maroc se sont qualifiés pour les huitièmes de finale de la Coupe du monde U17."
-        },
-        {
-          "sport": "football",
-          "texte": "Le tirage au sort des 32e de finale de la Coupe de France a été effectué à Lens, les clubs de Ligue 1 connaissant leurs adversaires pour les matchs du week‑end du 19‑20 décembre."
-        },
-        {
-          "sport": "football américain",
-          "texte": "Les San Francisco 49ers ont réalisé une remontée pour battre les Seattle Seahawks en semaine 12, mettant les champions du Super Bowl en danger de manquer les play‑offs."
-        },
-        {
-          "sport": "cyclisme",
-          "texte": "Wout Van Aert débutera le cyclo‑cross le 19 décembre à Anvers et poursuivra jusqu’au Championnat du monde d’Ostende le 31 janvier, la participation de Mathieu Van der Poel n’étant pas encore confirmée."
-        },
-        {
-          "sport": "athlétisme",
-          "texte": "Sabastian Sawe a réalisé un marathon en moins de deux heures au London Marathon, record nommé Moment of the Year par World Athletics."
+          "sport": "natation",
+          "texte": "Léon Marchand a décroché l’or du 200 m quatre nages avec record du monde, tandis que Grousset, Moluh, Ndoye Brouard et Gastaldello iront en finale."
         },
         {
           "sport": "autres",
-          "texte": "Wu Yize a battu Michael Holt 6‑5 pour se qualifier parmi les 16 derniers du UK Championship au York Barbican."
+          "texte": "Selon BBC Sport, Wilkinson affirme que le Pays de Galles reste en lice pour la Coupe du monde féminine malgré la défaite à domicile contre la Norvège au premier match du barrage."
+        },
+        {
+          "sport": "football",
+          "texte": "L’Inter Milan a battu le Genoa 1‑0 en huitième de finale de la Coupe d’Italie grâce à un but de la tête de Benjamin Pavard, Ivan Provedel arrêtant un penalty."
+        },
+        {
+          "sport": "football",
+          "texte": "Le Bayern Munich a battu le Hertha Berlin en huitième de finale de la Coupe d’Allemagne, l’international français a dû sortir en fin de rencontre, blessé à la cuisse."
+        },
+        {
+          "sport": "football",
+          "texte": "Stuttgart a validé son billet pour les quarts de finale de la Coupe d’Allemagne en battant le Dynamo Dresde 2‑1, tandis que le FC Cologne et le Borussia Mönchengladbach ont perdu face à des équipes de deuxième division."
+        },
+        {
+          "sport": "athlétisme",
+          "texte": "La Fédération française d’athlétisme a communiqué les modalités de sélection pour les Championnats d’Europe en salle de Valence (4‑7 mars 2027) et les Mondiaux de Pékin (10‑19 septembre 2027)."
         }
       ],
       "rien_a_signaler": false,
@@ -220,76 +218,76 @@
     },
     "science": {
       "mode": "decouverte",
-      "titre": "Comment une chimiste a transformé la biologie en explorant les \"lacunes\" de la nature",
-      "contenu_markdown": "Son travail repose sur l’idée que la nature n’a pas encore exploré toutes les possibilités de ces protéines, capables de catalyser des réactions chimiques.\n\n## Une méthode inspirée de l’évolution naturelle\nArnold a développé une technique appelée **évolution dirigée**, qui imite les mécanismes de l’évolution pour modifier des enzymes existantes. En soumettant ces protéines à des mutations aléatoires (similaires à celles qui surviennent naturellement), puis en sélectionnant celles qui accomplissent mieux une tâche spécifique, elle a pu créer des enzymes aux propriétés inédites. Par exemple, certaines enzymes modifiées sont aujourd’hui utilisées pour produire des biocarburants ou décomposer des déchets plastiques.\n\n## Pourquoi cette découverte est-elle importante ?\nCette approche a élargi les possibilités de la biologie synthétique, un domaine qui vise à concevoir de nouvelles fonctions biologiques. En exploitant la diversité naturelle des enzymes, Arnold a montré qu’il était possible de *\"lire\"* et *\"réécrire\"* des parties de cette bibliothèque biologique, ouvrant la voie à des applications industrielles et médicales. Son travail souligne aussi l’importance des idées transversales : ici, la littérature a servi de tremplin à une avancée scientifique majeure.\n\n## Des limites et des questions en suspens\nBien que prometteuse, cette méthode soulève des défis. Par exemple, prédire avec précision quelles mutations conduiront à une enzyme optimale reste complexe. De plus, les applications industrielles nécessitent souvent des enzymes stables et efficaces dans des conditions spécifiques, ce qui demande encore des recherches approfondies. Les détails techniques et les résultats concrets des études sont à consulter dans les publications scientifiques originales.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03883-6\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Mitochondrie\n\n## Introduction\nLes mitochondries sont des organites cellulaires essentiels, présents dans presque toutes les cellules des organismes eucaryotes, qu’il s’agisse d’animaux, de plantes ou de champignons. Décrites pour la première fois au XIXe siècle, elles jouent un rôle central dans le fonctionnement de la cellule, notamment en produisant l’énergie nécessaire à ses activités. Leur structure complexe et leur origine évolutive en font des éléments fascinants de la biologie cellulaire.\n\n## Pourquoi le sujet est important\nComprendre les mitochondries est crucial pour plusieurs raisons. D’abord, elles sont les principales productrices d’**adénosine triphosphate (ATP)**, la molécule énergétique utilisée par toutes les cellules pour alimenter leurs réactions métaboliques. Sans elles, les processus vitaux comme la contraction musculaire, la transmission nerveuse ou la synthèse des protéines ne pourraient pas avoir lieu. Ensuite, leur dysfonctionnement est lié à des maladies graves, comme certaines formes de retards mentaux, de troubles cardiaques ou de maladies neurodégénératives. Enfin, leur étude a permis de mieux saisir des mécanismes fondamentaux, comme la théorie de l’**endosymbiose**, qui explique leur origine à partir d’une bactérie primitive incorporée dans une cellule hôte il y a des milliards d’années.\n\n## Explication du phénomène\nLes mitochondries sont des organites de forme variable, généralement sphériques ou allongées, mesurant entre **0,75 et 3 micromètres** de diamètre. Leur structure est composée de **deux membranes** :\n- Une **membrane externe**, lisse et perméable à de nombreuses petites molécules.\n- Une **membrane interne**, repliée en crêtes, qui abrite la plupart des enzymes nécessaires à la production d’ATP.\n\nÀ l’intérieur, on trouve la **matrice mitochondriale**, un espace rempli de liquides où se déroulent des réactions clés du métabolisme. Les mitochondries sont souvent localisées près des zones de la cellule où l’énergie est particulièrement demandée, comme les muscles ou les neurones.\n\n## Fonctionnement et mécanismes\nLe rôle principal des mitochondries est de **convertir l’énergie chimique des nutriments en ATP**, grâce à un processus appelé **respiration cellulaire**. Ce mécanisme se déroule en trois étapes principales :\n1. **La β-oxydation** : les acides gras sont dégradés dans la matrice mitochondriale pour produire des molécules riches en énergie, comme le **NADH** et le **FADH₂**.\n2. **Le cycle de Krebs** (ou cycle de l’acide citrique) : ces molécules sont ensuite transformées en **CO₂** et en électrons, tout en générant d’autres porteurs d’énergie.\n3. **La chaîne respiratoire et la phosphorylation oxydative** : les électrons circulent le long de complexes protéiques situés dans la membrane interne, créant un gradient de protons qui active l’**ATP-synthase**.\n\nOutre cette fonction énergétique, les mitochondries interviennent dans :\n- La **régulation du cycle cellulaire** et de la croissance.\n- La **signalisation cellulaire**, notamment dans la différenciation des tissus.\n- L’**apoptose**, ou mort cellulaire programmée, un processus essentiel pour éliminer les cellules endommagées ou cancéreuses.\n- La **thermorégulation**, notamment dans les tissus comme le muscle brun, où elles génèrent de la chaleur.\n\nEnfin, leur **ADN propre**, distinct de celui du noyau, est transmis principalement par la mère, ce qui en fait un outil précieux en génétique et en médecine.\n\n## Données et résultats scientifiques\n\nLes études décrites dans les sources indiquent que les mitochondries mesurent généralement entre 0,75 µm et 3 µm de diamètre et que leur nombre varie fortement selon le type cellulaire : jusqu’à 2 000 par cellule dans les tissus à forte consommation d’énergie comme le muscle ou le foie, alors que les globules rouges matures en sont dépourvus. Leur localisation est préférentiellement proche des zones cellulaires où la demande en adénosine triphosphate (ATP) est élevée.  \n\nLes travaux historiques ont identifié les principales voies métaboliques se déroulant dans ces organites : la β‑oxydation des acides gras, le cycle de Krebs et la chaîne respiratoire menant à la phosphorylation oxydative. Les découvertes de la chimiosmose (Peter Mitchell, 1978) et de la structure de l’ATP‑synthase (Boyer et Walker) ont fourni les bases expérimentales de la production d’ATP.  \n\nDes études de protéomique ont montré que le protéome mitochondrial humain comprend au moins 615 types de protéines, tandis que chez le rat il en a été identifié 940, soulignant une diversité fonctionnelle importante.  \n\nLes données génomiques indiquent que l’ADN mitochondrial est distinct de l’ADN nucléaire et se transmet généralement par la mère.  \n\n## Ce que les scientifiques savent\n\n- **Fonction énergétique** : les mitochondries sont les principales sources d’ATP dans les cellules eucaryotes grâce à la respiration aérobie.  \n- **Rôle métabolique élargi** : elles participent à la production de cofacteurs métaboliques (NADH, FADH₂), à la biosynthèse d’acides gras, à la signalisation cellulaire, à la différenciation, à l’apoptose et à la régulation du cycle cellulaire.  \n- **Variabilité quantitative** : le nombre de mitochondries par cellule dépend de l’espèce, du tissu et du type cellulaire, pouvant atteindre plusieurs milliers dans les cellules très actives.  \n- **Origine évolutive** : la théorie endosymbiotique, largement acceptée, explique que les mitochondries dérivent d’une α‑protéobactérie incorporée il y a plusieurs milliards d’années.  \n- **Génétique** : l’ADN mitochondrial possède des caractéristiques similaires à celui des bactéries et est hérité maternellement.  \n- **Implication pathologique** : des altérations mitochondriales sont associées à des retards mentaux, des cardiopathies et à des processus de vieillissement.  \n\n## Ce qui reste incertain\n\n- **Mécanismes détaillés de la communication** : bien que les mitochondries soient impliquées dans la signalisation cellulaire, les voies précises par lesquelles elles interagissent avec le noyau et d’autres organites restent à préciser.  \n- **Rôle exact dans le vieillissement** : la contribution des mitochondries au processus de vieillissement est reconnue, mais les mécanismes causaux exacts (par ex. accumulation de dommages à l’ADN mitochondrial, dysfonction de la chaîne respiratoire) sont encore l’objet de recherches.  \n- **Variabilité inter‑individuelle** : la portée des différences de protéome mitochondrial entre individus humains et leurs conséquences fonctionnelles ne sont pas entièrement élucidées.  \n- **Évolution de la perte mitochondriale** : le cas unique d’un eucaryote dépourvu de mitochondries (Monocercomonoides sp. PA203) soulève des questions sur les conditions et les mécanismes permettant la perte complète de cet organite.  \n\n## Limites et controverses éventuelles\n\n- **Définition de « centrale énergétique »** : si les mitochondries sont essentielles à la production d’ATP, certaines cellules (ex. : globules rouges matures) fonctionnent sans elles, ce qui montre que le terme doit être nuancé selon le contexte cellulaire.  \n- **Interprétation des données protéomiques** : les chiffres du nombre de protéines mitochondriales varient selon les méthodes d’identification et les espèces étudiées, ce qui peut conduire à des estimations divergentes.  \n- **Lien causal entre dysfonction mitochondriale et maladies** : bien que des associations existent, établir une relation de cause à effet directe reste difficile, notamment pour les maladies neurodégénératives et cardiaques.  \n\n## Conclusion\n\nLes mitochondries constituent des organites essentiels à la vie des cellules eucaryotes, assurant la production d’énergie, la synthèse de métabolites clés et la régulation de nombreux processus cellulaires. Les connaissances actuelles reposent sur des décennies d’observations anatomiques, biochimiques et génétiques, consolidées par la théorie endosymbiotique. Malgré ces avancées, plusieurs aspects de leur fonction et de leur implication dans la santé et le vieillissement demeurent incomplets, invitant à de nouvelles investigations pour éclaircir les mécanismes de communication, les variations inter‑individuelles et les conditions permettant la perte totale de mitochondries.\n\n## Sources\n- Wikipédia (fr) — Mitochondrie — https://fr.wikipedia.org/wiki/Mitochondrie\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 2,
-      "nb_mots": 1495,
+      "titre": "L’intelligence artificielle pourrait élargir la recherche de découvertes scientifiques majeures",
+      "contenu_markdown": "Une étude publiée dans *Nature* le **1ᵉʳ décembre 2026** explore comment l’intelligence artificielle (IA) pourrait contribuer à identifier des travaux scientifiques dignes d’un prix Nobel, en analysant des données et des publications de manière systématique.\n\n## Un outil pour repérer des avancées méconnues\nL’article souligne que les comités de sélection des prix scientifiques, comme celui du Nobel, s’appuient traditionnellement sur des experts humains pour évaluer les découvertes. Or, ces experts peuvent être limités par leur connaissance des travaux récents ou par des biais culturels ou disciplinaires. L’IA, elle, pourrait analyser un volume bien plus large de publications, détecter des tendances ou des connexions entre des travaux dispersés, et ainsi mettre en lumière des recherches innovantes qui auraient pu passer inaperçues.\n\n## Des limites à considérer\nCette approche ne remplace pas le jugement humain, mais elle pourrait le compléter. Par exemple, l’IA ne comprend pas encore pleinement le contexte ou l’impact sociétal d’une découverte, des critères essentiels pour l’attribution d’un prix Nobel. De plus, son utilisation soulève des questions éthiques, comme la transparence des algorithmes ou les risques de favoriser des travaux publiés dans des revues accessibles aux outils d’analyse.\n\n## À approfondir\nLes détails techniques sur les méthodes d’analyse par IA, ainsi que des exemples concrets de découvertes repérées grâce à ces outils, sont à consulter dans l’article original de *Nature*. La question de savoir si cette approche modifiera effectivement les critères de sélection des prix scientifiques reste ouverte.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03908-0\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Système immunitaire\n\nLe système immunitaire est l’un des systèmes biologiques les plus sophistiqués des organismes vivants. Il agit comme une sentinelle permanente, capable de distinguer ce qui appartient à l’organisme (le *soi*) de ce qui lui est étranger (le *non-soi*), pour éliminer les éléments nuisibles tout en préservant l’intégrité des tissus. Cette capacité de discrimination est essentielle pour protéger contre une large gamme de menaces : virus, bactéries, parasites, cellules tumorales, ou même certaines substances toxiques. Pourtant, ce système peut aussi se retourner contre l’organisme, comme dans les maladies auto-immunes ou lors du rejet de greffes. Son fonctionnement repose sur une organisation en couches interdépendantes, où chaque composant joue un rôle précis dans la détection et l’élimination des agressions.\n\n---\n\n## Pourquoi le système immunitaire est-il crucial pour la santé ?\n\nLe système immunitaire est indispensable à la survie des organismes complexes, notamment des mammifères. Sans lui, des infections banales – comme une grippe ou une gastro-entérite – pourraient devenir mortelles, et des maladies chroniques, comme le diabète de type 1 ou la sclérose en plaques, se développeraient sans contrôle. Il assure également une *résilience immunitaire*, c’est-à-dire la capacité de l’organisme à résister aux pathogènes après une exposition, un principe exploité par les vaccins. Cependant, son efficacité diminue avec l’âge (phénomène appelé *immunosénescence*), ce qui explique pourquoi les personnes âgées sont plus vulnérables aux infections. Par ailleurs, son dysfonctionnement peut entraîner des réactions excessives (allergies, chocs septiques) ou, à l’inverse, un affaiblissement (immunodépression), comme dans le cas du VIH ou après une chimiothérapie.\n\n---\n\n## Comment fonctionne ce système de défense ?\n\nLe système immunitaire repose sur une **architecture en trois couches principales**, qui collaborent pour neutraliser les menaces. Ces couches ne sont pas indépendantes : elles s’activent successivement ou simultanément selon la nature de l’agression.\n\n1. **La barrière physique et chimique**.\n   C’est la première ligne de défense, passive mais efficace. Elle comprend :\n   - La **peau**, qui bloque l’entrée de la plupart des micro-organismes grâce à son épithélium imperméable.\n   - Les **muqueuses** (bouche, nez, intestins, voies respiratoires), qui piègent les pathogènes avec des sécrétions (salive, mucus).\n   - Des **mécanismes chimiques** comme l’acidité de l’estomac ou les larmes, qui détruisent les bactéries.\n\n   Cette barrière est complétée par des **micro-organismes commensaux** (bactéries résidentes dans l’intestin ou sur la peau), qui occupent l’espace et limitent la prolifération d’agents pathogènes.\n\n2. **L’immunité innée (non spécifique)**.\n   Si un pathogène franchit la première barrière, l’immunité innée intervient rapidement, sans avoir besoin de reconnaître spécifiquement l’ennemi. Elle repose sur :\n   - Des **cellules** produites par la *lignée myélocytaire* (dérivée de la moelle osseuse) :\n     - Les **neutrophiles**, qui phagocytent (engloutissent) et détruisent les bactéries, parfois au prix de leur propre mort (d’où la formation de pus).\n     - Les **macrophages**, qui \"nettoient\" les débris cellulaires et présentent des fragments de pathogènes aux autres cellules immunitaires.\n     - Les **cellules dendritiques**, qui jouent un rôle de messagères entre l’immunité innée et adaptative.\n     - Les **lymphocytes NK** (*Natural Killer*), capables de tuer directement les cellules infectées par des virus ou tumorales.\n   - Des **molécules** comme les cytokines (signaux chimiques qui activent ou recrutent d’autres cellules) ou le complément (un ensemble de protéines qui perforent les membranes des pathogènes).\n\n   Cette réponse est **rapide** (quelques heures) mais **non spécifique** : elle réagit de la même manière face à une grande variété de menaces.\n\n3. **L’immunité adaptative (spécifique)**.\n   Elle entre en jeu si l’immunité innée échoue ou pour éliminer des pathogènes qui se cachent à l’intérieur des cellules (comme les virus). Contrairement à l’immunité innée, elle est **spécifique** : elle cible un agent pathogène précis et \"se souvient\" de lui pour une réponse plus efficace lors d’une réexposition. Elle implique deux types de réponses :\n   - **L’immunité humorale** : médiée par les **lymphocytes B**, qui produisent des **anticorps**. Ces protéines se lient aux pathogènes extracellulaires (bactéries, toxines) pour les marquer et faciliter leur élimination par d’autres cellules ou par le système du complément.\n   - **L’immunité cellulaire** : assurée par les **lymphocytes T**, qui agissent de plusieurs manières :\n     - Les **lymphocytes T auxiliaires** (*helper T cells*) sécrètent des cytokines pour activer les lymphocytes B et d’autres cellules immunitaires.\n     - Les **lymphocytes T cytotoxiques** (*cytotoxic T cells*) détruisent les cellules infectées par des virus ou devenues cancéreuses.\n\n---\n\n## Mécanismes clés : comment l’organisme reconnaît-il et combat-il les intrus ?\n\nLa reconnaissance du *non-soi* repose sur des **signaux moléculaires** présents à la surface des pathogènes ou des cellules infectées, appelés **antigènes**. Voici comment le système immunitaire les identifie et réagit :\n\n1. **La détection des antigènes** :\n   - Ces complexes sont comme des \"étiquettes\" que les lymphocytes T peuvent reconnaître.\n   - Les **lymphocytes B** détectent directement les antigènes solubles (comme les protéines de surface d’une bactérie) grâce à leurs récepteurs membranaires.\n\n2. **L’activation des lymphocytes** :\n   - Un lymphocyte B ou T \"naïf\" (jamais exposé à l’antigène) ne réagit pas spontanément. Il faut une **activation** :\n     - Pour les lymphocytes B : reconnaissance de l’antigène + signal d’aide des lymphocytes T auxiliaires.\n     - Pour les lymphocytes T : reconnaissance de l’antigène présenté par une cellule dendritique ou un macrophage, avec un second signal de co-stimulation (pour éviter les réactions contre le soi).\n\n3. **L’élimination des pathogènes** :\n   - **Par les anticorps** : ils neutralisent les toxines, agglutinent les bactéries (facilitant leur phagocytose) ou activent le complément.\n   - **Par les lymphocytes T cytotoxiques** : ils libèrent des molécules qui perforent la membrane des cellules cibles (infectées ou tumorales) et déclenchent leur mort programmée (*apoptose*).\n   - **Par l’inflammation** : un processus coordonné où les cytokines attirent d’autres cellules immunitaires sur le site de l’infection, augmentant la température locale (rougeur, chaleur) et favorisant la réparation des tissus.\n\n4. **La mémoire immunitaire**.\n   Après une première exposition à un pathogène, une partie des lymphocytes B et T se transforment en **cellules à mémoire**. Si le même antigène réapparaît, ces cellules répondent **plus vite** et avec une **intensité accrue**, ce qui explique l’efficacité des vaccins. Cette mémoire peut durer des années, voire toute la vie pour certains pathogènes (comme la varicelle).\n\n5. **Le retour à l’équilibre (homéostasie)**.\n   Une fois l’infection maîtrisée, des mécanismes de régulation entrent en jeu pour éviter une réponse excessive :\n   - Des **cellules régulatrices** (comme les lymphocytes T régulateurs) freinent l’activation des autres lymphocytes.\n   - Des **molécules anti-inflammatoires** sont sécrétées pour limiter les dommages collatéraux aux tissus sains.\n   - Les cellules immunitaires en excès sont éliminées par *apoptose* ou recyclées.\n\nCe système de **feed-back** (boucle de régulation) est crucial pour éviter des réactions auto-immunes ou des inflammations chroniques.\n\n## Données et résultats scientifiques\n\nLes connaissances actuelles sur le système immunitaire proviennent d’un large corpus d’observations anatomiques, histologiques et fonctionnelles réalisées chez de nombreuses espèces, notamment les mammifères. Les études décrivent trois couches de défense : la barrière épithéliale (peau, muqueuses, acidité gastrique), l’immunité innée (cellules myélocytaires) et l’immunité adaptative (cellules lymphocytaires).  \n\nLes observations montrent que les leucocytes, produits à partir de cellules souches dans la moelle osseuse rouge, se répartissent en deux lignées : myélocytaire (neutrophiles, éosinophiles, monocytes/macrophages, cellules mastocytaires, basophiles) et lymphocytaire (cellules B, cellules T, cellules NK, cellules dendritiques).  \n\nLes fonctions de ces cellules sont documentées : les neutrophiles phagocytent et détruisent les agents pathogènes, les macrophages assurent la « nettoyage » cellulaire et la présentation d’antigènes, les cellules B sécrètent des anticorps spécifiques, les cellules T cytotoxiques éliminent les cellules infectées, et les cellules NK ciblent les cellules virales ou tumorales.  \n\nDes études comparatives indiquent que l’immunité adaptative, notamment l’immunité humorale (anticorps) et l’immunité cellulaire (lymphocytes T), n’existe que chez les vertébrés.  \n\nLes données sur la « résilience immunitaire » montrent que la capacité de défense diminue avec l’âge, phénomène appelé immunosénescence.  \n\n## Ce que les scientifiques savent\n\n- Le système immunitaire est un ensemble coordonné d’éléments de reconnaissance et de défense capable de distinguer le « soi » du « non‑soi ».  \n- Il protège contre les virus, bactéries, parasites, certaines particules étrangères et les cellules tumorales.  \n- Trois niveaux de défense sont reconnus : barrière physique et chimique, immunité innée et immunité adaptative.  \n- Toutes les cellules immunitaires dérivent d’une cellule souche de la moelle osseuse et se répartissent en deux lignées : myélocytaire (immunité innée) et lymphocytaire (immunité adaptative).  \n- Les cellules dendritiques, issues des deux lignées, assurent la communication entre les deux branches du système.  \n- L’activation d’une réponse immunitaire, qu’elle soit déclenchée par une infection, une vaccination ou une dysfonction, mobilise ces différents acteurs.  \n- L’immunité adaptative repose sur la production d’anticorps par les cellules B et sur l’action des lymphocytes T contre les agents intracellulaires.  \n- La capacité immunitaire globale diminue avec l’âge, ce qui rend les personnes âgées plus vulnérables aux infections.  \n\n## Ce qui reste incertain\n\n- Les mécanismes précis qui régulent la transition entre l’immunité innée et l’immunité adaptative, notamment le rôle exact des cellules dendritiques, restent partiellement élucidés.  \n- La manière dont les facteurs environnementaux (microbiote, exposition à des substances étrangères) modulent la plasticité du système immunitaire au cours de la vie n’est pas encore complètement comprise.  \n- Le concept de résilience immunitaire, bien décrit qualitativement, nécessite des mesures quantitatives plus précises pour évaluer son évolution chez différents individus et populations.  \n\n## Limites et controverses éventuelles\n\n- La classification en trois couches (barrière, innée, adaptative) est un modèle simplifié ; en pratique, les interactions entre ces niveaux sont très complexes et parfois difficiles à dissocier expérimentalement.  \n- Certaines études suggèrent que des cellules de la lignée myélocytaire pourraient participer à des réponses adaptatives, ce qui remet en question la stricte séparation entre les deux lignées.  \n- Le rôle exact des cellules NK, traditionnellement rattachées à l’immunité innée, dans la reconnaissance de cellules tumorales et leur possible contribution à une forme d’immunité adaptative est encore débattu.  \n- La notion d’immunosénescence est largement acceptée, mais les facteurs génétiques versus environnementaux qui influencent son intensité restent controversés.  \n\n## Conclusion\n\nLe système immunitaire constitue un réseau hautement organisé de barrières physiques, de cellules innées et de cellules adaptatives, toutes issues d’une même cellule souche. Son rôle central est de distinguer le « soi » du « non‑soi » et d’éliminer les menaces extérieures ou internes. Les connaissances actuelles décrivent clairement les principales cellules impliquées, leurs fonctions et la façon dont elles interagissent. Néanmoins, plusieurs aspects restent à préciser, notamment les mécanismes de communication entre les différentes couches, l’influence des facteurs environnementaux sur la plasticité immunitaire et les déclencheurs des dysfonctionnements auto‑immunes. La recherche continue d’affiner ces points, afin de mieux comprendre la résilience immunitaire et d’améliorer les stratégies de prévention et de traitement des maladies infectieuses et auto‑immunes.\n\n## Sources\n- Wikipédia (fr) — Système immunitaire — https://fr.wikipedia.org/wiki/Syst%C3%A8me_immunitaire\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 5,
+      "nb_mots": 2066,
       "matiere_source": "fine",
       "textes_sources_audit": [
         {
           "source": "Nature News",
-          "titre": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
-          "resume": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03883-6 An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery."
+          "titre": "AI could broaden the search for Nobel-worthy science",
+          "resume": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03908-0 AI could broaden the search for Nobel-worthy science"
         },
         {
           "source": "Wikipédia (fr)",
-          "titre": "Mitochondrie",
-          "resume": "Une mitochondrie  est un organite présent dans la plupart des cellules d'eucaryotes (dont les animaux, les plantes et les champignons). Les mitochondries possèdent une structure à double membrane et utilisent la respiration aérobie pour produire de l'adénosine triphosphate (ATP), utilisée dans toute la cellule comme source d'énergie chimique.\nLes mitochondries possèdent toutes les caractéristiques d'un organisme procaryote, entourées d'une double membrane composée chacune d'une double couche phospholipidique (absente dans les érythrocytes matures et chez certains parasites). Leur diamètre varie généralement entre 0,75 et 3 µm tandis que leur forme générale et leur structure sont extrêmement variables. On en retrouve jusqu'à 2 000 par cellule, et elles sont localisées préférentiellement au niveau des zones cellulaires consommatrices d'adénosine triphosphate (ATP). Elles permettent la production d'ATP, de divers cofacteurs métaboliques (NADH, FADH2) et sont impliquées dans différents processus tels que la communication, la différenciation, l'apoptose et la régulation du cycle cellulaire. Les mitochondries sont aussi liées à certaines maladies humaines telles que des retards mentaux, des problèmes cardiaques et jouent un rôle important dans le processus de vieillissement.\nLes mitochondries sont invisibles en microscopie optique lorsqu'elles ne sont pas teintées par des colorants biologiques (rhodamine 123 et vert Janus B). Leur étude détaillée fait appel au microscope électronique qui possède une bien meilleure résolution.\nLa théorie endosymbiotique explique la présence de mitochondries dans les cellules eucaryotes par l'incorporation ou endocytose d'une α-protéobactérie dans une cellule hôte, il y a plusieurs milliards d'années. L'ADN des mitochondries est ainsi différent de celui du noyau, et transmis généralement par la mère.\nLes mitochondries sont les centrales énergétiques des cellules. Elles produisent l’énergie nécessaire au fonctionnement cellulaire sous forme d’ATP (adénosine triphosphate) grâce au processus de la respiration cellulaire. Elles jouent également un rôle dans la régulation du métabolisme cellulaire et sont impliquées dans des processus comme l’apoptose (mort cellulaire programmée).\n\nHistoire\n\nEn 1857, Kölliker décrit les aspects de la mitochondrie dans le muscle. En 1890, Altmann décrit une technique de coloration des mitochondries qu'il appelle bioblastes et postule leur autonomie métabolique et génétique. En 1898, le microbiologiste et endocrinologue Carl Benda, reprenant ces observations sur des préparations colorées au violet de gentiane, propose  d'appeler ces structures mitochondria, du grec μίτος / mitos' (« fil ») et χόνδρος / chondros (« granule »).\nEn 1937, un scientifique allemand, Hans Adolf Krebs, élabore un modèle de voie métabolique connu sous le nom de cycle de Krebs qui se déroule, chez les eucaryotes, dans les mitochondries. En 1940-1943, Claude isole les mitochondries dans des cellules du foie. En 1948-1950, Kennedy et Lehninger montrent que le cycle de Krebs, la β-oxydation et la phosphorylation oxydative ont tous lieu dans les mitochondries. En 1978, Peter Mitchell obtient le prix Nobel pour sa théorie chimiosmotique. En 1981, Anderson et son équipe découvrent la structure génétique du génome mitochondrial humain. Finalement, Boyer et Walker obtiennent également le prix Nobel pour leurs études sur la structure et le fonctionnement de l'ATP-synthase.\nEn 2016, on ne connait qu'un seul eucaryote ayant perdu toutes ses mitochondries : Monocercomonoides sp. PA203.\n\nFonctions\n\nLes mitochondries sont souvent décrites comme les « centrales énergétiques » des cellules, dans la mesure où elles contribuent à l'essentiel de la production d'ATP cellulaire à travers la β-oxydation, le cycle de Krebs et la chaîne respiratoire dans le cadre de la phosphorylation oxydative, l'ATP étant la molécule énergétique ubiquitaire utilisée dans un très grand nombre de réactions chimiques du métabolisme, et notamment de l'anabolisme (biosynthèses). En outre, elles effectuent leur propre biosynthèse d'acides gras (mtFASII), qui est essentielle pour la biogenèse mitochondriale et la respiration cellulaire. Outre leur rôle dans le métabolisme énergétique cellulaire, les mitochondries interviennent également dans la signalisation, la différenciation et la mort des cellules, ainsi que dans le contrôle du cycle cellulaire et de la croissance de la cellule. Ces processus influencent en retour la biogenèse des mitochondries. Elles participent à l'apoptose des cellules cancéreuses, ainsi qu'à la thermorégulation du corps. Elles ont par ailleurs été associées à plusieurs maladies humaines, comme des maladies mitochondriales et diverses cardiopathies.\nPlusieurs propriétés des mitochondries en font des organites particuliers. Leur nombre par cellule varie considérablement par espèce, par tissu et par type cellulaire (l'ensemble des mitochondries est appelé le chondriome).\nAinsi, les globules rouges du sang (hématies) sont totalement dépourvus de mitochondries. Les plaquettes en contiennent très peu, tandis que les cellules du foie et les cellules musculaires peuvent en contenir plus de 2 000. Cet organite est composé de plusieurs compartiments spécialisés dans plusieurs fonctions physiologiques : la membrane mitochondriale externe, l'espace intermembranaire mitochondrial, la membrane mitochondriale interne, et la matrice mitochondriale. Les protéines mitochondriales dépendent des espèces et des tissus considérés. Chez l'humain, les mitochondries cardiaques contiennent au moins 615 types de protéines différents, tandis qu'on en a identifié 940 chez le rat ; le protéome mitochondrial est régulé de façon vraisemblablement dynamique.\nEnfin, les mitochondries possèdent leur propre génome, dit génome mitochondrial, dont l'ADN présente de nombreuses analogies avec le génome des bactéries.\n\nStructure"
+          "titre": "Système immunitaire",
+          "resume": "Le système immunitaire d'un organisme est un système biologique complexe constitué d'un ensemble coordonné d'éléments de reconnaissance et de défense qui discrimine le soi du non-soi. Ce qui est reconnu comme non-soi est détruit.\nIl protège l'organisme des agents pathogènes : virus, bactéries, parasites, certaines particules ou molécules « étrangères » (dont certains poisons), ainsi que des cellules tumorales.\nIl peut entraîner les phénomènes de rejet de greffe et des maladies auto-immunes.\nIl est hérité à la naissance, mais autonome, adaptatif et doté d'une certaine plasticité, il évolue ensuite au gré des contacts qu'il a avec des microbes ou substances environnementales étrangères au corps.\nOn dénombre plusieurs types de systèmes immunitaires parmi les espèces animales, et généralement plusieurs mécanismes immunitaires collaborent au sein d'un même organisme.\nPour de nombreuses espèces, dont les mammifères, le système est constitué de trois couches. Ses principaux effecteurs sont les cellules immunitaires appelées leucocytes (ou globules blancs) produites par des cellules souches, au sein de la moelle osseuse rouge. Cette séparation en trois couches n’empêche pas une interaction très importante des couches entre elles :\n\nLa barrière épithéliale comme la protection de la peau et les muqueuses, l'acidité gastrique ;\nLes mécanismes de défense non spécifique ou innée ou naturelle dérivant des cellules immunitaires de la lignée myélocytaire ;\nLes mécanismes de défense spécifique ou adaptative dérivant des cellules immunitaires de la lignée lymphocytaire. L'immunité humorale s'oppose aux agents pathogènes extracellulaires grâce à des anticorps spécifiques, protéines sécrétés grâce aux lymphocytes B. L'immunité cellulaire s'oppose aux pathogènes intracellulaires, pris en charge par les lymphocytes T. Cette dernière couche n’existe que chez les vertébrés.\nOn appelle réponse immunitaire l'activation des mécanismes du système immunitaire face à la reconnaissance de non-soi, agressive ou pas, face à une agression ou à une dysfonction de l'organisme.\nL'ensemble de ces systèmes (y compris lors de la vaccination) permet la résilience immunitaire, notion qui recouvre la somme des mécanismes efficaces de défense d’un organisme vis-à-vis d’un agent pathogène (du grec pathos : souffrance) ; il se dégrade avec l'âge (Immunosénescence).\nLe système peut entraîner un dysfonctionnement autoimmune.\n\nCellules du système immunitaire\n\nToutes les cellules du système immunitaire dérivent d'une cellule souche présente dans la moelle osseuse. Cette cellule souche donne deux lignées de cellule : la lignée lymphocytaire et la lignée myélocytaire.\nLes cellules de l'immunité innée sont produites par la lignée myélocytaire. Les cellules de l'immunité adaptative sont produites par la lignée lymphocytaire.\nUn seul type de cellule est produite par les deux lignées : la cellule dendritique.\n\nLignée lymphocytaire\nLa cellule souche multipotente donne le progéniteur lymphoïde (lymphoid progenitor) qui se divise en trois types de cellules :\n\nle progéniteur cellulaire B (B cell progenitor). Ces cellules se différencient en cellule à mémoire B (Memory B cell) et en plasmocyte qui secrète des anticorps. Ces cellules sont un composant majeur du système immunitaire adaptatif ;\nle progéniteur cellulaire T (T cell progenitor) donne naissance aux cellules à mémoire T, aux lymphocytes T cytotoxiques et aux lymphocytes T auxiliaires. Les cellules à mémoire T ont les mêmes fonctions que les cellules à mémoire B. Les cellules cytotoxiques reconnaissent les antigènes des agents pathogènes et les détruisent. Les lymphocytes T auxiliaires secrètent des cytokines qui stimulent les cellules de la lignée B ;\nles cellules lymphocytaires tueuses (ou lymphocytes NK, sigle de l'anglais Natural Killer, signifiant « tueur naturel ») sont les cellules tueuses du système immunitaire inné. Elles détectent les cellules infectées par les virus et les détruisent ;\nla lignée lymphocytaire produit aussi des cellules dendritiques.\n\nLignée myélocytaire\nResponsable de la production des hématies et plaquettes, cette lignée donne naissance à des cellules impliquées dans le système immunitaire inné et dans le système immunitaire adaptatif en produisant des cellules portant les antigènes des agents pathogènes pour les présenter aux cellules du système immunitaire adaptatif :\n\nles neutrophiles sont des cellules du système immunitaire inné s’attaquant aux agents pathogènes et les détruisant. Cette destruction peut aboutir à la destruction de la cellule elle-même aboutissant à la formation de pus ;\nles éosinophiles libèrent des cytokines en présence de parasite ;\nles monocytes vont se différencier en macrophages et en cellules dendritiques. La cellule dendritique permet une communication entre les cellules responsables de l'immunité innée et les cellules responsables de l'immunité adaptative. Les macrophages sont des cellules « poubelles » ;\nun dernier type de cellules impliquées dans les réactions allergiques, les cellules mastocytaires et les basophiles.\n\nPremière ligne de défense\nL'organisme se défend contre les dysfonctions de ses cellules et les agressions, c'est-à-dire des processus qui ont pour conséquence de détruire des êtres vivants. Ces agressions peuvent revêtir différentes formes :"
         }
       ],
-      "nb_mots_decouverte": 284,
-      "nb_mots_approfondi": 1204,
-      "sujet_id": "mitochondrie",
+      "nb_mots_decouverte": 273,
+      "nb_mots_approfondi": 1785,
+      "sujet_id": "systeme-immunitaire",
       "origine": "encyclopedie"
     },
     "citation": {
-      "texte": "Pour ce qui est de l'avenir, il ne s'agit pas de le prévoir, mais de le rendre possible.",
-      "auteur": "Antoine de Saint-Exupéry",
-      "source": "Citadelle",
-      "annee": 1948
+      "texte": "Sapere aude ! Aie le courage de te servir de ton propre entendement.",
+      "auteur": "Emmanuel Kant",
+      "source": "Qu'est-ce que les Lumières ?",
+      "annee": 1784
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 9.3,
-          "temperature_max": 14.8,
-          "temperature_min": 9.2,
+          "temperature_actuelle": 7.6,
+          "temperature_max": 14.4,
+          "temperature_min": 7.4,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 2.2,
-          "vent_max_kmh": 8.9,
-          "rafales_max_kmh": 15.1,
+          "vent_kmh": 4.3,
+          "vent_max_kmh": 9.8,
+          "rafales_max_kmh": 15.5,
           "weather_code": 0,
           "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 9.3,
-              "temperature_max": 13.3,
+              "temperature_min": 7.6,
+              "temperature_max": 13.5,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
+              "vent_max_kmh": 9,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.6,
-              "temperature_max": 14.8,
+              "temperature_min": 13.1,
+              "temperature_max": 14.4,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
+              "vent_max_kmh": 7,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 10.3,
-              "temperature_max": 13.1,
+              "temperature_min": 9.2,
+              "temperature_max": 12.5,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
+              "vent_max_kmh": 8,
               "weather_code": 0,
               "description": "ciel dégagé"
             }
@@ -298,31 +296,21 @@
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 10.7,
-          "temperature_max": 14.2,
-          "temperature_min": 10.1,
+          "temperature_actuelle": 8.4,
+          "temperature_max": 13.8,
+          "temperature_min": 8.0,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 8.7,
-          "vent_max_kmh": 10.5,
-          "rafales_max_kmh": 16.2,
+          "vent_kmh": 2.3,
+          "vent_max_kmh": 11.4,
+          "rafales_max_kmh": 12.6,
           "weather_code": 0,
           "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 10.7,
-              "temperature_max": 13.7,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 13.5,
-              "temperature_max": 14.2,
+              "temperature_min": 8.4,
+              "temperature_max": 13.2,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 7,
@@ -330,12 +318,22 @@
               "description": "ciel dégagé"
             },
             {
-              "label": "Soir",
-              "temperature_min": 10.3,
-              "temperature_max": 13.2,
+              "label": "Après-midi",
+              "temperature_min": 13.1,
+              "temperature_max": 13.8,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 10,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.0,
+              "temperature_max": 12.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
               "weather_code": 0,
               "description": "ciel dégagé"
             }
@@ -344,41 +342,41 @@
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 7.7,
-          "temperature_max": 12.3,
-          "temperature_min": 6.2,
+          "temperature_actuelle": 5.5,
+          "temperature_max": 12.2,
+          "temperature_min": 5.3,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 5.1,
-          "vent_max_kmh": 6.9,
-          "rafales_max_kmh": 11.9,
-          "weather_code": 2,
-          "description": "partiellement nuageux",
+          "vent_kmh": 6.8,
+          "vent_max_kmh": 6.8,
+          "rafales_max_kmh": 10.8,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.5,
-              "temperature_max": 11.2,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 5,
-              "weather_code": 2,
-              "description": "partiellement nuageux"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 10.0,
-              "temperature_max": 12.3,
+              "temperature_min": 5.4,
+              "temperature_max": 10.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 7,
-              "weather_code": 2,
-              "description": "partiellement nuageux"
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.5,
+              "temperature_max": 12.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 6.4,
-              "temperature_max": 8.9,
+              "temperature_min": 6.9,
+              "temperature_max": 9.5,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 6,
@@ -390,61 +388,61 @@
         },
         {
           "ville": "Grasse",
-          "temperature_actuelle": 7.3,
-          "temperature_max": 11.4,
-          "temperature_min": 6.2,
+          "temperature_actuelle": 5.1,
+          "temperature_max": 11.2,
+          "temperature_min": 4.8,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 5.9,
-          "vent_max_kmh": 7.9,
-          "rafales_max_kmh": 9.7,
-          "weather_code": 2,
-          "description": "partiellement nuageux",
+          "vent_kmh": 7.8,
+          "vent_max_kmh": 8.0,
+          "rafales_max_kmh": 11.9,
+          "weather_code": 1,
+          "description": "plutôt dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.2,
-              "temperature_max": 10.4,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
-              "weather_code": 2,
-              "description": "partiellement nuageux"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 8.9,
-              "temperature_max": 11.4,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 2,
-              "description": "partiellement nuageux"
-            },
-            {
-              "label": "Soir",
-              "temperature_min": 6.2,
-              "temperature_max": 8.2,
+              "temperature_min": 4.9,
+              "temperature_max": 9.7,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 8,
               "weather_code": 0,
               "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 9.6,
+              "temperature_max": 11.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.3,
+              "temperature_max": 8.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
             }
           ],
           "alertes": []
         }
       ],
-      "temperature_max_zone": 14.8,
-      "temperature_min_zone": 6.2,
+      "temperature_max_zone": 14.4,
+      "temperature_min_zone": 4.8,
       "probabilite_pluie_max_pct": 0,
-      "vent_max_kmh": 10.5,
+      "vent_max_kmh": 11.4,
       "description_dominante": "ciel dégagé",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 7.2,
-          "temperature_max": 13.7,
+          "temperature_min": 4.9,
+          "temperature_max": 13.5,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
           "vent_max_kmh": 9,
@@ -453,91 +451,91 @@
         },
         {
           "label": "Après-midi",
-          "temperature_min": 8.9,
-          "temperature_max": 14.8,
+          "temperature_min": 9.6,
+          "temperature_max": 14.4,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 8,
+          "vent_max_kmh": 7,
           "weather_code": 0,
           "description": "ciel dégagé"
         },
         {
           "label": "Soir",
-          "temperature_min": 6.2,
-          "temperature_max": 13.2,
+          "temperature_min": 6.3,
+          "temperature_max": 12.5,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 10,
+          "vent_max_kmh": 8,
           "weather_code": 0,
           "description": "ciel dégagé"
         }
       ],
       "alertes": [],
-      "resume": "Ciel dégagé toute la journée, de 6° à 15°."
+      "resume": "Ciel dégagé toute la journée, de 5° à 14°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "The Fall of the House of Usher",
-      "auteur": "Edgar Allan Poe",
-      "annee": 1839,
+      "oeuvre": "A Christmas Carol",
+      "auteur": "Charles Dickens",
+      "annee": 1843,
       "segments": [
         {
-          "t": "During the whole of a dull",
-          "g": "terne"
+          "t": "Marley was dead: to begin with",
+          "g": "pour commencer"
         },
         {
-          "t": ", dark, and soundless",
-          "g": "sans un bruit"
+          "t": ". There is no doubt whatever about that. The register of his burial",
+          "g": "l'enterrement"
         },
         {
-          "t": " day in the autumn of the year, when the clouds hung oppressively",
-          "g": "de façon oppressante"
+          "t": " was signed by the clergyman",
+          "g": "le pasteur"
         },
         {
-          "t": " low in the heavens, I had been passing alone, on horseback",
-          "g": "à cheval"
+          "t": ", the clerk, the undertaker",
+          "g": "le croque-mort"
         },
         {
-          "t": ", through a singularly",
-          "g": "singulièrement"
+          "t": ", and the chief mourner",
+          "g": "le principal parent en deuil"
         },
         {
-          "t": " dreary",
-          "g": "désolée"
+          "t": ". Scrooge signed it: and Scrooge's name was good upon 'Change",
+          "g": "la Bourse"
         },
         {
-          "t": " tract",
-          "g": "l'étendue"
+          "t": ", for anything he chose to put his hand to",
+          "g": "apposer sa signature à"
         },
         {
-          "t": " of country; and at length",
-          "g": "enfin"
+          "t": ". Old Marley was as dead as a door-nail",
+          "g": "bel et bien mort"
         },
         {
-          "t": " found myself, as the shades of the evening drew on",
-          "g": "le crépuscule approchait"
+          "t": ". Mind! I don't mean to say that I know, of my own knowledge, what there is particularly dead about a door-nail. I might have been inclined, myself, to regard a coffin-nail as the deadest piece of ironmongery",
+          "g": "la quincaillerie"
         },
         {
-          "t": ", within view of the melancholy House of Usher. I know not how it was—but, with the first glimpse",
-          "g": "l'aperçu"
+          "t": " in the trade. But the wisdom of our ancestors is in the simile",
+          "g": "la comparaison"
         },
         {
-          "t": " of the building, a sense of insufferable gloom",
-          "g": "la tristesse sombre"
+          "t": "; and my unhallowed",
+          "g": "profanes"
         },
         {
-          "t": " pervaded",
-          "g": "envahissait"
+          "t": " hands shall not disturb it, or the Country's done for",
+          "g": "fichu"
         },
         {
-          "t": " my spirit.",
+          "t": ".",
           "g": null
         }
       ],
-      "texte_glose": "During the whole of a dull (= terne), dark, and soundless (= sans un bruit) day in the autumn of the year, when the clouds hung oppressively (= de façon oppressante) low in the heavens, I had been passing alone, on horseback (= à cheval), through a singularly (= singulièrement) dreary (= désolée) tract (= l'étendue) of country; and at length (= enfin) found myself, as the shades of the evening drew on (= le crépuscule approchait), within view of the melancholy House of Usher. I know not how it was—but, with the first glimpse (= l'aperçu) of the building, a sense of insufferable gloom (= la tristesse sombre) pervaded (= envahissait) my spirit."
+      "texte_glose": "Marley was dead: to begin with (= pour commencer). There is no doubt whatever about that. The register of his burial (= l'enterrement) was signed by the clergyman (= le pasteur), the clerk, the undertaker (= le croque-mort), and the chief mourner (= le principal parent en deuil). Scrooge signed it: and Scrooge's name was good upon 'Change (= la Bourse), for anything he chose to put his hand to (= apposer sa signature à). Old Marley was as dead as a door-nail (= bel et bien mort). Mind! I don't mean to say that I know, of my own knowledge, what there is particularly dead about a door-nail. I might have been inclined, myself, to regard a coffin-nail as the deadest piece of ironmongery (= la quincaillerie) in the trade. But the wisdom of our ancestors is in the simile (= la comparaison); and my unhallowed (= profanes) hands shall not disturb it, or the Country's done for (= fichu)."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" l'élection présidentielle."
+      "resume_1_phrase": "À la une : Présidentielle 2027 : La lettre ouverte de Teddy Riner aux Français serait rédigée avec l’IA ; Guerre en Ukraine : La capitale Kiev attaquée en plein jour, l’Otan se considère « plus puissant » que la Russie."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -602,5 +600,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-01T06:10:40.383316+01:00"
+  "debut_run": "2026-12-02T06:10:39.195060+01:00"
 }

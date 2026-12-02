@@ -1,6 +1,6 @@
 {
-  "derniere_execution": "2026-12-01T06:13:48.133057+01:00",
-  "date_visee": "2026-12-01",
+  "derniere_execution": "2026-12-02T06:14:19.932017+01:00",
+  "date_visee": "2026-12-02",
   "succes": true,
   "erreur": null,
   "synthese_llm": true,
@@ -49,14 +49,14 @@
   "sources_marches_en_erreur": [],
   "funnel_actualite": {
     "france": {
-      "bruts": 91,
-      "evenements_uniques": 70,
-      "retenus_apres_seuil": 35
+      "bruts": 93,
+      "evenements_uniques": 81,
+      "retenus_apres_seuil": 43
     },
     "monde": {
-      "bruts": 96,
-      "evenements_uniques": 79,
-      "retenus_apres_seuil": 38
+      "bruts": 97,
+      "evenements_uniques": 76,
+      "retenus_apres_seuil": 30
     }
   }
 }
