@@ -1,0 +1,575 @@
+{
+  "date": "2026-12-03",
+  "derniere_mise_a_jour": "2026-12-03T06:14:05.698591+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »",
+          "resume": "Dans le podcast « On/Off », Maxence Lambrecq cite un élu, qu’il ne nomme pas, et qui estime qu’il « y a forcément une puissance économique ou étrangère […] derrière cet énorme bond sur les réseaux » de David Lisnard.",
+          "pourquoi_important": "Cette saisie de l’Arcom montre une tension entre un candidat à la présidentielle 2027 et le service politique de France Inter, soulevant des questions sur la liberté d’expression et la régulation des médias.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Présidentielle : « La bonne personne, au bon moment »… Macron ne ferme pas la porte pour 2032",
+          "resume": "En déclarant qu’il ne s’interdit pas de se représenter pour un troisième mandat, alors qu’il est flagrant qu’il a raté son double mandat, le chef de l’Etat donne l’impression d’un souverain mépris.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Le terroriste Salah Abdeslam mis en examen pour avoir eu une clé USB de propagande en détention",
+          "resume": "Le jihadiste est incarcéré à la prison de haute sécurité de Vendin-le-Vieil (Pas-de-Calais), où il purge une peine de réclusion à perpétuité pour son rôle dans les attentats du 13 novembre 2015.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Somalie : au cœur d'un pays ravagé par la guerre, le combat quotidien des familles pour se nourrir en pleine famine",
+          "resume": "En Somalie, plus de 3 millions de personnes vivent dans des camps de déplacés, confrontées à la faim et à la précarité. Entre conflits armés, sécheresses répétées et manque de ressources, les familles peinent à se nourrir. France Télévisions a accompagné une mission de l'UNICEF à Mogadiscio.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
+          "resume": "Face aux membres de l’Association de la presse diplomatique française, mercredi 2 décembre, le candidat Horizons a mis ses pas dans ceux du Président sur presque tout, de l’Ukraine à la dissuasion nucléaire. Mais sa ligne est plus dure sur la relation avec Alger.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Le Premier ministre espagnol sortant, Pedro Sanchez, nommément mis en cause dans une enquête sur le Parti socialiste",
+          "resume": "La garde civile espagnole accuse Pedro Sanchez d'avoir joué un rôle dans une présumée officine interférant dans des dossiers judiciaires concernant ses proches. Le Premier ministre sortant, battu lors des législatives de dimanche, rejette ces accusations comme « absolument fausses »",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France Info",
+            "Le Monde International",
+            "New York Times World"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : frappe russe dans le quartier des ambassades à Kiev, l’Allemagne touchée",
+          "resume": "Une attaque russe a endommagé la représentation diplomatique allemande dans le quartier de l’Opéra à Kiev, devenant la troisième cible en quinze jours. Moscou cherche à décourager le soutien international à l’Ukraine.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : 24 civils tués par des frappes russes à Kiev et Kharkiv",
+          "resume": "Plusieurs attaques russes ont fait 24 morts civils, notamment lors de frappes sur une gare routière et des infrastructures à Kiev et Kharkiv.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Donald Trump autorise l’aide militaire américaine à la Syrie, marquant un détournement des sanctions",
+          "resume": "Les États-Unis lèvent progressivement leurs sanctions contre la Syrie depuis l’arrivée au pouvoir d’Ahmed Al-Charaa, un ancien djihadiste devenu président après avoir renversé Bachar Al-Assad en décembre 2024.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Moyen-Orient : Houthis et Saoudiens s’accusent de frappes réciproques sur leurs capitales",
+          "resume": "Les Houthis et l’Arabie saoudite ont rapporté des attaques nocturnes sur leurs capitales, faisant quatre blessés légers à Riyad. Une frappe houthie aurait aussi tué quatre enfants dans le sud du Yémen.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Selon 20 Minutes, Guerre en Ukraine : Très lourd bilan humain, une gare routière visée, l’ambassade d’Allemagne endommagée",
+          "resume": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce mercredi, la journée a été marquée par les 24 civils tués par plusieurs frappes russes, en particulier à Kiev et Kharkiv",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon Libération, Législatives en Espagne : quand la victoire de la droite et de l’extrême droite fait le bonheur des footballeurs",
+          "resume": "Plusieurs stars ou ex-stars espagnoles, à l’image de Dani Carvajal ou Cesc Fabregas, se sont réjouies du triomphe du PP et de Vox aux élections le week-end dernier. Les voix critiques dans le milieu du ballon rond sont, elles, beaucoup plus rares.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, Teddy Riner, une campagne présidentielle qui n'en finit plus de prendre l'eau",
+          "resume": "Candidat surprise à l'élection présidentielle de 2027, Teddy Riner multiplie les déconvenues depuis son entrée en campagne il y a trois semaines. Alors qu'il jouissait jusque-là d'une forte popularité auprès des Français, le judoka est désormais moqué sur les réseaux sociaux, abandonné par des membres de son équipe et accusé de ne pas être assez préparé.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon New York Times World, Trump Removes Longtime Sanctions on Azerbaijan",
+          "resume": "Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "New York Times World"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "CAC 40",
+          "variation_pct": 1.72,
+          "explication": null
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "variation_pct": 1.19,
+          "explication": null
+        },
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -2.46,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "natation",
+          "texte": "Les records du monde continuent de tomber aux Championnats du monde petit bassin de Pékin, mais les nageurs français n’ont remporté aucune médaille sur le 50 m papillon mercredi."
+        },
+        {
+          "sport": "natation",
+          "texte": "Six records du monde ont été battus mardi et six autres mercredi lors des championnats du monde à Pékin."
+        },
+        {
+          "sport": "natation",
+          "texte": "Maxime Grousset et Béryl Gastaldello se sont qualifiés pour les demi-finales du 100 m, respectivement avec les 8e (46,35 s) et 9e (52,55 s) meilleures performances."
+        },
+        {
+          "sport": "football",
+          "texte": "Le Borussia Dortmund, leader de la Bundesliga après onze journées, a été éliminé en huitièmes de finale de la Coupe d’Allemagne par l’Eintracht Francfort (5‑2)."
+        },
+        {
+          "sport": "football",
+          "texte": "Achraf Hakimi a de nouveau remporté le Ballon d’Or africain aux CAF Awards 2026, comme l’année précédente."
+        },
+        {
+          "sport": "football",
+          "texte": "Lors des CAF Awards à Lagos, Achraf Hakimi a été désigné meilleur joueur africain masculin et Temwa Chawinga a reçu le Ballon d’Or africain féminin."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Le Basket Landes a battu Athinaïkos 79‑71, assurant sa qualification pour la deuxième phase de l’Euroligue."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Les Timberwolves ont remporté leur match contre Portland, comme le montre le résumé vidéo."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Barcelona – Manchester City",
+          "competition": "Ligue des champions",
+          "date_iso": "2026-12-08T20:00:00+00:00",
+          "date_texte": "mardi 8 décembre à 21h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Golden State Warriors – Denver Nuggets",
+          "competition": "NBA",
+          "date_iso": "2026-12-11T03:00:00+00:00",
+          "date_texte": "vendredi 11 décembre à 4h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "decouverte",
+      "titre": "Des ondes de choc inversées observées pour la première fois dans des vapeurs denses",
+      "contenu_markdown": "Une équipe de chercheurs a réussi à générer et mesurer, pour la première fois, un phénomène physique longtemps théorisé mais jamais observé : les **ondes de choc de raréfaction**. Dans une onde de choc classique, comme celle produite par un avion supersonique, la pression du gaz augmente brutalement. À l’inverse, une onde de choc de raréfaction correspond à une **baisse soudaine de la pression**, un effet prédit par certaines théories mais jamais démontré expérimentalement jusqu’à présent.\n\nCes résultats, publiés dans *Nature* le 2 décembre 2026, ont été obtenus en utilisant des **vapeurs denses de siloxane**, un composé chimique couramment utilisé dans l’industrie. Les expériences confirment ainsi des modèles de dynamique des gaz non classiques, qui décrivent des comportements différents de ceux prévus par les lois traditionnelles de la physique des fluides.\n\n## Pourquoi cette découverte est-elle importante ?\nCette observation ouvre la porte à de nouvelles applications technologiques, notamment dans les domaines de l’**énergie** et de l’**industrie**. Par exemple, ces ondes pourraient être exploitées pour concevoir des systèmes plus efficaces de propulsion ou de contrôle des flux gazeux. Cependant, les détails concrets de ces applications restent à explorer dans les publications scientifiques.\n\n## Ce qui reste incertain\nBien que l’existence de ces ondes soit désormais confirmée, leur comportement dans d’autres conditions (températures, pressions ou types de gaz) nécessite encore des investigations. Les chercheurs soulignent que ces résultats valident une théorie, mais que des travaux supplémentaires sont indispensables pour en tirer des applications pratiques.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03616-9\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Trou noir\n\n## Introduction\nUn trou noir est l’un des objets les plus mystérieux et fascinants de l’Univers. Selon la théorie de la relativité générale d’Einstein, il s’agit d’une région de l’espace où la matière est si densément concentrée que son champ gravitationnel devient si intense qu’aucune forme de matière ou de rayonnement – pas même la lumière – ne peut s’en échapper. Bien qu’invisibles par définition, leur existence est aujourd’hui largement confirmée par des observations indirectes et des phénomènes astrophysiques qu’ils induisent.\n\n## Pourquoi le sujet est important\nComprendre les trous noirs est essentiel pour plusieurs raisons. D’abord, ils représentent des laboratoires naturels où les lois de la physique, notamment la gravité et la mécanique quantique, sont poussées à leurs limites. Leur étude permet de tester et d’affiner nos théories sur l’Univers, comme la relativité générale ou les propriétés de l’espace-temps. Ensuite, les trous noirs jouent un rôle clé dans l’évolution des galaxies : les trous noirs supermassifs situés au centre des galaxies, comme celui de la Voie lactée (Sagittarius A*), influencent la dynamique des étoiles et du gaz environnant.\n\n## Explication du phénomène\nUn trou noir se forme lorsque la matière s’effondre sur elle-même sous l’effet de sa propre gravité, jusqu’à atteindre une densité infinie en un point appelé *singularité*. Autour de cette singularité, une frontière invisible, l’*horizon des événements*, marque la limite au-delà de laquelle rien ne peut s’échapper. Cette frontière n’est pas une surface physique, mais une zone de l’espace où la vitesse nécessaire pour échapper à l’attraction gravitationnelle dépasse celle de la lumière. La taille de l’horizon dépend uniquement de la masse du trou noir : plus il est massif, plus son horizon est étendu. Par exemple, un trou noir de la même masse que le Soleil aurait un rayon d’environ 3 kilomètres.\n\n## Fonctionnement / mécanismes\nLorsque de la matière – gaz, poussière ou même étoiles – s’approche d’un trou noir, elle est attirée et forme un *disque d’accrétion* autour de lui. Dans ce disque, la matière se comprime et s’échauffe à des températures extrêmes, pouvant atteindre des millions de degrés, ce qui entraîne l’émission de rayons X et d’autres formes de rayonnement électromagnétique. Ces émissions, détectables par des télescopes, permettent aux astrophysiciens d’identifier indirectement la présence d’un trou noir. Par ailleurs, la théorie prédit que les trous noirs ne sont pas stables à l’échelle quantique : près de l’horizon, des paires de particules virtuelles peuvent se former, dont l’une est absorbée tandis que l’autre s’échappe sous forme de *rayonnement de Hawking*, un phénomène très lent qui contribue à l’“évaporation” progressive du trou noir sur des échelles de temps astronomiques.\n\n## Données et résultats scientifiques\n\nLes observations indirectes ont permis de mesurer plusieurs propriétés des trous noirs.  \n- La vitesse de libération à l’horizon des événements correspond à la vitesse de la lumière, ce qui implique que le rayon de Schwarzschild d’un trou noir est d’environ 3 km par masse solaire.  \n- En 2022, une image similaire a été obtenue pour Sagittarius A*, le trou noir au centre de la Voie lactée, dont la masse est d’environ 4 millions de masses solaires.  \n\nCes mesures concordent avec les prédictions de la relativité générale concernant la relation entre masse, rayon et forme de l’horizon.\n\n## Ce que les scientifiques savent\n\n- **Existence** : La quasi‑totalité des astrophysiciens accepte l’existence des trous noirs, prédites par la relativité générale et confirmées par les ondes gravitationnelles et les images d’horizon.  \n- **Structure** : Un trou noir possède une singularité gravitationnelle entourée d’un horizon des événements dont le rayon dépend uniquement de la masse (et, dans le cas de rotation ou de charge, de paramètres additionnels).  \n- **Classification** : On distingue les trous noirs stellaires (quelques masses solaires), les supermassifs (millions à milliards de masses solaires) et les intermédiaires. Les trous noirs primordiaux restent hypothétiques.  \n- **Accrétion** : La matière qui tombe dans le disque d’accrétion est chauffée à des températures très élevées, émettant un fort rayonnement X observable.  \n- **Rayonnement de Hawking** : La théorie quantique prédit une perte d’énergie sous forme de rayonnement thermique, mais ce phénomène n’a pas encore été observé directement.\n\n## Ce qui reste incertain\n\n- **Nature de la singularité** : La description de la singularité centrale échappe aux théories actuelles, qui combinent gravitation et mécanique quantique.  \n- **Existence des trous noirs primordiaux** : Aucun indice observationnel direct ne confirme leur présence, bien que certaines signatures cosmologiques puissent être compatibles.  \n- **Rayonnement de Hawking** : Malgré la robustesse théorique, aucune mesure expérimentale n’a encore détecté ce rayonnement, en raison de son intensité extrêmement faible pour les trous noirs astrophysiques.  \n- **Intégrité de l’horizon** : Des modèles alternatifs (par exemple les « objets compacts sans horizon ») proposent que l’horizon pourrait être remplacé par une structure quantique; ces hypothèses restent à tester.\n\n## Limites et controverses éventuelles\n\n- **Interprétation des ondes gravitationnelles** : Les paramètres extraits (masse, spin) dépendent de modèles de relativité générale; des théories alternatives de la gravitation pourraient offrir des ajustements, mais aucune preuve concluante n’a été présentée.  \n- **Débat sur les trous noirs primordiaux** : Certains chercheurs soutiennent que des observations de micro‑lenses gravitationnelles pourraient révéler ces objets, tandis que d’autres estiment que les données actuelles sont insuffisantes.  \n\n## Conclusion\n\nLes trous noirs, autrefois concepts théoriques, sont aujourd’hui des objets astrophysiques solidement ancrés dans le cadre de la relativité générale, confirmés par des observations d’ondes gravitationnelles et d’images d’horizon. Les mesures de masse, de rayon et de rayonnement d’accrétion concordent avec les prédictions théoriques. Néanmoins, des questions fondamentales subsistent : la nature exacte de la singularité, la possible existence de trous noirs primordiaux et la détection du rayonnement de Hawking. Les avancées futures, tant observationnelles (téléscopes plus sensibles, nouvelles détections d’ondes gravitationnelles) que théoriques (unification gravitation‑quantique), seront essentielles pour approfondir notre compréhension de ces objets extrêmes.\n\n## Sources\n- Wikipédia (fr) — Trou noir — https://fr.wikipedia.org/wiki/Trou_noir\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 4,
+      "nb_mots": 1283,
+      "matiere_source": "suffisante",
+      "textes_sources_audit": [
+        {
+          "source": "Nature News",
+          "titre": "Inverted shock waves turn gas physics upside down",
+          "resume": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03616-9 In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect — a rarefaction shock wave — has been observed for the first time."
+        },
+        {
+          "source": "Nature News",
+          "titre": "Generation and measurement of rarefaction shock waves in dense vapours",
+          "resume": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11310-z Experiments with dense siloxane vapour provide direct evidence of rarefaction shock waves, validating nonclassical gas dynamics theory and opening possibilities for innovative energy and industrial technologies."
+        },
+        {
+          "source": "Nature News",
+          "titre": "Consequences of molecularly induced reactive astrogliosis in vivo",
+          "resume": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11316-7 Molecularly induced reactive astrogliosis (MIRA) in mouse brains provides an experimental system with which to study reactive astrogliosis, and demonstrates that this process is sufficient to cause molecular, cellular and behavioural changes commonly observed in brain disorders."
+        },
+        {
+          "source": "Nature News",
+          "titre": "Evidence of abiotic phosphorylation in samples from asteroid Bennu",
+          "resume": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11329-2 Analysis of asteroid Bennu samples reveals methyl and ethyl phosphoesters, providing the first evidence of naturally occurring abiotic phosphorylation and supporting possible prebiotic pathways for the origins of life."
+        },
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Trou noir",
+          "resume": "En astrophysique, un trou noir est un objet céleste si compact que l'intensité de son champ gravitationnel empêche toute forme de matière ou de rayonnement de s'en échapper.\nDe tels objets ne peuvent ni émettre, ni diffuser la lumière et sont donc noirs, ce qui revient à dire qu'ils sont invisibles. Toutefois, plusieurs techniques d’observation indirecte dans différentes longueurs d'onde ont été mises au point et permettent d’étudier de nombreux phénomènes qu’ils induisent. En particulier, la matière happée par un trou noir est chauffée à des températures très élevées dans le disque d'accrétion et émet une quantité importante de rayons X, avant d’être « absorbée ».\nEnvisagée dès le XVIIIe siècle, dans le cadre de la mécanique classique, leur existence — prédite par la relativité générale — est une certitude pour la quasi-totalité des astrophysiciens et des physiciens théoriciens. Un trou noir n'étant détectable que par les effets de son champ gravitationnel, une observation quasi directe de trous noirs a pu être établie en 2015 par le biais de la première observation directe des ondes gravitationnelles, GW150914. Le 10 avril 2019, les premières images d'un trou noir sont publiées, celle de M87*, trou noir supermassif situé au cœur de la galaxie M87. Elles sont suivies, le 12 mai 2022, d'images provenant de Sagittarius A*, au centre de la Voie lactée. Ces différentes observations apportent ainsi une nouvelle confirmation de leur existence.\nDans le cadre et, donc, les limites de la relativité générale, un trou noir est une singularité gravitationnelle entourée d'une zone d'espace dont rien ne peut s'échapper, limitée par une surface appelée horizon. La physique quantique, appliquée aux couples de particules virtuelles apparaissant à proximité de l'horizon, prédit que les trous noirs s'« évaporent » lentement, par émission d'un rayonnement de corps noir appelé rayonnement de Hawking.\n\nPrésentation et terminologie\n\nUn trou noir est un objet astrophysique dont la relativité générale dit qu'il est provoqué par une masse suffisamment concentrée pour qu'elle ne cesse de s'effondrer sur elle-même du fait de sa propre gravitation, arrivant même à se concentrer en un point appelé singularité gravitationnelle. Les effets de la concentration de cette masse permettent de définir une sphère, appelée l'horizon des événements du trou noir, dont aucun rayonnement et a fortiori aucune matière ne peut s’échapper. En effet, sa masse est telle que même la lumière ne peut échapper à son attraction gravitationnelle et parvenir à notre rétine (ou tout appareil d'observation). La vitesse de libération d'un trou noir n'étant pas atteignable par la lumière dont la vitesse est une constante physique indépassable, on convient qu'il est impossible d'échapper à l'attraction gravitationnelle d'un trou noir. Cette sphère est centrée sur la singularité et son rayon ne dépend que de la masse centrale ; elle représente en quelque sorte l’extension spatiale du trou noir. À proximité de cette sphère, les effets gravitationnels sont observables et extrêmes.\nLe rayon d'un trou noir est proportionnel à sa masse : environ 3 km par masse solaire pour un trou noir de Schwarzschild. À une distance interstellaire (en millions de kilomètres), un trou noir n’exerce pas plus d’attraction que n’importe quel autre corps de même masse ; il ne s’agit donc pas d’un « aspirateur » irrésistible. Par exemple, si le Soleil se trouvait remplacé par un trou noir de même masse, les orbites des corps tournant autour (planètes et autres) resteraient pour l'essentiel inchangées (seuls les passages à proximité de l'horizon induiraient un changement notable). Il existe plusieurs sortes de trous noirs. Lorsqu’ils se forment à la suite de l’effondrement gravitationnel d’une étoile massive, on parle de trou noir stellaire, dont la masse équivaut à quelques masses solaires. Ceux qui se trouvent au centre des galaxies possèdent une masse bien plus importante pouvant atteindre plusieurs milliards de fois celle du Soleil ; on parle alors de trou noir supermassif (ou trou noir galactique). Entre ces deux échelles de masse, il existerait des trous noirs intermédiaires avec une masse de quelques milliers de masses solaires. Des trous noirs de masse bien plus faible, formés au début de l’histoire de l’Univers, peu après le Big Bang, sont aussi envisagés et sont appelés trous noirs primordiaux. Leur existence n’est, à l’heure actuelle, pas confirmée.\nIl est par définition impossible d’observer directement un trou noir. Il est cependant possible de déduire sa présence de son action gravitationnelle : soit par les effets sur les trajectoires des étoiles proches ; soit au sein des microquasars et des noyaux actifs de galaxies, où de la matière, située à proximité, tombant sur le trou noir va se trouver considérablement chauffée et émettre un fort rayonnement X. Les observations permettent ainsi de déceler l’existence d’objets massifs et de très petite taille. Les seuls objets correspondant à ces observations et entrant dans le cadre de la relativité générale sont les trous noirs."
+        }
+      ],
+      "nb_mots_decouverte": 277,
+      "nb_mots_approfondi": 998,
+      "sujet_id": "trou-noir",
+      "origine": "encyclopedie"
+    },
+    "citation": {
+      "texte": "Il n'y a pas de vent favorable pour celui qui ne sait pas dans quel port il va.",
+      "auteur": "Sénèque",
+      "source": "Lettres à Lucilius, 71",
+      "annee": 65
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 8.8,
+          "temperature_max": 14.2,
+          "temperature_min": 8.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 4.3,
+          "vent_max_kmh": 11.0,
+          "rafales_max_kmh": 13.0,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 8.3,
+              "temperature_max": 12.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.0,
+              "temperature_max": 14.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.2,
+              "temperature_max": 12.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 5.3,
+          "temperature_max": 11.9,
+          "temperature_min": 5.0,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 6.4,
+          "vent_max_kmh": 6.5,
+          "rafales_max_kmh": 10.1,
+          "weather_code": 1,
+          "description": "plutôt dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 5.1,
+              "temperature_max": 10.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.5,
+              "temperature_max": 11.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.3,
+              "temperature_max": 9.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 5.0,
+          "temperature_max": 10.9,
+          "temperature_min": 4.8,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 8.0,
+          "vent_max_kmh": 8.1,
+          "rafales_max_kmh": 14.4,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 4.9,
+              "temperature_max": 9.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 9.3,
+              "temperature_max": 10.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.2,
+              "temperature_max": 8.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 14.2,
+      "temperature_min_zone": 4.8,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 11.0,
+      "description_dominante": "couvert",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 4.9,
+          "temperature_max": 12.8,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 9.3,
+          "temperature_max": 14.2,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 6,
+          "weather_code": 1,
+          "description": "plutôt dégagé"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 6.2,
+          "temperature_max": 12.0,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 9,
+          "weather_code": 1,
+          "description": "plutôt dégagé"
+        }
+      ],
+      "alertes": [],
+      "resume": "Ciel dégagé le matin, plutôt dégagé l'après-midi, plutôt dégagé le soir, de 5° à 14°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "A Tale of Two Cities",
+      "auteur": "Charles Dickens",
+      "annee": 1859,
+      "segments": [
+        {
+          "t": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness",
+          "g": "la sottise"
+        },
+        {
+          "t": ", it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct",
+          "g": "tout droit"
+        },
+        {
+          "t": " to Heaven, we were all going direct the other way – in short",
+          "g": "bref"
+        },
+        {
+          "t": ", the period was so far like",
+          "g": "si semblable à"
+        },
+        {
+          "t": " the present period, that some of its noisiest",
+          "g": "les plus bruyants"
+        },
+        {
+          "t": " authorities insisted on",
+          "g": "exigeaient que"
+        },
+        {
+          "t": " its being received",
+          "g": "accueillie, admise"
+        },
+        {
+          "t": ", for good or for evil",
+          "g": "pour le meilleur ou pour le pire"
+        },
+        {
+          "t": ", in the superlative degree of comparison only.",
+          "g": null
+        }
+      ],
+      "texte_glose": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness (= la sottise), it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct (= tout droit) to Heaven, we were all going direct the other way – in short (= bref), the period was so far like (= si semblable à) the present period, that some of its noisiest (= les plus bruyants) authorities insisted on (= exigeaient que) its being received (= accueillie, admise), for good or for evil (= pour le meilleur ou pour le pire), in the superlative degree of comparison only."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-03T06:10:39.849018+01:00"
+}

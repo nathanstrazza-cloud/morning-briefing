@@ -1,53 +1,57 @@
 {
-  "date": "2026-12-02",
-  "derniere_mise_a_jour": "2026-12-02T06:14:19.932017+01:00",
+  "date": "2026-12-03",
+  "derniere_mise_a_jour": "2026-12-03T06:14:05.698591+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Présidentielle 2027 : La lettre ouverte de Teddy Riner aux Français serait rédigée avec l’IA",
-          "resume": "La lettre ouverte aux Français publiée par Teddy Riner sur son site de campagne aurait été entièrement rédigée par une intelligence artificielle, selon des analyses rapportées par Le Canard enchaîné et Le Figaro, une accusation que le candidat dément",
+          "titre": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »",
+          "resume": "Dans le podcast « On/Off », Maxence Lambrecq cite un élu, qu’il ne nomme pas, et qui estime qu’il « y a forcément une puissance économique ou étrangère […] derrière cet énorme bond sur les réseaux » de David Lisnard.",
+          "pourquoi_important": "Cette saisie de l’Arcom montre une tension entre un candidat à la présidentielle 2027 et le service politique de France Inter, soulevant des questions sur la liberté d’expression et la régulation des médias.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Présidentielle : « La bonne personne, au bon moment »… Macron ne ferme pas la porte pour 2032",
+          "resume": "En déclarant qu’il ne s’interdit pas de se représenter pour un troisième mandat, alors qu’il est flagrant qu’il a raté son double mandat, le chef de l’Etat donne l’impression d’un souverain mépris.",
           "pourquoi_important": null,
           "consequences": null,
-          "statut": "information_rapportee",
+          "statut": "fait_confirme",
           "sources": [
+            "Libération",
             "20 Minutes"
           ]
         },
         {
-          "titre": "Présidentielle 2027 : LFI plaide pour un droit de vote dès 16 ans, Sébastien Lecornu remet le débat à plus tard",
-          "resume": "Le Premier ministre considère le débat autour de l’âge du vote comme «noble» mais estime qu’il ne pourra être tranché avant le printemps 2027. A ce jour, seuls deux pays en Europe autorisent les jeunes de 16 ans à voter aux élections nationales.",
+          "titre": "Le terroriste Salah Abdeslam mis en examen pour avoir eu une clé USB de propagande en détention",
+          "resume": "Le jihadiste est incarcéré à la prison de haute sécurité de Vendin-le-Vieil (Pas-de-Calais), où il purge une peine de réclusion à perpétuité pour son rôle dans les attentats du 13 novembre 2015.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Somalie : au cœur d'un pays ravagé par la guerre, le combat quotidien des familles pour se nourrir en pleine famine",
+          "resume": "En Somalie, plus de 3 millions de personnes vivent dans des camps de déplacés, confrontées à la faim et à la précarité. Entre conflits armés, sécheresses répétées et manque de ressources, les familles peinent à se nourrir. France Télévisions a accompagné une mission de l'UNICEF à Mogadiscio.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "Libération"
+            "France Info"
           ]
         },
         {
-          "titre": "Présidentielle 2027 : entre les générations, la discorde Mélenchon",
-          "resume": "Les tensions entre les jeunes électeurs et leurs aînés, parents ou proches, sont plus électriques que jamais en cette fin d’année marquée par la mobilisation lycéenne et étudiante et face à l’ampleur des crises.",
+          "titre": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
+          "resume": "Face aux membres de l’Association de la presse diplomatique française, mercredi 2 décembre, le candidat Horizons a mis ses pas dans ceux du Président sur presque tout, de l’Ukraine à la dissuasion nucléaire. Mais sa ligne est plus dure sur la relation avec Alger.",
           "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "Libération"
-          ]
-        },
-        {
-          "titre": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
-          "resume": "L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre.",
-          "pourquoi_important": "Sa nomination à Davos indique qu’elle ne se présentera pas à l’élection présidentielle française.",
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "Le Monde International"
-          ]
-        },
-        {
-          "titre": "Présidentielle : à droite, Edouard Philippe bousculé par la surprise David Lisnard",
-          "resume": "Longtemps favori, le maire du Havre décline dans les sondages et ne peut plus ignorer son rival cannois. Les deux candidats aux styles radicalement contraires n’envisagent pour l’instant aucun compromis.",
-          "pourquoi_important": "Le déclin d’Edouard Philippe dans les sondages modifie les équilibres au sein de la droite française.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
@@ -57,65 +61,53 @@
       ],
       "monde": [
         {
-          "titre": "Guerre en Ukraine : La capitale Kiev attaquée en plein jour, l’Otan se considère « plus puissant » que la Russie",
-          "resume": "Le secrétaire général de l’Alliance atlantique a affirmé lors d’une conférence de presse à Bruxelles que l’Otan est « plus puissante que la Russie » et qu’elle ne peut vaincre ses forces armées.",
+          "titre": "Le Premier ministre espagnol sortant, Pedro Sanchez, nommément mis en cause dans une enquête sur le Parti socialiste",
+          "resume": "La garde civile espagnole accuse Pedro Sanchez d'avoir joué un rôle dans une présumée officine interférant dans des dossiers judiciaires concernant ses proches. Le Premier ministre sortant, battu lors des législatives de dimanche, rejette ces accusations comme « absolument fausses »",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "20 Minutes",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "Crimes de guerre, possibles crimes contre l’humanité : au Liban, l’ONU fait l’inventaire de l’impunité israélienne",
-          "resume": "Un rapport de l’ONU recense les crimes présumés commis par Israël lors de la guerre au Liban et appelle la communauté internationale à agir contre cette impunité.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Libération",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "Le Liban va livrer à la France l’ancien général syrien Bassam Al-Hassan, accusé d’être impliqué dans des attaques chimiques",
-          "resume": "Arrêté la semaine dernière à Beyrouth, Bassam Al-Hassan sera extradé vers la France pour complicité présumée de crimes contre l’humanité et de guerre.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde International",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »",
-          "resume": "Les intempéries ont poussé des sites touristiques et écoles du sud de la Californie à fermer en raison des risques d’inondations dangereuses.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde",
-            "Libération",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "Réélu chef des démocrates au Sénat américain, Chuck Schumer se dit investi d'une \"lourde responsabilité\" face à Donald Trump",
-          "resume": "Chuck Schumer a été réélu à la tête des démocrates au Sénat américain, face à Chris Van Hollen, et évoque une responsabilité accrue face à Donald Trump.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
             "France Info",
-            "Libération"
+            "Le Monde International",
+            "New York Times World"
           ]
         },
         {
-          "titre": "Des médias houthis font état de frappes saoudiennes sur plusieurs villes du Yémen",
-          "resume": "Selon des médias houthis, l’Arabie saoudite aurait frappé des villes yéménites contrôlées par ce mouvement, dont Sanaa et Hodeida.",
+          "titre": "Guerre en Ukraine : frappe russe dans le quartier des ambassades à Kiev, l’Allemagne touchée",
+          "resume": "Une attaque russe a endommagé la représentation diplomatique allemande dans le quartier de l’Opéra à Kiev, devenant la troisième cible en quinze jours. Moscou cherche à décourager le soutien international à l’Ukraine.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : 24 civils tués par des frappes russes à Kiev et Kharkiv",
+          "resume": "Plusieurs attaques russes ont fait 24 morts civils, notamment lors de frappes sur une gare routière et des infrastructures à Kiev et Kharkiv.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Donald Trump autorise l’aide militaire américaine à la Syrie, marquant un détournement des sanctions",
+          "resume": "Les États-Unis lèvent progressivement leurs sanctions contre la Syrie depuis l’arrivée au pouvoir d’Ahmed Al-Charaa, un ancien djihadiste devenu président après avoir renversé Bachar Al-Assad en décembre 2024.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Moyen-Orient : Houthis et Saoudiens s’accusent de frappes réciproques sur leurs capitales",
+          "resume": "Les Houthis et l’Arabie saoudite ont rapporté des attaques nocturnes sur leurs capitales, faisant quatre blessés légers à Riyad. Une frappe houthie aurait aussi tué quatre enfants dans le sud du Yémen.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -124,25 +116,46 @@
           ]
         },
         {
-          "titre": "L'Inserm a mené une modélisation du virus Ebola pour freiner l'épidémie en République démocratique du Congo",
-          "resume": "En croisant les données de mobilité aérienne et terrestre avec l'état des systèmes de santé, les chercheurs ont identifié onze pays africains à haut risque d'importation du virus. Ces travaux permettent d'orienter les priorités de surveillance sanitaire.",
+          "titre": "Selon 20 Minutes, Guerre en Ukraine : Très lourd bilan humain, une gare routière visée, l’ambassade d’Allemagne endommagée",
+          "resume": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce mercredi, la journée a été marquée par les 24 civils tués par plusieurs frappes russes, en particulier à Kiev et Kharkiv",
           "pourquoi_important": null,
           "consequences": null,
-          "statut": "fait_confirme",
+          "statut": "information_rapportee",
           "sources": [
-            "France Info",
+            "20 Minutes"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon Libération, Législatives en Espagne : quand la victoire de la droite et de l’extrême droite fait le bonheur des footballeurs",
+          "resume": "Plusieurs stars ou ex-stars espagnoles, à l’image de Dani Carvajal ou Cesc Fabregas, se sont réjouies du triomphe du PP et de Vox aux élections le week-end dernier. Les voix critiques dans le milieu du ballon rond sont, elles, beaucoup plus rares.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, Teddy Riner, une campagne présidentielle qui n'en finit plus de prendre l'eau",
+          "resume": "Candidat surprise à l'élection présidentielle de 2027, Teddy Riner multiplie les déconvenues depuis son entrée en campagne il y a trois semaines. Alors qu'il jouissait jusque-là d'une forte popularité auprès des Français, le judoka est désormais moqué sur les réseaux sociaux, abandonné par des membres de son équipe et accusé de ne pas être assez préparé.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
             "France 24 International"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Selon Libération, Après les législatives en Espagne, Rabat testera Feijóo et la droite sur le Sahara-Occidental",
-          "resume": "Arrivé en tête des élections, Alberto Núñez Feijóo veut réserver au Maroc son premier déplacement hors de l’UE. Le Partido Popular avait combattu le soutien de Pedro Sánchez au plan d’autonomie marocain.",
+          "titre": "Selon New York Times World, Trump Removes Longtime Sanctions on Azerbaijan",
+          "resume": "Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "Libération"
+            "New York Times World"
           ],
           "complete_par_code": true
         }
@@ -152,13 +165,18 @@
       "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
       "mouvements_notables": [
         {
-          "nom": "Nasdaq",
-          "variation_pct": 1.31,
+          "nom": "CAC 40",
+          "variation_pct": 1.72,
+          "explication": null
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "variation_pct": 1.19,
           "explication": null
         },
         {
           "nom": "Pétrole (Brent)",
-          "variation_pct": -3.33,
+          "variation_pct": -2.46,
           "explication": null
         }
       ]
@@ -167,35 +185,35 @@
       "items": [
         {
           "sport": "natation",
-          "texte": "Léon Marchand a remporté l’or du 200 m quatre nages aux Mondiaux en petit bassin à Pékin, pulvérisant son record du monde."
+          "texte": "Les records du monde continuent de tomber aux Championnats du monde petit bassin de Pékin, mais les nageurs français n’ont remporté aucune médaille sur le 50 m papillon mercredi."
         },
         {
           "sport": "natation",
-          "texte": "Maxime Grousset a explosé son record de France du 50 m papillon et, avec Moluh et Ndoye, s’est qualifié pour la finale du 100 m dos."
+          "texte": "Six records du monde ont été battus mardi et six autres mercredi lors des championnats du monde à Pékin."
         },
         {
           "sport": "natation",
-          "texte": "Léon Marchand a décroché l’or du 200 m quatre nages avec record du monde, tandis que Grousset, Moluh, Ndoye Brouard et Gastaldello iront en finale."
-        },
-        {
-          "sport": "autres",
-          "texte": "Selon BBC Sport, Wilkinson affirme que le Pays de Galles reste en lice pour la Coupe du monde féminine malgré la défaite à domicile contre la Norvège au premier match du barrage."
+          "texte": "Maxime Grousset et Béryl Gastaldello se sont qualifiés pour les demi-finales du 100 m, respectivement avec les 8e (46,35 s) et 9e (52,55 s) meilleures performances."
         },
         {
           "sport": "football",
-          "texte": "L’Inter Milan a battu le Genoa 1‑0 en huitième de finale de la Coupe d’Italie grâce à un but de la tête de Benjamin Pavard, Ivan Provedel arrêtant un penalty."
+          "texte": "Le Borussia Dortmund, leader de la Bundesliga après onze journées, a été éliminé en huitièmes de finale de la Coupe d’Allemagne par l’Eintracht Francfort (5‑2)."
         },
         {
           "sport": "football",
-          "texte": "Le Bayern Munich a battu le Hertha Berlin en huitième de finale de la Coupe d’Allemagne, l’international français a dû sortir en fin de rencontre, blessé à la cuisse."
+          "texte": "Achraf Hakimi a de nouveau remporté le Ballon d’Or africain aux CAF Awards 2026, comme l’année précédente."
         },
         {
           "sport": "football",
-          "texte": "Stuttgart a validé son billet pour les quarts de finale de la Coupe d’Allemagne en battant le Dynamo Dresde 2‑1, tandis que le FC Cologne et le Borussia Mönchengladbach ont perdu face à des équipes de deuxième division."
+          "texte": "Lors des CAF Awards à Lagos, Achraf Hakimi a été désigné meilleur joueur africain masculin et Temwa Chawinga a reçu le Ballon d’Or africain féminin."
         },
         {
-          "sport": "athlétisme",
-          "texte": "La Fédération française d’athlétisme a communiqué les modalités de sélection pour les Championnats d’Europe en salle de Valence (4‑7 mars 2027) et les Mondiaux de Pékin (10‑19 septembre 2027)."
+          "sport": "basketball",
+          "texte": "Le Basket Landes a battu Athinaïkos 79‑71, assurant sa qualification pour la deuxième phase de l’Euroligue."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Les Timberwolves ont remporté leur match contre Portland, comme le montre le résumé vidéo."
         }
       ],
       "rien_a_signaler": false,
@@ -208,132 +226,101 @@
           "sport": "football"
         },
         {
-          "affiche": "Milwaukee Bucks – New York Knicks",
+          "affiche": "Golden State Warriors – Denver Nuggets",
           "competition": "NBA",
-          "date_iso": "2026-12-03T01:00:00+00:00",
-          "date_texte": "jeudi 3 décembre à 2h00",
+          "date_iso": "2026-12-11T03:00:00+00:00",
+          "date_texte": "vendredi 11 décembre à 4h00",
           "sport": "basketball"
         }
       ]
     },
     "science": {
       "mode": "decouverte",
-      "titre": "L’intelligence artificielle pourrait élargir la recherche de découvertes scientifiques majeures",
-      "contenu_markdown": "Une étude publiée dans *Nature* le **1ᵉʳ décembre 2026** explore comment l’intelligence artificielle (IA) pourrait contribuer à identifier des travaux scientifiques dignes d’un prix Nobel, en analysant des données et des publications de manière systématique.\n\n## Un outil pour repérer des avancées méconnues\nL’article souligne que les comités de sélection des prix scientifiques, comme celui du Nobel, s’appuient traditionnellement sur des experts humains pour évaluer les découvertes. Or, ces experts peuvent être limités par leur connaissance des travaux récents ou par des biais culturels ou disciplinaires. L’IA, elle, pourrait analyser un volume bien plus large de publications, détecter des tendances ou des connexions entre des travaux dispersés, et ainsi mettre en lumière des recherches innovantes qui auraient pu passer inaperçues.\n\n## Des limites à considérer\nCette approche ne remplace pas le jugement humain, mais elle pourrait le compléter. Par exemple, l’IA ne comprend pas encore pleinement le contexte ou l’impact sociétal d’une découverte, des critères essentiels pour l’attribution d’un prix Nobel. De plus, son utilisation soulève des questions éthiques, comme la transparence des algorithmes ou les risques de favoriser des travaux publiés dans des revues accessibles aux outils d’analyse.\n\n## À approfondir\nLes détails techniques sur les méthodes d’analyse par IA, ainsi que des exemples concrets de découvertes repérées grâce à ces outils, sont à consulter dans l’article original de *Nature*. La question de savoir si cette approche modifiera effectivement les critères de sélection des prix scientifiques reste ouverte.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03908-0\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Système immunitaire\n\nLe système immunitaire est l’un des systèmes biologiques les plus sophistiqués des organismes vivants. Il agit comme une sentinelle permanente, capable de distinguer ce qui appartient à l’organisme (le *soi*) de ce qui lui est étranger (le *non-soi*), pour éliminer les éléments nuisibles tout en préservant l’intégrité des tissus. Cette capacité de discrimination est essentielle pour protéger contre une large gamme de menaces : virus, bactéries, parasites, cellules tumorales, ou même certaines substances toxiques. Pourtant, ce système peut aussi se retourner contre l’organisme, comme dans les maladies auto-immunes ou lors du rejet de greffes. Son fonctionnement repose sur une organisation en couches interdépendantes, où chaque composant joue un rôle précis dans la détection et l’élimination des agressions.\n\n---\n\n## Pourquoi le système immunitaire est-il crucial pour la santé ?\n\nLe système immunitaire est indispensable à la survie des organismes complexes, notamment des mammifères. Sans lui, des infections banales – comme une grippe ou une gastro-entérite – pourraient devenir mortelles, et des maladies chroniques, comme le diabète de type 1 ou la sclérose en plaques, se développeraient sans contrôle. Il assure également une *résilience immunitaire*, c’est-à-dire la capacité de l’organisme à résister aux pathogènes après une exposition, un principe exploité par les vaccins. Cependant, son efficacité diminue avec l’âge (phénomène appelé *immunosénescence*), ce qui explique pourquoi les personnes âgées sont plus vulnérables aux infections. Par ailleurs, son dysfonctionnement peut entraîner des réactions excessives (allergies, chocs septiques) ou, à l’inverse, un affaiblissement (immunodépression), comme dans le cas du VIH ou après une chimiothérapie.\n\n---\n\n## Comment fonctionne ce système de défense ?\n\nLe système immunitaire repose sur une **architecture en trois couches principales**, qui collaborent pour neutraliser les menaces. Ces couches ne sont pas indépendantes : elles s’activent successivement ou simultanément selon la nature de l’agression.\n\n1. **La barrière physique et chimique**.\n   C’est la première ligne de défense, passive mais efficace. Elle comprend :\n   - La **peau**, qui bloque l’entrée de la plupart des micro-organismes grâce à son épithélium imperméable.\n   - Les **muqueuses** (bouche, nez, intestins, voies respiratoires), qui piègent les pathogènes avec des sécrétions (salive, mucus).\n   - Des **mécanismes chimiques** comme l’acidité de l’estomac ou les larmes, qui détruisent les bactéries.\n\n   Cette barrière est complétée par des **micro-organismes commensaux** (bactéries résidentes dans l’intestin ou sur la peau), qui occupent l’espace et limitent la prolifération d’agents pathogènes.\n\n2. **L’immunité innée (non spécifique)**.\n   Si un pathogène franchit la première barrière, l’immunité innée intervient rapidement, sans avoir besoin de reconnaître spécifiquement l’ennemi. Elle repose sur :\n   - Des **cellules** produites par la *lignée myélocytaire* (dérivée de la moelle osseuse) :\n     - Les **neutrophiles**, qui phagocytent (engloutissent) et détruisent les bactéries, parfois au prix de leur propre mort (d’où la formation de pus).\n     - Les **macrophages**, qui \"nettoient\" les débris cellulaires et présentent des fragments de pathogènes aux autres cellules immunitaires.\n     - Les **cellules dendritiques**, qui jouent un rôle de messagères entre l’immunité innée et adaptative.\n     - Les **lymphocytes NK** (*Natural Killer*), capables de tuer directement les cellules infectées par des virus ou tumorales.\n   - Des **molécules** comme les cytokines (signaux chimiques qui activent ou recrutent d’autres cellules) ou le complément (un ensemble de protéines qui perforent les membranes des pathogènes).\n\n   Cette réponse est **rapide** (quelques heures) mais **non spécifique** : elle réagit de la même manière face à une grande variété de menaces.\n\n3. **L’immunité adaptative (spécifique)**.\n   Elle entre en jeu si l’immunité innée échoue ou pour éliminer des pathogènes qui se cachent à l’intérieur des cellules (comme les virus). Contrairement à l’immunité innée, elle est **spécifique** : elle cible un agent pathogène précis et \"se souvient\" de lui pour une réponse plus efficace lors d’une réexposition. Elle implique deux types de réponses :\n   - **L’immunité humorale** : médiée par les **lymphocytes B**, qui produisent des **anticorps**. Ces protéines se lient aux pathogènes extracellulaires (bactéries, toxines) pour les marquer et faciliter leur élimination par d’autres cellules ou par le système du complément.\n   - **L’immunité cellulaire** : assurée par les **lymphocytes T**, qui agissent de plusieurs manières :\n     - Les **lymphocytes T auxiliaires** (*helper T cells*) sécrètent des cytokines pour activer les lymphocytes B et d’autres cellules immunitaires.\n     - Les **lymphocytes T cytotoxiques** (*cytotoxic T cells*) détruisent les cellules infectées par des virus ou devenues cancéreuses.\n\n---\n\n## Mécanismes clés : comment l’organisme reconnaît-il et combat-il les intrus ?\n\nLa reconnaissance du *non-soi* repose sur des **signaux moléculaires** présents à la surface des pathogènes ou des cellules infectées, appelés **antigènes**. Voici comment le système immunitaire les identifie et réagit :\n\n1. **La détection des antigènes** :\n   - Ces complexes sont comme des \"étiquettes\" que les lymphocytes T peuvent reconnaître.\n   - Les **lymphocytes B** détectent directement les antigènes solubles (comme les protéines de surface d’une bactérie) grâce à leurs récepteurs membranaires.\n\n2. **L’activation des lymphocytes** :\n   - Un lymphocyte B ou T \"naïf\" (jamais exposé à l’antigène) ne réagit pas spontanément. Il faut une **activation** :\n     - Pour les lymphocytes B : reconnaissance de l’antigène + signal d’aide des lymphocytes T auxiliaires.\n     - Pour les lymphocytes T : reconnaissance de l’antigène présenté par une cellule dendritique ou un macrophage, avec un second signal de co-stimulation (pour éviter les réactions contre le soi).\n\n3. **L’élimination des pathogènes** :\n   - **Par les anticorps** : ils neutralisent les toxines, agglutinent les bactéries (facilitant leur phagocytose) ou activent le complément.\n   - **Par les lymphocytes T cytotoxiques** : ils libèrent des molécules qui perforent la membrane des cellules cibles (infectées ou tumorales) et déclenchent leur mort programmée (*apoptose*).\n   - **Par l’inflammation** : un processus coordonné où les cytokines attirent d’autres cellules immunitaires sur le site de l’infection, augmentant la température locale (rougeur, chaleur) et favorisant la réparation des tissus.\n\n4. **La mémoire immunitaire**.\n   Après une première exposition à un pathogène, une partie des lymphocytes B et T se transforment en **cellules à mémoire**. Si le même antigène réapparaît, ces cellules répondent **plus vite** et avec une **intensité accrue**, ce qui explique l’efficacité des vaccins. Cette mémoire peut durer des années, voire toute la vie pour certains pathogènes (comme la varicelle).\n\n5. **Le retour à l’équilibre (homéostasie)**.\n   Une fois l’infection maîtrisée, des mécanismes de régulation entrent en jeu pour éviter une réponse excessive :\n   - Des **cellules régulatrices** (comme les lymphocytes T régulateurs) freinent l’activation des autres lymphocytes.\n   - Des **molécules anti-inflammatoires** sont sécrétées pour limiter les dommages collatéraux aux tissus sains.\n   - Les cellules immunitaires en excès sont éliminées par *apoptose* ou recyclées.\n\nCe système de **feed-back** (boucle de régulation) est crucial pour éviter des réactions auto-immunes ou des inflammations chroniques.\n\n## Données et résultats scientifiques\n\nLes connaissances actuelles sur le système immunitaire proviennent d’un large corpus d’observations anatomiques, histologiques et fonctionnelles réalisées chez de nombreuses espèces, notamment les mammifères. Les études décrivent trois couches de défense : la barrière épithéliale (peau, muqueuses, acidité gastrique), l’immunité innée (cellules myélocytaires) et l’immunité adaptative (cellules lymphocytaires).  \n\nLes observations montrent que les leucocytes, produits à partir de cellules souches dans la moelle osseuse rouge, se répartissent en deux lignées : myélocytaire (neutrophiles, éosinophiles, monocytes/macrophages, cellules mastocytaires, basophiles) et lymphocytaire (cellules B, cellules T, cellules NK, cellules dendritiques).  \n\nLes fonctions de ces cellules sont documentées : les neutrophiles phagocytent et détruisent les agents pathogènes, les macrophages assurent la « nettoyage » cellulaire et la présentation d’antigènes, les cellules B sécrètent des anticorps spécifiques, les cellules T cytotoxiques éliminent les cellules infectées, et les cellules NK ciblent les cellules virales ou tumorales.  \n\nDes études comparatives indiquent que l’immunité adaptative, notamment l’immunité humorale (anticorps) et l’immunité cellulaire (lymphocytes T), n’existe que chez les vertébrés.  \n\nLes données sur la « résilience immunitaire » montrent que la capacité de défense diminue avec l’âge, phénomène appelé immunosénescence.  \n\n## Ce que les scientifiques savent\n\n- Le système immunitaire est un ensemble coordonné d’éléments de reconnaissance et de défense capable de distinguer le « soi » du « non‑soi ».  \n- Il protège contre les virus, bactéries, parasites, certaines particules étrangères et les cellules tumorales.  \n- Trois niveaux de défense sont reconnus : barrière physique et chimique, immunité innée et immunité adaptative.  \n- Toutes les cellules immunitaires dérivent d’une cellule souche de la moelle osseuse et se répartissent en deux lignées : myélocytaire (immunité innée) et lymphocytaire (immunité adaptative).  \n- Les cellules dendritiques, issues des deux lignées, assurent la communication entre les deux branches du système.  \n- L’activation d’une réponse immunitaire, qu’elle soit déclenchée par une infection, une vaccination ou une dysfonction, mobilise ces différents acteurs.  \n- L’immunité adaptative repose sur la production d’anticorps par les cellules B et sur l’action des lymphocytes T contre les agents intracellulaires.  \n- La capacité immunitaire globale diminue avec l’âge, ce qui rend les personnes âgées plus vulnérables aux infections.  \n\n## Ce qui reste incertain\n\n- Les mécanismes précis qui régulent la transition entre l’immunité innée et l’immunité adaptative, notamment le rôle exact des cellules dendritiques, restent partiellement élucidés.  \n- La manière dont les facteurs environnementaux (microbiote, exposition à des substances étrangères) modulent la plasticité du système immunitaire au cours de la vie n’est pas encore complètement comprise.  \n- Le concept de résilience immunitaire, bien décrit qualitativement, nécessite des mesures quantitatives plus précises pour évaluer son évolution chez différents individus et populations.  \n\n## Limites et controverses éventuelles\n\n- La classification en trois couches (barrière, innée, adaptative) est un modèle simplifié ; en pratique, les interactions entre ces niveaux sont très complexes et parfois difficiles à dissocier expérimentalement.  \n- Certaines études suggèrent que des cellules de la lignée myélocytaire pourraient participer à des réponses adaptatives, ce qui remet en question la stricte séparation entre les deux lignées.  \n- Le rôle exact des cellules NK, traditionnellement rattachées à l’immunité innée, dans la reconnaissance de cellules tumorales et leur possible contribution à une forme d’immunité adaptative est encore débattu.  \n- La notion d’immunosénescence est largement acceptée, mais les facteurs génétiques versus environnementaux qui influencent son intensité restent controversés.  \n\n## Conclusion\n\nLe système immunitaire constitue un réseau hautement organisé de barrières physiques, de cellules innées et de cellules adaptatives, toutes issues d’une même cellule souche. Son rôle central est de distinguer le « soi » du « non‑soi » et d’éliminer les menaces extérieures ou internes. Les connaissances actuelles décrivent clairement les principales cellules impliquées, leurs fonctions et la façon dont elles interagissent. Néanmoins, plusieurs aspects restent à préciser, notamment les mécanismes de communication entre les différentes couches, l’influence des facteurs environnementaux sur la plasticité immunitaire et les déclencheurs des dysfonctionnements auto‑immunes. La recherche continue d’affiner ces points, afin de mieux comprendre la résilience immunitaire et d’améliorer les stratégies de prévention et de traitement des maladies infectieuses et auto‑immunes.\n\n## Sources\n- Wikipédia (fr) — Système immunitaire — https://fr.wikipedia.org/wiki/Syst%C3%A8me_immunitaire\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 5,
-      "nb_mots": 2066,
-      "matiere_source": "fine",
+      "titre": "Des ondes de choc inversées observées pour la première fois dans des vapeurs denses",
+      "contenu_markdown": "Une équipe de chercheurs a réussi à générer et mesurer, pour la première fois, un phénomène physique longtemps théorisé mais jamais observé : les **ondes de choc de raréfaction**. Dans une onde de choc classique, comme celle produite par un avion supersonique, la pression du gaz augmente brutalement. À l’inverse, une onde de choc de raréfaction correspond à une **baisse soudaine de la pression**, un effet prédit par certaines théories mais jamais démontré expérimentalement jusqu’à présent.\n\nCes résultats, publiés dans *Nature* le 2 décembre 2026, ont été obtenus en utilisant des **vapeurs denses de siloxane**, un composé chimique couramment utilisé dans l’industrie. Les expériences confirment ainsi des modèles de dynamique des gaz non classiques, qui décrivent des comportements différents de ceux prévus par les lois traditionnelles de la physique des fluides.\n\n## Pourquoi cette découverte est-elle importante ?\nCette observation ouvre la porte à de nouvelles applications technologiques, notamment dans les domaines de l’**énergie** et de l’**industrie**. Par exemple, ces ondes pourraient être exploitées pour concevoir des systèmes plus efficaces de propulsion ou de contrôle des flux gazeux. Cependant, les détails concrets de ces applications restent à explorer dans les publications scientifiques.\n\n## Ce qui reste incertain\nBien que l’existence de ces ondes soit désormais confirmée, leur comportement dans d’autres conditions (températures, pressions ou types de gaz) nécessite encore des investigations. Les chercheurs soulignent que ces résultats valident une théorie, mais que des travaux supplémentaires sont indispensables pour en tirer des applications pratiques.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03616-9\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Trou noir\n\n## Introduction\nUn trou noir est l’un des objets les plus mystérieux et fascinants de l’Univers. Selon la théorie de la relativité générale d’Einstein, il s’agit d’une région de l’espace où la matière est si densément concentrée que son champ gravitationnel devient si intense qu’aucune forme de matière ou de rayonnement – pas même la lumière – ne peut s’en échapper. Bien qu’invisibles par définition, leur existence est aujourd’hui largement confirmée par des observations indirectes et des phénomènes astrophysiques qu’ils induisent.\n\n## Pourquoi le sujet est important\nComprendre les trous noirs est essentiel pour plusieurs raisons. D’abord, ils représentent des laboratoires naturels où les lois de la physique, notamment la gravité et la mécanique quantique, sont poussées à leurs limites. Leur étude permet de tester et d’affiner nos théories sur l’Univers, comme la relativité générale ou les propriétés de l’espace-temps. Ensuite, les trous noirs jouent un rôle clé dans l’évolution des galaxies : les trous noirs supermassifs situés au centre des galaxies, comme celui de la Voie lactée (Sagittarius A*), influencent la dynamique des étoiles et du gaz environnant.\n\n## Explication du phénomène\nUn trou noir se forme lorsque la matière s’effondre sur elle-même sous l’effet de sa propre gravité, jusqu’à atteindre une densité infinie en un point appelé *singularité*. Autour de cette singularité, une frontière invisible, l’*horizon des événements*, marque la limite au-delà de laquelle rien ne peut s’échapper. Cette frontière n’est pas une surface physique, mais une zone de l’espace où la vitesse nécessaire pour échapper à l’attraction gravitationnelle dépasse celle de la lumière. La taille de l’horizon dépend uniquement de la masse du trou noir : plus il est massif, plus son horizon est étendu. Par exemple, un trou noir de la même masse que le Soleil aurait un rayon d’environ 3 kilomètres.\n\n## Fonctionnement / mécanismes\nLorsque de la matière – gaz, poussière ou même étoiles – s’approche d’un trou noir, elle est attirée et forme un *disque d’accrétion* autour de lui. Dans ce disque, la matière se comprime et s’échauffe à des températures extrêmes, pouvant atteindre des millions de degrés, ce qui entraîne l’émission de rayons X et d’autres formes de rayonnement électromagnétique. Ces émissions, détectables par des télescopes, permettent aux astrophysiciens d’identifier indirectement la présence d’un trou noir. Par ailleurs, la théorie prédit que les trous noirs ne sont pas stables à l’échelle quantique : près de l’horizon, des paires de particules virtuelles peuvent se former, dont l’une est absorbée tandis que l’autre s’échappe sous forme de *rayonnement de Hawking*, un phénomène très lent qui contribue à l’“évaporation” progressive du trou noir sur des échelles de temps astronomiques.\n\n## Données et résultats scientifiques\n\nLes observations indirectes ont permis de mesurer plusieurs propriétés des trous noirs.  \n- La vitesse de libération à l’horizon des événements correspond à la vitesse de la lumière, ce qui implique que le rayon de Schwarzschild d’un trou noir est d’environ 3 km par masse solaire.  \n- En 2022, une image similaire a été obtenue pour Sagittarius A*, le trou noir au centre de la Voie lactée, dont la masse est d’environ 4 millions de masses solaires.  \n\nCes mesures concordent avec les prédictions de la relativité générale concernant la relation entre masse, rayon et forme de l’horizon.\n\n## Ce que les scientifiques savent\n\n- **Existence** : La quasi‑totalité des astrophysiciens accepte l’existence des trous noirs, prédites par la relativité générale et confirmées par les ondes gravitationnelles et les images d’horizon.  \n- **Structure** : Un trou noir possède une singularité gravitationnelle entourée d’un horizon des événements dont le rayon dépend uniquement de la masse (et, dans le cas de rotation ou de charge, de paramètres additionnels).  \n- **Classification** : On distingue les trous noirs stellaires (quelques masses solaires), les supermassifs (millions à milliards de masses solaires) et les intermédiaires. Les trous noirs primordiaux restent hypothétiques.  \n- **Accrétion** : La matière qui tombe dans le disque d’accrétion est chauffée à des températures très élevées, émettant un fort rayonnement X observable.  \n- **Rayonnement de Hawking** : La théorie quantique prédit une perte d’énergie sous forme de rayonnement thermique, mais ce phénomène n’a pas encore été observé directement.\n\n## Ce qui reste incertain\n\n- **Nature de la singularité** : La description de la singularité centrale échappe aux théories actuelles, qui combinent gravitation et mécanique quantique.  \n- **Existence des trous noirs primordiaux** : Aucun indice observationnel direct ne confirme leur présence, bien que certaines signatures cosmologiques puissent être compatibles.  \n- **Rayonnement de Hawking** : Malgré la robustesse théorique, aucune mesure expérimentale n’a encore détecté ce rayonnement, en raison de son intensité extrêmement faible pour les trous noirs astrophysiques.  \n- **Intégrité de l’horizon** : Des modèles alternatifs (par exemple les « objets compacts sans horizon ») proposent que l’horizon pourrait être remplacé par une structure quantique; ces hypothèses restent à tester.\n\n## Limites et controverses éventuelles\n\n- **Interprétation des ondes gravitationnelles** : Les paramètres extraits (masse, spin) dépendent de modèles de relativité générale; des théories alternatives de la gravitation pourraient offrir des ajustements, mais aucune preuve concluante n’a été présentée.  \n- **Débat sur les trous noirs primordiaux** : Certains chercheurs soutiennent que des observations de micro‑lenses gravitationnelles pourraient révéler ces objets, tandis que d’autres estiment que les données actuelles sont insuffisantes.  \n\n## Conclusion\n\nLes trous noirs, autrefois concepts théoriques, sont aujourd’hui des objets astrophysiques solidement ancrés dans le cadre de la relativité générale, confirmés par des observations d’ondes gravitationnelles et d’images d’horizon. Les mesures de masse, de rayon et de rayonnement d’accrétion concordent avec les prédictions théoriques. Néanmoins, des questions fondamentales subsistent : la nature exacte de la singularité, la possible existence de trous noirs primordiaux et la détection du rayonnement de Hawking. Les avancées futures, tant observationnelles (téléscopes plus sensibles, nouvelles détections d’ondes gravitationnelles) que théoriques (unification gravitation‑quantique), seront essentielles pour approfondir notre compréhension de ces objets extrêmes.\n\n## Sources\n- Wikipédia (fr) — Trou noir — https://fr.wikipedia.org/wiki/Trou_noir\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 4,
+      "nb_mots": 1283,
+      "matiere_source": "suffisante",
       "textes_sources_audit": [
         {
           "source": "Nature News",
-          "titre": "AI could broaden the search for Nobel-worthy science",
-          "resume": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03908-0 AI could broaden the search for Nobel-worthy science"
+          "titre": "Inverted shock waves turn gas physics upside down",
+          "resume": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03616-9 In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect — a rarefaction shock wave — has been observed for the first time."
+        },
+        {
+          "source": "Nature News",
+          "titre": "Generation and measurement of rarefaction shock waves in dense vapours",
+          "resume": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11310-z Experiments with dense siloxane vapour provide direct evidence of rarefaction shock waves, validating nonclassical gas dynamics theory and opening possibilities for innovative energy and industrial technologies."
+        },
+        {
+          "source": "Nature News",
+          "titre": "Consequences of molecularly induced reactive astrogliosis in vivo",
+          "resume": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11316-7 Molecularly induced reactive astrogliosis (MIRA) in mouse brains provides an experimental system with which to study reactive astrogliosis, and demonstrates that this process is sufficient to cause molecular, cellular and behavioural changes commonly observed in brain disorders."
+        },
+        {
+          "source": "Nature News",
+          "titre": "Evidence of abiotic phosphorylation in samples from asteroid Bennu",
+          "resume": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11329-2 Analysis of asteroid Bennu samples reveals methyl and ethyl phosphoesters, providing the first evidence of naturally occurring abiotic phosphorylation and supporting possible prebiotic pathways for the origins of life."
         },
         {
           "source": "Wikipédia (fr)",
-          "titre": "Système immunitaire",
-          "resume": "Le système immunitaire d'un organisme est un système biologique complexe constitué d'un ensemble coordonné d'éléments de reconnaissance et de défense qui discrimine le soi du non-soi. Ce qui est reconnu comme non-soi est détruit.\nIl protège l'organisme des agents pathogènes : virus, bactéries, parasites, certaines particules ou molécules « étrangères » (dont certains poisons), ainsi que des cellules tumorales.\nIl peut entraîner les phénomènes de rejet de greffe et des maladies auto-immunes.\nIl est hérité à la naissance, mais autonome, adaptatif et doté d'une certaine plasticité, il évolue ensuite au gré des contacts qu'il a avec des microbes ou substances environnementales étrangères au corps.\nOn dénombre plusieurs types de systèmes immunitaires parmi les espèces animales, et généralement plusieurs mécanismes immunitaires collaborent au sein d'un même organisme.\nPour de nombreuses espèces, dont les mammifères, le système est constitué de trois couches. Ses principaux effecteurs sont les cellules immunitaires appelées leucocytes (ou globules blancs) produites par des cellules souches, au sein de la moelle osseuse rouge. Cette séparation en trois couches n’empêche pas une interaction très importante des couches entre elles :\n\nLa barrière épithéliale comme la protection de la peau et les muqueuses, l'acidité gastrique ;\nLes mécanismes de défense non spécifique ou innée ou naturelle dérivant des cellules immunitaires de la lignée myélocytaire ;\nLes mécanismes de défense spécifique ou adaptative dérivant des cellules immunitaires de la lignée lymphocytaire. L'immunité humorale s'oppose aux agents pathogènes extracellulaires grâce à des anticorps spécifiques, protéines sécrétés grâce aux lymphocytes B. L'immunité cellulaire s'oppose aux pathogènes intracellulaires, pris en charge par les lymphocytes T. Cette dernière couche n’existe que chez les vertébrés.\nOn appelle réponse immunitaire l'activation des mécanismes du système immunitaire face à la reconnaissance de non-soi, agressive ou pas, face à une agression ou à une dysfonction de l'organisme.\nL'ensemble de ces systèmes (y compris lors de la vaccination) permet la résilience immunitaire, notion qui recouvre la somme des mécanismes efficaces de défense d’un organisme vis-à-vis d’un agent pathogène (du grec pathos : souffrance) ; il se dégrade avec l'âge (Immunosénescence).\nLe système peut entraîner un dysfonctionnement autoimmune.\n\nCellules du système immunitaire\n\nToutes les cellules du système immunitaire dérivent d'une cellule souche présente dans la moelle osseuse. Cette cellule souche donne deux lignées de cellule : la lignée lymphocytaire et la lignée myélocytaire.\nLes cellules de l'immunité innée sont produites par la lignée myélocytaire. Les cellules de l'immunité adaptative sont produites par la lignée lymphocytaire.\nUn seul type de cellule est produite par les deux lignées : la cellule dendritique.\n\nLignée lymphocytaire\nLa cellule souche multipotente donne le progéniteur lymphoïde (lymphoid progenitor) qui se divise en trois types de cellules :\n\nle progéniteur cellulaire B (B cell progenitor). Ces cellules se différencient en cellule à mémoire B (Memory B cell) et en plasmocyte qui secrète des anticorps. Ces cellules sont un composant majeur du système immunitaire adaptatif ;\nle progéniteur cellulaire T (T cell progenitor) donne naissance aux cellules à mémoire T, aux lymphocytes T cytotoxiques et aux lymphocytes T auxiliaires. Les cellules à mémoire T ont les mêmes fonctions que les cellules à mémoire B. Les cellules cytotoxiques reconnaissent les antigènes des agents pathogènes et les détruisent. Les lymphocytes T auxiliaires secrètent des cytokines qui stimulent les cellules de la lignée B ;\nles cellules lymphocytaires tueuses (ou lymphocytes NK, sigle de l'anglais Natural Killer, signifiant « tueur naturel ») sont les cellules tueuses du système immunitaire inné. Elles détectent les cellules infectées par les virus et les détruisent ;\nla lignée lymphocytaire produit aussi des cellules dendritiques.\n\nLignée myélocytaire\nResponsable de la production des hématies et plaquettes, cette lignée donne naissance à des cellules impliquées dans le système immunitaire inné et dans le système immunitaire adaptatif en produisant des cellules portant les antigènes des agents pathogènes pour les présenter aux cellules du système immunitaire adaptatif :\n\nles neutrophiles sont des cellules du système immunitaire inné s’attaquant aux agents pathogènes et les détruisant. Cette destruction peut aboutir à la destruction de la cellule elle-même aboutissant à la formation de pus ;\nles éosinophiles libèrent des cytokines en présence de parasite ;\nles monocytes vont se différencier en macrophages et en cellules dendritiques. La cellule dendritique permet une communication entre les cellules responsables de l'immunité innée et les cellules responsables de l'immunité adaptative. Les macrophages sont des cellules « poubelles » ;\nun dernier type de cellules impliquées dans les réactions allergiques, les cellules mastocytaires et les basophiles.\n\nPremière ligne de défense\nL'organisme se défend contre les dysfonctions de ses cellules et les agressions, c'est-à-dire des processus qui ont pour conséquence de détruire des êtres vivants. Ces agressions peuvent revêtir différentes formes :"
+          "titre": "Trou noir",
+          "resume": "En astrophysique, un trou noir est un objet céleste si compact que l'intensité de son champ gravitationnel empêche toute forme de matière ou de rayonnement de s'en échapper.\nDe tels objets ne peuvent ni émettre, ni diffuser la lumière et sont donc noirs, ce qui revient à dire qu'ils sont invisibles. Toutefois, plusieurs techniques d’observation indirecte dans différentes longueurs d'onde ont été mises au point et permettent d’étudier de nombreux phénomènes qu’ils induisent. En particulier, la matière happée par un trou noir est chauffée à des températures très élevées dans le disque d'accrétion et émet une quantité importante de rayons X, avant d’être « absorbée ».\nEnvisagée dès le XVIIIe siècle, dans le cadre de la mécanique classique, leur existence — prédite par la relativité générale — est une certitude pour la quasi-totalité des astrophysiciens et des physiciens théoriciens. Un trou noir n'étant détectable que par les effets de son champ gravitationnel, une observation quasi directe de trous noirs a pu être établie en 2015 par le biais de la première observation directe des ondes gravitationnelles, GW150914. Le 10 avril 2019, les premières images d'un trou noir sont publiées, celle de M87*, trou noir supermassif situé au cœur de la galaxie M87. Elles sont suivies, le 12 mai 2022, d'images provenant de Sagittarius A*, au centre de la Voie lactée. Ces différentes observations apportent ainsi une nouvelle confirmation de leur existence.\nDans le cadre et, donc, les limites de la relativité générale, un trou noir est une singularité gravitationnelle entourée d'une zone d'espace dont rien ne peut s'échapper, limitée par une surface appelée horizon. La physique quantique, appliquée aux couples de particules virtuelles apparaissant à proximité de l'horizon, prédit que les trous noirs s'« évaporent » lentement, par émission d'un rayonnement de corps noir appelé rayonnement de Hawking.\n\nPrésentation et terminologie\n\nUn trou noir est un objet astrophysique dont la relativité générale dit qu'il est provoqué par une masse suffisamment concentrée pour qu'elle ne cesse de s'effondrer sur elle-même du fait de sa propre gravitation, arrivant même à se concentrer en un point appelé singularité gravitationnelle. Les effets de la concentration de cette masse permettent de définir une sphère, appelée l'horizon des événements du trou noir, dont aucun rayonnement et a fortiori aucune matière ne peut s’échapper. En effet, sa masse est telle que même la lumière ne peut échapper à son attraction gravitationnelle et parvenir à notre rétine (ou tout appareil d'observation). La vitesse de libération d'un trou noir n'étant pas atteignable par la lumière dont la vitesse est une constante physique indépassable, on convient qu'il est impossible d'échapper à l'attraction gravitationnelle d'un trou noir. Cette sphère est centrée sur la singularité et son rayon ne dépend que de la masse centrale ; elle représente en quelque sorte l’extension spatiale du trou noir. À proximité de cette sphère, les effets gravitationnels sont observables et extrêmes.\nLe rayon d'un trou noir est proportionnel à sa masse : environ 3 km par masse solaire pour un trou noir de Schwarzschild. À une distance interstellaire (en millions de kilomètres), un trou noir n’exerce pas plus d’attraction que n’importe quel autre corps de même masse ; il ne s’agit donc pas d’un « aspirateur » irrésistible. Par exemple, si le Soleil se trouvait remplacé par un trou noir de même masse, les orbites des corps tournant autour (planètes et autres) resteraient pour l'essentiel inchangées (seuls les passages à proximité de l'horizon induiraient un changement notable). Il existe plusieurs sortes de trous noirs. Lorsqu’ils se forment à la suite de l’effondrement gravitationnel d’une étoile massive, on parle de trou noir stellaire, dont la masse équivaut à quelques masses solaires. Ceux qui se trouvent au centre des galaxies possèdent une masse bien plus importante pouvant atteindre plusieurs milliards de fois celle du Soleil ; on parle alors de trou noir supermassif (ou trou noir galactique). Entre ces deux échelles de masse, il existerait des trous noirs intermédiaires avec une masse de quelques milliers de masses solaires. Des trous noirs de masse bien plus faible, formés au début de l’histoire de l’Univers, peu après le Big Bang, sont aussi envisagés et sont appelés trous noirs primordiaux. Leur existence n’est, à l’heure actuelle, pas confirmée.\nIl est par définition impossible d’observer directement un trou noir. Il est cependant possible de déduire sa présence de son action gravitationnelle : soit par les effets sur les trajectoires des étoiles proches ; soit au sein des microquasars et des noyaux actifs de galaxies, où de la matière, située à proximité, tombant sur le trou noir va se trouver considérablement chauffée et émettre un fort rayonnement X. Les observations permettent ainsi de déceler l’existence d’objets massifs et de très petite taille. Les seuls objets correspondant à ces observations et entrant dans le cadre de la relativité générale sont les trous noirs."
         }
       ],
-      "nb_mots_decouverte": 273,
-      "nb_mots_approfondi": 1785,
-      "sujet_id": "systeme-immunitaire",
+      "nb_mots_decouverte": 277,
+      "nb_mots_approfondi": 998,
+      "sujet_id": "trou-noir",
       "origine": "encyclopedie"
     },
     "citation": {
-      "texte": "Sapere aude ! Aie le courage de te servir de ton propre entendement.",
-      "auteur": "Emmanuel Kant",
-      "source": "Qu'est-ce que les Lumières ?",
-      "annee": 1784
+      "texte": "Il n'y a pas de vent favorable pour celui qui ne sait pas dans quel port il va.",
+      "auteur": "Sénèque",
+      "source": "Lettres à Lucilius, 71",
+      "annee": 65
     },
     "meteo": {
       "villes_detail": [
         {
-          "ville": "Antibes",
-          "temperature_actuelle": 7.6,
-          "temperature_max": 14.4,
-          "temperature_min": 7.4,
+          "ville": "Cannes",
+          "temperature_actuelle": 8.8,
+          "temperature_max": 14.2,
+          "temperature_min": 8.1,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
           "vent_kmh": 4.3,
-          "vent_max_kmh": 9.8,
-          "rafales_max_kmh": 15.5,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "vent_max_kmh": 11.0,
+          "rafales_max_kmh": 13.0,
+          "weather_code": 3,
+          "description": "couvert",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.6,
-              "temperature_max": 13.5,
+              "temperature_min": 8.3,
+              "temperature_max": 12.8,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
+              "vent_max_kmh": 5,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.1,
-              "temperature_max": 14.4,
+              "temperature_min": 13.0,
+              "temperature_max": 14.2,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Soir",
               "temperature_min": 9.2,
-              "temperature_max": 12.5,
+              "temperature_max": 12.0,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            }
-          ],
-          "alertes": []
-        },
-        {
-          "ville": "Cannes",
-          "temperature_actuelle": 8.4,
-          "temperature_max": 13.8,
-          "temperature_min": 8.0,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 2.3,
-          "vent_max_kmh": 11.4,
-          "rafales_max_kmh": 12.6,
-          "weather_code": 0,
-          "description": "ciel dégagé",
-          "periodes": [
-            {
-              "label": "Matin",
-              "temperature_min": 8.4,
-              "temperature_max": 13.2,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 13.1,
-              "temperature_max": 13.8,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Soir",
-              "temperature_min": 9.0,
-              "temperature_max": 12.3,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
+              "vent_max_kmh": 9,
               "weather_code": 0,
               "description": "ciel dégagé"
             }
@@ -342,77 +329,31 @@
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 5.5,
-          "temperature_max": 12.2,
-          "temperature_min": 5.3,
+          "temperature_actuelle": 5.3,
+          "temperature_max": 11.9,
+          "temperature_min": 5.0,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 6.8,
-          "vent_max_kmh": 6.8,
-          "rafales_max_kmh": 10.8,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "vent_kmh": 6.4,
+          "vent_max_kmh": 6.5,
+          "rafales_max_kmh": 10.1,
+          "weather_code": 1,
+          "description": "plutôt dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 5.4,
+              "temperature_min": 5.1,
               "temperature_max": 10.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
+              "vent_max_kmh": 6,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
               "temperature_min": 10.5,
-              "temperature_max": 12.2,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 4,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Soir",
-              "temperature_min": 6.9,
-              "temperature_max": 9.5,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            }
-          ],
-          "alertes": []
-        },
-        {
-          "ville": "Grasse",
-          "temperature_actuelle": 5.1,
-          "temperature_max": 11.2,
-          "temperature_min": 4.8,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 7.8,
-          "vent_max_kmh": 8.0,
-          "rafales_max_kmh": 11.9,
-          "weather_code": 1,
-          "description": "plutôt dégagé",
-          "periodes": [
-            {
-              "label": "Matin",
-              "temperature_min": 4.9,
-              "temperature_max": 9.7,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 9.6,
-              "temperature_max": 11.2,
+              "temperature_max": 11.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 4,
@@ -422,10 +363,56 @@
             {
               "label": "Soir",
               "temperature_min": 6.3,
-              "temperature_max": 8.6,
+              "temperature_max": 9.1,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
+              "vent_max_kmh": 6,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 5.0,
+          "temperature_max": 10.9,
+          "temperature_min": 4.8,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 8.0,
+          "vent_max_kmh": 8.1,
+          "rafales_max_kmh": 14.4,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 4.9,
+              "temperature_max": 9.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 9.3,
+              "temperature_max": 10.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.2,
+              "temperature_max": 8.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
               "weather_code": 1,
               "description": "plutôt dégagé"
             }
@@ -433,109 +420,93 @@
           "alertes": []
         }
       ],
-      "temperature_max_zone": 14.4,
+      "temperature_max_zone": 14.2,
       "temperature_min_zone": 4.8,
       "probabilite_pluie_max_pct": 0,
-      "vent_max_kmh": 11.4,
-      "description_dominante": "ciel dégagé",
+      "vent_max_kmh": 11.0,
+      "description_dominante": "couvert",
       "periodes": [
         {
           "label": "Matin",
           "temperature_min": 4.9,
-          "temperature_max": 13.5,
-          "probabilite_pluie_pct": 0,
-          "precipitation_mm": 0.0,
-          "vent_max_kmh": 9,
-          "weather_code": 0,
-          "description": "ciel dégagé"
-        },
-        {
-          "label": "Après-midi",
-          "temperature_min": 9.6,
-          "temperature_max": 14.4,
-          "probabilite_pluie_pct": 0,
-          "precipitation_mm": 0.0,
-          "vent_max_kmh": 7,
-          "weather_code": 0,
-          "description": "ciel dégagé"
-        },
-        {
-          "label": "Soir",
-          "temperature_min": 6.3,
-          "temperature_max": 12.5,
+          "temperature_max": 12.8,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
           "vent_max_kmh": 8,
           "weather_code": 0,
           "description": "ciel dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 9.3,
+          "temperature_max": 14.2,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 6,
+          "weather_code": 1,
+          "description": "plutôt dégagé"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 6.2,
+          "temperature_max": 12.0,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 9,
+          "weather_code": 1,
+          "description": "plutôt dégagé"
         }
       ],
       "alertes": [],
-      "resume": "Ciel dégagé toute la journée, de 5° à 14°."
+      "resume": "Ciel dégagé le matin, plutôt dégagé l'après-midi, plutôt dégagé le soir, de 5° à 14°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "A Christmas Carol",
+      "oeuvre": "A Tale of Two Cities",
       "auteur": "Charles Dickens",
-      "annee": 1843,
+      "annee": 1859,
       "segments": [
         {
-          "t": "Marley was dead: to begin with",
-          "g": "pour commencer"
+          "t": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness",
+          "g": "la sottise"
         },
         {
-          "t": ". There is no doubt whatever about that. The register of his burial",
-          "g": "l'enterrement"
+          "t": ", it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct",
+          "g": "tout droit"
         },
         {
-          "t": " was signed by the clergyman",
-          "g": "le pasteur"
+          "t": " to Heaven, we were all going direct the other way – in short",
+          "g": "bref"
         },
         {
-          "t": ", the clerk, the undertaker",
-          "g": "le croque-mort"
+          "t": ", the period was so far like",
+          "g": "si semblable à"
         },
         {
-          "t": ", and the chief mourner",
-          "g": "le principal parent en deuil"
+          "t": " the present period, that some of its noisiest",
+          "g": "les plus bruyants"
         },
         {
-          "t": ". Scrooge signed it: and Scrooge's name was good upon 'Change",
-          "g": "la Bourse"
+          "t": " authorities insisted on",
+          "g": "exigeaient que"
         },
         {
-          "t": ", for anything he chose to put his hand to",
-          "g": "apposer sa signature à"
+          "t": " its being received",
+          "g": "accueillie, admise"
         },
         {
-          "t": ". Old Marley was as dead as a door-nail",
-          "g": "bel et bien mort"
+          "t": ", for good or for evil",
+          "g": "pour le meilleur ou pour le pire"
         },
         {
-          "t": ". Mind! I don't mean to say that I know, of my own knowledge, what there is particularly dead about a door-nail. I might have been inclined, myself, to regard a coffin-nail as the deadest piece of ironmongery",
-          "g": "la quincaillerie"
-        },
-        {
-          "t": " in the trade. But the wisdom of our ancestors is in the simile",
-          "g": "la comparaison"
-        },
-        {
-          "t": "; and my unhallowed",
-          "g": "profanes"
-        },
-        {
-          "t": " hands shall not disturb it, or the Country's done for",
-          "g": "fichu"
-        },
-        {
-          "t": ".",
+          "t": ", in the superlative degree of comparison only.",
           "g": null
         }
       ],
-      "texte_glose": "Marley was dead: to begin with (= pour commencer). There is no doubt whatever about that. The register of his burial (= l'enterrement) was signed by the clergyman (= le pasteur), the clerk, the undertaker (= le croque-mort), and the chief mourner (= le principal parent en deuil). Scrooge signed it: and Scrooge's name was good upon 'Change (= la Bourse), for anything he chose to put his hand to (= apposer sa signature à). Old Marley was as dead as a door-nail (= bel et bien mort). Mind! I don't mean to say that I know, of my own knowledge, what there is particularly dead about a door-nail. I might have been inclined, myself, to regard a coffin-nail as the deadest piece of ironmongery (= la quincaillerie) in the trade. But the wisdom of our ancestors is in the simile (= la comparaison); and my unhallowed (= profanes) hands shall not disturb it, or the Country's done for (= fichu)."
+      "texte_glose": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness (= la sottise), it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct (= tout droit) to Heaven, we were all going direct the other way – in short (= bref), the period was so far like (= si semblable à) the present period, that some of its noisiest (= les plus bruyants) authorities insisted on (= exigeaient que) its being received (= accueillie, admise), for good or for evil (= pour le meilleur ou pour le pire), in the superlative degree of comparison only."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Présidentielle 2027 : La lettre ouverte de Teddy Riner aux Français serait rédigée avec l’IA ; Guerre en Ukraine : La capitale Kiev attaquée en plein jour, l’Otan se considère « plus puissant » que la Russie."
+      "resume_1_phrase": "À la une : Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -600,5 +571,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-02T06:10:39.195060+01:00"
+  "debut_run": "2026-12-03T06:10:39.849018+01:00"
 }
