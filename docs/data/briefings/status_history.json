@@ -1,6 +1,68 @@
 {
   "entries": [
     {
+      "derniere_execution": "2026-12-04T06:14:01.019792+01:00",
+      "date_visee": "2026-12-04",
+      "succes": true,
+      "erreur": null,
+      "synthese_llm": true,
+      "erreur_llm": null,
+      "llm_bloc": {
+        "genere_par_llm": true,
+        "provider": "groq+mistral",
+        "erreur": null
+      },
+      "llm_science": {
+        "genere_par_llm": true,
+        "provider": "groq+mistral",
+        "erreur": null
+      },
+      "llm_anglais": {
+        "genere_par_llm": false,
+        "provider": null,
+        "erreur": null
+      },
+      "sources_rss_en_erreur": [
+        {
+          "source": "L'Équipe Hand",
+          "categorie": "sport",
+          "statut": "vide",
+          "detail": null
+        },
+        {
+          "source": "L'Équipe Volley",
+          "categorie": "sport",
+          "statut": "vide",
+          "detail": null
+        },
+        {
+          "source": "ESPN NBA News",
+          "categorie": "sport",
+          "statut": "vide",
+          "detail": null
+        },
+        {
+          "source": "ESPN Top Headlines",
+          "categorie": "sport",
+          "statut": "vide",
+          "detail": null
+        }
+      ],
+      "sources_marches_en_erreur": [],
+      "funnel_actualite": {
+        "france": {
+          "bruts": 103,
+          "evenements_uniques": 87,
+          "retenus_apres_seuil": 40
+        },
+        "monde": {
+          "bruts": 85,
+          "evenements_uniques": 67,
+          "retenus_apres_seuil": 33
+        }
+      }
+    },
+    {
       "derniere_execution": "2026-12-03T06:14:05.698591+01:00",
       "date_visee": "2026-12-03",
       "succes": true,
@@ -3101,68 +3163,6 @@
           "bruts": 86,
           "evenements_uniques": 83,
           "retenus_apres_seuil": 28
-        }
-      }
-    },
-    {
-      "derniere_execution": "2026-10-01T06:10:41.723539+02:00",
-      "date_visee": "2026-10-01",
-      "succes": true,
-      "erreur": null,
-      "synthese_llm": true,
-      "erreur_llm": null,
-      "llm_bloc": {
-        "genere_par_llm": true,
-        "provider": "groq+mistral+nvidia",
-        "erreur": null
-      },
-      "llm_science": {
-        "genere_par_llm": true,
-        "provider": "groq+mistral",
-        "erreur": null
-      },
-      "llm_anglais": {
-        "genere_par_llm": true,
-        "provider": "nvidia",
-        "erreur": null
-      },
-      "sources_rss_en_erreur": [
-        {
-          "source": "CNRS Actualités",
-          "categorie": "sciences",
-          "statut": "erreur",
-          "detail": "<unknown>:14:379: not well-formed (invalid token)"
-        },
-        {
-          "source": "ESPN NBA News",
-          "categorie": "sport_basketball",
-          "statut": "vide",
-          "detail": null
-        },
-        {
-          "source": "L'Équipe Hand",
-          "categorie": "sport_autres",
-          "statut": "vide",
-          "detail": null
-        },
-        {
-          "source": "L'Équipe Volley",
-          "categorie": "sport_autres",
-          "statut": "vide",
-          "detail": null
-        }
-      ],
-      "sources_marches_en_erreur": [],
-      "funnel_actualite": {
-        "france": {
-          "bruts": 119,
-          "evenements_uniques": 110,
-          "retenus_apres_seuil": 62
-        },
-        "monde": {
-          "bruts": 70,
-          "evenements_uniques": 68,
-          "retenus_apres_seuil": 34
         }
       }
     }

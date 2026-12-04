@@ -1,46 +1,25 @@
 {
-  "date": "2026-12-03",
-  "derniere_mise_a_jour": "2026-12-03T06:14:05.698591+01:00",
+  "date": "2026-12-04",
+  "derniere_mise_a_jour": "2026-12-04T06:14:01.019792+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »",
-          "resume": "Dans le podcast « On/Off », Maxence Lambrecq cite un élu, qu’il ne nomme pas, et qui estime qu’il « y a forcément une puissance économique ou étrangère […] derrière cet énorme bond sur les réseaux » de David Lisnard.",
-          "pourquoi_important": "Cette saisie de l’Arcom montre une tension entre un candidat à la présidentielle 2027 et le service politique de France Inter, soulevant des questions sur la liberté d’expression et la régulation des médias.",
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde",
-            "France Info"
-          ]
-        },
-        {
-          "titre": "Présidentielle : « La bonne personne, au bon moment »… Macron ne ferme pas la porte pour 2032",
-          "resume": "En déclarant qu’il ne s’interdit pas de se représenter pour un troisième mandat, alors qu’il est flagrant qu’il a raté son double mandat, le chef de l’Etat donne l’impression d’un souverain mépris.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Libération",
-            "20 Minutes"
-          ]
-        },
-        {
-          "titre": "Le terroriste Salah Abdeslam mis en examen pour avoir eu une clé USB de propagande en détention",
-          "resume": "Le jihadiste est incarcéré à la prison de haute sécurité de Vendin-le-Vieil (Pas-de-Calais), où il purge une peine de réclusion à perpétuité pour son rôle dans les attentats du 13 novembre 2015.",
-          "pourquoi_important": null,
+          "titre": "Attentat de Trappes : des avocats de victimes et de leurs proches demandent aux élus RN de ne pas se rendre à l'hommage national prévu vendredi",
+          "resume": "\"La présence de responsables du Rassemblement national, formation politique dont les thèses et la rhétorique participent, depuis des années, à la banalisation de l'idéologie d'extrême droite constitue pour nous (...) une épreuve supplémentaire\", écrivent-ils.",
+          "pourquoi_important": "Les avocats demandent aux élus du RN de ne pas assister à l'hommage, soulignant la sensibilité autour de la présence de représentants d'extrême droite lors de cérémonies nationales.",
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "France Info",
             "Libération",
-            "20 Minutes"
+            "20 Minutes",
+            "France 24 International"
           ]
         },
         {
-          "titre": "Somalie : au cœur d'un pays ravagé par la guerre, le combat quotidien des familles pour se nourrir en pleine famine",
-          "resume": "En Somalie, plus de 3 millions de personnes vivent dans des camps de déplacés, confrontées à la faim et à la précarité. Entre conflits armés, sécheresses répétées et manque de ressources, les familles peinent à se nourrir. France Télévisions a accompagné une mission de l'UNICEF à Mogadiscio.",
+          "titre": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
+          "resume": "Le candidat PCF à la présidentielle a affirmé, jeudi, sur le plateau de France 2, qu'un \"candidat unique de la gauche, ça ne permet pas de gagner\".",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -49,8 +28,28 @@
           ]
         },
         {
-          "titre": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
-          "resume": "Face aux membres de l’Association de la presse diplomatique française, mercredi 2 décembre, le candidat Horizons a mis ses pas dans ceux du Président sur presque tout, de l’Ukraine à la dissuasion nucléaire. Mais sa ligne est plus dure sur la relation avec Alger.",
+          "titre": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-Est",
+          "resume": "A Salon-de-Provence, dans les Bouches-du-Rhône, David Lisnard, maire de Cannes et candidat à l’élection présidentielle de 2027, a reçu le soutien d’une quarantaine de maires et a tenu une conférence en forme de meeting devant 2 000 personnes.",
+          "pourquoi_important": "Selon Le Monde, le soutien de nombreux maires montre l'essor du candidat Lisnard au sein de la droite du Sud-Est pour la présidentielle 2027.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Edouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027",
+          "resume": "Malgré des sondages en baisse, la montée de David Lisnard dans les sondages et l'impatience de certains cadres d'Horizons, Édouard Philippe exclut de quitter la course à la présidentielle, a-t-il affirmé jeudi au micro de ICI RCFM depuis Ajaccio.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Grippe : deux premières régions françaises passent au stade «épidémie», huit autres en «pré-épidémie»",
+          "resume": "En Île-de-France et dans les Hauts-de-France, les taux de passages aux urgences pour grippe dépassent déjà ceux de l’année dernière à la même période, alors que l’épidémie avait été particulièrement intense.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -61,74 +60,74 @@
       ],
       "monde": [
         {
-          "titre": "Le Premier ministre espagnol sortant, Pedro Sanchez, nommément mis en cause dans une enquête sur le Parti socialiste",
-          "resume": "La garde civile espagnole accuse Pedro Sanchez d'avoir joué un rôle dans une présumée officine interférant dans des dossiers judiciaires concernant ses proches. Le Premier ministre sortant, battu lors des législatives de dimanche, rejette ces accusations comme « absolument fausses »",
+          "titre": "Venezuela : l’ex-candidat de l’opposition à la présidentielle Edmundo Gonzalez Urrutia de retour, après deux ans d’exil",
+          "resume": "L’ancien diplomate est revenu à Caracas après deux ans d’exil en Espagne, accueilli par Maria Corina Machado.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "France Info",
-            "Le Monde International",
+            "France 24 International",
             "New York Times World"
           ]
         },
         {
-          "titre": "Guerre en Ukraine : frappe russe dans le quartier des ambassades à Kiev, l’Allemagne touchée",
-          "resume": "Une attaque russe a endommagé la représentation diplomatique allemande dans le quartier de l’Opéra à Kiev, devenant la troisième cible en quinze jours. Moscou cherche à décourager le soutien international à l’Ukraine.",
+          "titre": "Guerre en Ukraine : les alliés cherchent à faire bloc avec Kiev pour asphyxier les routes maritimes russes",
+          "resume": "Une conférence internationale sur la flotte fantôme russe est organisée à Paris vendredi, à l’initiative du Royaume-Uni et de la France, pour renforcer la coordination contre les navires sous sanction.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "Le Monde",
-            "Le Monde International"
+            "Le Monde"
           ]
         },
         {
-          "titre": "Guerre en Ukraine : 24 civils tués par des frappes russes à Kiev et Kharkiv",
-          "resume": "Plusieurs attaques russes ont fait 24 morts civils, notamment lors de frappes sur une gare routière et des infrastructures à Kiev et Kharkiv.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "20 Minutes"
-          ]
-        },
-        {
-          "titre": "Donald Trump autorise l’aide militaire américaine à la Syrie, marquant un détournement des sanctions",
-          "resume": "Les États-Unis lèvent progressivement leurs sanctions contre la Syrie depuis l’arrivée au pouvoir d’Ahmed Al-Charaa, un ancien djihadiste devenu président après avoir renversé Bachar Al-Assad en décembre 2024.",
+          "titre": "Prétendue discussion Macron-Burnham : Paris et Londres dénoncent « un faux », la Russie convoque les ambassadeurs",
+          "resume": "Selon des captures d’écran d’un échange prêté par Moscou aux deux dirigeants, daté du «16 octobre 2008», le président français aurait proposé de prolonger la guerre en Ukraine «au moins jusqu’en 2029».",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "Le Monde",
-            "Le Monde International"
-          ]
-        },
-        {
-          "titre": "Moyen-Orient : Houthis et Saoudiens s’accusent de frappes réciproques sur leurs capitales",
-          "resume": "Les Houthis et l’Arabie saoudite ont rapporté des attaques nocturnes sur leurs capitales, faisant quatre blessés légers à Riyad. Une frappe houthie aurait aussi tué quatre enfants dans le sud du Yémen.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
+            "Libération",
             "France 24 International"
           ]
         },
         {
-          "titre": "Selon 20 Minutes, Guerre en Ukraine : Très lourd bilan humain, une gare routière visée, l’ambassade d’Allemagne endommagée",
-          "resume": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce mercredi, la journée a été marquée par les 24 civils tués par plusieurs frappes russes, en particulier à Kiev et Kharkiv",
+          "titre": "En Birmanie, la junte militaire continue de mener des frappes aériennes sans « se soucier des dommages infligés aux populations civiles »",
+          "resume": "Malgré la condamnation de la Cour internationale de justice pour génocide contre les Rohingya, la junte de Min Aung Hlaing a tué près de 80 civils lors de frappes du 26 au 28 novembre.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "20 Minutes"
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles",
+          "resume": "Au moment où son candidat pour Matignon, Jordan Bardella, s’enferre dans le déni de ses anciens écrits antisémites, la candidate du Rassemblement national promet, en cas de victoire, de « dénoncer » la reconnaissance de la Palestine et de couper les aides françaises à Kiev.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Selon Libération, Législatives en Espagne : quand la victoire de la droite et de l’extrême droite fait le bonheur des footballeurs",
-          "resume": "Plusieurs stars ou ex-stars espagnoles, à l’image de Dani Carvajal ou Cesc Fabregas, se sont réjouies du triomphe du PP et de Vox aux élections le week-end dernier. Les voix critiques dans le milieu du ballon rond sont, elles, beaucoup plus rares.",
+          "titre": "Selon France Info, Comment la \"guerre des ponts\" entre la Russie et l'Ukraine secoue les stratégies des deux pays et le quotidien des habitants",
+          "resume": "Les attaques contre ces infrastructures se sont multipliées ces derniers mois dans les deux pays. Les conséquences certaines dans l'acheminement du matériel militaire se doublent d'une inquiétude et d'une lassitude parmi les populations.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon Libération, Sanctions, pressions diplomatiques, arraisonnements… La laborieuse lutte contre la flotte fantôme russe",
+          "resume": "Les Occidentaux, sans les Etats-Unis, cherchent toujours la parade contre les tankers qui continuent d’acheminer du brut russe par voie maritime. Paris et Londres organisent, ce vendredi 4 décembre, une conférence ministérielle internationale sur le sujet.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -138,24 +137,13 @@
           "complete_par_code": true
         },
         {
-          "titre": "Selon France 24 International, Teddy Riner, une campagne présidentielle qui n'en finit plus de prendre l'eau",
-          "resume": "Candidat surprise à l'élection présidentielle de 2027, Teddy Riner multiplie les déconvenues depuis son entrée en campagne il y a trois semaines. Alors qu'il jouissait jusque-là d'une forte popularité auprès des Français, le judoka est désormais moqué sur les réseaux sociaux, abandonné par des membres de son équipe et accusé de ne pas être assez préparé.",
+          "titre": "Selon France 24 International, Présidentielle 2027 : Lisnard monte dans les sondages, visite à Rome de Marine le Pen",
+          "resume": "David Lisnard, maire de cannes et candidat à la présidentielle, propulsé dans les sondages, au point de se voir parfois qualifié au second tour alors que l'organisation d'une primaire de la droite et du centre patine. La campagne de Teddy Riner, elle, prend l'eau mais le judoka promet malgré tout d'aller \"au bout\". Quant à Marine Le Pen, elle se rend dimanche à Rome pour rencontrer Giorgia Meloni. Une rencontre stratégique alors que la candidate du RN est en tête des intentions de vote ?",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
             "France 24 International"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Selon New York Times World, Trump Removes Longtime Sanctions on Azerbaijan",
-          "resume": "Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "New York Times World"
           ],
           "complete_par_code": true
         }
@@ -165,18 +153,13 @@
       "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
       "mouvements_notables": [
         {
-          "nom": "CAC 40",
-          "variation_pct": 1.72,
-          "explication": null
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "variation_pct": 1.19,
-          "explication": null
-        },
-        {
           "nom": "Pétrole (Brent)",
-          "variation_pct": -2.46,
+          "variation_pct": -6.27,
+          "explication": null
+        },
+        {
+          "nom": "Or",
+          "variation_pct": -1.98,
           "explication": null
         }
       ]
@@ -184,36 +167,36 @@
     "sport": {
       "items": [
         {
-          "sport": "natation",
-          "texte": "Les records du monde continuent de tomber aux Championnats du monde petit bassin de Pékin, mais les nageurs français n’ont remporté aucune médaille sur le 50 m papillon mercredi."
-        },
-        {
-          "sport": "natation",
-          "texte": "Six records du monde ont été battus mardi et six autres mercredi lors des championnats du monde à Pékin."
-        },
-        {
-          "sport": "natation",
-          "texte": "Maxime Grousset et Béryl Gastaldello se sont qualifiés pour les demi-finales du 100 m, respectivement avec les 8e (46,35 s) et 9e (52,55 s) meilleures performances."
-        },
-        {
-          "sport": "football",
-          "texte": "Le Borussia Dortmund, leader de la Bundesliga après onze journées, a été éliminé en huitièmes de finale de la Coupe d’Allemagne par l’Eintracht Francfort (5‑2)."
-        },
-        {
-          "sport": "football",
-          "texte": "Achraf Hakimi a de nouveau remporté le Ballon d’Or africain aux CAF Awards 2026, comme l’année précédente."
-        },
-        {
-          "sport": "football",
-          "texte": "Lors des CAF Awards à Lagos, Achraf Hakimi a été désigné meilleur joueur africain masculin et Temwa Chawinga a reçu le Ballon d’Or africain féminin."
+          "sport": "basketball",
+          "texte": "Chartres a battu Ruzomberok 64-60 et Lattes-Montpellier a vaincu Gorzow 94-68 en Eurocoupe, assurant leur qualification pour la phase finale. Les joueuses de Charnay, déjà qualifiées, ont perdu à Brno 96-95 après trois prolongations."
         },
         {
           "sport": "basketball",
-          "texte": "Le Basket Landes a battu Athinaïkos 79‑71, assurant sa qualification pour la deuxième phase de l’Euroligue."
+          "texte": "Le Paris Basketball a remporté la victoire à l'extérieur contre le Bayern Munich 87-77, enregistrant sa huitième victoire consécutive en Euroligue et consolidant sa position parmi les candidats aux play‑offs."
         },
         {
-          "sport": "basketball",
-          "texte": "Les Timberwolves ont remporté leur match contre Portland, comme le montre le résumé vidéo."
+          "sport": "football",
+          "texte": "Lamine Yamal, attaquant du FC Barcelone, est indisponible jusqu'au nouvel an en raison d'une blessure aux ischio-jambiers."
+        },
+        {
+          "sport": "football",
+          "texte": "Randal Kolo Muani, expulsé après cinq minutes contre Côme, a inscrit un penalty, deuxième but de la Juventus, qui a battu Sassuolo 2-1 en huitièmes de finale de la Coupe d'Italie."
+        },
+        {
+          "sport": "football",
+          "texte": "Getafe a été éliminé de la Coupe du Roi au deuxième tour, perdant 0-1 contre le Real Avila, club de quatrième division."
+        },
+        {
+          "sport": "natation",
+          "texte": "Léon Marchand a remporté son deuxième titre mondial du 200 m papillon à Pékin."
+        },
+        {
+          "sport": "natation",
+          "texte": "Le relais 4 × 200 m français, porté par Léon Marchand et Maxime Grousset, vise une médaille d'or aux Mondiaux de Pékin."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Louis Bielle‑Biarrey a subi une fracture de la jambe lors de la victoire de la France contre l'Afrique du Sud en finale du Six Nations, le privant du reste du tournoi."
         }
       ],
       "rien_a_signaler": false,
@@ -236,68 +219,53 @@
     },
     "science": {
       "mode": "decouverte",
-      "titre": "Des ondes de choc inversées observées pour la première fois dans des vapeurs denses",
-      "contenu_markdown": "Une équipe de chercheurs a réussi à générer et mesurer, pour la première fois, un phénomène physique longtemps théorisé mais jamais observé : les **ondes de choc de raréfaction**. Dans une onde de choc classique, comme celle produite par un avion supersonique, la pression du gaz augmente brutalement. À l’inverse, une onde de choc de raréfaction correspond à une **baisse soudaine de la pression**, un effet prédit par certaines théories mais jamais démontré expérimentalement jusqu’à présent.\n\nCes résultats, publiés dans *Nature* le 2 décembre 2026, ont été obtenus en utilisant des **vapeurs denses de siloxane**, un composé chimique couramment utilisé dans l’industrie. Les expériences confirment ainsi des modèles de dynamique des gaz non classiques, qui décrivent des comportements différents de ceux prévus par les lois traditionnelles de la physique des fluides.\n\n## Pourquoi cette découverte est-elle importante ?\nCette observation ouvre la porte à de nouvelles applications technologiques, notamment dans les domaines de l’**énergie** et de l’**industrie**. Par exemple, ces ondes pourraient être exploitées pour concevoir des systèmes plus efficaces de propulsion ou de contrôle des flux gazeux. Cependant, les détails concrets de ces applications restent à explorer dans les publications scientifiques.\n\n## Ce qui reste incertain\nBien que l’existence de ces ondes soit désormais confirmée, leur comportement dans d’autres conditions (températures, pressions ou types de gaz) nécessite encore des investigations. Les chercheurs soulignent que ces résultats valident une théorie, mais que des travaux supplémentaires sont indispensables pour en tirer des applications pratiques.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03616-9\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Trou noir\n\n## Introduction\nUn trou noir est l’un des objets les plus mystérieux et fascinants de l’Univers. Selon la théorie de la relativité générale d’Einstein, il s’agit d’une région de l’espace où la matière est si densément concentrée que son champ gravitationnel devient si intense qu’aucune forme de matière ou de rayonnement – pas même la lumière – ne peut s’en échapper. Bien qu’invisibles par définition, leur existence est aujourd’hui largement confirmée par des observations indirectes et des phénomènes astrophysiques qu’ils induisent.\n\n## Pourquoi le sujet est important\nComprendre les trous noirs est essentiel pour plusieurs raisons. D’abord, ils représentent des laboratoires naturels où les lois de la physique, notamment la gravité et la mécanique quantique, sont poussées à leurs limites. Leur étude permet de tester et d’affiner nos théories sur l’Univers, comme la relativité générale ou les propriétés de l’espace-temps. Ensuite, les trous noirs jouent un rôle clé dans l’évolution des galaxies : les trous noirs supermassifs situés au centre des galaxies, comme celui de la Voie lactée (Sagittarius A*), influencent la dynamique des étoiles et du gaz environnant.\n\n## Explication du phénomène\nUn trou noir se forme lorsque la matière s’effondre sur elle-même sous l’effet de sa propre gravité, jusqu’à atteindre une densité infinie en un point appelé *singularité*. Autour de cette singularité, une frontière invisible, l’*horizon des événements*, marque la limite au-delà de laquelle rien ne peut s’échapper. Cette frontière n’est pas une surface physique, mais une zone de l’espace où la vitesse nécessaire pour échapper à l’attraction gravitationnelle dépasse celle de la lumière. La taille de l’horizon dépend uniquement de la masse du trou noir : plus il est massif, plus son horizon est étendu. Par exemple, un trou noir de la même masse que le Soleil aurait un rayon d’environ 3 kilomètres.\n\n## Fonctionnement / mécanismes\nLorsque de la matière – gaz, poussière ou même étoiles – s’approche d’un trou noir, elle est attirée et forme un *disque d’accrétion* autour de lui. Dans ce disque, la matière se comprime et s’échauffe à des températures extrêmes, pouvant atteindre des millions de degrés, ce qui entraîne l’émission de rayons X et d’autres formes de rayonnement électromagnétique. Ces émissions, détectables par des télescopes, permettent aux astrophysiciens d’identifier indirectement la présence d’un trou noir. Par ailleurs, la théorie prédit que les trous noirs ne sont pas stables à l’échelle quantique : près de l’horizon, des paires de particules virtuelles peuvent se former, dont l’une est absorbée tandis que l’autre s’échappe sous forme de *rayonnement de Hawking*, un phénomène très lent qui contribue à l’“évaporation” progressive du trou noir sur des échelles de temps astronomiques.\n\n## Données et résultats scientifiques\n\nLes observations indirectes ont permis de mesurer plusieurs propriétés des trous noirs.  \n- La vitesse de libération à l’horizon des événements correspond à la vitesse de la lumière, ce qui implique que le rayon de Schwarzschild d’un trou noir est d’environ 3 km par masse solaire.  \n- En 2022, une image similaire a été obtenue pour Sagittarius A*, le trou noir au centre de la Voie lactée, dont la masse est d’environ 4 millions de masses solaires.  \n\nCes mesures concordent avec les prédictions de la relativité générale concernant la relation entre masse, rayon et forme de l’horizon.\n\n## Ce que les scientifiques savent\n\n- **Existence** : La quasi‑totalité des astrophysiciens accepte l’existence des trous noirs, prédites par la relativité générale et confirmées par les ondes gravitationnelles et les images d’horizon.  \n- **Structure** : Un trou noir possède une singularité gravitationnelle entourée d’un horizon des événements dont le rayon dépend uniquement de la masse (et, dans le cas de rotation ou de charge, de paramètres additionnels).  \n- **Classification** : On distingue les trous noirs stellaires (quelques masses solaires), les supermassifs (millions à milliards de masses solaires) et les intermédiaires. Les trous noirs primordiaux restent hypothétiques.  \n- **Accrétion** : La matière qui tombe dans le disque d’accrétion est chauffée à des températures très élevées, émettant un fort rayonnement X observable.  \n- **Rayonnement de Hawking** : La théorie quantique prédit une perte d’énergie sous forme de rayonnement thermique, mais ce phénomène n’a pas encore été observé directement.\n\n## Ce qui reste incertain\n\n- **Nature de la singularité** : La description de la singularité centrale échappe aux théories actuelles, qui combinent gravitation et mécanique quantique.  \n- **Existence des trous noirs primordiaux** : Aucun indice observationnel direct ne confirme leur présence, bien que certaines signatures cosmologiques puissent être compatibles.  \n- **Rayonnement de Hawking** : Malgré la robustesse théorique, aucune mesure expérimentale n’a encore détecté ce rayonnement, en raison de son intensité extrêmement faible pour les trous noirs astrophysiques.  \n- **Intégrité de l’horizon** : Des modèles alternatifs (par exemple les « objets compacts sans horizon ») proposent que l’horizon pourrait être remplacé par une structure quantique; ces hypothèses restent à tester.\n\n## Limites et controverses éventuelles\n\n- **Interprétation des ondes gravitationnelles** : Les paramètres extraits (masse, spin) dépendent de modèles de relativité générale; des théories alternatives de la gravitation pourraient offrir des ajustements, mais aucune preuve concluante n’a été présentée.  \n- **Débat sur les trous noirs primordiaux** : Certains chercheurs soutiennent que des observations de micro‑lenses gravitationnelles pourraient révéler ces objets, tandis que d’autres estiment que les données actuelles sont insuffisantes.  \n\n## Conclusion\n\nLes trous noirs, autrefois concepts théoriques, sont aujourd’hui des objets astrophysiques solidement ancrés dans le cadre de la relativité générale, confirmés par des observations d’ondes gravitationnelles et d’images d’horizon. Les mesures de masse, de rayon et de rayonnement d’accrétion concordent avec les prédictions théoriques. Néanmoins, des questions fondamentales subsistent : la nature exacte de la singularité, la possible existence de trous noirs primordiaux et la détection du rayonnement de Hawking. Les avancées futures, tant observationnelles (téléscopes plus sensibles, nouvelles détections d’ondes gravitationnelles) que théoriques (unification gravitation‑quantique), seront essentielles pour approfondir notre compréhension de ces objets extrêmes.\n\n## Sources\n- Wikipédia (fr) — Trou noir — https://fr.wikipedia.org/wiki/Trou_noir\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 4,
-      "nb_mots": 1283,
-      "matiere_source": "suffisante",
+      "titre": "Jon Clardy (1944–2026) : un pionnier de la chimie des molécules naturelles",
+      "contenu_markdown": "Jon Clardy, chimiste américain décédé en décembre 2026, a marqué l’histoire des sciences par ses travaux en **chimie biologique**, une discipline qui étudie les interactions entre molécules naturelles et processus biologiques. Ses recherches ont permis de déterminer la structure de nombreuses molécules complexes produites par des organismes vivants, comme des bactéries ou des champignons. Ces découvertes ont eu un impact majeur dans plusieurs domaines scientifiques :\n- **Chimie médicinale** : identification de composés utiles pour développer des médicaments.\n- **Neurosciences** : compréhension de mécanismes liés au fonctionnement du système nerveux.\n- **Microbiologie** : étude des molécules produites par les micro-organismes, dont certaines ont des propriétés antibiotiques ou anticancéreuses.\n\nSon approche, à la fois analytique et créative, lui a valu le surnom de *« détective des molécules naturelles »*. Ses travaux ont ouvert la voie à de nouvelles pistes thérapeutiques et à une meilleure connaissance des processus biologiques fondamentaux.\n\nLes détails de ses contributions spécifiques (molécules étudiées, collaborations, applications concrètes) sont à consulter dans les publications scientifiques qu’il a coécrites ou inspirées.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03893-4\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Énergie solaire\n\nL’énergie solaire désigne la fraction du rayonnement électromagnétique émis par le Soleil qui traverse l’atmosphère terrestre et atteint la surface. Elle représente une ressource fondamentale, à la fois directe et indirecte, pour la plupart des phénomènes énergétiques observés sur Terre. Sans elle, des cycles essentiels comme celui de l’eau, la formation des vents ou la photosynthèse végétale – base des chaînes alimentaires – ne pourraient exister. Seules l’énergie nucléaire et la géothermie profonde échappent à cette dépendance solaire, soulignant son rôle central dans les systèmes naturels.\n\n## Pourquoi l’énergie solaire est-elle importante ?\n\nLe Soleil est la source primaire de presque toutes les énergies renouvelables exploitées aujourd’hui. Son rayonnement permet de produire de l’électricité via des technologies comme les panneaux photovoltaïques, mais il est aussi à l’origine d’autres formes d’énergie :\n- **Hydraulique** : le cycle de l’eau, chauffée et évaporée par le Soleil, alimente les barrages.\n- **Éolienne** : les vents, générés par les différences de température et d’humidité liées au rayonnement solaire, font tourner les éoliennes.\n- **Biomasse et bois énergie** : les plantes captent l’énergie solaire par photosynthèse, stockée ensuite sous forme de matière organique.\n- **Géothermie superficielle** : les couches peu profondes du sol emmagasinent la chaleur solaire.\nMême les combustibles fossiles (charbon, pétrole, gaz) trouvent leur origine dans la matière organique ancienne, elle-même issue de la photosynthèse passée.\n\nÀ plus long terme, l’énergie solaire influence aussi les mouvements océaniques (vagues, marées) et, indirectement, les ressources renouvelables comme l’hydrogène vert, produit par électrolyse de l’eau à partir d’électricité solaire.\n\n## Explication du phénomène : comment le Soleil alimente-t-il la Terre ?\n\nLe Soleil émet en permanence un flux d’énergie sous forme de lumière et de chaleur, appelé *rayonnement solaire*. Une partie de ce rayonnement est absorbée ou réfléchie par l’atmosphère (nuages, gaz, particules), tandis que le reste atteint la surface terrestre. Ce processus se décompose en trois étapes clés :\n1. **Production** : le Soleil génère de l’énergie par des réactions de fusion nucléaire dans son noyau, libérant des photons (particules de lumière) qui mettent plusieurs millions d’années à traverser les couches stellaires avant d’être émis dans l’espace.\n3. **Réception** : une fois arrivés, les photons interagissent avec la matière terrestre : ils peuvent être absorbés (chauffant les surfaces), réfléchis (albédo) ou convertis en d’autres formes d’énergie (électricité via l’effet photovoltaïque).\n\nL’énergie solaire reçue varie selon l’heure, la saison, la latitude et les conditions atmosphériques, mais elle reste la source la plus abondante et la plus largement distribuée sur Terre.\n\n## Fonctionnement et mécanismes : de la lumière à l’énergie utilisable\n\nPour exploiter cette énergie, deux grandes approches coexistent : la **conversion thermique** et la **conversion électrique**.\n\n## Conversion thermique\nElle repose sur l’absorption directe de la chaleur solaire pour chauffer un fluide (eau, air, huile) ou un matériau. Les mécanismes incluent :\n- **Capteurs solaires plats** : des panneaux métalliques noirs, placés sous une vitre, absorbent la lumière et chauffent un liquide caloporteur (utilisé pour l’eau chaude sanitaire ou le chauffage).\n- **Concentration solaire** : des miroirs ou lentilles (comme ceux utilisés dès l’Antiquité) concentrent les rayons sur un point focal pour atteindre des températures très élevées (jusqu’à 1 800 °C dans les fours solaires historiques). Cette méthode permet de produire de la vapeur pour des turbines ou des procédés industriels.\n\n## Conversion électrique : l’effet photovoltaïque\nDécouvert en 1839 par Edmond Becquerel, ce phénomène permet de transformer directement la lumière en électricité grâce à des matériaux semi-conducteurs (comme le silicium). Le mécanisme se déroule en trois étapes :\n1. **Absorption des photons** : les particules de lumière frappent les électrons du matériau semi-conducteur, leur transmettant de l’énergie.\n2. **Création de paires électron-trou** : les électrons libérés laissent derrière eux des \"trous\" (charges positives), créant un déséquilibre électrique.\n3. **Génération de courant** : un champ électrique intégré dans la cellule (grâce à une jonction *n*-type/*p*-type) pousse les électrons vers un circuit externe, produisant un courant continu.\n\nD’autres méthodes, comme les cellules à couches minces ou les cellules tandem (combinant plusieurs matériaux), visent à améliorer cette efficacité.\n\n## Données et résultats scientifiques\n\nLes données chiffrées détaillées concernant les rendements des panneaux photovoltaïques, les capacités installées ou les bilans énergétiques sont présentées dans les articles de référence. L’article encyclopédique indique que l’énergie solaire constitue « l’une des principales formes d’énergies renouvelables » et qu’elle alimente indirectement de nombreuses autres filières (hydraulique, éolienne, biomasse, etc.). Les résultats historiques montrent que les premières expériences de concentration solaire (par exemple le four solaire d’Antoine Lavoisier atteignant 1 800 °C) ont permis de démontrer la capacité du rayonnement à générer des températures très élevées.  \n\n## Ce que les scientifiques savent\n\n- Le rayonnement solaire représente la fraction d’énergie électromagnétique provenant du Soleil qui traverse l’atmosphère et atteint la surface terrestre.  \n- Cette énergie est à l’origine du cycle de l’eau, du vent et de la photosynthèse, constituant ainsi le support énergétique de la plupart des processus biologiques et climatiques.  \n- Les formes d’énergie indirectes dérivées du solaire comprennent l’énergie hydraulique (via le cycle de l’eau), l’énergie éolienne (via le vent généré par le réchauffement solaire), l’énergie des vagues et de l’océan, ainsi que la biomasse et la géothermie de très basse température.  \n- La conversion directe du rayonnement en électricité repose sur l’effet photovoltaïque, découvert par Edmond Becquerel en 1839, puis étudié plus en profondeur à la fin du XIXᵉ siècle.  \n\n## Ce qui reste incertain\n\n- L’ampleur exacte du potentiel exploitable à grande échelle reste à préciser, notamment en fonction des contraintes géographiques, climatiques et technologiques.  \n- Les performances futures des matériaux photovoltaïques, ainsi que les limites théoriques d’efficacité de conversion, font encore l’objet de recherches actives.  \n- L’impact environnemental global des installations solaires (usage du sol, matériaux de fabrication, fin de vie) nécessite des études complémentaires pour quantifier les bénéfices et les coûts sur le long terme.  \n\n## Limites et controverses éventuelles\n\n- **Intermittence** : la disponibilité du rayonnement solaire varie selon le jour, la saison et les conditions météorologiques, ce qui impose des solutions de stockage ou de complémentarité avec d’autres sources d’énergie.  \n- **Utilisation du territoire** : les grandes centrales solaires peuvent occuper des surfaces importantes, soulevant des débats sur la conciliation entre production d’énergie et préservation des espaces naturels ou agricoles.  \n- **Coûts et rendements** : les premiers dispositifs présentaient des rendements faibles et des coûts élevés ; bien que les technologies se soient améliorées, le rapport coût‑efficacité reste un sujet de discussion, surtout dans les régions où le rayonnement solaire est moins intense.  \n\n## Conclusion\n\nL’énergie solaire, en tant que composante majeure du bilan énergétique de la Terre, alimente directement et indirectement la plupart des processus naturels et des filières énergétiques humaines. Les connaissances établies décrivent clairement son rôle fondamental dans le cycle de l’eau, le vent, la photosynthèse et les formes d’énergie dérivées. Les avancées historiques, depuis les premières expériences de concentration jusqu’à la découverte de l’effet photovoltaïque, ont posé les bases d’une exploitation moderne sous forme d’électricité et de chaleur.  \n\nNéanmoins, plusieurs aspects restent à approfondir : le potentiel d’exploitation à grande échelle, les limites d’efficacité des matériaux, ainsi que les impacts environnementaux et sociétaux des installations. Les débats portent principalement sur la gestion de l’intermittence, l’optimisation de l’usage du territoire et la compétitivité économique.\n\n## Sources\n- Wikipédia (fr) — Énergie solaire — https://fr.wikipedia.org/wiki/%C3%89nergie_solaire\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 3,
+      "nb_mots": 1451,
+      "matiere_source": "fine",
       "textes_sources_audit": [
         {
           "source": "Nature News",
-          "titre": "Inverted shock waves turn gas physics upside down",
-          "resume": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03616-9 In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect — a rarefaction shock wave — has been observed for the first time."
-        },
-        {
-          "source": "Nature News",
-          "titre": "Generation and measurement of rarefaction shock waves in dense vapours",
-          "resume": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11310-z Experiments with dense siloxane vapour provide direct evidence of rarefaction shock waves, validating nonclassical gas dynamics theory and opening possibilities for innovative energy and industrial technologies."
-        },
-        {
-          "source": "Nature News",
-          "titre": "Consequences of molecularly induced reactive astrogliosis in vivo",
-          "resume": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11316-7 Molecularly induced reactive astrogliosis (MIRA) in mouse brains provides an experimental system with which to study reactive astrogliosis, and demonstrates that this process is sufficient to cause molecular, cellular and behavioural changes commonly observed in brain disorders."
-        },
-        {
-          "source": "Nature News",
-          "titre": "Evidence of abiotic phosphorylation in samples from asteroid Bennu",
-          "resume": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11329-2 Analysis of asteroid Bennu samples reveals methyl and ethyl phosphoesters, providing the first evidence of naturally occurring abiotic phosphorylation and supporting possible prebiotic pathways for the origins of life."
+          "titre": "Jon Clardy obituary: virtuosic detective of natural molecules",
+          "resume": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4 He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology."
         },
         {
           "source": "Wikipédia (fr)",
-          "titre": "Trou noir",
-          "resume": "En astrophysique, un trou noir est un objet céleste si compact que l'intensité de son champ gravitationnel empêche toute forme de matière ou de rayonnement de s'en échapper.\nDe tels objets ne peuvent ni émettre, ni diffuser la lumière et sont donc noirs, ce qui revient à dire qu'ils sont invisibles. Toutefois, plusieurs techniques d’observation indirecte dans différentes longueurs d'onde ont été mises au point et permettent d’étudier de nombreux phénomènes qu’ils induisent. En particulier, la matière happée par un trou noir est chauffée à des températures très élevées dans le disque d'accrétion et émet une quantité importante de rayons X, avant d’être « absorbée ».\nEnvisagée dès le XVIIIe siècle, dans le cadre de la mécanique classique, leur existence — prédite par la relativité générale — est une certitude pour la quasi-totalité des astrophysiciens et des physiciens théoriciens. Un trou noir n'étant détectable que par les effets de son champ gravitationnel, une observation quasi directe de trous noirs a pu être établie en 2015 par le biais de la première observation directe des ondes gravitationnelles, GW150914. Le 10 avril 2019, les premières images d'un trou noir sont publiées, celle de M87*, trou noir supermassif situé au cœur de la galaxie M87. Elles sont suivies, le 12 mai 2022, d'images provenant de Sagittarius A*, au centre de la Voie lactée. Ces différentes observations apportent ainsi une nouvelle confirmation de leur existence.\nDans le cadre et, donc, les limites de la relativité générale, un trou noir est une singularité gravitationnelle entourée d'une zone d'espace dont rien ne peut s'échapper, limitée par une surface appelée horizon. La physique quantique, appliquée aux couples de particules virtuelles apparaissant à proximité de l'horizon, prédit que les trous noirs s'« évaporent » lentement, par émission d'un rayonnement de corps noir appelé rayonnement de Hawking.\n\nPrésentation et terminologie\n\nUn trou noir est un objet astrophysique dont la relativité générale dit qu'il est provoqué par une masse suffisamment concentrée pour qu'elle ne cesse de s'effondrer sur elle-même du fait de sa propre gravitation, arrivant même à se concentrer en un point appelé singularité gravitationnelle. Les effets de la concentration de cette masse permettent de définir une sphère, appelée l'horizon des événements du trou noir, dont aucun rayonnement et a fortiori aucune matière ne peut s’échapper. En effet, sa masse est telle que même la lumière ne peut échapper à son attraction gravitationnelle et parvenir à notre rétine (ou tout appareil d'observation). La vitesse de libération d'un trou noir n'étant pas atteignable par la lumière dont la vitesse est une constante physique indépassable, on convient qu'il est impossible d'échapper à l'attraction gravitationnelle d'un trou noir. Cette sphère est centrée sur la singularité et son rayon ne dépend que de la masse centrale ; elle représente en quelque sorte l’extension spatiale du trou noir. À proximité de cette sphère, les effets gravitationnels sont observables et extrêmes.\nLe rayon d'un trou noir est proportionnel à sa masse : environ 3 km par masse solaire pour un trou noir de Schwarzschild. À une distance interstellaire (en millions de kilomètres), un trou noir n’exerce pas plus d’attraction que n’importe quel autre corps de même masse ; il ne s’agit donc pas d’un « aspirateur » irrésistible. Par exemple, si le Soleil se trouvait remplacé par un trou noir de même masse, les orbites des corps tournant autour (planètes et autres) resteraient pour l'essentiel inchangées (seuls les passages à proximité de l'horizon induiraient un changement notable). Il existe plusieurs sortes de trous noirs. Lorsqu’ils se forment à la suite de l’effondrement gravitationnel d’une étoile massive, on parle de trou noir stellaire, dont la masse équivaut à quelques masses solaires. Ceux qui se trouvent au centre des galaxies possèdent une masse bien plus importante pouvant atteindre plusieurs milliards de fois celle du Soleil ; on parle alors de trou noir supermassif (ou trou noir galactique). Entre ces deux échelles de masse, il existerait des trous noirs intermédiaires avec une masse de quelques milliers de masses solaires. Des trous noirs de masse bien plus faible, formés au début de l’histoire de l’Univers, peu après le Big Bang, sont aussi envisagés et sont appelés trous noirs primordiaux. Leur existence n’est, à l’heure actuelle, pas confirmée.\nIl est par définition impossible d’observer directement un trou noir. Il est cependant possible de déduire sa présence de son action gravitationnelle : soit par les effets sur les trajectoires des étoiles proches ; soit au sein des microquasars et des noyaux actifs de galaxies, où de la matière, située à proximité, tombant sur le trou noir va se trouver considérablement chauffée et émettre un fort rayonnement X. Les observations permettent ainsi de déceler l’existence d’objets massifs et de très petite taille. Les seuls objets correspondant à ces observations et entrant dans le cadre de la relativité générale sont les trous noirs."
+          "titre": "Énergie solaire",
+          "resume": "L'énergie solaire est la fraction de l'énergie électromagnétique provenant du Soleil, traversant l’atmosphère qui en absorbe une partie, et parvenant à la surface de la Terre.\nL'énergie solaire est à l'origine du cycle de l'eau, du vent et de la photosynthèse réalisée par le règne végétal, dont dépend le règne animal via les chaînes alimentaires. Le Soleil est à l'origine de la plupart des énergies sur Terre, à l'exception de l'énergie nucléaire et de la géothermie profonde.\nLes sources d'énergie issues indirectement de l'énergie solaire sont notamment l'énergie hydraulique, dérivée de l'énergie cinétique de l'eau dont le cycle dépend de l'énergie thermique du Soleil ; l'énergie éolienne, provenant de l'énergie cinétique du vent, lui-même lié à l'échauffement et à l'évaporation de l'eau générés par le Soleil, la rotation de la Terre et la force de Coriolis ; l'énergie hydrolienne et l'énergie des vagues, liées aux mouvements des océans et des cours d'eau ; le bois énergie et l'énergie de la biomasse ainsi que la géothermie de très basse température, provenant des couches superficielles du sol réchauffées par le Soleil. L'énergie solaire est ainsi l'une des principales formes d'énergies renouvelables. On peut ajouter, à des échelles de temps plus longues, les combustibles fossiles, provenant de matières organiques créées par photosynthèse (charbon, pétrole, gaz naturel…) auxquelles s'ajoute l'énergie biochimique de la matière organique vivante.\nCet article traite de l'énergie produite par l'homme en captant le rayonnement solaire, principalement sous forme d'électricité ou d'énergie thermique.\n\nHistoire\n\nAvant la découverte de l'effet photovoltaïque\nL'utilisation de l'énergie solaire remonte à l'Antiquité, alors que les Grecs allument la flamme olympique grâce à un système de miroirs concentrant les rayons du Soleil, appelé skaphia.\nLes applications pratiques apparaissent au XVIIe siècle. Le Français Salomon de Caus construit en 1615 une pompe solaire, grâce à l'utilisation d'air chauffé par le rayonnement solaire. François Villette, opticien au château de Versailles, conçoit un miroir en bronze (appelé « miroir ardent ») d'un mètre de diamètre, grâce auquel il fait des démonstrations de fusion d'objets.\nEn 1747, Georges-Louis Leclerc de Buffon expérimente un miroir qui concentre la lumière du Soleil en un point focal. Il arrive à faire fondre un morceau d'argent (soit plus de 1 044 °C). Dans les années 1780, Horace Bénédict de Saussure invente un instrument de mesure lui permettant d'étudier les effets calorifiques des rayons du Soleil qu'il nomme « hélio thermomètre ». Cet instrument utilise l'effet de serre obtenu par un vitrage placé au-dessus d'un absorbeur dans un caisson isolé. Il crée ainsi un capteur solaire thermique à basse température. À la fin du XVIIIe siècle, grâce à une lentille à liquide qui concentre les rayons solaires, Antoine Lavoisier construit un four solaire qui atteint la température de 1 800 °C.\nLes années 1870-1880 voient en France l'émergence d'un premier « imaginaire solaire », selon les termes de l'historien des techniques François Jarrige. L'ingénieur français Augustin Mouchot est l'inventeur en 1868 d'un des premiers moteurs solaires. Son travail est présenté à Napoléon III et il publie un ouvrage dans lequel il « invente » intellectuellement les usages modernes de l'énergie solaire. Il perfectionne son moteur grâce à des fonds publics et un séjour en Algérie au titre de l’instruction publique. Son grand réflecteur, exposé au palais du Trocadéro lors de l'Exposition universelle de 1878, permet de chauffer de l'eau grâce à des réflecteurs solaires et de « faire travailler cette vapeur ». Pionnier reconnu notamment par l’Académie des sciences, il bénéficie d’une audience internationale et travaille également sur la cuisson solaire.\n\nDécouverte de l'effet photovoltaïque\nLa conversion de la lumière en électricité, exploitant l'effet photovoltaïque, est découverte par Edmond Becquerel en 1839.\nIl faut attendre près d'un siècle pour que les scientifiques approfondissent et exploitent ce phénomène physique. En 1875, Werner von Siemens publie un article sur l'effet photovoltaïque dans les semi-conducteurs ; en 1887, Heinrich Hertz présente sa compréhension du phénomène dans les Annalen der Physik.\nEntre la fin du XIXe siècle et le milieu du XXe, les essais de plusieurs chercheurs restent infructueux, en raison de faibles rendements et de coûts prohibitifs."
         }
       ],
-      "nb_mots_decouverte": 277,
-      "nb_mots_approfondi": 998,
-      "sujet_id": "trou-noir",
+      "nb_mots_decouverte": 205,
+      "nb_mots_approfondi": 1238,
+      "sujet_id": "energie-solaire",
       "origine": "encyclopedie"
     },
     "citation": {
-      "texte": "Il n'y a pas de vent favorable pour celui qui ne sait pas dans quel port il va.",
+      "texte": "Ce n'est pas parce que les choses sont difficiles que nous n'osons pas ; c'est parce que nous n'osons pas qu'elles sont difficiles.",
       "auteur": "Sénèque",
-      "source": "Lettres à Lucilius, 71",
+      "source": "Lettres à Lucilius, 104",
       "annee": 65
     },
     "meteo": {
       "villes_detail": [
         {
-          "ville": "Cannes",
-          "temperature_actuelle": 8.8,
-          "temperature_max": 14.2,
-          "temperature_min": 8.1,
+          "ville": "Antibes",
+          "temperature_actuelle": 8.2,
+          "temperature_max": 14.4,
+          "temperature_min": 7.8,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 4.3,
-          "vent_max_kmh": 11.0,
-          "rafales_max_kmh": 13.0,
-          "weather_code": 3,
-          "description": "couvert",
+          "vent_kmh": 5.4,
+          "vent_max_kmh": 10.0,
+          "rafales_max_kmh": 16.2,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 8.3,
-              "temperature_max": 12.8,
+              "temperature_min": 8.2,
+              "temperature_max": 13.5,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 5,
@@ -306,21 +274,67 @@
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.0,
-              "temperature_max": 14.2,
+              "temperature_min": 13.4,
+              "temperature_max": 14.4,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 9.2,
-              "temperature_max": 12.0,
+              "temperature_min": 8.5,
+              "temperature_max": 12.5,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 7.8,
+          "temperature_max": 14.1,
+          "temperature_min": 7.8,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 6.2,
+          "vent_max_kmh": 11.2,
+          "rafales_max_kmh": 12.6,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.8,
+              "temperature_max": 13.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.5,
+              "temperature_max": 14.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.0,
+              "temperature_max": 12.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
               "weather_code": 0,
               "description": "ciel dégagé"
             }
@@ -329,21 +343,21 @@
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 5.3,
-          "temperature_max": 11.9,
-          "temperature_min": 5.0,
+          "temperature_actuelle": 5.5,
+          "temperature_max": 12.7,
+          "temperature_min": 5.4,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
           "vent_kmh": 6.4,
-          "vent_max_kmh": 6.5,
-          "rafales_max_kmh": 10.1,
-          "weather_code": 1,
-          "description": "plutôt dégagé",
+          "vent_max_kmh": 6.6,
+          "rafales_max_kmh": 9.7,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 5.1,
-              "temperature_max": 10.9,
+              "temperature_min": 5.5,
+              "temperature_max": 11.2,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 6,
@@ -352,84 +366,94 @@
             },
             {
               "label": "Après-midi",
-              "temperature_min": 10.5,
-              "temperature_max": 11.9,
+              "temperature_min": 10.7,
+              "temperature_max": 12.7,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 4,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 6.3,
-              "temperature_max": 9.1,
+              "temperature_min": 7.1,
+              "temperature_max": 9.6,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 6,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Grasse",
-          "temperature_actuelle": 5.0,
-          "temperature_max": 10.9,
-          "temperature_min": 4.8,
+          "temperature_actuelle": 5.5,
+          "temperature_max": 12.4,
+          "temperature_min": 5.1,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 8.0,
-          "vent_max_kmh": 8.1,
-          "rafales_max_kmh": 14.4,
+          "vent_kmh": 7.8,
+          "vent_max_kmh": 8.7,
+          "rafales_max_kmh": 8.6,
           "weather_code": 0,
           "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 4.9,
-              "temperature_max": 9.5,
+              "temperature_min": 5.1,
+              "temperature_max": 10.6,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
+              "vent_max_kmh": 9,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 9.3,
-              "temperature_max": 10.9,
+              "temperature_min": 11.0,
+              "temperature_max": 12.4,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 4,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "vent_max_kmh": 2,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 6.2,
-              "temperature_max": 8.9,
+              "temperature_min": 7.0,
+              "temperature_max": 9.4,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 8,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         }
       ],
-      "temperature_max_zone": 14.2,
-      "temperature_min_zone": 4.8,
+      "temperature_max_zone": 14.4,
+      "temperature_min_zone": 5.1,
       "probabilite_pluie_max_pct": 0,
-      "vent_max_kmh": 11.0,
-      "description_dominante": "couvert",
+      "vent_max_kmh": 11.2,
+      "description_dominante": "ciel dégagé",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 4.9,
-          "temperature_max": 12.8,
+          "temperature_min": 5.1,
+          "temperature_max": 13.5,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 9,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 10.7,
+          "temperature_max": 14.4,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
           "vent_max_kmh": 8,
@@ -437,76 +461,70 @@
           "description": "ciel dégagé"
         },
         {
-          "label": "Après-midi",
-          "temperature_min": 9.3,
-          "temperature_max": 14.2,
-          "probabilite_pluie_pct": 0,
-          "precipitation_mm": 0.0,
-          "vent_max_kmh": 6,
-          "weather_code": 1,
-          "description": "plutôt dégagé"
-        },
-        {
           "label": "Soir",
-          "temperature_min": 6.2,
-          "temperature_max": 12.0,
+          "temperature_min": 7.0,
+          "temperature_max": 12.9,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 9,
-          "weather_code": 1,
-          "description": "plutôt dégagé"
+          "vent_max_kmh": 8,
+          "weather_code": 0,
+          "description": "ciel dégagé"
         }
       ],
       "alertes": [],
-      "resume": "Ciel dégagé le matin, plutôt dégagé l'après-midi, plutôt dégagé le soir, de 5° à 14°."
+      "resume": "Ciel dégagé toute la journée, de 5° à 14°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "A Tale of Two Cities",
-      "auteur": "Charles Dickens",
-      "annee": 1859,
+      "oeuvre": "Pride and Prejudice",
+      "auteur": "Jane Austen",
+      "annee": 1813,
       "segments": [
         {
-          "t": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness",
-          "g": "la sottise"
+          "t": "It is a truth universally acknowledged",
+          "g": "reconnue de tous"
         },
         {
-          "t": ", it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct",
-          "g": "tout droit"
+          "t": ", that a single man in possession of a good fortune, must be in want of",
+          "g": "qui a besoin de"
         },
         {
-          "t": " to Heaven, we were all going direct the other way – in short",
-          "g": "bref"
+          "t": " a wife. However little known",
+          "g": "Si peu connus soient"
         },
         {
-          "t": ", the period was so far like",
-          "g": "si semblable à"
+          "t": " the feelings or views of such a man may be on his first entering a neighbourhood",
+          "g": "le voisinage"
         },
         {
-          "t": " the present period, that some of its noisiest",
-          "g": "les plus bruyants"
+          "t": ", this truth is so well fixed",
+          "g": "solidement ancrée"
         },
         {
-          "t": " authorities insisted on",
-          "g": "exigeaient que"
+          "t": " in the minds of the surrounding families, that he is considered the rightful property",
+          "g": "propriété légitime"
         },
         {
-          "t": " its being received",
-          "g": "accueillie, admise"
+          "t": " of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last",
+          "g": "enfin louée"
         },
         {
-          "t": ", for good or for evil",
-          "g": "pour le meilleur ou pour le pire"
+          "t": "?\" Mr. Bennet replied that he had not. \"But it is,\" returned she",
+          "g": "répliqua-t-elle"
         },
         {
-          "t": ", in the superlative degree of comparison only.",
+          "t": "; \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer",
+          "g": "ne répondit rien"
+        },
+        {
+          "t": ".",
           "g": null
         }
       ],
-      "texte_glose": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness (= la sottise), it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct (= tout droit) to Heaven, we were all going direct the other way – in short (= bref), the period was so far like (= si semblable à) the present period, that some of its noisiest (= les plus bruyants) authorities insisted on (= exigeaient que) its being received (= accueillie, admise), for good or for evil (= pour le meilleur ou pour le pire), in the superlative degree of comparison only."
+      "texte_glose": "It is a truth universally acknowledged (= reconnue de tous), that a single man in possession of a good fortune, must be in want of (= qui a besoin de) a wife. However little known (= Si peu connus soient) the feelings or views of such a man may be on his first entering a neighbourhood (= le voisinage), this truth is so well fixed (= solidement ancrée) in the minds of the surrounding families, that he is considered the rightful property (= propriété légitime) of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last (= enfin louée)?\" Mr. Bennet replied that he had not. \"But it is,\" returned she (= répliqua-t-elle); \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer (= ne répondit rien)."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »."
+      "resume_1_phrase": "À la une : Attentat de Trappes : des avocats de victimes et de leurs proches demandent aux élus RN de ne pas se rendre à l'hommage national prévu vendredi."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -571,5 +589,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-03T06:10:39.849018+01:00"
+  "debut_run": "2026-12-04T06:10:49.443222+01:00"
 }

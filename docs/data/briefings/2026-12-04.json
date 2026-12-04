@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-04",
+  "derniere_mise_a_jour": "2026-12-04T06:14:01.019792+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Attentat de Trappes : des avocats de victimes et de leurs proches demandent aux élus RN de ne pas se rendre à l'hommage national prévu vendredi",
+          "resume": "\"La présence de responsables du Rassemblement national, formation politique dont les thèses et la rhétorique participent, depuis des années, à la banalisation de l'idéologie d'extrême droite constitue pour nous (...) une épreuve supplémentaire\", écrivent-ils.",
+          "pourquoi_important": "Les avocats demandent aux élus du RN de ne pas assister à l'hommage, soulignant la sensibilité autour de la présence de représentants d'extrême droite lors de cérémonies nationales.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération",
+            "20 Minutes",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
+          "resume": "Le candidat PCF à la présidentielle a affirmé, jeudi, sur le plateau de France 2, qu'un \"candidat unique de la gauche, ça ne permet pas de gagner\".",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-Est",
+          "resume": "A Salon-de-Provence, dans les Bouches-du-Rhône, David Lisnard, maire de Cannes et candidat à l’élection présidentielle de 2027, a reçu le soutien d’une quarantaine de maires et a tenu une conférence en forme de meeting devant 2 000 personnes.",
+          "pourquoi_important": "Selon Le Monde, le soutien de nombreux maires montre l'essor du candidat Lisnard au sein de la droite du Sud-Est pour la présidentielle 2027.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Edouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027",
+          "resume": "Malgré des sondages en baisse, la montée de David Lisnard dans les sondages et l'impatience de certains cadres d'Horizons, Édouard Philippe exclut de quitter la course à la présidentielle, a-t-il affirmé jeudi au micro de ICI RCFM depuis Ajaccio.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Grippe : deux premières régions françaises passent au stade «épidémie», huit autres en «pré-épidémie»",
+          "resume": "En Île-de-France et dans les Hauts-de-France, les taux de passages aux urgences pour grippe dépassent déjà ceux de l’année dernière à la même période, alors que l’épidémie avait été particulièrement intense.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Venezuela : l’ex-candidat de l’opposition à la présidentielle Edmundo Gonzalez Urrutia de retour, après deux ans d’exil",
+          "resume": "L’ancien diplomate est revenu à Caracas après deux ans d’exil en Espagne, accueilli par Maria Corina Machado.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France 24 International",
+            "New York Times World"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : les alliés cherchent à faire bloc avec Kiev pour asphyxier les routes maritimes russes",
+          "resume": "Une conférence internationale sur la flotte fantôme russe est organisée à Paris vendredi, à l’initiative du Royaume-Uni et de la France, pour renforcer la coordination contre les navires sous sanction.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Prétendue discussion Macron-Burnham : Paris et Londres dénoncent « un faux », la Russie convoque les ambassadeurs",
+          "resume": "Selon des captures d’écran d’un échange prêté par Moscou aux deux dirigeants, daté du «16 octobre 2008», le président français aurait proposé de prolonger la guerre en Ukraine «au moins jusqu’en 2029».",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "En Birmanie, la junte militaire continue de mener des frappes aériennes sans « se soucier des dommages infligés aux populations civiles »",
+          "resume": "Malgré la condamnation de la Cour internationale de justice pour génocide contre les Rohingya, la junte de Min Aung Hlaing a tué près de 80 civils lors de frappes du 26 au 28 novembre.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles",
+          "resume": "Au moment où son candidat pour Matignon, Jordan Bardella, s’enferre dans le déni de ses anciens écrits antisémites, la candidate du Rassemblement national promet, en cas de victoire, de « dénoncer » la reconnaissance de la Palestine et de couper les aides françaises à Kiev.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France Info, Comment la \"guerre des ponts\" entre la Russie et l'Ukraine secoue les stratégies des deux pays et le quotidien des habitants",
+          "resume": "Les attaques contre ces infrastructures se sont multipliées ces derniers mois dans les deux pays. Les conséquences certaines dans l'acheminement du matériel militaire se doublent d'une inquiétude et d'une lassitude parmi les populations.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon Libération, Sanctions, pressions diplomatiques, arraisonnements… La laborieuse lutte contre la flotte fantôme russe",
+          "resume": "Les Occidentaux, sans les Etats-Unis, cherchent toujours la parade contre les tankers qui continuent d’acheminer du brut russe par voie maritime. Paris et Londres organisent, ce vendredi 4 décembre, une conférence ministérielle internationale sur le sujet.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, Présidentielle 2027 : Lisnard monte dans les sondages, visite à Rome de Marine le Pen",
+          "resume": "David Lisnard, maire de cannes et candidat à la présidentielle, propulsé dans les sondages, au point de se voir parfois qualifié au second tour alors que l'organisation d'une primaire de la droite et du centre patine. La campagne de Teddy Riner, elle, prend l'eau mais le judoka promet malgré tout d'aller \"au bout\". Quant à Marine Le Pen, elle se rend dimanche à Rome pour rencontrer Giorgia Meloni. Une rencontre stratégique alors que la candidate du RN est en tête des intentions de vote ?",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -6.27,
+          "explication": null
+        },
+        {
+          "nom": "Or",
+          "variation_pct": -1.98,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "basketball",
+          "texte": "Chartres a battu Ruzomberok 64-60 et Lattes-Montpellier a vaincu Gorzow 94-68 en Eurocoupe, assurant leur qualification pour la phase finale. Les joueuses de Charnay, déjà qualifiées, ont perdu à Brno 96-95 après trois prolongations."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Le Paris Basketball a remporté la victoire à l'extérieur contre le Bayern Munich 87-77, enregistrant sa huitième victoire consécutive en Euroligue et consolidant sa position parmi les candidats aux play‑offs."
+        },
+        {
+          "sport": "football",
+          "texte": "Lamine Yamal, attaquant du FC Barcelone, est indisponible jusqu'au nouvel an en raison d'une blessure aux ischio-jambiers."
+        },
+        {
+          "sport": "football",
+          "texte": "Randal Kolo Muani, expulsé après cinq minutes contre Côme, a inscrit un penalty, deuxième but de la Juventus, qui a battu Sassuolo 2-1 en huitièmes de finale de la Coupe d'Italie."
+        },
+        {
+          "sport": "football",
+          "texte": "Getafe a été éliminé de la Coupe du Roi au deuxième tour, perdant 0-1 contre le Real Avila, club de quatrième division."
+        },
+        {
+          "sport": "natation",
+          "texte": "Léon Marchand a remporté son deuxième titre mondial du 200 m papillon à Pékin."
+        },
+        {
+          "sport": "natation",
+          "texte": "Le relais 4 × 200 m français, porté par Léon Marchand et Maxime Grousset, vise une médaille d'or aux Mondiaux de Pékin."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Louis Bielle‑Biarrey a subi une fracture de la jambe lors de la victoire de la France contre l'Afrique du Sud en finale du Six Nations, le privant du reste du tournoi."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Barcelona – Manchester City",
+          "competition": "Ligue des champions",
+          "date_iso": "2026-12-08T20:00:00+00:00",
+          "date_texte": "mardi 8 décembre à 21h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Golden State Warriors – Denver Nuggets",
+          "competition": "NBA",
+          "date_iso": "2026-12-11T03:00:00+00:00",
+          "date_texte": "vendredi 11 décembre à 4h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "decouverte",
+      "titre": "Jon Clardy (1944–2026) : un pionnier de la chimie des molécules naturelles",
+      "contenu_markdown": "Jon Clardy, chimiste américain décédé en décembre 2026, a marqué l’histoire des sciences par ses travaux en **chimie biologique**, une discipline qui étudie les interactions entre molécules naturelles et processus biologiques. Ses recherches ont permis de déterminer la structure de nombreuses molécules complexes produites par des organismes vivants, comme des bactéries ou des champignons. Ces découvertes ont eu un impact majeur dans plusieurs domaines scientifiques :\n- **Chimie médicinale** : identification de composés utiles pour développer des médicaments.\n- **Neurosciences** : compréhension de mécanismes liés au fonctionnement du système nerveux.\n- **Microbiologie** : étude des molécules produites par les micro-organismes, dont certaines ont des propriétés antibiotiques ou anticancéreuses.\n\nSon approche, à la fois analytique et créative, lui a valu le surnom de *« détective des molécules naturelles »*. Ses travaux ont ouvert la voie à de nouvelles pistes thérapeutiques et à une meilleure connaissance des processus biologiques fondamentaux.\n\nLes détails de ses contributions spécifiques (molécules étudiées, collaborations, applications concrètes) sont à consulter dans les publications scientifiques qu’il a coécrites ou inspirées.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03893-4\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Énergie solaire\n\nL’énergie solaire désigne la fraction du rayonnement électromagnétique émis par le Soleil qui traverse l’atmosphère terrestre et atteint la surface. Elle représente une ressource fondamentale, à la fois directe et indirecte, pour la plupart des phénomènes énergétiques observés sur Terre. Sans elle, des cycles essentiels comme celui de l’eau, la formation des vents ou la photosynthèse végétale – base des chaînes alimentaires – ne pourraient exister. Seules l’énergie nucléaire et la géothermie profonde échappent à cette dépendance solaire, soulignant son rôle central dans les systèmes naturels.\n\n## Pourquoi l’énergie solaire est-elle importante ?\n\nLe Soleil est la source primaire de presque toutes les énergies renouvelables exploitées aujourd’hui. Son rayonnement permet de produire de l’électricité via des technologies comme les panneaux photovoltaïques, mais il est aussi à l’origine d’autres formes d’énergie :\n- **Hydraulique** : le cycle de l’eau, chauffée et évaporée par le Soleil, alimente les barrages.\n- **Éolienne** : les vents, générés par les différences de température et d’humidité liées au rayonnement solaire, font tourner les éoliennes.\n- **Biomasse et bois énergie** : les plantes captent l’énergie solaire par photosynthèse, stockée ensuite sous forme de matière organique.\n- **Géothermie superficielle** : les couches peu profondes du sol emmagasinent la chaleur solaire.\nMême les combustibles fossiles (charbon, pétrole, gaz) trouvent leur origine dans la matière organique ancienne, elle-même issue de la photosynthèse passée.\n\nÀ plus long terme, l’énergie solaire influence aussi les mouvements océaniques (vagues, marées) et, indirectement, les ressources renouvelables comme l’hydrogène vert, produit par électrolyse de l’eau à partir d’électricité solaire.\n\n## Explication du phénomène : comment le Soleil alimente-t-il la Terre ?\n\nLe Soleil émet en permanence un flux d’énergie sous forme de lumière et de chaleur, appelé *rayonnement solaire*. Une partie de ce rayonnement est absorbée ou réfléchie par l’atmosphère (nuages, gaz, particules), tandis que le reste atteint la surface terrestre. Ce processus se décompose en trois étapes clés :\n1. **Production** : le Soleil génère de l’énergie par des réactions de fusion nucléaire dans son noyau, libérant des photons (particules de lumière) qui mettent plusieurs millions d’années à traverser les couches stellaires avant d’être émis dans l’espace.\n3. **Réception** : une fois arrivés, les photons interagissent avec la matière terrestre : ils peuvent être absorbés (chauffant les surfaces), réfléchis (albédo) ou convertis en d’autres formes d’énergie (électricité via l’effet photovoltaïque).\n\nL’énergie solaire reçue varie selon l’heure, la saison, la latitude et les conditions atmosphériques, mais elle reste la source la plus abondante et la plus largement distribuée sur Terre.\n\n## Fonctionnement et mécanismes : de la lumière à l’énergie utilisable\n\nPour exploiter cette énergie, deux grandes approches coexistent : la **conversion thermique** et la **conversion électrique**.\n\n## Conversion thermique\nElle repose sur l’absorption directe de la chaleur solaire pour chauffer un fluide (eau, air, huile) ou un matériau. Les mécanismes incluent :\n- **Capteurs solaires plats** : des panneaux métalliques noirs, placés sous une vitre, absorbent la lumière et chauffent un liquide caloporteur (utilisé pour l’eau chaude sanitaire ou le chauffage).\n- **Concentration solaire** : des miroirs ou lentilles (comme ceux utilisés dès l’Antiquité) concentrent les rayons sur un point focal pour atteindre des températures très élevées (jusqu’à 1 800 °C dans les fours solaires historiques). Cette méthode permet de produire de la vapeur pour des turbines ou des procédés industriels.\n\n## Conversion électrique : l’effet photovoltaïque\nDécouvert en 1839 par Edmond Becquerel, ce phénomène permet de transformer directement la lumière en électricité grâce à des matériaux semi-conducteurs (comme le silicium). Le mécanisme se déroule en trois étapes :\n1. **Absorption des photons** : les particules de lumière frappent les électrons du matériau semi-conducteur, leur transmettant de l’énergie.\n2. **Création de paires électron-trou** : les électrons libérés laissent derrière eux des \"trous\" (charges positives), créant un déséquilibre électrique.\n3. **Génération de courant** : un champ électrique intégré dans la cellule (grâce à une jonction *n*-type/*p*-type) pousse les électrons vers un circuit externe, produisant un courant continu.\n\nD’autres méthodes, comme les cellules à couches minces ou les cellules tandem (combinant plusieurs matériaux), visent à améliorer cette efficacité.\n\n## Données et résultats scientifiques\n\nLes données chiffrées détaillées concernant les rendements des panneaux photovoltaïques, les capacités installées ou les bilans énergétiques sont présentées dans les articles de référence. L’article encyclopédique indique que l’énergie solaire constitue « l’une des principales formes d’énergies renouvelables » et qu’elle alimente indirectement de nombreuses autres filières (hydraulique, éolienne, biomasse, etc.). Les résultats historiques montrent que les premières expériences de concentration solaire (par exemple le four solaire d’Antoine Lavoisier atteignant 1 800 °C) ont permis de démontrer la capacité du rayonnement à générer des températures très élevées.  \n\n## Ce que les scientifiques savent\n\n- Le rayonnement solaire représente la fraction d’énergie électromagnétique provenant du Soleil qui traverse l’atmosphère et atteint la surface terrestre.  \n- Cette énergie est à l’origine du cycle de l’eau, du vent et de la photosynthèse, constituant ainsi le support énergétique de la plupart des processus biologiques et climatiques.  \n- Les formes d’énergie indirectes dérivées du solaire comprennent l’énergie hydraulique (via le cycle de l’eau), l’énergie éolienne (via le vent généré par le réchauffement solaire), l’énergie des vagues et de l’océan, ainsi que la biomasse et la géothermie de très basse température.  \n- La conversion directe du rayonnement en électricité repose sur l’effet photovoltaïque, découvert par Edmond Becquerel en 1839, puis étudié plus en profondeur à la fin du XIXᵉ siècle.  \n\n## Ce qui reste incertain\n\n- L’ampleur exacte du potentiel exploitable à grande échelle reste à préciser, notamment en fonction des contraintes géographiques, climatiques et technologiques.  \n- Les performances futures des matériaux photovoltaïques, ainsi que les limites théoriques d’efficacité de conversion, font encore l’objet de recherches actives.  \n- L’impact environnemental global des installations solaires (usage du sol, matériaux de fabrication, fin de vie) nécessite des études complémentaires pour quantifier les bénéfices et les coûts sur le long terme.  \n\n## Limites et controverses éventuelles\n\n- **Intermittence** : la disponibilité du rayonnement solaire varie selon le jour, la saison et les conditions météorologiques, ce qui impose des solutions de stockage ou de complémentarité avec d’autres sources d’énergie.  \n- **Utilisation du territoire** : les grandes centrales solaires peuvent occuper des surfaces importantes, soulevant des débats sur la conciliation entre production d’énergie et préservation des espaces naturels ou agricoles.  \n- **Coûts et rendements** : les premiers dispositifs présentaient des rendements faibles et des coûts élevés ; bien que les technologies se soient améliorées, le rapport coût‑efficacité reste un sujet de discussion, surtout dans les régions où le rayonnement solaire est moins intense.  \n\n## Conclusion\n\nL’énergie solaire, en tant que composante majeure du bilan énergétique de la Terre, alimente directement et indirectement la plupart des processus naturels et des filières énergétiques humaines. Les connaissances établies décrivent clairement son rôle fondamental dans le cycle de l’eau, le vent, la photosynthèse et les formes d’énergie dérivées. Les avancées historiques, depuis les premières expériences de concentration jusqu’à la découverte de l’effet photovoltaïque, ont posé les bases d’une exploitation moderne sous forme d’électricité et de chaleur.  \n\nNéanmoins, plusieurs aspects restent à approfondir : le potentiel d’exploitation à grande échelle, les limites d’efficacité des matériaux, ainsi que les impacts environnementaux et sociétaux des installations. Les débats portent principalement sur la gestion de l’intermittence, l’optimisation de l’usage du territoire et la compétitivité économique.\n\n## Sources\n- Wikipédia (fr) — Énergie solaire — https://fr.wikipedia.org/wiki/%C3%89nergie_solaire\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 3,
+      "nb_mots": 1451,
+      "matiere_source": "fine",
+      "textes_sources_audit": [
+        {
+          "source": "Nature News",
+          "titre": "Jon Clardy obituary: virtuosic detective of natural molecules",
+          "resume": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4 He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology."
+        },
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Énergie solaire",
+          "resume": "L'énergie solaire est la fraction de l'énergie électromagnétique provenant du Soleil, traversant l’atmosphère qui en absorbe une partie, et parvenant à la surface de la Terre.\nL'énergie solaire est à l'origine du cycle de l'eau, du vent et de la photosynthèse réalisée par le règne végétal, dont dépend le règne animal via les chaînes alimentaires. Le Soleil est à l'origine de la plupart des énergies sur Terre, à l'exception de l'énergie nucléaire et de la géothermie profonde.\nLes sources d'énergie issues indirectement de l'énergie solaire sont notamment l'énergie hydraulique, dérivée de l'énergie cinétique de l'eau dont le cycle dépend de l'énergie thermique du Soleil ; l'énergie éolienne, provenant de l'énergie cinétique du vent, lui-même lié à l'échauffement et à l'évaporation de l'eau générés par le Soleil, la rotation de la Terre et la force de Coriolis ; l'énergie hydrolienne et l'énergie des vagues, liées aux mouvements des océans et des cours d'eau ; le bois énergie et l'énergie de la biomasse ainsi que la géothermie de très basse température, provenant des couches superficielles du sol réchauffées par le Soleil. L'énergie solaire est ainsi l'une des principales formes d'énergies renouvelables. On peut ajouter, à des échelles de temps plus longues, les combustibles fossiles, provenant de matières organiques créées par photosynthèse (charbon, pétrole, gaz naturel…) auxquelles s'ajoute l'énergie biochimique de la matière organique vivante.\nCet article traite de l'énergie produite par l'homme en captant le rayonnement solaire, principalement sous forme d'électricité ou d'énergie thermique.\n\nHistoire\n\nAvant la découverte de l'effet photovoltaïque\nL'utilisation de l'énergie solaire remonte à l'Antiquité, alors que les Grecs allument la flamme olympique grâce à un système de miroirs concentrant les rayons du Soleil, appelé skaphia.\nLes applications pratiques apparaissent au XVIIe siècle. Le Français Salomon de Caus construit en 1615 une pompe solaire, grâce à l'utilisation d'air chauffé par le rayonnement solaire. François Villette, opticien au château de Versailles, conçoit un miroir en bronze (appelé « miroir ardent ») d'un mètre de diamètre, grâce auquel il fait des démonstrations de fusion d'objets.\nEn 1747, Georges-Louis Leclerc de Buffon expérimente un miroir qui concentre la lumière du Soleil en un point focal. Il arrive à faire fondre un morceau d'argent (soit plus de 1 044 °C). Dans les années 1780, Horace Bénédict de Saussure invente un instrument de mesure lui permettant d'étudier les effets calorifiques des rayons du Soleil qu'il nomme « hélio thermomètre ». Cet instrument utilise l'effet de serre obtenu par un vitrage placé au-dessus d'un absorbeur dans un caisson isolé. Il crée ainsi un capteur solaire thermique à basse température. À la fin du XVIIIe siècle, grâce à une lentille à liquide qui concentre les rayons solaires, Antoine Lavoisier construit un four solaire qui atteint la température de 1 800 °C.\nLes années 1870-1880 voient en France l'émergence d'un premier « imaginaire solaire », selon les termes de l'historien des techniques François Jarrige. L'ingénieur français Augustin Mouchot est l'inventeur en 1868 d'un des premiers moteurs solaires. Son travail est présenté à Napoléon III et il publie un ouvrage dans lequel il « invente » intellectuellement les usages modernes de l'énergie solaire. Il perfectionne son moteur grâce à des fonds publics et un séjour en Algérie au titre de l’instruction publique. Son grand réflecteur, exposé au palais du Trocadéro lors de l'Exposition universelle de 1878, permet de chauffer de l'eau grâce à des réflecteurs solaires et de « faire travailler cette vapeur ». Pionnier reconnu notamment par l’Académie des sciences, il bénéficie d’une audience internationale et travaille également sur la cuisson solaire.\n\nDécouverte de l'effet photovoltaïque\nLa conversion de la lumière en électricité, exploitant l'effet photovoltaïque, est découverte par Edmond Becquerel en 1839.\nIl faut attendre près d'un siècle pour que les scientifiques approfondissent et exploitent ce phénomène physique. En 1875, Werner von Siemens publie un article sur l'effet photovoltaïque dans les semi-conducteurs ; en 1887, Heinrich Hertz présente sa compréhension du phénomène dans les Annalen der Physik.\nEntre la fin du XIXe siècle et le milieu du XXe, les essais de plusieurs chercheurs restent infructueux, en raison de faibles rendements et de coûts prohibitifs."
+        }
+      ],
+      "nb_mots_decouverte": 205,
+      "nb_mots_approfondi": 1238,
+      "sujet_id": "energie-solaire",
+      "origine": "encyclopedie"
+    },
+    "citation": {
+      "texte": "Ce n'est pas parce que les choses sont difficiles que nous n'osons pas ; c'est parce que nous n'osons pas qu'elles sont difficiles.",
+      "auteur": "Sénèque",
+      "source": "Lettres à Lucilius, 104",
+      "annee": 65
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 8.2,
+          "temperature_max": 14.4,
+          "temperature_min": 7.8,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 5.4,
+          "vent_max_kmh": 10.0,
+          "rafales_max_kmh": 16.2,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 8.2,
+              "temperature_max": 13.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.4,
+              "temperature_max": 14.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 8.5,
+              "temperature_max": 12.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 7.8,
+          "temperature_max": 14.1,
+          "temperature_min": 7.8,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 6.2,
+          "vent_max_kmh": 11.2,
+          "rafales_max_kmh": 12.6,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.8,
+              "temperature_max": 13.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.5,
+              "temperature_max": 14.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.0,
+              "temperature_max": 12.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 5.5,
+          "temperature_max": 12.7,
+          "temperature_min": 5.4,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 6.4,
+          "vent_max_kmh": 6.6,
+          "rafales_max_kmh": 9.7,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 5.5,
+              "temperature_max": 11.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.7,
+              "temperature_max": 12.7,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.1,
+              "temperature_max": 9.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 5.5,
+          "temperature_max": 12.4,
+          "temperature_min": 5.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 7.8,
+          "vent_max_kmh": 8.7,
+          "rafales_max_kmh": 8.6,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 5.1,
+              "temperature_max": 10.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 11.0,
+              "temperature_max": 12.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 2,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.0,
+              "temperature_max": 9.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 14.4,
+      "temperature_min_zone": 5.1,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 11.2,
+      "description_dominante": "ciel dégagé",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 5.1,
+          "temperature_max": 13.5,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 9,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 10.7,
+          "temperature_max": 14.4,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 7.0,
+          "temperature_max": 12.9,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        }
+      ],
+      "alertes": [],
+      "resume": "Ciel dégagé toute la journée, de 5° à 14°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "Pride and Prejudice",
+      "auteur": "Jane Austen",
+      "annee": 1813,
+      "segments": [
+        {
+          "t": "It is a truth universally acknowledged",
+          "g": "reconnue de tous"
+        },
+        {
+          "t": ", that a single man in possession of a good fortune, must be in want of",
+          "g": "qui a besoin de"
+        },
+        {
+          "t": " a wife. However little known",
+          "g": "Si peu connus soient"
+        },
+        {
+          "t": " the feelings or views of such a man may be on his first entering a neighbourhood",
+          "g": "le voisinage"
+        },
+        {
+          "t": ", this truth is so well fixed",
+          "g": "solidement ancrée"
+        },
+        {
+          "t": " in the minds of the surrounding families, that he is considered the rightful property",
+          "g": "propriété légitime"
+        },
+        {
+          "t": " of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last",
+          "g": "enfin louée"
+        },
+        {
+          "t": "?\" Mr. Bennet replied that he had not. \"But it is,\" returned she",
+          "g": "répliqua-t-elle"
+        },
+        {
+          "t": "; \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer",
+          "g": "ne répondit rien"
+        },
+        {
+          "t": ".",
+          "g": null
+        }
+      ],
+      "texte_glose": "It is a truth universally acknowledged (= reconnue de tous), that a single man in possession of a good fortune, must be in want of (= qui a besoin de) a wife. However little known (= Si peu connus soient) the feelings or views of such a man may be on his first entering a neighbourhood (= le voisinage), this truth is so well fixed (= solidement ancrée) in the minds of the surrounding families, that he is considered the rightful property (= propriété légitime) of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last (= enfin louée)?\" Mr. Bennet replied that he had not. \"But it is,\" returned she (= répliqua-t-elle); \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer (= ne répondit rien)."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Attentat de Trappes : des avocats de victimes et de leurs proches demandent aux élus RN de ne pas se rendre à l'hommage national prévu vendredi."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-04T06:10:49.443222+01:00"
+}
