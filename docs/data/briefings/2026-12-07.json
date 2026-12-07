@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-07",
+  "derniere_mise_a_jour": "2026-12-07T06:14:04.763687+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Présidentielle : Raphaël Glucksmann, un candidat pas très «jupitérien»",
+          "resume": "L’eurodéputé social-démocrate, peu charismatique, n’est pas le champion des estrades. Ce n’est sans doute pas une bonne nouvelle pour sa campagne, mais ça l’est sans doute pour notre système démocratique.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : David Lisnard, réceptacle des électeurs épris de libéralisme économique et d’une profonde demande d’ordre et de sécurité",
+          "resume": "Entre Marine Le Pen et Edouard Philippe, le maire de Cannes s’affirme comme le point de ralliement d’un électorat libéral en quête d’ordre et de rupture économique, analyse Brice Teinturier, directeur général délégué d’Ipsos, à partir de l’enquête électorale française réalisée pour « Le Monde » par Ipsos BVA-CESI Ecole d’ingénieurs.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Présidentielle : Fabien Roussel maintient sa candidature et attaque le RN qui «vote comme le Medef»",
+          "resume": "Pour son premier meeting de campagne, ce dimanche 6 décembre, Fabien Roussel a choisi la commune d’Avion, dans le bassin minier du Pas-de-Calais, qui vote massivement Rassemblement national, pour dénoncer l’imposture du parti d’extrême droite envers «le peuple».",
+          "pourquoi_important": "Il utilise un territoire favorable au RN pour critiquer le parti d’extrême droite.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Présidentielle : 187 parlementaires de la droite et du centre demandent un débat entre Philippe, Attal, Lisnard et Retailleau",
+          "resume": "Dans une tribune mise en ligne samedi 5 décembre sur «la Tribune Dimanche», des députés, sénateurs et eurodéputés demandent aux quatre prétendants de prendre part à «un grand moment d’échange démocratique» pour exposer clairement leurs projets.",
+          "pourquoi_important": "Ils sollicitent un échange démocratique pour clarifier les projets des prétendants.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Projet d’incinérateur près de Paris : les habitants de Vitry très mobilisés pour voter ce dimanche",
+          "resume": "La consultation porte sur la future usine qui doit permettre de produire de la chaleur en brûlant du bois et des combustibles solides de récupération. Beaucoup de riverains craignent pour leur santé. Les résultats sont annoncés entre 22 heures et minuit.",
+          "pourquoi_important": null,
+          "consequences": "Les résultats seront annoncés entre 22 h et minuit, pouvant influencer les décisions locales et la santé des riverains.",
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
+          "resume": "Marine Le Pen propose une alliance entre la France, l'Italie et l'Espagne pour réformer l'Union européenne, décrite comme une \"organisation technocratique égarée politiquement entre le principe de précaution et la logique de la décroissance\"",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération",
+            "Le Monde International",
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Présidentielle en Gambie : Adama Barrow réélu pour un troisième mandat malgré les critiques sur la limitation des mandats",
+          "resume": "Adama Barrow remporte un troisième mandat présidentiel en Gambie, malgré des promesses non tenues sur la limitation des mandats et une opposition fragmentée",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "France 24 International",
+            "New York Times World"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
+          "resume": "Le chef de l’armée ukrainienne affirme que le front est stabilisé et que les forces ukrainiennes ont repris du terrain dans certains secteurs, rendant improbables des concessions à la Russie.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "En Chypre du Nord, l'opposition pro-réunification arrive en tête des législatives",
+          "resume": "Le Parti républicain turc, favorable à la réunification de Chypre, arrive en tête des législatives dans la République turque de Chypre du Nord, renforçant la dynamique pour relancer les pourparlers sur la question chypriote.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
+          "resume": "Gadi Eisenkot, ancien chef d’état-major, pourrait devenir le quinzième premier ministre d’Israël après avoir réussi à former un gouvernement, succédant à Benyamin Nétanyahou en poste depuis décembre 2022.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France Info",
+            "Libération",
+            "20 Minutes",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "A Riyad, l’emblématique tour Al-Faisaliah touchée par un projectile après avoir été visée par les houthistes",
+          "resume": "Les Houtis du Yémen ont revendiqué une frappe contre la tour Al-Faisaliah à Riyad, en riposte à des bombardements saoudiens, endommageant l’édifice emblématique.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "France 24 International",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Selon France 24 International, Présidentielle 2027 : \"La dynamique autour de Lisnard va rapidement toucher son plafond de verre\"",
+          "resume": "Au menu de Présidentielle 2027 : David Lisnard poursuit sa progression dans les sondages, Raphaël Glucksmann en meeting à Paris et le gouvernement Lecornu qui joue sa survie cette semaine sur le budget",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France Info, Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle",
+          "resume": "À Gallargues-le-Montueux, dans le Gard, le soutien de la France à l'Ukraine divise les habitants à l'approche de la présidentielle. Entre solidarité avec les Ukrainiens, inquiétudes sur le pouvoir d'achat et crainte d'une escalade militaire, les avis divergent sur les milliards d'euros engagés.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "",
+      "mouvements_notables": [
+        {
+          "nom": "S&P 500",
+          "variation_pct": -1.47,
+          "explication": "Selon Le Monde Économie, l'extension de la séance de Wall Street à 23 heures sur 24 pourrait entraîner des variations de prix inattendues."
+        },
+        {
+          "nom": "Nasdaq",
+          "variation_pct": -2.37,
+          "explication": "Selon Le Monde Économie, l'extension de la séance de Wall Street à 23 heures sur 24 pourrait entraîner des variations de prix inattendues."
+        },
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": 1.52,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "natation",
+          "texte": "Léon Marchand a réalisé un quatrième record du monde sur 400 m 4 nages à Pékin lors des Championnats du monde."
+        },
+        {
+          "sport": "football",
+          "texte": "Fabian Ruiz est incertain avant le déplacement du PSG à Birmingham pour affronter Aston Villa en Ligue des champions."
+        },
+        {
+          "sport": "football",
+          "texte": "La Juventus a battu l'Udinese 4-0 en Serie A, 14e journée, avec une performance notable de Francisco Conceiçao."
+        },
+        {
+          "sport": "football",
+          "texte": "L'équipe de France jouera contre la Tchéquie, la Pologne et les îles Féroé ou contre l'Irlande, la Macédoine du Nord et l'Arménie lors des qualifications à l'Euro 2028, conditionnée par une victoire contre l'Espagne en quarts de Ligue des nations."
+        },
+        {
+          "sport": "basketball",
+          "texte": "L'Asvel a remporté la victoire 90-87 après prolongation contre Strasbourg en Betclic Élite, remontant un déficit de 19 points, avec Marc-Owen Fodzo Dada décisif en fin de temps réglementaire."
+        },
+        {
+          "sport": "tennis",
+          "texte": "Thomas Faurel, 20 ans et classé 273e, a remporté son premier titre Challenger à l'ATP 50 de Chisinau, devenant le 17e Français à gagner un tel tournoi en 2026."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Les Bleus ont été battus par l'Argentine en demi-finale."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Les équipes françaises masculine et féminine de rugby à 7 se sont qualifiées pour les demi-finales de l'étape du Cap ; les Bleues affronteront la Nouvelle-Zélande et les Bleus joueront la finale contre l'Argentine."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Barcelona – Manchester City",
+          "competition": "Ligue des champions",
+          "date_iso": "2026-12-08T20:00:00+00:00",
+          "date_texte": "mardi 8 décembre à 21h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Golden State Warriors – Denver Nuggets",
+          "competition": "NBA",
+          "date_iso": "2026-12-11T03:00:00+00:00",
+          "date_texte": "vendredi 11 décembre à 4h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "approfondi",
+      "titre": "Les batteries lithium-ion : principe, avantages et mécanismes électrochimiques",
+      "contenu_markdown": "## Introduction\nLes batteries lithium-ion sont devenues incontournables dans notre quotidien, alimentant smartphones, ordinateurs portables, véhicules électriques et même certains systèmes de stockage d’énergie à grande échelle. Leur succès repose sur des performances supérieures à celles des technologies précédentes, comme les batteries nickel-hydrure métallique. Mais comment fonctionnent-elles exactement ? Quels sont leurs atouts et leurs limites ? Pour comprendre leur rôle central dans la transition énergétique, il faut d’abord saisir leur principe de base et leur évolution historique.\n\n---\n\n## Pourquoi le sujet est important\nLes batteries lithium-ion occupent une place majeure dans l’électrification des transports et le développement des énergies renouvelables. Leur **énergie massique** – c’est-à-dire la quantité d’énergie stockée par unité de masse – est **deux à cinq fois supérieure** à celle des batteries nickel-hydrure métallique, ce qui permet d’alléger les appareils et d’augmenter leur autonomie. De plus, elles ne souffrent **pas d’effet mémoire** (phénomène où une recharge partielle réduit la capacité de la batterie), et leur **auto-décharge** (perte de charge lorsqu’elles ne sont pas utilisées) est faible.\n\nAujourd’hui, elles sont au cœur des stratégies de réduction des émissions de gaz à effet de serre, notamment dans les véhicules électriques, où elles sont couplées à des énergies renouvelables pour optimiser l’efficacité énergétique.\n\n---\n\n## Explication du phénomène : une révolution électrochimique\nL’histoire de la batterie lithium-ion est celle d’une **collaboration scientifique internationale**, couronnée par le **prix Nobel de chimie 2019** attribué à trois pionniers :\n- **Stanley Whittingham** (années 1970) a conçu la première batterie au lithium, financée initialement par le groupe pétrolier Exxon dans un contexte de crise énergétique.\n- **John B. Goodenough** a amélioré le prototype en remplaçant les électrodes en sulfure de titane par un **oxyde de cobalt**, augmentant ainsi l’efficacité et rendant la commercialisation envisageable.\n- **Akira Yoshino** (1986) a finalisé la version moderne en remplaçant le lithium pur – hautement réactif – par du **coke de pétrole** dans l’anode, ce qui a permis d’alléger la batterie et d’en améliorer la stabilité et la durée de vie.\n\nCes innovations ont permis de passer d’un prototype de laboratoire à une technologie fiable, utilisée aujourd’hui dans presque tous les appareils électroniques portables.\n\n---\n\n## Fonctionnement et mécanismes électrochimiques\nAu cœur de la batterie lithium-ion se trouve un **principe électrochimique** basé sur le déplacement réversible des **ions lithium (Li⁺)** entre deux électrodes :\n- **La cathode** (électrode positive) est généralement un **oxyde métallique** (comme le dioxyde de cobalt et de lithium, LiCoO₂, ou des combinaisons avec du manganèse, du nickel et du cobalt, comme les matériaux NMC).\n- **L’anode** (électrode négative) est en **graphite**, un matériau capable d’absorber les ions lithium lors de la charge.\n- **L’électrolyte**, un liquide ou gel conducteur d’ions, est composé d’un **sel de lithium (LiPF₆)** dissous dans des **carbonates organiques** (éthylène, propylène, diméthyle). Cet électrolyte doit être **aprotique** (sans protons H⁺) pour éviter la dégradation des électrodes et protéger le graphite.\n\n## Le cycle de charge et de décharge\nLors de la **décharge** (quand la batterie alimente un appareil) :\n- Les ions lithium **quittent le graphite** de l’anode et migrent vers la cathode, où ils s’insèrent dans la structure de l’oxyde métallique.\n- Les électrons circulent dans le circuit externe, produisant du courant électrique.\n\nLors de la **charge** (quand la batterie est rechargée) :\n- Un courant électrique inverse le processus : les ions lithium **repartent de la cathode** pour se réinsérer dans le graphite de l’anode.\n\n## Limites physiques et sécurité\nCe mécanisme réversible a des **limites** :\n- Une **surcharge** (tension supérieure à 5,2 V) peut entraîner la formation d’**oxyde de cobalt(IV) (CoO₂)**, instable et potentiellement dangereux.\n- Une **décharge trop profonde** (tension trop basse) risque d’endommager la structure du graphite ou de l’oxyde métallique.\n- Pour éviter ces risques, les batteries intègrent un **système de gestion électronique (BMS)** qui contrôle la tension, le courant et l’équilibrage des cellules.\n\nLes batteries lithium-ion modernes, notamment celles utilisées dans l’aéronautique, les véhicules hybrides ou les systèmes de stockage d’énergie (comme celui de 20 MWh installé par EDF Énergies nouvelles à McHenry, Illinois), peuvent durer **jusqu’à quinze ans** grâce à des chimies optimisées et une gestion électronique précise.\n\n## Données et résultats scientifiques\n\n- **Énergie massique** : les accumulateurs lithium‑ion offrent une énergie massique deux à cinq fois supérieure à celle du nickel‑hydrure métallique.  \n- **Coût** : entre 2000 et 2011, le prix des batteries lithium‑ion a été divisé par près de dix.  \n- **Tension nominale** : chaque cellule possède une tension nominale de 3,6 V ou 3,7 V selon la chimie utilisée.  \n- **Durée de vie** : certains accumulateurs industriels de grande puissance peuvent atteindre une durée de vie de quinze ans grâce à une chimie améliorée et à une gestion électronique optimisée.  \n- **Applications à grande échelle** : EDF Énergies nouvelles a installé en Illinois un système de 20 MWh de batteries lithium‑ion pour la régulation du réseau haute tension. Les sondes spatiales *Galileo* utilisent des batteries prévues pour douze ans de service.  \n\nLes données chiffrées détaillées (par exemple, capacité en Ah, nombre de cycles de charge‑décharge, courants admissibles) sont présentées dans les publications de référence et les fiches techniques des fabricants.\n\n## Ce que les scientifiques savent\n\n- **Principe de fonctionnement** : le stockage repose sur le déplacement réversible des ions lithium entre une cathode (souvent un oxyde de cobalt, de manganèse ou de nickel‑manganèse‑cobalt) et une anode en graphite, le tout immergé dans un électrolyte aprotique à base de sel de lithium.  \n- **Avantages reconnus** : énergie massique élevée, absence d’effet mémoire, auto‑décharge relativement faible, et possibilité d’ajuster la chimie pour privilégier la densité d’énergie (ex. LiCoO₂) ou la densité de puissance et la longévité (ex. LiFePO₄, NMC).  \n- **Gestion de sécurité** : un système de gestion de batterie (BMS) est indispensable pour éviter les surcharges, les décharges profondes et l’équilibrage des tensions entre les cellules, limitant ainsi les risques d’incendie ou d’explosion.  \n- **Impact sur la mobilité** : les chimies NMC et leurs dérivés sont largement employées dans les véhicules électriques, contribuant à la réduction des émissions de CO₂ lorsqu’ils sont combinés à des sources d’énergie renouvelable.  \n\n## Ce qui reste incertain\n\n- **Recyclage et récupération** : les procédés économiques et écologiquement viables pour récupérer les métaux critiques (cobalt, nickel, lithium) à grande échelle sont encore en cours de développement.  \n\n## Limites et controverses éventuelles\n\n- **Sécurité** : malgré le BMS, les courants de charge et de décharge admissibles restent plus faibles que pour certaines autres technologies, et des incidents de surchauffe ou d’explosion ont été rapportés, surtout en cas de mauvaise conception ou d’utilisation hors spécifications.  \n- **Approvisionnement en matériaux** : la dépendance aux métaux de transition (cobalt, nickel) soulève des questions géopolitiques et environnementales, bien que des alternatives (phosphate de fer, chimies à faible teneur en cobalt) soient en cours d’optimisation.  \n- **Coût versus performance** : la réduction du prix observée entre 2000 et 2011 a ralenti ces dernières années ; le compromis entre densité d’énergie, durée de vie et coût reste un sujet de débat parmi les chercheurs et les industriels.  \n\n## Conclusion\n\nLes accumulateurs lithium‑ion constituent aujourd’hui une technologie mature, caractérisée par une énergie massique élevée, une tension nominale stable et une large gamme d’applications, du portable aux véhicules électriques et aux systèmes de stockage d’énergie à grande échelle. Les recherches en cours visent à améliorer la longévité, la sécurité et le recyclage, afin de consolider le rôle central des batteries lithium‑ion dans la transition énergétique.\n\n## Sources\n- Wikipédia (fr) — Accumulateur lithium-ion — https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 5,
+      "nb_mots": 1269,
+      "sujet_id": "batterie-lithium",
+      "origine": "encyclopedie",
+      "matiere_source": "suffisante",
+      "textes_sources_audit": [
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Accumulateur lithium-ion",
+          "resume": "Une batterie lithium-ion, ou accumulateur lithium-ion, est un type d'accumulateur lithium.\nSes principaux avantages sont une énergie massique élevée (deux à cinq fois plus que le nickel-hydrure métallique par exemple) ainsi que l'absence d'effet mémoire. Enfin, l'auto-décharge est relativement faible par rapport à d'autres accumulateurs.\nLes batteries lithium-ion, dont le coût a été divisé par près de dix en onze ans (2000-2011), sont largement utilisés dans l'électrification des transports.\n\nHistorique\nCommercialisée pour la première fois par Sony Energitech en 1991, la batterie lithium-ion occupe aujourd'hui une place prédominante sur le marché de l'électronique portable.\nLe prix Nobel de chimie 2019 a été attribué aux innovateurs de la batterie lithium-ion : l’Anglais Stanley Whittingham, l’Américain John B. Goodenough et le Japonais Akira Yoshino. Stanley Whittingham est à l’origine de la toute première batterie au lithium, conçue dans les années 1970 avec le soutien financier du groupe pétrolier Exxon, inquiété par la crise pétrolière, qui finit par interrompre ses subventions au sortir de cette crise. John Goodenough modifie le prototype de Stanley Whittingham en remplaçant les électrodes en sulfure de titane par de l’oxyde de cobalt, rendant la batterie au lithium plus efficace et permettant d'envisager une commercialisation. En 1986, le Japonais Akira Yoshino la perfectionne en abandonnant le lithium pur dans l’anode, le remplaçant avec du coke de pétrole, ce qui permet à la fois d’alléger la batterie, de gagner en stabilité et en longévité.\nLes accumulateurs lithium-ion peuvent être conçus pour optimiser la densité d'énergie ou la densité de puissance. Les appareils électroniques portables utilisent principalement des batteries lithium-polymère (avec un gel de polymère comme électrolyte), une cathode en dioxyde de cobalt et de lithium (LiCoO2) et une anode en graphite, offrent une densité d'énergie élevée. Le phosphate de fer et de lithium (LiFePO4), l'oxyde de manganèse et de lithium (LiMn2O4 à structure spinelle, ou matériaux à structure lamellaire riches en lithium de type Li2MnO3, LMR-NMC), et l'oxyde de nickel, de manganèse, de cobalt et de lithium (LiNiMnCoO2 ou NMC) peuvent avoir des durées de vie plus longues et des taux de décharge plus élevés. Les NMC et leurs dérivés sont largement utilisés dans l'électrification des transports, une des principales technologies (combiné avec les énergies renouvelables) pour réduire les émissions de gaz à effet de serre par les  véhicules.\n\nPrincipe de fonctionnement\n\nAspect microscopique\nLa batterie lithium-ion est basée sur l'échange réversible de l'ion lithium entre une électrode positive (la cathode), le plus souvent un oxyde de métal de transition lithié (dioxyde de cobalt ou de manganèse) et une électrode négative (l'anode) en graphite (sphère MCMB). L'emploi d'un électrolyte aprotique (un sel LiPF6 dissous dans un mélange de carbonate d'éthylène, de carbonate de propylène ou de carbonate de diméthyle) est obligatoire pour éviter de dégrader les électrodes très réactives et passiver l'électrode négative à base de graphite.\nLa tension nominale d’un élément Li-ion est de 3,6 ou 3,7 V selon la technologie.\nCette équivalence un élément Li-ion = trois éléments Ni-MH est intéressante car elle permet parfois une substitution (du Li-ion par du Ni-MH uniquement, l'inverse pouvant s'avérer catastrophique). Le Ni-MH est d'une utilisation plus sûre, notamment lors de la charge.\nLes problèmes de sécurité imposent d'intégrer un système électronique de gestion embarqué (BMS), qui empêche une charge ou décharge trop profonde et permet l'équilibrage des tensions entre éléments dans les batteries constituées de plusieurs éléments en série ; à défaut, le danger peut aller jusqu'à l'explosion de la batterie. Les courants de charge et de décharge admissibles sont aussi plus faibles qu'avec d'autres technologies.\nCependant, certains accumulateurs Li-ion industriels de grande puissance (plusieurs centaines de watts par élément) durent jusqu'à quinze ans, grâce à une chimie améliorée et une gestion électronique optimisée. Ils sont utilisés en aéronautique, dans les véhicules hybrides et électriques, les systèmes de secours, les navires, etc. EDF Énergies nouvelles a mis en service un ensemble de batterie Li-Ion de 20 MWh à McHenry (Illinois), destiné à réguler le réseau haute tension pour le compte de l'opérateur PJM Interconnection. Les sondes spatiales Galileo par exemple sont équipées de batteries Li-ion prévues pour douze ans. L'utilisation de la technique Li-ion à ces échelles de puissance n'en était qu'à ses débuts dans les années 2000.\n\nAspect microscopique : électrochimie\nLes réactions électrochimiques permettant le fonctionnement d'un accumulateur forcent le déplacement d'ions lithium d'une électrode vers l'autre. En phase de décharge, l'ion Li+ est libéré par une matrice de graphite pour laquelle il a peu d'affinité et se déplace vers un oxyde de cobalt avec lequel il a une grande affinité. Lors de la charge, l'ion Li+ est relâché par l'oxyde de cobalt et va s'insérer dans la phase graphitique.\nLors de la décharge de l'accumulateur, cela se traduit par les équations chimiques suivantes :\nà l'électrode (+) :\n\nà l'électrode (-) :\n\nLe processus de décharge est limité par la sursaturation de l'oxyde de cobalt et la production d'oxyde de lithium Li2O qui n'est plus susceptible de restituer l'ion Li+ :\n\nLors de la charge, les équations sont à considérer dans l'autre sens.\nUne surcharge de 5,2 V conduit à la synthèse d'oxyde de cobalt(IV) CoO2."
+        }
+      ]
+    },
+    "citation": {
+      "texte": "L'homme est condamné à être libre.",
+      "auteur": "Jean-Paul Sartre",
+      "source": "L'existentialisme est un humanisme",
+      "annee": 1946
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 8.4,
+          "temperature_max": 14.9,
+          "temperature_min": 7.9,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 2.6,
+          "vent_max_kmh": 10.5,
+          "rafales_max_kmh": 15.5,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 8.4,
+              "temperature_max": 13.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.5,
+              "temperature_max": 14.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 8.9,
+              "temperature_max": 13.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 9.7,
+          "temperature_max": 14.4,
+          "temperature_min": 9.5,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 9.4,
+          "vent_max_kmh": 14.1,
+          "rafales_max_kmh": 18.0,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.7,
+              "temperature_max": 13.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 11,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.5,
+              "temperature_max": 14.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.0,
+              "temperature_max": 13.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 6.4,
+          "temperature_max": 12.6,
+          "temperature_min": 5.8,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 6.3,
+          "vent_max_kmh": 6.6,
+          "rafales_max_kmh": 10.4,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 5.8,
+              "temperature_max": 11.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.5,
+              "temperature_max": 12.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.6,
+              "temperature_max": 9.7,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 5.8,
+          "temperature_max": 11.5,
+          "temperature_min": 5.3,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 8.7,
+          "vent_max_kmh": 9.2,
+          "rafales_max_kmh": 16.2,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 5.4,
+              "temperature_max": 10.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 9.4,
+              "temperature_max": 11.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.3,
+              "temperature_max": 8.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 14.9,
+      "temperature_min_zone": 5.3,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 14.1,
+      "description_dominante": "ciel dégagé",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 5.4,
+          "temperature_max": 13.8,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 11,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 9.4,
+          "temperature_max": 14.9,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 7,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 6.3,
+          "temperature_max": 13.0,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 10,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        }
+      ],
+      "alertes": [],
+      "resume": "Ciel dégagé toute la journée, de 5° à 15°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "A Scandal in Bohemia",
+      "auteur": "Arthur Conan Doyle",
+      "annee": 1891,
+      "segments": [
+        {
+          "t": "To Sherlock Holmes she is always the woman. I have seldom",
+          "g": "rarement"
+        },
+        {
+          "t": " heard him mention her under any other name. In his eyes she eclipses",
+          "g": "éclipse"
+        },
+        {
+          "t": " and predominates",
+          "g": "domine"
+        },
+        {
+          "t": " the whole of her sex. It was not that he felt any emotion akin to",
+          "g": "apparenté à"
+        },
+        {
+          "t": " love for Irene Adler. All emotions, and that one particularly, were abhorrent",
+          "g": "odieuses"
+        },
+        {
+          "t": " to his cold, precise but admirably balanced mind. He was, I take it",
+          "g": "je suppose"
+        },
+        {
+          "t": ", the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position",
+          "g": "position déplacée"
+        },
+        {
+          "t": ". He never spoke of the softer passions, save with",
+          "g": "sauf avec"
+        },
+        {
+          "t": " a gibe",
+          "g": "la raillerie"
+        },
+        {
+          "t": " and a sneer",
+          "g": "le ricanement"
+        },
+        {
+          "t": ".",
+          "g": null
+        }
+      ],
+      "texte_glose": "To Sherlock Holmes she is always the woman. I have seldom (= rarement) heard him mention her under any other name. In his eyes she eclipses (= éclipse) and predominates (= domine) the whole of her sex. It was not that he felt any emotion akin to (= apparenté à) love for Irene Adler. All emotions, and that one particularly, were abhorrent (= odieuses) to his cold, precise but admirably balanced mind. He was, I take it (= je suppose), the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position (= position déplacée). He never spoke of the softer passions, save with (= sauf avec) a gibe (= la raillerie) and a sneer (= le ricanement)."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Présidentielle : Raphaël Glucksmann, un candidat pas très «jupitérien»."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-07T06:10:40.567908+01:00"
+}

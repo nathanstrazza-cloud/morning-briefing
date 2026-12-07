@@ -1,36 +1,23 @@
 {
-  "date": "2026-12-04",
-  "derniere_mise_a_jour": "2026-12-04T06:14:01.019792+01:00",
+  "date": "2026-12-07",
+  "derniere_mise_a_jour": "2026-12-07T06:14:04.763687+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Attentat de Trappes : des avocats de victimes et de leurs proches demandent aux élus RN de ne pas se rendre à l'hommage national prévu vendredi",
-          "resume": "\"La présence de responsables du Rassemblement national, formation politique dont les thèses et la rhétorique participent, depuis des années, à la banalisation de l'idéologie d'extrême droite constitue pour nous (...) une épreuve supplémentaire\", écrivent-ils.",
-          "pourquoi_important": "Les avocats demandent aux élus du RN de ne pas assister à l'hommage, soulignant la sensibilité autour de la présence de représentants d'extrême droite lors de cérémonies nationales.",
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "France Info",
-            "Libération",
-            "20 Minutes",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
-          "resume": "Le candidat PCF à la présidentielle a affirmé, jeudi, sur le plateau de France 2, qu'un \"candidat unique de la gauche, ça ne permet pas de gagner\".",
+          "titre": "Présidentielle : Raphaël Glucksmann, un candidat pas très «jupitérien»",
+          "resume": "L’eurodéputé social-démocrate, peu charismatique, n’est pas le champion des estrades. Ce n’est sans doute pas une bonne nouvelle pour sa campagne, mais ça l’est sans doute pour notre système démocratique.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France Info"
+            "Libération"
           ]
         },
         {
-          "titre": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-Est",
-          "resume": "A Salon-de-Provence, dans les Bouches-du-Rhône, David Lisnard, maire de Cannes et candidat à l’élection présidentielle de 2027, a reçu le soutien d’une quarantaine de maires et a tenu une conférence en forme de meeting devant 2 000 personnes.",
-          "pourquoi_important": "Selon Le Monde, le soutien de nombreux maires montre l'essor du candidat Lisnard au sein de la droite du Sud-Est pour la présidentielle 2027.",
+          "titre": "Présidentielle 2027 : David Lisnard, réceptacle des électeurs épris de libéralisme économique et d’une profonde demande d’ordre et de sécurité",
+          "resume": "Entre Marine Le Pen et Edouard Philippe, le maire de Cannes s’affirme comme le point de ralliement d’un électorat libéral en quête d’ordre et de rupture économique, analyse Brice Teinturier, directeur général délégué d’Ipsos, à partir de l’enquête électorale française réalisée pour « Le Monde » par Ipsos BVA-CESI Ecole d’ingénieurs.",
+          "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
@@ -38,20 +25,30 @@
           ]
         },
         {
-          "titre": "Edouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027",
-          "resume": "Malgré des sondages en baisse, la montée de David Lisnard dans les sondages et l'impatience de certains cadres d'Horizons, Édouard Philippe exclut de quitter la course à la présidentielle, a-t-il affirmé jeudi au micro de ICI RCFM depuis Ajaccio.",
-          "pourquoi_important": null,
+          "titre": "Présidentielle : Fabien Roussel maintient sa candidature et attaque le RN qui «vote comme le Medef»",
+          "resume": "Pour son premier meeting de campagne, ce dimanche 6 décembre, Fabien Roussel a choisi la commune d’Avion, dans le bassin minier du Pas-de-Calais, qui vote massivement Rassemblement national, pour dénoncer l’imposture du parti d’extrême droite envers «le peuple».",
+          "pourquoi_important": "Il utilise un territoire favorable au RN pour critiquer le parti d’extrême droite.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France Info"
+            "Libération"
           ]
         },
         {
-          "titre": "Grippe : deux premières régions françaises passent au stade «épidémie», huit autres en «pré-épidémie»",
-          "resume": "En Île-de-France et dans les Hauts-de-France, les taux de passages aux urgences pour grippe dépassent déjà ceux de l’année dernière à la même période, alors que l’épidémie avait été particulièrement intense.",
-          "pourquoi_important": null,
+          "titre": "Présidentielle : 187 parlementaires de la droite et du centre demandent un débat entre Philippe, Attal, Lisnard et Retailleau",
+          "resume": "Dans une tribune mise en ligne samedi 5 décembre sur «la Tribune Dimanche», des députés, sénateurs et eurodéputés demandent aux quatre prétendants de prendre part à «un grand moment d’échange démocratique» pour exposer clairement leurs projets.",
+          "pourquoi_important": "Ils sollicitent un échange démocratique pour clarifier les projets des prétendants.",
           "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Projet d’incinérateur près de Paris : les habitants de Vitry très mobilisés pour voter ce dimanche",
+          "resume": "La consultation porte sur la future usine qui doit permettre de produire de la chaleur en brûlant du bois et des combustibles solides de récupération. Beaucoup de riverains craignent pour leur santé. Les résultats sont annoncés entre 22 heures et minuit.",
+          "pourquoi_important": null,
+          "consequences": "Les résultats seront annoncés entre 22 h et minuit, pouvant influencer les décisions locales et la santé des riverains.",
           "statut": "information_rapportee",
           "sources": [
             "Libération"
@@ -60,63 +57,92 @@
       ],
       "monde": [
         {
-          "titre": "Venezuela : l’ex-candidat de l’opposition à la présidentielle Edmundo Gonzalez Urrutia de retour, après deux ans d’exil",
-          "resume": "L’ancien diplomate est revenu à Caracas après deux ans d’exil en Espagne, accueilli par Maria Corina Machado.",
+          "titre": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
+          "resume": "Marine Le Pen propose une alliance entre la France, l'Italie et l'Espagne pour réformer l'Union européenne, décrite comme une \"organisation technocratique égarée politiquement entre le principe de précaution et la logique de la décroissance\"",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "Le Monde",
+            "France Info",
+            "Libération",
+            "Le Monde International",
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Présidentielle en Gambie : Adama Barrow réélu pour un troisième mandat malgré les critiques sur la limitation des mandats",
+          "resume": "Adama Barrow remporte un troisième mandat présidentiel en Gambie, malgré des promesses non tenues sur la limitation des mandats et une opposition fragmentée",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
             "France 24 International",
             "New York Times World"
           ]
         },
         {
-          "titre": "Guerre en Ukraine : les alliés cherchent à faire bloc avec Kiev pour asphyxier les routes maritimes russes",
-          "resume": "Une conférence internationale sur la flotte fantôme russe est organisée à Paris vendredi, à l’initiative du Royaume-Uni et de la France, pour renforcer la coordination contre les navires sous sanction.",
+          "titre": "Guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
+          "resume": "Le chef de l’armée ukrainienne affirme que le front est stabilisé et que les forces ukrainiennes ont repris du terrain dans certains secteurs, rendant improbables des concessions à la Russie.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "Le Monde"
-          ]
-        },
-        {
-          "titre": "Prétendue discussion Macron-Burnham : Paris et Londres dénoncent « un faux », la Russie convoque les ambassadeurs",
-          "resume": "Selon des captures d’écran d’un échange prêté par Moscou aux deux dirigeants, daté du «16 octobre 2008», le président français aurait proposé de prolonger la guerre en Ukraine «au moins jusqu’en 2029».",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Libération",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "En Birmanie, la junte militaire continue de mener des frappes aériennes sans « se soucier des dommages infligés aux populations civiles »",
-          "resume": "Malgré la condamnation de la Cour internationale de justice pour génocide contre les Rohingya, la junte de Min Aung Hlaing a tué près de 80 civils lors de frappes du 26 au 28 novembre.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
+            "France Info",
             "Le Monde International"
           ]
         },
         {
-          "titre": "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles",
-          "resume": "Au moment où son candidat pour Matignon, Jordan Bardella, s’enferre dans le déni de ses anciens écrits antisémites, la candidate du Rassemblement national promet, en cas de victoire, de « dénoncer » la reconnaissance de la Palestine et de couper les aides françaises à Kiev.",
+          "titre": "En Chypre du Nord, l'opposition pro-réunification arrive en tête des législatives",
+          "resume": "Le Parti républicain turc, favorable à la réunification de Chypre, arrive en tête des législatives dans la République turque de Chypre du Nord, renforçant la dynamique pour relancer les pourparlers sur la question chypriote.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
+          "resume": "Gadi Eisenkot, ancien chef d’état-major, pourrait devenir le quinzième premier ministre d’Israël après avoir réussi à former un gouvernement, succédant à Benyamin Nétanyahou en poste depuis décembre 2022.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
+            "France Info",
+            "Libération",
+            "20 Minutes",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "A Riyad, l’emblématique tour Al-Faisaliah touchée par un projectile après avoir été visée par les houthistes",
+          "resume": "Les Houtis du Yémen ont revendiqué une frappe contre la tour Al-Faisaliah à Riyad, en riposte à des bombardements saoudiens, endommageant l’édifice emblématique.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "France 24 International",
             "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Selon France 24 International, Présidentielle 2027 : \"La dynamique autour de Lisnard va rapidement toucher son plafond de verre\"",
+          "resume": "Au menu de Présidentielle 2027 : David Lisnard poursuit sa progression dans les sondages, Raphaël Glucksmann en meeting à Paris et le gouvernement Lecornu qui joue sa survie cette semaine sur le budget",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Selon France Info, Comment la \"guerre des ponts\" entre la Russie et l'Ukraine secoue les stratégies des deux pays et le quotidien des habitants",
-          "resume": "Les attaques contre ces infrastructures se sont multipliées ces derniers mois dans les deux pays. Les conséquences certaines dans l'acheminement du matériel militaire se doublent d'une inquiétude et d'une lassitude parmi les populations.",
+          "titre": "Selon France Info, Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle",
+          "resume": "À Gallargues-le-Montueux, dans le Gard, le soutien de la France à l'Ukraine divise les habitants à l'approche de la présidentielle. Entre solidarité avec les Ukrainiens, inquiétudes sur le pouvoir d'achat et crainte d'une escalade militaire, les avis divergent sur les milliards d'euros engagés.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -124,42 +150,25 @@
             "France Info"
           ],
           "complete_par_code": true
-        },
-        {
-          "titre": "Selon Libération, Sanctions, pressions diplomatiques, arraisonnements… La laborieuse lutte contre la flotte fantôme russe",
-          "resume": "Les Occidentaux, sans les Etats-Unis, cherchent toujours la parade contre les tankers qui continuent d’acheminer du brut russe par voie maritime. Paris et Londres organisent, ce vendredi 4 décembre, une conférence ministérielle internationale sur le sujet.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "Libération"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Selon France 24 International, Présidentielle 2027 : Lisnard monte dans les sondages, visite à Rome de Marine le Pen",
-          "resume": "David Lisnard, maire de cannes et candidat à la présidentielle, propulsé dans les sondages, au point de se voir parfois qualifié au second tour alors que l'organisation d'une primaire de la droite et du centre patine. La campagne de Teddy Riner, elle, prend l'eau mais le judoka promet malgré tout d'aller \"au bout\". Quant à Marine Le Pen, elle se rend dimanche à Rome pour rencontrer Giorgia Meloni. Une rencontre stratégique alors que la candidate du RN est en tête des intentions de vote ?",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "France 24 International"
-          ],
-          "complete_par_code": true
         }
       ]
     },
     "marches": {
-      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "resume_court": "",
       "mouvements_notables": [
         {
-          "nom": "Pétrole (Brent)",
-          "variation_pct": -6.27,
-          "explication": null
+          "nom": "S&P 500",
+          "variation_pct": -1.47,
+          "explication": "Selon Le Monde Économie, l'extension de la séance de Wall Street à 23 heures sur 24 pourrait entraîner des variations de prix inattendues."
         },
         {
-          "nom": "Or",
-          "variation_pct": -1.98,
+          "nom": "Nasdaq",
+          "variation_pct": -2.37,
+          "explication": "Selon Le Monde Économie, l'extension de la séance de Wall Street à 23 heures sur 24 pourrait entraîner des variations de prix inattendues."
+        },
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": 1.52,
           "explication": null
         }
       ]
@@ -167,36 +176,36 @@
     "sport": {
       "items": [
         {
-          "sport": "basketball",
-          "texte": "Chartres a battu Ruzomberok 64-60 et Lattes-Montpellier a vaincu Gorzow 94-68 en Eurocoupe, assurant leur qualification pour la phase finale. Les joueuses de Charnay, déjà qualifiées, ont perdu à Brno 96-95 après trois prolongations."
-        },
-        {
-          "sport": "basketball",
-          "texte": "Le Paris Basketball a remporté la victoire à l'extérieur contre le Bayern Munich 87-77, enregistrant sa huitième victoire consécutive en Euroligue et consolidant sa position parmi les candidats aux play‑offs."
-        },
-        {
-          "sport": "football",
-          "texte": "Lamine Yamal, attaquant du FC Barcelone, est indisponible jusqu'au nouvel an en raison d'une blessure aux ischio-jambiers."
-        },
-        {
-          "sport": "football",
-          "texte": "Randal Kolo Muani, expulsé après cinq minutes contre Côme, a inscrit un penalty, deuxième but de la Juventus, qui a battu Sassuolo 2-1 en huitièmes de finale de la Coupe d'Italie."
-        },
-        {
-          "sport": "football",
-          "texte": "Getafe a été éliminé de la Coupe du Roi au deuxième tour, perdant 0-1 contre le Real Avila, club de quatrième division."
-        },
-        {
           "sport": "natation",
-          "texte": "Léon Marchand a remporté son deuxième titre mondial du 200 m papillon à Pékin."
+          "texte": "Léon Marchand a réalisé un quatrième record du monde sur 400 m 4 nages à Pékin lors des Championnats du monde."
         },
         {
-          "sport": "natation",
-          "texte": "Le relais 4 × 200 m français, porté par Léon Marchand et Maxime Grousset, vise une médaille d'or aux Mondiaux de Pékin."
+          "sport": "football",
+          "texte": "Fabian Ruiz est incertain avant le déplacement du PSG à Birmingham pour affronter Aston Villa en Ligue des champions."
+        },
+        {
+          "sport": "football",
+          "texte": "La Juventus a battu l'Udinese 4-0 en Serie A, 14e journée, avec une performance notable de Francisco Conceiçao."
+        },
+        {
+          "sport": "football",
+          "texte": "L'équipe de France jouera contre la Tchéquie, la Pologne et les îles Féroé ou contre l'Irlande, la Macédoine du Nord et l'Arménie lors des qualifications à l'Euro 2028, conditionnée par une victoire contre l'Espagne en quarts de Ligue des nations."
+        },
+        {
+          "sport": "basketball",
+          "texte": "L'Asvel a remporté la victoire 90-87 après prolongation contre Strasbourg en Betclic Élite, remontant un déficit de 19 points, avec Marc-Owen Fodzo Dada décisif en fin de temps réglementaire."
+        },
+        {
+          "sport": "tennis",
+          "texte": "Thomas Faurel, 20 ans et classé 273e, a remporté son premier titre Challenger à l'ATP 50 de Chisinau, devenant le 17e Français à gagner un tel tournoi en 2026."
         },
         {
           "sport": "rugby",
-          "texte": "Louis Bielle‑Biarrey a subi une fracture de la jambe lors de la victoire de la France contre l'Afrique du Sud en finale du Six Nations, le privant du reste du tournoi."
+          "texte": "Les Bleus ont été battus par l'Argentine en demi-finale."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Les équipes françaises masculine et féminine de rugby à 7 se sont qualifiées pour les demi-finales de l'étape du Cap ; les Bleues affronteront la Nouvelle-Zélande et les Bleus joueront la finale contre l'Argentine."
         }
       ],
       "rien_a_signaler": false,
@@ -218,54 +227,47 @@
       ]
     },
     "science": {
-      "mode": "decouverte",
-      "titre": "Jon Clardy (1944–2026) : un pionnier de la chimie des molécules naturelles",
-      "contenu_markdown": "Jon Clardy, chimiste américain décédé en décembre 2026, a marqué l’histoire des sciences par ses travaux en **chimie biologique**, une discipline qui étudie les interactions entre molécules naturelles et processus biologiques. Ses recherches ont permis de déterminer la structure de nombreuses molécules complexes produites par des organismes vivants, comme des bactéries ou des champignons. Ces découvertes ont eu un impact majeur dans plusieurs domaines scientifiques :\n- **Chimie médicinale** : identification de composés utiles pour développer des médicaments.\n- **Neurosciences** : compréhension de mécanismes liés au fonctionnement du système nerveux.\n- **Microbiologie** : étude des molécules produites par les micro-organismes, dont certaines ont des propriétés antibiotiques ou anticancéreuses.\n\nSon approche, à la fois analytique et créative, lui a valu le surnom de *« détective des molécules naturelles »*. Ses travaux ont ouvert la voie à de nouvelles pistes thérapeutiques et à une meilleure connaissance des processus biologiques fondamentaux.\n\nLes détails de ses contributions spécifiques (molécules étudiées, collaborations, applications concrètes) sont à consulter dans les publications scientifiques qu’il a coécrites ou inspirées.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03893-4\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Énergie solaire\n\nL’énergie solaire désigne la fraction du rayonnement électromagnétique émis par le Soleil qui traverse l’atmosphère terrestre et atteint la surface. Elle représente une ressource fondamentale, à la fois directe et indirecte, pour la plupart des phénomènes énergétiques observés sur Terre. Sans elle, des cycles essentiels comme celui de l’eau, la formation des vents ou la photosynthèse végétale – base des chaînes alimentaires – ne pourraient exister. Seules l’énergie nucléaire et la géothermie profonde échappent à cette dépendance solaire, soulignant son rôle central dans les systèmes naturels.\n\n## Pourquoi l’énergie solaire est-elle importante ?\n\nLe Soleil est la source primaire de presque toutes les énergies renouvelables exploitées aujourd’hui. Son rayonnement permet de produire de l’électricité via des technologies comme les panneaux photovoltaïques, mais il est aussi à l’origine d’autres formes d’énergie :\n- **Hydraulique** : le cycle de l’eau, chauffée et évaporée par le Soleil, alimente les barrages.\n- **Éolienne** : les vents, générés par les différences de température et d’humidité liées au rayonnement solaire, font tourner les éoliennes.\n- **Biomasse et bois énergie** : les plantes captent l’énergie solaire par photosynthèse, stockée ensuite sous forme de matière organique.\n- **Géothermie superficielle** : les couches peu profondes du sol emmagasinent la chaleur solaire.\nMême les combustibles fossiles (charbon, pétrole, gaz) trouvent leur origine dans la matière organique ancienne, elle-même issue de la photosynthèse passée.\n\nÀ plus long terme, l’énergie solaire influence aussi les mouvements océaniques (vagues, marées) et, indirectement, les ressources renouvelables comme l’hydrogène vert, produit par électrolyse de l’eau à partir d’électricité solaire.\n\n## Explication du phénomène : comment le Soleil alimente-t-il la Terre ?\n\nLe Soleil émet en permanence un flux d’énergie sous forme de lumière et de chaleur, appelé *rayonnement solaire*. Une partie de ce rayonnement est absorbée ou réfléchie par l’atmosphère (nuages, gaz, particules), tandis que le reste atteint la surface terrestre. Ce processus se décompose en trois étapes clés :\n1. **Production** : le Soleil génère de l’énergie par des réactions de fusion nucléaire dans son noyau, libérant des photons (particules de lumière) qui mettent plusieurs millions d’années à traverser les couches stellaires avant d’être émis dans l’espace.\n3. **Réception** : une fois arrivés, les photons interagissent avec la matière terrestre : ils peuvent être absorbés (chauffant les surfaces), réfléchis (albédo) ou convertis en d’autres formes d’énergie (électricité via l’effet photovoltaïque).\n\nL’énergie solaire reçue varie selon l’heure, la saison, la latitude et les conditions atmosphériques, mais elle reste la source la plus abondante et la plus largement distribuée sur Terre.\n\n## Fonctionnement et mécanismes : de la lumière à l’énergie utilisable\n\nPour exploiter cette énergie, deux grandes approches coexistent : la **conversion thermique** et la **conversion électrique**.\n\n## Conversion thermique\nElle repose sur l’absorption directe de la chaleur solaire pour chauffer un fluide (eau, air, huile) ou un matériau. Les mécanismes incluent :\n- **Capteurs solaires plats** : des panneaux métalliques noirs, placés sous une vitre, absorbent la lumière et chauffent un liquide caloporteur (utilisé pour l’eau chaude sanitaire ou le chauffage).\n- **Concentration solaire** : des miroirs ou lentilles (comme ceux utilisés dès l’Antiquité) concentrent les rayons sur un point focal pour atteindre des températures très élevées (jusqu’à 1 800 °C dans les fours solaires historiques). Cette méthode permet de produire de la vapeur pour des turbines ou des procédés industriels.\n\n## Conversion électrique : l’effet photovoltaïque\nDécouvert en 1839 par Edmond Becquerel, ce phénomène permet de transformer directement la lumière en électricité grâce à des matériaux semi-conducteurs (comme le silicium). Le mécanisme se déroule en trois étapes :\n1. **Absorption des photons** : les particules de lumière frappent les électrons du matériau semi-conducteur, leur transmettant de l’énergie.\n2. **Création de paires électron-trou** : les électrons libérés laissent derrière eux des \"trous\" (charges positives), créant un déséquilibre électrique.\n3. **Génération de courant** : un champ électrique intégré dans la cellule (grâce à une jonction *n*-type/*p*-type) pousse les électrons vers un circuit externe, produisant un courant continu.\n\nD’autres méthodes, comme les cellules à couches minces ou les cellules tandem (combinant plusieurs matériaux), visent à améliorer cette efficacité.\n\n## Données et résultats scientifiques\n\nLes données chiffrées détaillées concernant les rendements des panneaux photovoltaïques, les capacités installées ou les bilans énergétiques sont présentées dans les articles de référence. L’article encyclopédique indique que l’énergie solaire constitue « l’une des principales formes d’énergies renouvelables » et qu’elle alimente indirectement de nombreuses autres filières (hydraulique, éolienne, biomasse, etc.). Les résultats historiques montrent que les premières expériences de concentration solaire (par exemple le four solaire d’Antoine Lavoisier atteignant 1 800 °C) ont permis de démontrer la capacité du rayonnement à générer des températures très élevées.  \n\n## Ce que les scientifiques savent\n\n- Le rayonnement solaire représente la fraction d’énergie électromagnétique provenant du Soleil qui traverse l’atmosphère et atteint la surface terrestre.  \n- Cette énergie est à l’origine du cycle de l’eau, du vent et de la photosynthèse, constituant ainsi le support énergétique de la plupart des processus biologiques et climatiques.  \n- Les formes d’énergie indirectes dérivées du solaire comprennent l’énergie hydraulique (via le cycle de l’eau), l’énergie éolienne (via le vent généré par le réchauffement solaire), l’énergie des vagues et de l’océan, ainsi que la biomasse et la géothermie de très basse température.  \n- La conversion directe du rayonnement en électricité repose sur l’effet photovoltaïque, découvert par Edmond Becquerel en 1839, puis étudié plus en profondeur à la fin du XIXᵉ siècle.  \n\n## Ce qui reste incertain\n\n- L’ampleur exacte du potentiel exploitable à grande échelle reste à préciser, notamment en fonction des contraintes géographiques, climatiques et technologiques.  \n- Les performances futures des matériaux photovoltaïques, ainsi que les limites théoriques d’efficacité de conversion, font encore l’objet de recherches actives.  \n- L’impact environnemental global des installations solaires (usage du sol, matériaux de fabrication, fin de vie) nécessite des études complémentaires pour quantifier les bénéfices et les coûts sur le long terme.  \n\n## Limites et controverses éventuelles\n\n- **Intermittence** : la disponibilité du rayonnement solaire varie selon le jour, la saison et les conditions météorologiques, ce qui impose des solutions de stockage ou de complémentarité avec d’autres sources d’énergie.  \n- **Utilisation du territoire** : les grandes centrales solaires peuvent occuper des surfaces importantes, soulevant des débats sur la conciliation entre production d’énergie et préservation des espaces naturels ou agricoles.  \n- **Coûts et rendements** : les premiers dispositifs présentaient des rendements faibles et des coûts élevés ; bien que les technologies se soient améliorées, le rapport coût‑efficacité reste un sujet de discussion, surtout dans les régions où le rayonnement solaire est moins intense.  \n\n## Conclusion\n\nL’énergie solaire, en tant que composante majeure du bilan énergétique de la Terre, alimente directement et indirectement la plupart des processus naturels et des filières énergétiques humaines. Les connaissances établies décrivent clairement son rôle fondamental dans le cycle de l’eau, le vent, la photosynthèse et les formes d’énergie dérivées. Les avancées historiques, depuis les premières expériences de concentration jusqu’à la découverte de l’effet photovoltaïque, ont posé les bases d’une exploitation moderne sous forme d’électricité et de chaleur.  \n\nNéanmoins, plusieurs aspects restent à approfondir : le potentiel d’exploitation à grande échelle, les limites d’efficacité des matériaux, ainsi que les impacts environnementaux et sociétaux des installations. Les débats portent principalement sur la gestion de l’intermittence, l’optimisation de l’usage du territoire et la compétitivité économique.\n\n## Sources\n- Wikipédia (fr) — Énergie solaire — https://fr.wikipedia.org/wiki/%C3%89nergie_solaire\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 3,
-      "nb_mots": 1451,
-      "matiere_source": "fine",
+      "mode": "approfondi",
+      "titre": "Les batteries lithium-ion : principe, avantages et mécanismes électrochimiques",
+      "contenu_markdown": "## Introduction\nLes batteries lithium-ion sont devenues incontournables dans notre quotidien, alimentant smartphones, ordinateurs portables, véhicules électriques et même certains systèmes de stockage d’énergie à grande échelle. Leur succès repose sur des performances supérieures à celles des technologies précédentes, comme les batteries nickel-hydrure métallique. Mais comment fonctionnent-elles exactement ? Quels sont leurs atouts et leurs limites ? Pour comprendre leur rôle central dans la transition énergétique, il faut d’abord saisir leur principe de base et leur évolution historique.\n\n---\n\n## Pourquoi le sujet est important\nLes batteries lithium-ion occupent une place majeure dans l’électrification des transports et le développement des énergies renouvelables. Leur **énergie massique** – c’est-à-dire la quantité d’énergie stockée par unité de masse – est **deux à cinq fois supérieure** à celle des batteries nickel-hydrure métallique, ce qui permet d’alléger les appareils et d’augmenter leur autonomie. De plus, elles ne souffrent **pas d’effet mémoire** (phénomène où une recharge partielle réduit la capacité de la batterie), et leur **auto-décharge** (perte de charge lorsqu’elles ne sont pas utilisées) est faible.\n\nAujourd’hui, elles sont au cœur des stratégies de réduction des émissions de gaz à effet de serre, notamment dans les véhicules électriques, où elles sont couplées à des énergies renouvelables pour optimiser l’efficacité énergétique.\n\n---\n\n## Explication du phénomène : une révolution électrochimique\nL’histoire de la batterie lithium-ion est celle d’une **collaboration scientifique internationale**, couronnée par le **prix Nobel de chimie 2019** attribué à trois pionniers :\n- **Stanley Whittingham** (années 1970) a conçu la première batterie au lithium, financée initialement par le groupe pétrolier Exxon dans un contexte de crise énergétique.\n- **John B. Goodenough** a amélioré le prototype en remplaçant les électrodes en sulfure de titane par un **oxyde de cobalt**, augmentant ainsi l’efficacité et rendant la commercialisation envisageable.\n- **Akira Yoshino** (1986) a finalisé la version moderne en remplaçant le lithium pur – hautement réactif – par du **coke de pétrole** dans l’anode, ce qui a permis d’alléger la batterie et d’en améliorer la stabilité et la durée de vie.\n\nCes innovations ont permis de passer d’un prototype de laboratoire à une technologie fiable, utilisée aujourd’hui dans presque tous les appareils électroniques portables.\n\n---\n\n## Fonctionnement et mécanismes électrochimiques\nAu cœur de la batterie lithium-ion se trouve un **principe électrochimique** basé sur le déplacement réversible des **ions lithium (Li⁺)** entre deux électrodes :\n- **La cathode** (électrode positive) est généralement un **oxyde métallique** (comme le dioxyde de cobalt et de lithium, LiCoO₂, ou des combinaisons avec du manganèse, du nickel et du cobalt, comme les matériaux NMC).\n- **L’anode** (électrode négative) est en **graphite**, un matériau capable d’absorber les ions lithium lors de la charge.\n- **L’électrolyte**, un liquide ou gel conducteur d’ions, est composé d’un **sel de lithium (LiPF₆)** dissous dans des **carbonates organiques** (éthylène, propylène, diméthyle). Cet électrolyte doit être **aprotique** (sans protons H⁺) pour éviter la dégradation des électrodes et protéger le graphite.\n\n## Le cycle de charge et de décharge\nLors de la **décharge** (quand la batterie alimente un appareil) :\n- Les ions lithium **quittent le graphite** de l’anode et migrent vers la cathode, où ils s’insèrent dans la structure de l’oxyde métallique.\n- Les électrons circulent dans le circuit externe, produisant du courant électrique.\n\nLors de la **charge** (quand la batterie est rechargée) :\n- Un courant électrique inverse le processus : les ions lithium **repartent de la cathode** pour se réinsérer dans le graphite de l’anode.\n\n## Limites physiques et sécurité\nCe mécanisme réversible a des **limites** :\n- Une **surcharge** (tension supérieure à 5,2 V) peut entraîner la formation d’**oxyde de cobalt(IV) (CoO₂)**, instable et potentiellement dangereux.\n- Une **décharge trop profonde** (tension trop basse) risque d’endommager la structure du graphite ou de l’oxyde métallique.\n- Pour éviter ces risques, les batteries intègrent un **système de gestion électronique (BMS)** qui contrôle la tension, le courant et l’équilibrage des cellules.\n\nLes batteries lithium-ion modernes, notamment celles utilisées dans l’aéronautique, les véhicules hybrides ou les systèmes de stockage d’énergie (comme celui de 20 MWh installé par EDF Énergies nouvelles à McHenry, Illinois), peuvent durer **jusqu’à quinze ans** grâce à des chimies optimisées et une gestion électronique précise.\n\n## Données et résultats scientifiques\n\n- **Énergie massique** : les accumulateurs lithium‑ion offrent une énergie massique deux à cinq fois supérieure à celle du nickel‑hydrure métallique.  \n- **Coût** : entre 2000 et 2011, le prix des batteries lithium‑ion a été divisé par près de dix.  \n- **Tension nominale** : chaque cellule possède une tension nominale de 3,6 V ou 3,7 V selon la chimie utilisée.  \n- **Durée de vie** : certains accumulateurs industriels de grande puissance peuvent atteindre une durée de vie de quinze ans grâce à une chimie améliorée et à une gestion électronique optimisée.  \n- **Applications à grande échelle** : EDF Énergies nouvelles a installé en Illinois un système de 20 MWh de batteries lithium‑ion pour la régulation du réseau haute tension. Les sondes spatiales *Galileo* utilisent des batteries prévues pour douze ans de service.  \n\nLes données chiffrées détaillées (par exemple, capacité en Ah, nombre de cycles de charge‑décharge, courants admissibles) sont présentées dans les publications de référence et les fiches techniques des fabricants.\n\n## Ce que les scientifiques savent\n\n- **Principe de fonctionnement** : le stockage repose sur le déplacement réversible des ions lithium entre une cathode (souvent un oxyde de cobalt, de manganèse ou de nickel‑manganèse‑cobalt) et une anode en graphite, le tout immergé dans un électrolyte aprotique à base de sel de lithium.  \n- **Avantages reconnus** : énergie massique élevée, absence d’effet mémoire, auto‑décharge relativement faible, et possibilité d’ajuster la chimie pour privilégier la densité d’énergie (ex. LiCoO₂) ou la densité de puissance et la longévité (ex. LiFePO₄, NMC).  \n- **Gestion de sécurité** : un système de gestion de batterie (BMS) est indispensable pour éviter les surcharges, les décharges profondes et l’équilibrage des tensions entre les cellules, limitant ainsi les risques d’incendie ou d’explosion.  \n- **Impact sur la mobilité** : les chimies NMC et leurs dérivés sont largement employées dans les véhicules électriques, contribuant à la réduction des émissions de CO₂ lorsqu’ils sont combinés à des sources d’énergie renouvelable.  \n\n## Ce qui reste incertain\n\n- **Recyclage et récupération** : les procédés économiques et écologiquement viables pour récupérer les métaux critiques (cobalt, nickel, lithium) à grande échelle sont encore en cours de développement.  \n\n## Limites et controverses éventuelles\n\n- **Sécurité** : malgré le BMS, les courants de charge et de décharge admissibles restent plus faibles que pour certaines autres technologies, et des incidents de surchauffe ou d’explosion ont été rapportés, surtout en cas de mauvaise conception ou d’utilisation hors spécifications.  \n- **Approvisionnement en matériaux** : la dépendance aux métaux de transition (cobalt, nickel) soulève des questions géopolitiques et environnementales, bien que des alternatives (phosphate de fer, chimies à faible teneur en cobalt) soient en cours d’optimisation.  \n- **Coût versus performance** : la réduction du prix observée entre 2000 et 2011 a ralenti ces dernières années ; le compromis entre densité d’énergie, durée de vie et coût reste un sujet de débat parmi les chercheurs et les industriels.  \n\n## Conclusion\n\nLes accumulateurs lithium‑ion constituent aujourd’hui une technologie mature, caractérisée par une énergie massique élevée, une tension nominale stable et une large gamme d’applications, du portable aux véhicules électriques et aux systèmes de stockage d’énergie à grande échelle. Les recherches en cours visent à améliorer la longévité, la sécurité et le recyclage, afin de consolider le rôle central des batteries lithium‑ion dans la transition énergétique.\n\n## Sources\n- Wikipédia (fr) — Accumulateur lithium-ion — https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 5,
+      "nb_mots": 1269,
+      "sujet_id": "batterie-lithium",
+      "origine": "encyclopedie",
+      "matiere_source": "suffisante",
       "textes_sources_audit": [
         {
-          "source": "Nature News",
-          "titre": "Jon Clardy obituary: virtuosic detective of natural molecules",
-          "resume": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4 He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology."
-        },
-        {
           "source": "Wikipédia (fr)",
-          "titre": "Énergie solaire",
-          "resume": "L'énergie solaire est la fraction de l'énergie électromagnétique provenant du Soleil, traversant l’atmosphère qui en absorbe une partie, et parvenant à la surface de la Terre.\nL'énergie solaire est à l'origine du cycle de l'eau, du vent et de la photosynthèse réalisée par le règne végétal, dont dépend le règne animal via les chaînes alimentaires. Le Soleil est à l'origine de la plupart des énergies sur Terre, à l'exception de l'énergie nucléaire et de la géothermie profonde.\nLes sources d'énergie issues indirectement de l'énergie solaire sont notamment l'énergie hydraulique, dérivée de l'énergie cinétique de l'eau dont le cycle dépend de l'énergie thermique du Soleil ; l'énergie éolienne, provenant de l'énergie cinétique du vent, lui-même lié à l'échauffement et à l'évaporation de l'eau générés par le Soleil, la rotation de la Terre et la force de Coriolis ; l'énergie hydrolienne et l'énergie des vagues, liées aux mouvements des océans et des cours d'eau ; le bois énergie et l'énergie de la biomasse ainsi que la géothermie de très basse température, provenant des couches superficielles du sol réchauffées par le Soleil. L'énergie solaire est ainsi l'une des principales formes d'énergies renouvelables. On peut ajouter, à des échelles de temps plus longues, les combustibles fossiles, provenant de matières organiques créées par photosynthèse (charbon, pétrole, gaz naturel…) auxquelles s'ajoute l'énergie biochimique de la matière organique vivante.\nCet article traite de l'énergie produite par l'homme en captant le rayonnement solaire, principalement sous forme d'électricité ou d'énergie thermique.\n\nHistoire\n\nAvant la découverte de l'effet photovoltaïque\nL'utilisation de l'énergie solaire remonte à l'Antiquité, alors que les Grecs allument la flamme olympique grâce à un système de miroirs concentrant les rayons du Soleil, appelé skaphia.\nLes applications pratiques apparaissent au XVIIe siècle. Le Français Salomon de Caus construit en 1615 une pompe solaire, grâce à l'utilisation d'air chauffé par le rayonnement solaire. François Villette, opticien au château de Versailles, conçoit un miroir en bronze (appelé « miroir ardent ») d'un mètre de diamètre, grâce auquel il fait des démonstrations de fusion d'objets.\nEn 1747, Georges-Louis Leclerc de Buffon expérimente un miroir qui concentre la lumière du Soleil en un point focal. Il arrive à faire fondre un morceau d'argent (soit plus de 1 044 °C). Dans les années 1780, Horace Bénédict de Saussure invente un instrument de mesure lui permettant d'étudier les effets calorifiques des rayons du Soleil qu'il nomme « hélio thermomètre ». Cet instrument utilise l'effet de serre obtenu par un vitrage placé au-dessus d'un absorbeur dans un caisson isolé. Il crée ainsi un capteur solaire thermique à basse température. À la fin du XVIIIe siècle, grâce à une lentille à liquide qui concentre les rayons solaires, Antoine Lavoisier construit un four solaire qui atteint la température de 1 800 °C.\nLes années 1870-1880 voient en France l'émergence d'un premier « imaginaire solaire », selon les termes de l'historien des techniques François Jarrige. L'ingénieur français Augustin Mouchot est l'inventeur en 1868 d'un des premiers moteurs solaires. Son travail est présenté à Napoléon III et il publie un ouvrage dans lequel il « invente » intellectuellement les usages modernes de l'énergie solaire. Il perfectionne son moteur grâce à des fonds publics et un séjour en Algérie au titre de l’instruction publique. Son grand réflecteur, exposé au palais du Trocadéro lors de l'Exposition universelle de 1878, permet de chauffer de l'eau grâce à des réflecteurs solaires et de « faire travailler cette vapeur ». Pionnier reconnu notamment par l’Académie des sciences, il bénéficie d’une audience internationale et travaille également sur la cuisson solaire.\n\nDécouverte de l'effet photovoltaïque\nLa conversion de la lumière en électricité, exploitant l'effet photovoltaïque, est découverte par Edmond Becquerel en 1839.\nIl faut attendre près d'un siècle pour que les scientifiques approfondissent et exploitent ce phénomène physique. En 1875, Werner von Siemens publie un article sur l'effet photovoltaïque dans les semi-conducteurs ; en 1887, Heinrich Hertz présente sa compréhension du phénomène dans les Annalen der Physik.\nEntre la fin du XIXe siècle et le milieu du XXe, les essais de plusieurs chercheurs restent infructueux, en raison de faibles rendements et de coûts prohibitifs."
+          "titre": "Accumulateur lithium-ion",
+          "resume": "Une batterie lithium-ion, ou accumulateur lithium-ion, est un type d'accumulateur lithium.\nSes principaux avantages sont une énergie massique élevée (deux à cinq fois plus que le nickel-hydrure métallique par exemple) ainsi que l'absence d'effet mémoire. Enfin, l'auto-décharge est relativement faible par rapport à d'autres accumulateurs.\nLes batteries lithium-ion, dont le coût a été divisé par près de dix en onze ans (2000-2011), sont largement utilisés dans l'électrification des transports.\n\nHistorique\nCommercialisée pour la première fois par Sony Energitech en 1991, la batterie lithium-ion occupe aujourd'hui une place prédominante sur le marché de l'électronique portable.\nLe prix Nobel de chimie 2019 a été attribué aux innovateurs de la batterie lithium-ion : l’Anglais Stanley Whittingham, l’Américain John B. Goodenough et le Japonais Akira Yoshino. Stanley Whittingham est à l’origine de la toute première batterie au lithium, conçue dans les années 1970 avec le soutien financier du groupe pétrolier Exxon, inquiété par la crise pétrolière, qui finit par interrompre ses subventions au sortir de cette crise. John Goodenough modifie le prototype de Stanley Whittingham en remplaçant les électrodes en sulfure de titane par de l’oxyde de cobalt, rendant la batterie au lithium plus efficace et permettant d'envisager une commercialisation. En 1986, le Japonais Akira Yoshino la perfectionne en abandonnant le lithium pur dans l’anode, le remplaçant avec du coke de pétrole, ce qui permet à la fois d’alléger la batterie, de gagner en stabilité et en longévité.\nLes accumulateurs lithium-ion peuvent être conçus pour optimiser la densité d'énergie ou la densité de puissance. Les appareils électroniques portables utilisent principalement des batteries lithium-polymère (avec un gel de polymère comme électrolyte), une cathode en dioxyde de cobalt et de lithium (LiCoO2) et une anode en graphite, offrent une densité d'énergie élevée. Le phosphate de fer et de lithium (LiFePO4), l'oxyde de manganèse et de lithium (LiMn2O4 à structure spinelle, ou matériaux à structure lamellaire riches en lithium de type Li2MnO3, LMR-NMC), et l'oxyde de nickel, de manganèse, de cobalt et de lithium (LiNiMnCoO2 ou NMC) peuvent avoir des durées de vie plus longues et des taux de décharge plus élevés. Les NMC et leurs dérivés sont largement utilisés dans l'électrification des transports, une des principales technologies (combiné avec les énergies renouvelables) pour réduire les émissions de gaz à effet de serre par les  véhicules.\n\nPrincipe de fonctionnement\n\nAspect microscopique\nLa batterie lithium-ion est basée sur l'échange réversible de l'ion lithium entre une électrode positive (la cathode), le plus souvent un oxyde de métal de transition lithié (dioxyde de cobalt ou de manganèse) et une électrode négative (l'anode) en graphite (sphère MCMB). L'emploi d'un électrolyte aprotique (un sel LiPF6 dissous dans un mélange de carbonate d'éthylène, de carbonate de propylène ou de carbonate de diméthyle) est obligatoire pour éviter de dégrader les électrodes très réactives et passiver l'électrode négative à base de graphite.\nLa tension nominale d’un élément Li-ion est de 3,6 ou 3,7 V selon la technologie.\nCette équivalence un élément Li-ion = trois éléments Ni-MH est intéressante car elle permet parfois une substitution (du Li-ion par du Ni-MH uniquement, l'inverse pouvant s'avérer catastrophique). Le Ni-MH est d'une utilisation plus sûre, notamment lors de la charge.\nLes problèmes de sécurité imposent d'intégrer un système électronique de gestion embarqué (BMS), qui empêche une charge ou décharge trop profonde et permet l'équilibrage des tensions entre éléments dans les batteries constituées de plusieurs éléments en série ; à défaut, le danger peut aller jusqu'à l'explosion de la batterie. Les courants de charge et de décharge admissibles sont aussi plus faibles qu'avec d'autres technologies.\nCependant, certains accumulateurs Li-ion industriels de grande puissance (plusieurs centaines de watts par élément) durent jusqu'à quinze ans, grâce à une chimie améliorée et une gestion électronique optimisée. Ils sont utilisés en aéronautique, dans les véhicules hybrides et électriques, les systèmes de secours, les navires, etc. EDF Énergies nouvelles a mis en service un ensemble de batterie Li-Ion de 20 MWh à McHenry (Illinois), destiné à réguler le réseau haute tension pour le compte de l'opérateur PJM Interconnection. Les sondes spatiales Galileo par exemple sont équipées de batteries Li-ion prévues pour douze ans. L'utilisation de la technique Li-ion à ces échelles de puissance n'en était qu'à ses débuts dans les années 2000.\n\nAspect microscopique : électrochimie\nLes réactions électrochimiques permettant le fonctionnement d'un accumulateur forcent le déplacement d'ions lithium d'une électrode vers l'autre. En phase de décharge, l'ion Li+ est libéré par une matrice de graphite pour laquelle il a peu d'affinité et se déplace vers un oxyde de cobalt avec lequel il a une grande affinité. Lors de la charge, l'ion Li+ est relâché par l'oxyde de cobalt et va s'insérer dans la phase graphitique.\nLors de la décharge de l'accumulateur, cela se traduit par les équations chimiques suivantes :\nà l'électrode (+) :\n\nà l'électrode (-) :\n\nLe processus de décharge est limité par la sursaturation de l'oxyde de cobalt et la production d'oxyde de lithium Li2O qui n'est plus susceptible de restituer l'ion Li+ :\n\nLors de la charge, les équations sont à considérer dans l'autre sens.\nUne surcharge de 5,2 V conduit à la synthèse d'oxyde de cobalt(IV) CoO2."
         }
-      ],
-      "nb_mots_decouverte": 205,
-      "nb_mots_approfondi": 1238,
-      "sujet_id": "energie-solaire",
-      "origine": "encyclopedie"
+      ]
     },
     "citation": {
-      "texte": "Ce n'est pas parce que les choses sont difficiles que nous n'osons pas ; c'est parce que nous n'osons pas qu'elles sont difficiles.",
-      "auteur": "Sénèque",
-      "source": "Lettres à Lucilius, 104",
-      "annee": 65
+      "texte": "L'homme est condamné à être libre.",
+      "auteur": "Jean-Paul Sartre",
+      "source": "L'existentialisme est un humanisme",
+      "annee": 1946
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 8.2,
-          "temperature_max": 14.4,
-          "temperature_min": 7.8,
+          "temperature_actuelle": 8.4,
+          "temperature_max": 14.9,
+          "temperature_min": 7.9,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 5.4,
-          "vent_max_kmh": 10.0,
-          "rafales_max_kmh": 16.2,
+          "vent_kmh": 2.6,
+          "vent_max_kmh": 10.5,
+          "rafales_max_kmh": 15.5,
           "weather_code": 0,
           "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 8.2,
-              "temperature_max": 13.5,
+              "temperature_min": 8.4,
+              "temperature_max": 13.8,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 5,
@@ -274,54 +276,8 @@
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.4,
-              "temperature_max": 14.4,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Soir",
-              "temperature_min": 8.5,
-              "temperature_max": 12.5,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            }
-          ],
-          "alertes": []
-        },
-        {
-          "ville": "Cannes",
-          "temperature_actuelle": 7.8,
-          "temperature_max": 14.1,
-          "temperature_min": 7.8,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 6.2,
-          "vent_max_kmh": 11.2,
-          "rafales_max_kmh": 12.6,
-          "weather_code": 0,
-          "description": "ciel dégagé",
-          "periodes": [
-            {
-              "label": "Matin",
-              "temperature_min": 7.8,
-              "temperature_max": 13.0,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Après-midi",
               "temperature_min": 13.5,
-              "temperature_max": 14.1,
+              "temperature_max": 14.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 7,
@@ -330,11 +286,57 @@
             },
             {
               "label": "Soir",
-              "temperature_min": 9.0,
-              "temperature_max": 12.9,
+              "temperature_min": 8.9,
+              "temperature_max": 13.0,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 9.7,
+          "temperature_max": 14.4,
+          "temperature_min": 9.5,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 9.4,
+          "vent_max_kmh": 14.1,
+          "rafales_max_kmh": 18.0,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.7,
+              "temperature_max": 13.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 11,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.5,
+              "temperature_max": 14.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.0,
+              "temperature_max": 13.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
               "weather_code": 0,
               "description": "ciel dégagé"
             }
@@ -343,21 +345,21 @@
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 5.5,
-          "temperature_max": 12.7,
-          "temperature_min": 5.4,
+          "temperature_actuelle": 6.4,
+          "temperature_max": 12.6,
+          "temperature_min": 5.8,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 6.4,
+          "vent_kmh": 6.3,
           "vent_max_kmh": 6.6,
-          "rafales_max_kmh": 9.7,
+          "rafales_max_kmh": 10.4,
           "weather_code": 0,
           "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 5.5,
-              "temperature_max": 11.2,
+              "temperature_min": 5.8,
+              "temperature_max": 11.4,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 6,
@@ -366,44 +368,44 @@
             },
             {
               "label": "Après-midi",
-              "temperature_min": 10.7,
-              "temperature_max": 12.7,
+              "temperature_min": 10.5,
+              "temperature_max": 12.6,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 4,
+              "vent_max_kmh": 5,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 7.1,
-              "temperature_max": 9.6,
+              "temperature_min": 6.6,
+              "temperature_max": 9.7,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 6,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "weather_code": 2,
+              "description": "partiellement nuageux"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Grasse",
-          "temperature_actuelle": 5.5,
-          "temperature_max": 12.4,
-          "temperature_min": 5.1,
+          "temperature_actuelle": 5.8,
+          "temperature_max": 11.5,
+          "temperature_min": 5.3,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 7.8,
-          "vent_max_kmh": 8.7,
-          "rafales_max_kmh": 8.6,
+          "vent_kmh": 8.7,
+          "vent_max_kmh": 9.2,
+          "rafales_max_kmh": 16.2,
           "weather_code": 0,
           "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 5.1,
-              "temperature_max": 10.6,
+              "temperature_min": 5.4,
+              "temperature_max": 10.4,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 9,
@@ -412,119 +414,123 @@
             },
             {
               "label": "Après-midi",
-              "temperature_min": 11.0,
-              "temperature_max": 12.4,
+              "temperature_min": 9.4,
+              "temperature_max": 11.5,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 2,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 5,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
             },
             {
               "label": "Soir",
-              "temperature_min": 7.0,
-              "temperature_max": 9.4,
+              "temperature_min": 6.3,
+              "temperature_max": 8.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 8,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "weather_code": 1,
+              "description": "plutôt dégagé"
             }
           ],
           "alertes": []
         }
       ],
-      "temperature_max_zone": 14.4,
-      "temperature_min_zone": 5.1,
+      "temperature_max_zone": 14.9,
+      "temperature_min_zone": 5.3,
       "probabilite_pluie_max_pct": 0,
-      "vent_max_kmh": 11.2,
+      "vent_max_kmh": 14.1,
       "description_dominante": "ciel dégagé",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 5.1,
-          "temperature_max": 13.5,
+          "temperature_min": 5.4,
+          "temperature_max": 13.8,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 9,
+          "vent_max_kmh": 11,
           "weather_code": 0,
           "description": "ciel dégagé"
         },
         {
           "label": "Après-midi",
-          "temperature_min": 10.7,
-          "temperature_max": 14.4,
+          "temperature_min": 9.4,
+          "temperature_max": 14.9,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 8,
+          "vent_max_kmh": 7,
           "weather_code": 0,
           "description": "ciel dégagé"
         },
         {
           "label": "Soir",
-          "temperature_min": 7.0,
-          "temperature_max": 12.9,
+          "temperature_min": 6.3,
+          "temperature_max": 13.0,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 8,
+          "vent_max_kmh": 10,
           "weather_code": 0,
           "description": "ciel dégagé"
         }
       ],
       "alertes": [],
-      "resume": "Ciel dégagé toute la journée, de 5° à 14°."
+      "resume": "Ciel dégagé toute la journée, de 5° à 15°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "Pride and Prejudice",
-      "auteur": "Jane Austen",
-      "annee": 1813,
+      "oeuvre": "A Scandal in Bohemia",
+      "auteur": "Arthur Conan Doyle",
+      "annee": 1891,
       "segments": [
         {
-          "t": "It is a truth universally acknowledged",
-          "g": "reconnue de tous"
+          "t": "To Sherlock Holmes she is always the woman. I have seldom",
+          "g": "rarement"
         },
         {
-          "t": ", that a single man in possession of a good fortune, must be in want of",
-          "g": "qui a besoin de"
+          "t": " heard him mention her under any other name. In his eyes she eclipses",
+          "g": "éclipse"
         },
         {
-          "t": " a wife. However little known",
-          "g": "Si peu connus soient"
+          "t": " and predominates",
+          "g": "domine"
         },
         {
-          "t": " the feelings or views of such a man may be on his first entering a neighbourhood",
-          "g": "le voisinage"
+          "t": " the whole of her sex. It was not that he felt any emotion akin to",
+          "g": "apparenté à"
         },
         {
-          "t": ", this truth is so well fixed",
-          "g": "solidement ancrée"
+          "t": " love for Irene Adler. All emotions, and that one particularly, were abhorrent",
+          "g": "odieuses"
         },
         {
-          "t": " in the minds of the surrounding families, that he is considered the rightful property",
-          "g": "propriété légitime"
+          "t": " to his cold, precise but admirably balanced mind. He was, I take it",
+          "g": "je suppose"
         },
         {
-          "t": " of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last",
-          "g": "enfin louée"
+          "t": ", the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position",
+          "g": "position déplacée"
         },
         {
-          "t": "?\" Mr. Bennet replied that he had not. \"But it is,\" returned she",
-          "g": "répliqua-t-elle"
+          "t": ". He never spoke of the softer passions, save with",
+          "g": "sauf avec"
         },
         {
-          "t": "; \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer",
-          "g": "ne répondit rien"
+          "t": " a gibe",
+          "g": "la raillerie"
+        },
+        {
+          "t": " and a sneer",
+          "g": "le ricanement"
         },
         {
           "t": ".",
           "g": null
         }
       ],
-      "texte_glose": "It is a truth universally acknowledged (= reconnue de tous), that a single man in possession of a good fortune, must be in want of (= qui a besoin de) a wife. However little known (= Si peu connus soient) the feelings or views of such a man may be on his first entering a neighbourhood (= le voisinage), this truth is so well fixed (= solidement ancrée) in the minds of the surrounding families, that he is considered the rightful property (= propriété légitime) of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last (= enfin louée)?\" Mr. Bennet replied that he had not. \"But it is,\" returned she (= répliqua-t-elle); \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer (= ne répondit rien)."
+      "texte_glose": "To Sherlock Holmes she is always the woman. I have seldom (= rarement) heard him mention her under any other name. In his eyes she eclipses (= éclipse) and predominates (= domine) the whole of her sex. It was not that he felt any emotion akin to (= apparenté à) love for Irene Adler. All emotions, and that one particularly, were abhorrent (= odieuses) to his cold, precise but admirably balanced mind. He was, I take it (= je suppose), the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position (= position déplacée). He never spoke of the softer passions, save with (= sauf avec) a gibe (= la raillerie) and a sneer (= le ricanement)."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Attentat de Trappes : des avocats de victimes et de leurs proches demandent aux élus RN de ne pas se rendre à l'hommage national prévu vendredi."
+      "resume_1_phrase": "À la une : Présidentielle : Raphaël Glucksmann, un candidat pas très «jupitérien»."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -565,12 +571,6 @@
         "provider": "groq",
         "erreur": null,
         "essais_echoues": 1
-      },
-      "science_d": {
-        "genere_par_llm": true,
-        "provider": "mistral",
-        "erreur": null,
-        "essais_echoues": 1
       }
     },
     "_bloc": {
@@ -589,5 +589,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-04T06:10:49.443222+01:00"
+  "debut_run": "2026-12-07T06:10:40.567908+01:00"
 }
