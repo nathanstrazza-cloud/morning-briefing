@@ -1,0 +1,599 @@
+{
+  "date": "2026-12-08",
+  "derniere_mise_a_jour": "2026-12-08T06:14:32.564455+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictualité avec les journalistes lors d’un grand oral devant la presse",
+          "resume": "A l’invitation de l’Association de la presse présidentielle, huit candidats à l’élection ont défendu, lundi, à Paris, leurs conceptions de la liberté d’informer, de l’indépendance des journalistes et du pluralisme des médias.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "20 Minutes",
+            "France Info",
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Volodymyr Zelensky se dit «inquiet» d’une possible victoire de Marine Le Pen",
+          "resume": "Le président ukrainien a jugé ce lundi 7 novembre «dangereuse» pour son pays la possible arrivée à l’Elysée de la candidate d’extrême droite.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Présidentielle : l’heure de la décantation, par Serge July",
+          "resume": "A quatre mois du premier tour de l’élection suprême, quatre candidats, Jean-Luc Mélenchon, Raphaël Glucksmann, David Lisnard et Marine Le Pen, semblent se détacher et seront difficiles à concurrencer.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Une dizaine de personnes portées disparues en Equateur après des inondations dévastatrices liées à El Niño",
+          "resume": "Les fortes pluies qui ont commencé vendredi ont fait jusqu'à présent quatre morts, détruit des routes et provoqué l'effondrement de bâtiments à San Vicente, dans l'ouest de ce petit pays d'Amérique du Sud.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
+          "resume": "Le président du Rassemblement national a affirmé que le parti trancherait \"dans les toutes prochaines heures\" sa position si Sébastien Lecornu utilisait le 49.3 pour faire adopter un texte budgétaire, mais a laissé entendre qu'il ne censurerait pas le gouvernement.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Guerre en Ukraine : l’administration Trump menace de suspendre l’aide américaine en cas de shutdown",
+          "resume": "Le Pentagone se prépare à ne plus soutenir Kiev si le Congrès ne parvient pas à éviter une paralysie budgétaire avant vendredi.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "20 Minutes",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "L’Allemagne à la veille d’un scrutin historique qui pourrait porter au pouvoir le premier dirigeant régional issu de l’extrême droite",
+          "resume": "Le candidat d'Alternative für Deutschland pourrait devenir « ministre-président » du Land de Saxe-Anhalt après sa victoire aux élections régionales du 6 septembre.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "En Syrie, les ambitions contrariées du Parlement de l’ère post-Assad, deux ans après la fuite de l’ancien dictateur",
+          "resume": "Les députés syriens peinent à réformer l’arsenal législatif hérité de la dictature en raison de leurs faibles prérogatives et de la concentration du pouvoir présidentiel.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "Le Monde",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : Offensives, frappes en profondeur… Kiev reprend des couleurs face à la Russie sur le front",
+          "resume": "L’armée ukrainienne a mené plusieurs opérations offensives cette année et repris du terrain aux Russes.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Gambie : le président Barrow réélu pour cinq ans, l'emploi sera une \"priorité\"",
+          "resume": "Adama Barrow a été réélu avec 39 % des voix, et ses soutiens attendent des actions concrètes contre le chômage et la pauvreté.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "A Gaza, les inondations font des ravages dans les camps de réfugiés",
+          "resume": "Des pluies diluviennes et des vents violents ont inondé ou endommagé plus de 100 000 tentes abritant des Palestiniens déplacés, tandis que l’aide matérielle peine à arriver.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Guerre entre l’Iran et les Etats-Unis : « Il faut un règlement définitif du conflit »",
+          "resume": "Le ministre des Affaires étrangères iranien a réitéré ses conditions pour un accord avec Washington lors du Forum de Doha, tandis que les tirs iraniens contre les navires dans le détroit d’Ormuz font craindre une escalade.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "En Ethiopie, l’échec de l’offensive rebelle renforce le pouvoir du premier ministre Abiy Ahmed",
+          "resume": "Les troupes éthiopiennes ont repris plusieurs positions stratégiques, dont Makalé, capitale de la région du Tigré, après plus de deux mois de conflit.",
+          "pourquoi_important": "Cette victoire militaire consolide la position d'Abiy Ahmed et réduit l’influence des rebelles du Tigré.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde International"
+          ]
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "S&P 500",
+          "variation_pct": -1.02,
+          "explication": null
+        },
+        {
+          "nom": "Nasdaq",
+          "variation_pct": -1.49,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "football",
+          "texte": "Sven Ulreich, doublure de Manuel Neuer au Bayern Munich depuis 2015, devrait jouer ce mardi en Ligue des champions contre le Slavia Prague en raison de la blessure de Neuer et de la commotion de Jonas Urbig."
+        },
+        {
+          "sport": "football",
+          "texte": "Privés de huit cadres, le Bayern Munich doit improviser son onze pour la sixième journée de Ligue des champions contre le Slavia Prague, avec Sven Ulreich pressenti dans les buts tandis que Manuel Neuer reste forfait et Jonas Urbig est incertain."
+        },
+        {
+          "sport": "football",
+          "texte": "Vitinha ne manque aucun match de Ligue des champions."
+        },
+        {
+          "sport": "natation",
+          "texte": "Léon Marchand et l'Américaine Kate Douglass ont remporté de nombreux titres et records mondiaux ainsi que des prize‑money substantiels aux Championnats du monde petit bassin."
+        },
+        {
+          "sport": "autres",
+          "texte": "Les détails des rencontres de qualification pour l'Euro 2028 de la Northern Ireland et de la République d'Irlande ont été confirmés."
+        },
+        {
+          "sport": "autres",
+          "texte": "Anthony Crolla estime que les jumeaux gallois Garan et Ioan Croft peuvent s'attendre à une année potentiellement riche en combats de titre."
+        },
+        {
+          "sport": "autres",
+          "texte": "L'Angleterre accueillera la finale de la Nations League l'été prochain, à condition de battre la Norvège en quart de finale en mars."
+        },
+        {
+          "sport": "athlétisme",
+          "texte": "Frehiwot Gesese, médaillée de bronze du 3000 m steeple aux championnats du monde U20 2024, a été retrouvée morte à son domicile, son mari étant considéré comme suspect."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Barcelona – Manchester City",
+          "competition": "Ligue des champions",
+          "date_iso": "2026-12-08T20:00:00+00:00",
+          "date_texte": "mardi 8 décembre à 21h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Golden State Warriors – Denver Nuggets",
+          "competition": "NBA",
+          "date_iso": "2026-12-11T03:00:00+00:00",
+          "date_texte": "vendredi 11 décembre à 4h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "decouverte",
+      "titre": "Un vaccin personnalisé contre le mélanome ouvre des perspectives majeures en cancérologie",
+      "contenu_markdown": "Des résultats prometteurs obtenus avec un vaccin personnalisé contre le mélanome, un type de cancer de la peau, pourraient marquer un tournant dans la lutte contre certaines formes de cancer. Publié dans *Nature* le 7 décembre 2026, cet article souligne que cette approche pourrait initier une nouvelle ère en médecine oncologique, à condition que les défis de développement, de production et d’accès soient relevés pour en faire un traitement accessible au plus grand nombre.\n\n## Un vaccin adapté à chaque patient\nCette personnalisation repose sur l’analyse des cellules cancéreuses pour identifier des protéines ou des signaux propres à la tumeur, permettant au système immunitaire de mieux les reconnaître et de les attaquer.\n\n## Pourquoi cette découverte est-elle importante ?\nLes résultats observés suggèrent une efficacité notable dans la réduction des tumeurs chez certains patients, ce qui pourrait compléter ou améliorer les traitements existants, comme l’immunothérapie ou la chirurgie. Cependant, cette avancée soulève aussi des questions cruciales :\n- **Comment produire ces vaccins à grande échelle** tout en gardant un coût abordable ?\n- **Comment garantir un accès équitable** dans les systèmes de santé aux ressources limitées ?\n\n## Des défis à surmonter\nSi les premiers résultats sont encourageants, leur application à grande échelle nécessite des adaptations majeures. Les protocoles de fabrication doivent être optimisés pour éviter les retards et les coûts excessifs.\n\nLes détails sur les mécanismes exacts du vaccin, les populations cibles et les résultats précis des essais sont à consulter dans l’article original de *Nature*. Cette découverte ouvre une voie prometteuse, mais son succès dépendra autant des progrès scientifiques que des solutions logistiques et éthiques mises en place.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03966-4\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Vaccination\n\n## Introduction\nLa vaccination est l’une des avancées médicales les plus déterminantes de l’histoire humaine. En introduisant dans l’organisme un agent antigénique affaibli ou inactivé, elle permet de stimuler le système immunitaire pour le préparer à combattre des maladies infectieuses. Cette méthode, à la fois simple dans son principe et complexe dans ses applications, repose sur une compréhension fine des défenses naturelles du corps. Son développement, marqué par des siècles d’observations empiriques puis de progrès scientifiques, a permis d’éradiquer des maladies autrefois dévastatrices et de sauver des millions de vies chaque année.\n\n## Pourquoi la vaccination est-elle importante ?\nLes bénéfices de la vaccination sont à la fois individuels et collectifs. **Sur le plan individuel**, elle protège les personnes vaccinées en leur offrant une immunité adaptative, c’est-à-dire une mémoire immunitaire capable de réagir rapidement et efficacement en cas d’exposition à un agent pathogène. **Sur le plan collectif**, elle contribue à la **immunité de groupe** (ou immunité collective), un phénomène où une proportion suffisante de la population est immunisée, réduisant ainsi la circulation du virus ou de la bactérie et protégeant même ceux qui ne peuvent pas être vaccinés (par exemple, les personnes immunodéprimées ou les nourrissons trop jeunes pour l’être).\n\nEn 2003 seule, elle aurait évité **plus de deux millions de décès** liés à des maladies comme la diphtérie, le tétanos, la coqueluche, la tuberculose ou la rougeole. Ces résultats en font l’une des **interventions sanitaires les plus efficaces et économiques** jamais mises en œuvre.\n\n## Explication du phénomène : comment fonctionne l’immunité acquise ?\nLe principe de la vaccination repose sur la **réaction immunitaire primaire**, un processus naturel que l’organisme utilise pour se défendre contre les agents infectieux. Lorsqu’un pathogène (virus, bactérie) pénètre dans le corps, le système immunitaire le détecte grâce à des **antigènes** – des molécules spécifiques présentes à sa surface.\n\n1. **Détection et activation** : Les cellules immunitaires, comme les lymphocytes B et T, identifient ces antigènes et déclenchent une réponse. Les lymphocytes B produisent des **anticorps**, des protéines capables de neutraliser le pathogène, tandis que les lymphocytes T coordonnent l’attaque ou détruisent directement les cellules infectées.\n2. **Mémoire immunitaire** : Une partie des lymphocytes B et T devient des **cellules mémoire**, capables de survivre des années, voire des décennies. Si le même pathogène réapparaît, ces cellules mémoire réagissent **plus rapidement et plus fortement**, limitant la maladie ou l’empêchant totalement.\n\nLa vaccination **mime une infection contrôlée** : elle expose l’organisme à un antigène **non dangereux** (atténué, inactivé ou synthétique), suffisant pour déclencher cette réaction immunitaire sans provoquer la maladie. Ainsi, lors d’une exposition réelle au pathogène, le système immunitaire est déjà préparé.\n\n## Fonctionnement et mécanismes des vaccins\nLes vaccins utilisent plusieurs stratégies pour présenter l’antigène au système immunitaire, adaptées à la nature du pathogène cible. Voici les principales méthodes, telles qu’elles ont été développées depuis les travaux fondateurs.\n\n## Vaccins à germes entiers atténués\nCes vaccins contiennent une **version affaiblie du microbe** (virus ou bactérie), incapable de provoquer la maladie mais suffisamment virulent pour stimuler une réponse immunitaire complète. Exemples historiques :\n- Le **vaccin contre la variole** (utilisé jusqu’à son éradication), dérivé de la **variole des vaches** (*vaccine*), découverte par **Edward Jenner** en 1796.\n- Les vaccins contre la **rougeole**, les **oreillons** ou la **rubéole**, encore largement utilisés aujourd’hui.\n\n**Limite** : Le risque théorique de **reversion à la virulence** (retour à une forme dangereuse) est extrêmement faible mais nécessite une production rigoureuse.\n\n## Vaccins à germes inactivés\nIci, le microbe est **tué** (par exemple par la chaleur ou des produits chimiques), éliminant tout risque de maladie. Exemples :\n- Certains vaccins contre la **rage** ou l’**hépatite A**.\n\n**Avantage** : Aucun risque de réactivation du pathogène.\n**Limite** : La réponse immunitaire peut être **moins robuste** que pour les vaccins atténués, nécessitant parfois des rappels.\n\n## Vaccins à composants fractionnés\nAu lieu d’utiliser le microbe entier, ces vaccins isolent **un ou plusieurs antigènes spécifiques** (protéines, sucres) pour stimuler une réponse ciblée. Exemples :\n- Le **vaccin contre la coqueluche** (utilisant une toxine bactérienne neutralisée).\n- Les **vaccins contre l’hépatite B** ou certains vaccins contre la grippe (sous-unité).\n\n**Limite** : La réponse peut être **moins large** si le pathogène possède plusieurs antigènes protecteurs.\n\n## Vaccins à ARN messager (mécanisme moderne)\nUne fois dans les cellules, cet ARN est lu par la machinerie cellulaire pour produire l’antigène, qui est alors présenté au système immunitaire. Ce mécanisme, bien que récent, s’inscrit dans la logique des vaccins à composants, mais avec une **approche synthétique et hautement contrôlée**.\n\n---\n*Note : Les détails sur les données cliniques, l’efficacité ou les effets secondaires des vaccins modernes (comme ceux à ARN messager) ne sont pas couverts par les sources historiques fournies. Pour ces aspects, les publications scientifiques récentes doivent être consultées.*\n\n## Données et résultats scientifiques\n\n- La vaccination a permis d’éradiquer la variole, maladie qui ne sévit plus depuis la campagne mondiale d’éradication menée par l’Organisation mondiale de la santé.  \n- Elle a réduit de **99 %** l’incidence mondiale de la poliomyélite, passant d’une maladie endémique à un nombre de cas résiduel limité à quelques dizaines chaque année.  \n- La morbidité, les incapacités et la mortalité liées à la diphtérie, au tétanos, à la coqueluche, à la tuberculose et à la rougeole ont connu une chute spectaculaire grâce aux programmes vaccins.  \n- Selon les estimations des autorités sanitaires pour l’année **2003**, la vaccination aurait évité **plus de deux millions de décès** dans le monde.  \n\nCes chiffres sont présentés dans les articles de référence et constituent les principaux indicateurs de l’impact sanitaire de la vaccination.\n\n## Ce que les scientifiques savent\n\n- Le principe de la vaccination repose sur l’administration d’un antigène atténué ou inactivé qui déclenche une réponse immunitaire primaire et crée une mémoire immunologique.  \n- Cette mémoire permet une activation plus rapide et plus forte du système immunitaire lors d’une exposition ultérieure à l’agent pathogène naturel.  \n- Les vaccins sont généralement administrés par injection sous‑cutanée, intramusculaire ou par voie orale, selon le type de vaccin et les recommandations sanitaires.  \n- L’Organisation mondiale de la santé considère la vaccination comme l’une des interventions sanitaires les plus efficaces et les plus économiques.\n\n## Ce qui reste incertain\n\n- L’impact de la vaccination sur certaines infections émergentes ou ré‑émergentes nécessite encore des études approfondies pour déterminer l’efficacité des nouveaux vaccins.  \n- Les facteurs influençant la réponse vaccinale individuelle (âge, état de santé, génétique) restent partiellement compris et font l’objet de recherches en cours.  \n\n## Limites et controverses éventuelles\n\n- Certaines populations peuvent présenter des contre‑indications (immunodépression, allergies sévères à des composants du vaccin), ce qui limite l’applicabilité universelle du vaccin.  \n- Des débats historiques ont entouré les pratiques d’inoculation avant l’avènement des vaccins modernes, notamment concernant le risque de mortalité lié à la variolisation (1 à 2 % dans les pratiques anciennes).  \n- Aujourd’hui, les controverses portent surtout sur la perception du risque versus le bénéfice, mais les données scientifiques disponibles confirment largement le rapport bénéfice/risque favorable des vaccins.  \n\n## Conclusion\n\nLes connaissances accumulées depuis les premières pratiques d’inoculation jusqu’aux vaccins modernes montrent que la vaccination constitue une mesure de santé publique d’une efficacité démontrée, capable d’éradiquer des maladies, de réduire drastiquement l’incidence d’autres infections et de sauver des millions de vies chaque année. Si certaines incertitudes subsistent quant à la durée de l’immunité et aux réponses individuelles, les données disponibles confirment que les bénéfices dépassent largement les risques. La poursuite de la recherche et de la surveillance reste essentielle pour optimiser les stratégies vaccinales, notamment face aux nouvelles menaces infectieuses.\n\n## Sources\n- Wikipédia (fr) — Vaccination — https://fr.wikipedia.org/wiki/Vaccination\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 12,
+      "nb_mots": 1593,
+      "matiere_source": "fine",
+      "textes_sources_audit": [
+        {
+          "source": "Nature News",
+          "titre": "Cancer vaccines: how to achieve access for all",
+          "resume": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03966-4 Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed, made and tested in a different way if they are to reach all those who stand to benefit."
+        },
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Vaccination",
+          "resume": "La vaccination est l'administration d'un agent antigénique, le vaccin, dans le but de stimuler le système immunitaire d'un organisme vivant afin d'y développer une immunité adaptative contre un agent infectieux. La substance active d'un vaccin est un antigène dont la pathogénicité du porteur est atténuée afin de stimuler les défenses naturelles de l'organisme (son système immunitaire). La réaction immunitaire primaire permet en parallèle une mise en mémoire de l'antigène présenté pour qu'à l'avenir, lors d'une vraie contamination, l'immunité acquise puisse s'activer de façon plus rapide et plus forte.\nLa vaccination s'effectue sur un individu sain soit par injection sous-cutanée ou intramusculaire soit par voie orale, selon des pratiques le plus souvent réglementées. En général, chaque acte de vaccination est documenté (par exemple dans un carnet de vaccination).\nL'Organisation mondiale de la santé estime que la vaccination est l'une des interventions sanitaires les plus efficaces et les plus économiques. Elle a permis d'éradiquer la variole, de réduire de 99 % à ce jour l'incidence mondiale de la poliomyélite et de faire baisser de façon spectaculaire la morbidité, les incapacités et la mortalité dues à la diphtérie, au tétanos, à la coqueluche, à la tuberculose et à la rougeole. Pour la seule année 2003, les autorités sanitaires estiment que la vaccination a évité plus de deux millions de décès.\n\nHistoire\n\nDes méthodes empiriques de variolisation sont apparues très tôt dans l'histoire de l'humanité, grâce à l'observation du fait qu'une personne qui survit à la maladie est épargnée lors des épidémies suivantes. L'idée de prévenir le mal par le mal se concrétise dans des pratiques populaires sur les continents asiatique et africain. La pratique de l'inoculation était en tout cas connue en Afrique depuis plusieurs siècles et c'est de son esclave Onesimus que l'apprit le pasteur américain Cotton Mather. La première mention indiscutable de la variolisation apparaît en Chine au XVIe siècle. Il s'agissait d'inoculer une forme qu'on espérait peu virulente de la variole en mettant en contact la personne à immuniser avec le contenu de la substance qui suppure des vésicules d'un malade (le pus). Le risque n'était cependant pas négligeable : le taux de mortalité pouvait atteindre 1 ou 2 %. La pratique s'est progressivement diffusée le long de la route de la soie. Elle a été importée depuis Constantinople en Occident au début du XVIIIe siècle grâce à lady Mary Wortley Montagu. Voltaire lui consacre en 1734 sa XIe lettre philosophique, « Sur la petite vérole », où il la nomme inoculation, lui attribuant une origine circassienne et précisant qu'elle se pratique aussi en Angleterre : \n« Un évêque de Worcester a depuis peu prêché à Londres l'inoculation ; il a démontré en citoyen combien cette pratique avait conservé de sujets à l'État ; il l'a recommandée en pasteur charitable. On prêcherait à Paris contre cette invention salutaire comme on a écrit vingt ans contre les expériences de Newton ; tout prouve que les Anglais sont plus philosophes et plus hardis que nous. Il faut bien du temps pour qu'une certaine raison et un certain courage d'esprit franchissent le pas de Calais. »\n\n En 1760, Daniel Bernoulli démontra que, malgré les risques, la généralisation de cette pratique permettrait de gagner un peu plus de trois ans d'espérance de vie à la naissance. La pratique de l'inoculation de la variole a suscité de nombreux débats en France et ailleurs.\nPour la première fois, des années 1770 jusqu'en 1791, au moins six personnes ont testé, chacune de façon indépendante, la possibilité d'immuniser les humains de la variole en leur inoculant la variole des vaches, qui était présente sur les pis de la vache. Parmi les personnes qui ont fait les premiers essais figurent en 1774 un fermier anglais nommé Benjamin Jesty et, en 1791, un maître d'école allemand nommé Peter Plett. En 1796, le médecin anglais Edward Jenner fit la même découverte et se battit afin que l'on reconnaisse officiellement le bon résultat de l'immunisation. Le 14 mai 1796, il inocula au jeune James Phipps, âgé de 8 ans, du pus prélevé sur la main de Sarah Nelmes, une fermière infectée par la vaccine, ou variole des vaches. Trois mois plus tard, il inocula la variole à l'enfant, qui se révéla immunisé. Cette pratique se répandit progressivement dans toute l'Europe. Le mot vaccination vient du nom de la « variole des vaches », la vaccine, elle-même dérivée du latin : vacca qui signifie « vache ». Un auteur récent — reprenant en cela un débat ancien qui avait commencé dès Jenner — fait remarquer que la pratique aurait pu s'appeler « équination » vu l'origine équine de la vaccine. Il est par ailleurs attesté qu'en de multiples occasions, des lymphes vaccinales ont été produites à partir de chevaux (l'un de ses premiers biographes rapporte même que Jenner a inoculé son fils aîné, en 1789, avec des matières extraites d'un porc malade du swinepox).\nLe principe de la vaccination a été expliqué par Louis Pasteur et ses collaborateurs Roux et Duclaux, à la suite des travaux de Robert Koch mettant en relation les microbes et les maladies. Cette découverte lui permit de développer des techniques d'atténuation des germes. Sa première vaccination fut la vaccination d'un troupeau de moutons contre le charbon le 5 mai 1881. La première vaccination humaine (hormis la vaccination au sens originel de Jenner) fut celle d'un enfant contre la rage le 6 juillet 1885. Contrairement à la plupart des vaccinations, cette dernière fut effectuée après l'exposition au risque — ici, la morsure du jeune Joseph Meister par un chien enragé — et non avant (le virus de la rage ne progressant que lentement dans le système nerveux).\n\nAspects scientifiques"
+        }
+      ],
+      "nb_mots_decouverte": 304,
+      "nb_mots_approfondi": 1282,
+      "sujet_id": "vaccination",
+      "origine": "encyclopedie"
+    },
+    "citation": {
+      "texte": "On ne naît pas femme : on le devient.",
+      "auteur": "Simone de Beauvoir",
+      "source": "Le Deuxième Sexe",
+      "annee": 1949
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 7.5,
+          "temperature_max": 13.8,
+          "temperature_min": 7.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 2.4,
+          "vent_max_kmh": 10.7,
+          "rafales_max_kmh": 21.6,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.5,
+              "temperature_max": 13.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 2,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 12.4,
+              "temperature_max": 13.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 11,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 8.8,
+              "temperature_max": 11.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 8.1,
+          "temperature_max": 13.2,
+          "temperature_min": 7.9,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 2.9,
+          "vent_max_kmh": 13.8,
+          "rafales_max_kmh": 23.8,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 8.1,
+              "temperature_max": 12.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 12.4,
+              "temperature_max": 13.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 14,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.1,
+              "temperature_max": 11.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 6.2,
+          "temperature_max": 12.0,
+          "temperature_min": 5.9,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 5.5,
+          "vent_max_kmh": 6.1,
+          "rafales_max_kmh": 9.7,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 5.9,
+              "temperature_max": 10.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 9.7,
+              "temperature_max": 12.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.8,
+              "temperature_max": 8.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 5.5,
+          "temperature_max": 11.5,
+          "temperature_min": 5.3,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 8.8,
+          "vent_max_kmh": 8.8,
+          "rafales_max_kmh": 15.5,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 5.3,
+              "temperature_max": 9.7,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.0,
+              "temperature_max": 11.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 2,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.4,
+              "temperature_max": 8.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 13.8,
+      "temperature_min_zone": 5.3,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 13.8,
+      "description_dominante": "couvert",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 5.3,
+          "temperature_max": 13.0,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 9,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 9.7,
+          "temperature_max": 13.8,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 14,
+          "weather_code": 3,
+          "description": "couvert"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 6.4,
+          "temperature_max": 11.8,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 3,
+          "description": "couvert"
+        }
+      ],
+      "alertes": [],
+      "resume": "Ciel dégagé le matin, couvert l'après-midi, couvert le soir, de 5° à 14°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "Jane Eyre",
+      "auteur": "Charlotte Brontë",
+      "annee": 1847,
+      "segments": [
+        {
+          "t": "There was no possibility of taking a walk that day. We had been wandering",
+          "g": "errer"
+        },
+        {
+          "t": ", indeed, in the leafless",
+          "g": "dépouillé de ses feuilles"
+        },
+        {
+          "t": " shrubbery",
+          "g": "bosquet d'arbustes"
+        },
+        {
+          "t": " an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further out-door exercise was now out of the question",
+          "g": "hors de question"
+        },
+        {
+          "t": ". I was glad of it: I never liked long walks, especially on chilly",
+          "g": "frisquets"
+        },
+        {
+          "t": " afternoons: dreadful",
+          "g": "pénible, affreux"
+        },
+        {
+          "t": " to me was the coming home in the raw",
+          "g": "humide et glacial"
+        },
+        {
+          "t": " twilight",
+          "g": "le crépuscule"
+        },
+        {
+          "t": ", with nipped",
+          "g": "gelés"
+        },
+        {
+          "t": " fingers and toes, and a heart saddened by the chidings",
+          "g": "les réprimandes"
+        },
+        {
+          "t": " of Bessie, the nurse, and humbled",
+          "g": "humiliée"
+        },
+        {
+          "t": " by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed.",
+          "g": null
+        }
+      ],
+      "texte_glose": "There was no possibility of taking a walk that day. We had been wandering (= errer), indeed, in the leafless (= dépouillé de ses feuilles) shrubbery (= bosquet d'arbustes) an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further out-door exercise was now out of the question (= hors de question). I was glad of it: I never liked long walks, especially on chilly (= frisquets) afternoons: dreadful (= pénible, affreux) to me was the coming home in the raw (= humide et glacial) twilight (= le crépuscule), with nipped (= gelés) fingers and toes, and a heart saddened by the chidings (= les réprimandes) of Bessie, the nurse, and humbled (= humiliée) by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictualité avec les journalistes lors d’un grand oral devant la presse."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-08T06:10:38.017115+01:00"
+}
