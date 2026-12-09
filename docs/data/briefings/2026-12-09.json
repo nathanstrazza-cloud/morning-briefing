@@ -1,0 +1,591 @@
+{
+  "date": "2026-12-09",
+  "derniere_mise_a_jour": "2026-12-09T06:13:52.241500+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission",
+          "resume": "Mardi 8 décembre, la présidente du groupe LFI, pressée de questions, a accusé la presse de contribuer à la « violation du secret de l’enquête ». Le ministre de l’intérieur a confirmé qu’une « action judiciaire pour reconstitution de ligue dissoute » était engagée au sujet de la Jeune Garde.",
+          "pourquoi_important": "Cette affaire alimente une polémique politique autour du député LFI Raphaël Arnault et suscite des accusations de violation du secret d’enquête.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France Info",
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Avec 35 journalistes tués dans le monde en 2026, Reporters sans frontières souligne une « baisse en trompe-l’œil »",
+          "resume": "Le bilan 2026 des « journalistes tués, détenus, otages et disparus dans le monde », publié mercredi 9 décembre par l’ONG, fait apparaître une baisse de 49 % de la mortalité des journalistes. Mais cette amélioration met en évidence le lourd tribut payé par les professionnels de l’information lors de la guerre à Gaza entre 2023 et 2025, estime Thibaut Bruttin, le directeur général de RSF.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen fait monter les enchères pour ne pas censurer Lecornu",
+          "resume": "",
+          "pourquoi_important": "Marine Le Pen intervient dans le contexte de la présidentielle 2027 pour influencer la position vis‑à‑vis de Lecornu.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : \"On a perdu du temps\", déplore Edouard Philippe, qui fustige \"l'instabilité ministérielle\" et \"l'immobilisme\" du second mandat d'Emmanuel Macron",
+          "resume": "Invité sur France 5, le candidat du parti Horizons a déploré que la France soit \"le seul pays en Europe incapable de descendre en dessous de 5% de déficit sur notre PIB\".",
+          "pourquoi_important": "Edouard Philippe critique la gestion économique et politique du second mandat d'Emmanuel Macron à l'approche de la présidentielle 2027.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
+          "resume": "Alors que le Premier ministre déclenche le 49.3 pour faire adopter le budget de la Sécurité sociale, le contexte de la campagne présidentielle pousse le Rassemblement national à l'épargner. Le PS, de son côté, va déposer une motion de censure.",
+          "pourquoi_important": "Le texte décrit la stratégie de Sébastien Lecornu pour éviter une censure budgétaire avec le soutien du RN, alors que le PS prépare une motion de censure.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "L'Afghanistan annonce avoir lancé des frappes aériennes sur le Pakistan en représailles à une attaque menée la veille sur son sol",
+          "resume": "L’Afghanistan a mené des frappes aériennes contre le Pakistan après un bombardement pakistanais sur son territoire.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France Info",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Les houthistes ciblent la tour Kingdom Center, au cœur de Riyad, après des frappes saoudiennes meurtrières au Yémen",
+          "resume": "Les houthistes ont frappé la tour Kingdom Center à Riyad, blessant 13 personnes, en réponse à des frappes saoudiennes ayant tué six civils au Yémen.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : la Suède a déployé pour la première fois son système de défense aérienne Patriot en Pologne",
+          "resume": "La Suède a déployé des systèmes Patriot en Pologne pour sécuriser la base de Rzeszow et le flanc est, dans le cadre de l’OTAN.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : Volodymyr Zelensky s’émeut de ne pas être invité au G20 de Miami et demande « qui est le patron ? Trump ou Poutine ? »",
+          "resume": "Volodymyr Zelensky critique l’absence d’invitation au G20 de Miami, suggérant une influence de Moscou sur les décisions américaines.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Législatives au Cameroun : Maurice Kamto sera candidat à Yaoundé",
+          "resume": "Maurice Kamto, ancien président du Mouvement pour la renaissance du Cameroun, se présentera aux législatives de 2027 à Yaoundé.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Aux Etats-Unis, la démocrate Alexandria Ocasio-Cortez renonce à l’élection présidentielle et vise le Sénat",
+          "resume": "La figure de l’aile gauche du Parti démocrate a annoncé, mardi 8 décembre, vouloir postuler à la succession du sénateur Chuck Schumer en 2028. Sa décision sonne le départ de la course aux primaires : des candidats pourraient se déclarer dès janvier.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International",
+            "Libération"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, De fausses images illustrant les vraies frappes des Houthis à Riyad circulent sur les réseaux sociaux",
+          "resume": "Suite aux attaques commises par les Houthis à Riyad, en Arabie Saoudite, le 3 et 6 décembre, de fausses vidéos, parfois spectaculaires, ont circulé sur les réseaux sociaux et ont été reprises par des médias internationaux.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Budget : Lecornu engage la responsabilité du gouvernement en recourant au 49.3",
+          "resume": "Sébastien Lecornu a engagé la responsabilité du gouvernement sur le budget en recourant à l’article 49.3. Dans la foulée, deux motions de censure ont été déposées à l’Assemblée nationale. Leur examen pourrait décider de l’avenir du texte, mais aussi de celui du gouvernement. Explications de Johan Bodin, notre reporter sur place à l'Assemblée Nationale.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France 24 International",
+            "Libération"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -1.38,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "football",
+          "texte": "Le PSG a fait match nul 1-1 contre Aston Villa à Birmingham en Ligue des champions."
+        },
+        {
+          "sport": "football",
+          "texte": "Ferran Torres a touché seulement quatre ballons en plus de 45 minutes, égalant le pire record offensif depuis 2003 en Ligue des champions."
+        },
+        {
+          "sport": "football",
+          "texte": "Le PSG a évité la défaite grâce à un but de Willian Pacho à la 89e minute contre Aston Villa, restant invaincu en Ligue des champions."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Le Mans a perdu 95-81 contre Tortone en Eurocoupe, sortant du top 4 et de la course à la qualification."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Cholet a été battu 107-93 à Vechta lors de la phase de groupes de Ligue des champions, devant jouer un match de play-in contre Hapoël Holon le 23 décembre."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Le propriétaire des New York Knicks a remis une bague de champion NBA à Donald Trump après un rapport sur le refus des joueurs de se rendre à la Maison-Blanche."
+        },
+        {
+          "sport": "autres",
+          "texte": "Le jockey Billy Loughnane a battu le record de Sir Gordon Richards de 79 ans pour le nombre de victoires en plat en une année calendaire au Royaume-Uni."
+        },
+        {
+          "sport": "tennis",
+          "texte": "Loïs Boisson et Arthur Cazaux sont inscrits au tableau principal de l'Open d'Australie 2027 grâce à leur classement protégé."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Arsenal – Real Madrid",
+          "competition": "Ligue des champions",
+          "date_iso": "2026-12-09T20:00:00+00:00",
+          "date_texte": "mercredi 9 décembre à 21h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Golden State Warriors – Denver Nuggets",
+          "competition": "NBA",
+          "date_iso": "2026-12-11T03:00:00+00:00",
+          "date_texte": "vendredi 11 décembre à 4h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "decouverte",
+      "titre": "Des élevages aquacoles favorisent la propagation de micro-organismes résistants aux antibiotiques",
+      "contenu_markdown": "Une étude publiée dans *Nature* révèle que les élevages de poissons et autres produits de la mer pourraient contribuer à l’essor de micro-organismes résistants aux antibiotiques dans les milieux aquatiques. Des chercheurs ont analysé des échantillons prélevés dans des cours d’eau à l’échelle mondiale et découvert que **près de 80 % des prélèvements contenaient des gènes conférant une résistance à une classe d’antibiotiques incluant la pénicilline**.\n\nCes résultats soulignent un risque accru de dissémination de résistances bactériennes, notamment dans les zones où l’aquaculture est intensive. L’origine exacte de ces résistances (usage d’antibiotiques en élevage, pollution, ou autres facteurs) n’est pas précisée dans cette étude, mais les données suggèrent un lien avec les pratiques des fermes aquacoles.\n\nLes mécanismes précis par lesquels ces résistances se propagent (transfert entre bactéries, sélection par pression antibiotique, etc.) restent à approfondir dans les publications scientifiques. Les auteurs rappellent que cette découverte renforce l’urgence de surveiller l’impact environnemental des élevages aquacoles sur la santé publique, notamment face à la menace croissante des infections résistantes aux traitements.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03923-1\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Insuline\n\n## Introduction\nL’insuline est une hormone protéique essentielle au bon fonctionnement de l’organisme. Découverte au début du XXe siècle, elle est produite naturellement par des cellules spécifiques du pancréas, les cellules β des îlots de Langerhans, ainsi que dans certains tissus de poissons. Son rôle central dans la gestion des nutriments en fait un acteur majeur de la santé métabolique. Sans elle, des déséquilibres graves, comme ceux observés dans le diabète de type 1, peuvent mener à des complications potentiellement mortelles. Pourtant, son mécanisme d’action et son importance physiologique restent souvent mal compris du grand public.\n\n## Pourquoi le sujet est important\nL’insuline joue un rôle fondamental dans la régulation des niveaux de glucose dans le sang, un processus vital pour l’énergie cellulaire. En favorisant l’absorption du glucose par les tissus (muscles, foie, graisses), elle permet de stocker l’excédent sous forme de glycogène ou de triglycérides, évitant ainsi une accumulation dangereuse dans la circulation sanguine. Son absence ou un dysfonctionnement de sa sécrétion entraînent des maladies métaboliques graves, comme le diabète, qui touchent des millions de personnes dans le monde. Par ailleurs, l’insuline influence aussi le métabolisme des lipides et des protéines, soulignant son importance au-delà de la simple gestion du sucre.\n\nSon utilisation thérapeutique, notamment sous forme d’injections pour les patients diabétiques, a révolutionné la médecine. Aujourd’hui, les insulines produites par génie génétique offrent des traitements plus stables et mieux tolérés que les versions animales utilisées historiquement. Comprendre son fonctionnement permet non seulement de mieux appréhender les maladies qui en découlent, mais aussi d’envisager des pistes pour améliorer les thérapies existantes.\n\n## Explication du phénomène\nL’insuline agit comme un messager chimique entre les cellules productrices (pancréas) et les tissus cibles (muscles, foie, adipocytes). Lorsqu’un repas riche en glucides est ingéré, la digestion libère du glucose dans le sang, ce qui provoque une élévation de la glycémie. En réponse, les cellules β des îlots de Langerhans sécrètent de l’insuline dans la circulation sanguine. Cette hormone se fixe ensuite sur des récepteurs spécifiques à la surface des cellules, déclenchant une cascade de réactions qui permettent au glucose de pénétrer à l’intérieur des cellules.\n\nUne fois à l’intérieur, le glucose est soit utilisé immédiatement comme source d’énergie, soit stocké sous forme de glycogène (dans le foie et les muscles) ou transformé en graisses (triglycérides) dans le foie et les tissus adipeux. L’insuline limite également la production de glucose par le foie, réduisant ainsi son taux dans le sang. À l’inverse, en période de jeûne ou d’effort physique, la sécrétion d’insuline diminue, favorisant la libération de glucose stocké pour maintenir un apport énergétique constant.\n\n## Fonctionnement / mécanismes\nLe mécanisme d’action de l’insuline repose sur une régulation fine et dynamique, adaptée aux besoins énergétiques de l’organisme. Après un repas, la présence de glucose dans le sang stimule directement les cellules β du pancréas, qui libèrent de l’insuline en proportion de l’élévation de la glycémie. Cette sécrétion est également influencée par d’autres signaux, comme la présence d’aliments dans l’intestin, même avant que le glucose n’atteigne le sang.\n\nUne fois libérée, l’insuline se lie à ses récepteurs membranaires sur les cellules cibles, activant des voies de signalisation intracellulaires. Ces voies permettent notamment :\n- **L’absorption du glucose** : en facilitant le transport du glucose à travers la membrane cellulaire, notamment dans les muscles et les adipocytes.\n- **La synthèse de glycogène** : dans le foie et les muscles, où le glucose est stocké sous cette forme pour une utilisation ultérieure.\n- **L’inhibition de la production de glucose** : en bloquant la néoglucogenèse (formation de glucose à partir d’autres molécules) dans le foie.\n\nParallèlement, l’insuline module le métabolisme des lipides et des protéines. Elle favorise la synthèse des protéines en stimulant l’absorption des acides aminés par les cellules, tout en inhibant leur dégradation. Pour les lipides, elle réduit la lipolyse (dégradation des graisses) dans les adipocytes, limitant ainsi la libération d’acides gras dans le sang.\n\nChez les mammifères, l’insuline et le glucagon (une autre hormone pancréatique) forment un système de régulation antagoniste. Alors que l’insuline favorise le stockage des nutriments, le glucagon, sécrété en période de jeûne, stimule la libération de glucose et d’acides gras pour maintenir l’énergie disponible. Ce couple hormonal assure un équilibre métabolique essentiel à la survie.\n\n## Données et résultats scientifiques\n\nL’insuline agit comme un puissant régulateur du taux de glucose sanguin : après un repas, son augmentation favorise le transport du glucose vers les cellules adipeuses, hépatiques et musculaires, où il est stocké sous forme de glycogène ou de triglycérides. Cette action hypoglycémiante est décrite de façon qualitative dans les références encyclopédiques ; les valeurs chiffrées précises (par exemple, la diminution moyenne de la glycémie après une injection) sont disponibles dans les articles scientifiques cités dans la bibliographie.  \n\nChez les mammifères, l’absence totale d’insuline conduit à une hyperglycémie sévère et, en l’absence de traitement, à la mort en quelques mois. Cette observation repose sur des études cliniques et expérimentales décrites dans les sources.  \n\nLes insulines humaines produites par génie génétique, introduites depuis le début du XXIᵉ siècle, présentent une stabilité supérieure à celle des insulines d’origine porcine. Depuis 2010, la plupart des patients traités avec ces analogues ne sont plus considérés comme « insulinodépendants » au sens strict, car le traitement empêche l’apparition de certaines complications liées à d’autres médicaments.  \n\n## Ce que les scientifiques savent\n\n- **Mécanisme de base** : l’insuline, sécrétée par les cellules β des îlots de Langerhans, augmente la captation du glucose par les tissus cibles et stimule la synthèse de glycogène et de triglycérides.  \n- **Rôle métabolique** : elle participe à la régulation des glucides, des lipides et des protéines, favorisant l’anabolisme cellulaire et limitant la libération hépatique de glucose lorsqu son taux sanguin est élevé.  \n- **Interaction avec le glucagon** : dans le couple insulin/glucagon, l’insuline joue le rôle principal chez les mammifères, tandis que chez les oiseaux le glucagon prédomine.  \n- **Traitement du diabète** : l’insuline exogène, administrée par injection plusieurs fois par jour, permet de contrôler la glycémie chez les patients diabétiques de type 1 et, dans une moindre mesure, chez certains diabétiques de type 2.  \n- **Production biotechnologique** : les analogues humains obtenus par génie génétique offrent une plus grande stabilité et une meilleure prévisibilité pharmacologique que les préparations d’origine animale.  \n\n## Ce qui reste incertain\n\n- **Régulation fine** : les signaux exacts qui modulent la sécrétion d’insuline en fonction de la présence d’aliments dans le tube digestif, au-delà de la simple élévation de la glycémie, restent partiellement élucidés.  \n- **Variabilité inter‑individuelle** : les différences de réponse à l’insuline exogène selon les profils génétiques, l’état de santé rénal ou hépatique, et les habitudes de vie ne sont pas entièrement comprises.  \n\n## Limites et controverses éventuelles\n\n- **Accès mondial** : dans plusieurs pays d’Afrique subsaharienne, l’insuline médicament est souvent indisponible, ce qui limite l’efficacité du traitement du diabète et constitue une source de débat sur les politiques de distribution et les prix.  \n- **Comparaison entre espèces** : le rôle opposé du glucagon chez les oiseaux par rapport aux mammifères soulève des questions sur la transposabilité des données animales aux humains, notamment dans la recherche préclinique.  \n- **Stabilité des analogues** : si les analogues humains sont plus stables que les préparations porcines, certaines études suggèrent des différences subtiles dans la durée d’action qui peuvent influencer les schémas d’administration, mais les conclusions restent partagées.  \n\n## Conclusion\n\nL’insuline demeure une hormone centrale du métabolisme énergétique, dont le rôle hypoglycémiant et anabolisant est bien établi. Les connaissances actuelles permettent de maîtriser le diabète de type 1 grâce à des traitements exogènes, notamment les analogues humains à haute stabilité. Néanmoins, des zones d’ombre subsistent concernant la régulation précise de sa sécrétion, les variations individuelles de réponse et les défis d’accès équitable aux thérapies. La poursuite des recherches, tant fondamentales que cliniques, ainsi que les efforts pour améliorer la disponibilité de l’insuline dans les régions défavorisées, restent essentiels pour optimiser la prise en charge du diabète à l’échelle mondiale.\n\n## Sources\n- Wikipédia (fr) — Insuline — https://fr.wikipedia.org/wiki/Insuline\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 2,
+      "nb_mots": 1566,
+      "matiere_source": "fine",
+      "textes_sources_audit": [
+        {
+          "source": "Nature News",
+          "titre": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+          "resume": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03923-1 Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global water bodies."
+        },
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Insuline",
+          "resume": "L'insuline (du latin : insula « île ») est une hormone protéique sécrétée par les cellules β des îlots de Langerhans dans le pancréas, ainsi que dans les corps de Brockmann de certains poissons téléostéens. Elle a un effet important sur le métabolisme des glucides, des lipides et des protéines en favorisant l'absorption du glucose présent dans le sang par les cellules adipeuses, les cellules du foie et celles des muscles squelettiques. Le glucose absorbé par ces tissus est converti en glycogène ou en triglycérides, voire en les deux à la fois dans le cas du foie. La libération de glucose par le foie dans le sang est très fortement limitée par un taux sanguin élevé en insuline.\nCette hormone joue de ce fait, avec le glucagon, un rôle majeur dans la régulation des substrats énergétiques, dont les principaux sont le glucose, les acides gras et les corps cétoniques. Dans le couple que forment l'insuline et le glucagon, l'insuline a le rôle principal chez les mammifères : son absence est fatale dans un délai de quelques mois. Dans d'autres espèces, en particulier chez les oiseaux, c'est l'inverse : le glucagon est l'hormone principale.\nGlobalement, l'action de l'insuline est souvent résumée par son effet hypoglycémiant (baisse du taux de glucose dans le sang). Il est probablement plus juste de dire que l'insuline est sécrétée en fonction de l'état nutritionnel et de l'activité physique, de sorte qu'après les repas, sous l'influence de l'élévation de la glycémie (la concentration de glucose dans le sang), mais aussi sous l'influence directe de la présence des aliments dans le tube digestif, la sécrétion d'insuline est stimulée, ce qui permet le stockage du glucose, produit final de la digestion des aliments glucidiques. D'une manière générale, l'insuline sanguine a pour effet de stimuler l'anabolisme des cellules, ce qui en fait une hormone anabolisante ; à l'inverse, une faible concentration en insuline dans le sang favorise le catabolisme, c'est-à-dire la dégradation des macromolécules biologiques en molécules plus petites.\nLes diabètes sucrés sont des maladies de la sécrétion d'insuline. Dans sa forme la plus sévère, le diabète insulino-dépendant (ou diabète de type 1) est mortel en quelques mois en l'absence de traitement, dans un tableau caractérisé par l'hyperglycémie, la perte de muscle et de tissu adipeux, et la production massive et non régulée non seulement de glucose mais aussi de corps cétoniques : c'est l'acidocétose diabétique. En Occident, le diabète insulinodépendant est une maladie qui n'est que très rarement fatale, grâce à l'insuline, médicament que les diabétiques doivent s'injecter plusieurs fois par jour. Ce n'est pas le cas dans la plupart des pays de l'Afrique subsahélienne où l'insuline médicament fait souvent défaut.\nLes insulines humaines obtenues par génie génétique sont, contrairement aux anciennes insulines prélevées chez le porc, d'une stabilité telle que depuis 2010 beaucoup de patients insulinotraités ne sont pas des patients insulinodépendants : l'usage de l'insuline évite l'apparition de certaines complications liées à certains médicaments tels que la metformine en cas d'insuffisance rénale."
+        }
+      ],
+      "nb_mots_decouverte": 204,
+      "nb_mots_approfondi": 1355,
+      "sujet_id": "insuline",
+      "origine": "encyclopedie"
+    },
+    "citation": {
+      "texte": "Il faut imaginer Sisyphe heureux.",
+      "auteur": "Albert Camus",
+      "source": "Le Mythe de Sisyphe",
+      "annee": 1942
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 9.2,
+          "temperature_max": 14.9,
+          "temperature_min": 8.8,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 10.0,
+          "vent_max_kmh": 23.6,
+          "rafales_max_kmh": 40.0,
+          "weather_code": 1,
+          "description": "plutôt dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.2,
+              "temperature_max": 14.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 22,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 14.4,
+              "temperature_max": 14.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 24,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.9,
+              "temperature_max": 14.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 14,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 10.2,
+          "temperature_max": 14.9,
+          "temperature_min": 10.2,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 9.3,
+          "vent_max_kmh": 18.3,
+          "rafales_max_kmh": 36.4,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 10.2,
+              "temperature_max": 13.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 14,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 14.0,
+              "temperature_max": 14.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 18,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.3,
+              "temperature_max": 13.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 5.7,
+          "temperature_max": 12.6,
+          "temperature_min": 5.4,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 6.1,
+          "vent_max_kmh": 13.0,
+          "rafales_max_kmh": 23.8,
+          "weather_code": 1,
+          "description": "plutôt dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 5.5,
+              "temperature_max": 11.7,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.4,
+              "temperature_max": 12.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 13,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.9,
+              "temperature_max": 9.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 5.4,
+          "temperature_max": 11.7,
+          "temperature_min": 5.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 7.3,
+          "vent_max_kmh": 10.4,
+          "rafales_max_kmh": 19.8,
+          "weather_code": 1,
+          "description": "plutôt dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 5.2,
+              "temperature_max": 10.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 9.6,
+              "temperature_max": 11.7,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.5,
+              "temperature_max": 9.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 14.9,
+      "temperature_min_zone": 5.1,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 23.6,
+      "description_dominante": "plutôt dégagé",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 5.2,
+          "temperature_max": 14.0,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 22,
+          "weather_code": 1,
+          "description": "plutôt dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 9.6,
+          "temperature_max": 14.9,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 24,
+          "weather_code": 1,
+          "description": "plutôt dégagé"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 6.5,
+          "temperature_max": 14.3,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 14,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        }
+      ],
+      "alertes": [],
+      "resume": "Plutôt dégagé le matin, plutôt dégagé l'après-midi, ciel dégagé le soir, de 5° à 15°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "The Great Gatsby",
+      "auteur": "F. Scott Fitzgerald",
+      "annee": 1925,
+      "segments": [
+        {
+          "t": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind",
+          "g": "ruminer"
+        },
+        {
+          "t": " ever since. \"Whenever",
+          "g": "chaque fois que"
+        },
+        {
+          "t": " you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages",
+          "g": "privilèges"
+        },
+        {
+          "t": " that you've had.\" He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more",
+          "g": "bien davantage"
+        },
+        {
+          "t": " than that. In consequence",
+          "g": "par conséquent"
+        },
+        {
+          "t": ", I'm inclined",
+          "g": "enclin"
+        },
+        {
+          "t": " to reserve all judgments",
+          "g": "suspendre tout jugement"
+        },
+        {
+          "t": ", a habit that has opened up many curious natures to me and also made me the victim of not a few",
+          "g": "pas mal de"
+        },
+        {
+          "t": " veteran bores",
+          "g": "vieux raseurs"
+        },
+        {
+          "t": ".",
+          "g": null
+        }
+      ],
+      "texte_glose": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind (= ruminer) ever since. \"Whenever (= chaque fois que) you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages (= privilèges) that you've had.\" He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more (= bien davantage) than that. In consequence (= par conséquent), I'm inclined (= enclin) to reserve all judgments (= suspendre tout jugement), a habit that has opened up many curious natures to me and also made me the victim of not a few (= pas mal de) veteran bores (= vieux raseurs)."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-09T06:10:37.314238+01:00"
+}

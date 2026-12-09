@@ -1,46 +1,45 @@
 {
-  "date": "2026-12-08",
-  "derniere_mise_a_jour": "2026-12-08T06:14:32.564455+01:00",
+  "date": "2026-12-09",
+  "derniere_mise_a_jour": "2026-12-09T06:13:52.241500+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictualité avec les journalistes lors d’un grand oral devant la presse",
-          "resume": "A l’invitation de l’Association de la presse présidentielle, huit candidats à l’élection ont défendu, lundi, à Paris, leurs conceptions de la liberté d’informer, de l’indépendance des journalistes et du pluralisme des médias.",
-          "pourquoi_important": null,
+          "titre": "Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission",
+          "resume": "Mardi 8 décembre, la présidente du groupe LFI, pressée de questions, a accusé la presse de contribuer à la « violation du secret de l’enquête ». Le ministre de l’intérieur a confirmé qu’une « action judiciaire pour reconstitution de ligue dissoute » était engagée au sujet de la Jeune Garde.",
+          "pourquoi_important": "Cette affaire alimente une polémique politique autour du député LFI Raphaël Arnault et suscite des accusations de violation du secret d’enquête.",
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "20 Minutes",
             "France Info",
             "Libération"
           ]
         },
         {
-          "titre": "Présidentielle 2027 : Volodymyr Zelensky se dit «inquiet» d’une possible victoire de Marine Le Pen",
-          "resume": "Le président ukrainien a jugé ce lundi 7 novembre «dangereuse» pour son pays la possible arrivée à l’Elysée de la candidate d’extrême droite.",
+          "titre": "Avec 35 journalistes tués dans le monde en 2026, Reporters sans frontières souligne une « baisse en trompe-l’œil »",
+          "resume": "Le bilan 2026 des « journalistes tués, détenus, otages et disparus dans le monde », publié mercredi 9 décembre par l’ONG, fait apparaître une baisse de 49 % de la mortalité des journalistes. Mais cette amélioration met en évidence le lourd tribut payé par les professionnels de l’information lors de la guerre à Gaza entre 2023 et 2025, estime Thibaut Bruttin, le directeur général de RSF.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "Libération"
+            "Le Monde"
           ]
         },
         {
-          "titre": "Présidentielle : l’heure de la décantation, par Serge July",
-          "resume": "A quatre mois du premier tour de l’élection suprême, quatre candidats, Jean-Luc Mélenchon, Raphaël Glucksmann, David Lisnard et Marine Le Pen, semblent se détacher et seront difficiles à concurrencer.",
-          "pourquoi_important": null,
+          "titre": "Présidentielle 2027 : Marine Le Pen fait monter les enchères pour ne pas censurer Lecornu",
+          "resume": "",
+          "pourquoi_important": "Marine Le Pen intervient dans le contexte de la présidentielle 2027 pour influencer la position vis‑à‑vis de Lecornu.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "Libération"
+            "20 Minutes"
           ]
         },
         {
-          "titre": "Une dizaine de personnes portées disparues en Equateur après des inondations dévastatrices liées à El Niño",
-          "resume": "Les fortes pluies qui ont commencé vendredi ont fait jusqu'à présent quatre morts, détruit des routes et provoqué l'effondrement de bâtiments à San Vicente, dans l'ouest de ce petit pays d'Amérique du Sud.",
-          "pourquoi_important": null,
+          "titre": "Présidentielle 2027 : \"On a perdu du temps\", déplore Edouard Philippe, qui fustige \"l'instabilité ministérielle\" et \"l'immobilisme\" du second mandat d'Emmanuel Macron",
+          "resume": "Invité sur France 5, le candidat du parti Horizons a déploré que la France soit \"le seul pays en Europe incapable de descendre en dessous de 5% de déficit sur notre PIB\".",
+          "pourquoi_important": "Edouard Philippe critique la gestion économique et politique du second mandat d'Emmanuel Macron à l'approche de la présidentielle 2027.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
@@ -48,9 +47,9 @@
           ]
         },
         {
-          "titre": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
-          "resume": "Le président du Rassemblement national a affirmé que le parti trancherait \"dans les toutes prochaines heures\" sa position si Sébastien Lecornu utilisait le 49.3 pour faire adopter un texte budgétaire, mais a laissé entendre qu'il ne censurerait pas le gouvernement.",
-          "pourquoi_important": null,
+          "titre": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
+          "resume": "Alors que le Premier ministre déclenche le 49.3 pour faire adopter le budget de la Sécurité sociale, le contexte de la campagne présidentielle pousse le Rassemblement national à l'épargner. Le PS, de son côté, va déposer une motion de censure.",
+          "pourquoi_important": "Le texte décrit la stratégie de Sébastien Lecornu pour éviter une censure budgétaire avec le soutien du RN, alors que le PS prépare une motion de censure.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
@@ -60,90 +59,96 @@
       ],
       "monde": [
         {
-          "titre": "Guerre en Ukraine : l’administration Trump menace de suspendre l’aide américaine en cas de shutdown",
-          "resume": "Le Pentagone se prépare à ne plus soutenir Kiev si le Congrès ne parvient pas à éviter une paralysie budgétaire avant vendredi.",
+          "titre": "L'Afghanistan annonce avoir lancé des frappes aériennes sur le Pakistan en représailles à une attaque menée la veille sur son sol",
+          "resume": "L’Afghanistan a mené des frappes aériennes contre le Pakistan après un bombardement pakistanais sur son territoire.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "20 Minutes",
+            "France Info",
             "Le Monde International",
             "France 24 International"
           ]
         },
         {
-          "titre": "L’Allemagne à la veille d’un scrutin historique qui pourrait porter au pouvoir le premier dirigeant régional issu de l’extrême droite",
-          "resume": "Le candidat d'Alternative für Deutschland pourrait devenir « ministre-président » du Land de Saxe-Anhalt après sa victoire aux élections régionales du 6 septembre.",
+          "titre": "Les houthistes ciblent la tour Kingdom Center, au cœur de Riyad, après des frappes saoudiennes meurtrières au Yémen",
+          "resume": "Les houthistes ont frappé la tour Kingdom Center à Riyad, blessant 13 personnes, en réponse à des frappes saoudiennes ayant tué six civils au Yémen.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "Le Monde International",
-            "Le Monde"
-          ]
-        },
-        {
-          "titre": "En Syrie, les ambitions contrariées du Parlement de l’ère post-Assad, deux ans après la fuite de l’ancien dictateur",
-          "resume": "Les députés syriens peinent à réformer l’arsenal législatif hérité de la dictature en raison de leurs faibles prérogatives et de la concentration du pouvoir présidentiel.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde International",
             "Le Monde",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "Guerre en Ukraine : Offensives, frappes en profondeur… Kiev reprend des couleurs face à la Russie sur le front",
-          "resume": "L’armée ukrainienne a mené plusieurs opérations offensives cette année et repris du terrain aux Russes.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
+            "Le Monde International",
             "20 Minutes"
           ]
         },
         {
-          "titre": "Gambie : le président Barrow réélu pour cinq ans, l'emploi sera une \"priorité\"",
-          "resume": "Adama Barrow a été réélu avec 39 % des voix, et ses soutiens attendent des actions concrètes contre le chômage et la pauvreté.",
+          "titre": "Guerre en Ukraine : la Suède a déployé pour la première fois son système de défense aérienne Patriot en Pologne",
+          "resume": "La Suède a déployé des systèmes Patriot en Pologne pour sécuriser la base de Rzeszow et le flanc est, dans le cadre de l’OTAN.",
           "pourquoi_important": null,
           "consequences": null,
-          "statut": "information_rapportee",
+          "statut": "fait_confirme",
           "sources": [
-            "France 24 International"
+            "Le Monde",
+            "Le Monde International"
           ]
         },
         {
-          "titre": "A Gaza, les inondations font des ravages dans les camps de réfugiés",
-          "resume": "Des pluies diluviennes et des vents violents ont inondé ou endommagé plus de 100 000 tentes abritant des Palestiniens déplacés, tandis que l’aide matérielle peine à arriver.",
+          "titre": "Guerre en Ukraine : Volodymyr Zelensky s’émeut de ne pas être invité au G20 de Miami et demande « qui est le patron ? Trump ou Poutine ? »",
+          "resume": "Volodymyr Zelensky critique l’absence d’invitation au G20 de Miami, suggérant une influence de Moscou sur les décisions américaines.",
           "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "Libération"
-          ]
-        },
-        {
-          "titre": "Guerre entre l’Iran et les Etats-Unis : « Il faut un règlement définitif du conflit »",
-          "resume": "Le ministre des Affaires étrangères iranien a réitéré ses conditions pour un accord avec Washington lors du Forum de Doha, tandis que les tirs iraniens contre les navires dans le détroit d’Ormuz font craindre une escalade.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "Libération"
-          ]
-        },
-        {
-          "titre": "En Ethiopie, l’échec de l’offensive rebelle renforce le pouvoir du premier ministre Abiy Ahmed",
-          "resume": "Les troupes éthiopiennes ont repris plusieurs positions stratégiques, dont Makalé, capitale de la région du Tigré, après plus de deux mois de conflit.",
-          "pourquoi_important": "Cette victoire militaire consolide la position d'Abiy Ahmed et réduit l’influence des rebelles du Tigré.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
             "Le Monde International"
           ]
+        },
+        {
+          "titre": "Législatives au Cameroun : Maurice Kamto sera candidat à Yaoundé",
+          "resume": "Maurice Kamto, ancien président du Mouvement pour la renaissance du Cameroun, se présentera aux législatives de 2027 à Yaoundé.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Aux Etats-Unis, la démocrate Alexandria Ocasio-Cortez renonce à l’élection présidentielle et vise le Sénat",
+          "resume": "La figure de l’aile gauche du Parti démocrate a annoncé, mardi 8 décembre, vouloir postuler à la succession du sénateur Chuck Schumer en 2028. Sa décision sonne le départ de la course aux primaires : des candidats pourraient se déclarer dès janvier.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International",
+            "Libération"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, De fausses images illustrant les vraies frappes des Houthis à Riyad circulent sur les réseaux sociaux",
+          "resume": "Suite aux attaques commises par les Houthis à Riyad, en Arabie Saoudite, le 3 et 6 décembre, de fausses vidéos, parfois spectaculaires, ont circulé sur les réseaux sociaux et ont été reprises par des médias internationaux.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Budget : Lecornu engage la responsabilité du gouvernement en recourant au 49.3",
+          "resume": "Sébastien Lecornu a engagé la responsabilité du gouvernement sur le budget en recourant à l’article 49.3. Dans la foulée, deux motions de censure ont été déposées à l’Assemblée nationale. Leur examen pourrait décider de l’avenir du texte, mais aussi de celui du gouvernement. Explications de Johan Bodin, notre reporter sur place à l'Assemblée Nationale.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France 24 International",
+            "Libération"
+          ],
+          "complete_par_code": true
         }
       ]
     },
@@ -151,13 +156,8 @@
       "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
       "mouvements_notables": [
         {
-          "nom": "S&P 500",
-          "variation_pct": -1.02,
-          "explication": null
-        },
-        {
-          "nom": "Nasdaq",
-          "variation_pct": -1.49,
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -1.38,
           "explication": null
         }
       ]
@@ -166,44 +166,44 @@
       "items": [
         {
           "sport": "football",
-          "texte": "Sven Ulreich, doublure de Manuel Neuer au Bayern Munich depuis 2015, devrait jouer ce mardi en Ligue des champions contre le Slavia Prague en raison de la blessure de Neuer et de la commotion de Jonas Urbig."
+          "texte": "Le PSG a fait match nul 1-1 contre Aston Villa à Birmingham en Ligue des champions."
         },
         {
           "sport": "football",
-          "texte": "Privés de huit cadres, le Bayern Munich doit improviser son onze pour la sixième journée de Ligue des champions contre le Slavia Prague, avec Sven Ulreich pressenti dans les buts tandis que Manuel Neuer reste forfait et Jonas Urbig est incertain."
+          "texte": "Ferran Torres a touché seulement quatre ballons en plus de 45 minutes, égalant le pire record offensif depuis 2003 en Ligue des champions."
         },
         {
           "sport": "football",
-          "texte": "Vitinha ne manque aucun match de Ligue des champions."
+          "texte": "Le PSG a évité la défaite grâce à un but de Willian Pacho à la 89e minute contre Aston Villa, restant invaincu en Ligue des champions."
         },
         {
-          "sport": "natation",
-          "texte": "Léon Marchand et l'Américaine Kate Douglass ont remporté de nombreux titres et records mondiaux ainsi que des prize‑money substantiels aux Championnats du monde petit bassin."
+          "sport": "basketball",
+          "texte": "Le Mans a perdu 95-81 contre Tortone en Eurocoupe, sortant du top 4 et de la course à la qualification."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Cholet a été battu 107-93 à Vechta lors de la phase de groupes de Ligue des champions, devant jouer un match de play-in contre Hapoël Holon le 23 décembre."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Le propriétaire des New York Knicks a remis une bague de champion NBA à Donald Trump après un rapport sur le refus des joueurs de se rendre à la Maison-Blanche."
         },
         {
           "sport": "autres",
-          "texte": "Les détails des rencontres de qualification pour l'Euro 2028 de la Northern Ireland et de la République d'Irlande ont été confirmés."
+          "texte": "Le jockey Billy Loughnane a battu le record de Sir Gordon Richards de 79 ans pour le nombre de victoires en plat en une année calendaire au Royaume-Uni."
         },
         {
-          "sport": "autres",
-          "texte": "Anthony Crolla estime que les jumeaux gallois Garan et Ioan Croft peuvent s'attendre à une année potentiellement riche en combats de titre."
-        },
-        {
-          "sport": "autres",
-          "texte": "L'Angleterre accueillera la finale de la Nations League l'été prochain, à condition de battre la Norvège en quart de finale en mars."
-        },
-        {
-          "sport": "athlétisme",
-          "texte": "Frehiwot Gesese, médaillée de bronze du 3000 m steeple aux championnats du monde U20 2024, a été retrouvée morte à son domicile, son mari étant considéré comme suspect."
+          "sport": "tennis",
+          "texte": "Loïs Boisson et Arthur Cazaux sont inscrits au tableau principal de l'Open d'Australie 2027 grâce à leur classement protégé."
         }
       ],
       "rien_a_signaler": false,
       "prochains_matchs": [
         {
-          "affiche": "Barcelona – Manchester City",
+          "affiche": "Arsenal – Real Madrid",
           "competition": "Ligue des champions",
-          "date_iso": "2026-12-08T20:00:00+00:00",
-          "date_texte": "mardi 8 décembre à 21h00",
+          "date_iso": "2026-12-09T20:00:00+00:00",
+          "date_texte": "mercredi 9 décembre à 21h00",
           "sport": "football"
         },
         {
@@ -217,211 +217,165 @@
     },
     "science": {
       "mode": "decouverte",
-      "titre": "Un vaccin personnalisé contre le mélanome ouvre des perspectives majeures en cancérologie",
-      "contenu_markdown": "Des résultats prometteurs obtenus avec un vaccin personnalisé contre le mélanome, un type de cancer de la peau, pourraient marquer un tournant dans la lutte contre certaines formes de cancer. Publié dans *Nature* le 7 décembre 2026, cet article souligne que cette approche pourrait initier une nouvelle ère en médecine oncologique, à condition que les défis de développement, de production et d’accès soient relevés pour en faire un traitement accessible au plus grand nombre.\n\n## Un vaccin adapté à chaque patient\nCette personnalisation repose sur l’analyse des cellules cancéreuses pour identifier des protéines ou des signaux propres à la tumeur, permettant au système immunitaire de mieux les reconnaître et de les attaquer.\n\n## Pourquoi cette découverte est-elle importante ?\nLes résultats observés suggèrent une efficacité notable dans la réduction des tumeurs chez certains patients, ce qui pourrait compléter ou améliorer les traitements existants, comme l’immunothérapie ou la chirurgie. Cependant, cette avancée soulève aussi des questions cruciales :\n- **Comment produire ces vaccins à grande échelle** tout en gardant un coût abordable ?\n- **Comment garantir un accès équitable** dans les systèmes de santé aux ressources limitées ?\n\n## Des défis à surmonter\nSi les premiers résultats sont encourageants, leur application à grande échelle nécessite des adaptations majeures. Les protocoles de fabrication doivent être optimisés pour éviter les retards et les coûts excessifs.\n\nLes détails sur les mécanismes exacts du vaccin, les populations cibles et les résultats précis des essais sont à consulter dans l’article original de *Nature*. Cette découverte ouvre une voie prometteuse, mais son succès dépendra autant des progrès scientifiques que des solutions logistiques et éthiques mises en place.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03966-4\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Vaccination\n\n## Introduction\nLa vaccination est l’une des avancées médicales les plus déterminantes de l’histoire humaine. En introduisant dans l’organisme un agent antigénique affaibli ou inactivé, elle permet de stimuler le système immunitaire pour le préparer à combattre des maladies infectieuses. Cette méthode, à la fois simple dans son principe et complexe dans ses applications, repose sur une compréhension fine des défenses naturelles du corps. Son développement, marqué par des siècles d’observations empiriques puis de progrès scientifiques, a permis d’éradiquer des maladies autrefois dévastatrices et de sauver des millions de vies chaque année.\n\n## Pourquoi la vaccination est-elle importante ?\nLes bénéfices de la vaccination sont à la fois individuels et collectifs. **Sur le plan individuel**, elle protège les personnes vaccinées en leur offrant une immunité adaptative, c’est-à-dire une mémoire immunitaire capable de réagir rapidement et efficacement en cas d’exposition à un agent pathogène. **Sur le plan collectif**, elle contribue à la **immunité de groupe** (ou immunité collective), un phénomène où une proportion suffisante de la population est immunisée, réduisant ainsi la circulation du virus ou de la bactérie et protégeant même ceux qui ne peuvent pas être vaccinés (par exemple, les personnes immunodéprimées ou les nourrissons trop jeunes pour l’être).\n\nEn 2003 seule, elle aurait évité **plus de deux millions de décès** liés à des maladies comme la diphtérie, le tétanos, la coqueluche, la tuberculose ou la rougeole. Ces résultats en font l’une des **interventions sanitaires les plus efficaces et économiques** jamais mises en œuvre.\n\n## Explication du phénomène : comment fonctionne l’immunité acquise ?\nLe principe de la vaccination repose sur la **réaction immunitaire primaire**, un processus naturel que l’organisme utilise pour se défendre contre les agents infectieux. Lorsqu’un pathogène (virus, bactérie) pénètre dans le corps, le système immunitaire le détecte grâce à des **antigènes** – des molécules spécifiques présentes à sa surface.\n\n1. **Détection et activation** : Les cellules immunitaires, comme les lymphocytes B et T, identifient ces antigènes et déclenchent une réponse. Les lymphocytes B produisent des **anticorps**, des protéines capables de neutraliser le pathogène, tandis que les lymphocytes T coordonnent l’attaque ou détruisent directement les cellules infectées.\n2. **Mémoire immunitaire** : Une partie des lymphocytes B et T devient des **cellules mémoire**, capables de survivre des années, voire des décennies. Si le même pathogène réapparaît, ces cellules mémoire réagissent **plus rapidement et plus fortement**, limitant la maladie ou l’empêchant totalement.\n\nLa vaccination **mime une infection contrôlée** : elle expose l’organisme à un antigène **non dangereux** (atténué, inactivé ou synthétique), suffisant pour déclencher cette réaction immunitaire sans provoquer la maladie. Ainsi, lors d’une exposition réelle au pathogène, le système immunitaire est déjà préparé.\n\n## Fonctionnement et mécanismes des vaccins\nLes vaccins utilisent plusieurs stratégies pour présenter l’antigène au système immunitaire, adaptées à la nature du pathogène cible. Voici les principales méthodes, telles qu’elles ont été développées depuis les travaux fondateurs.\n\n## Vaccins à germes entiers atténués\nCes vaccins contiennent une **version affaiblie du microbe** (virus ou bactérie), incapable de provoquer la maladie mais suffisamment virulent pour stimuler une réponse immunitaire complète. Exemples historiques :\n- Le **vaccin contre la variole** (utilisé jusqu’à son éradication), dérivé de la **variole des vaches** (*vaccine*), découverte par **Edward Jenner** en 1796.\n- Les vaccins contre la **rougeole**, les **oreillons** ou la **rubéole**, encore largement utilisés aujourd’hui.\n\n**Limite** : Le risque théorique de **reversion à la virulence** (retour à une forme dangereuse) est extrêmement faible mais nécessite une production rigoureuse.\n\n## Vaccins à germes inactivés\nIci, le microbe est **tué** (par exemple par la chaleur ou des produits chimiques), éliminant tout risque de maladie. Exemples :\n- Certains vaccins contre la **rage** ou l’**hépatite A**.\n\n**Avantage** : Aucun risque de réactivation du pathogène.\n**Limite** : La réponse immunitaire peut être **moins robuste** que pour les vaccins atténués, nécessitant parfois des rappels.\n\n## Vaccins à composants fractionnés\nAu lieu d’utiliser le microbe entier, ces vaccins isolent **un ou plusieurs antigènes spécifiques** (protéines, sucres) pour stimuler une réponse ciblée. Exemples :\n- Le **vaccin contre la coqueluche** (utilisant une toxine bactérienne neutralisée).\n- Les **vaccins contre l’hépatite B** ou certains vaccins contre la grippe (sous-unité).\n\n**Limite** : La réponse peut être **moins large** si le pathogène possède plusieurs antigènes protecteurs.\n\n## Vaccins à ARN messager (mécanisme moderne)\nUne fois dans les cellules, cet ARN est lu par la machinerie cellulaire pour produire l’antigène, qui est alors présenté au système immunitaire. Ce mécanisme, bien que récent, s’inscrit dans la logique des vaccins à composants, mais avec une **approche synthétique et hautement contrôlée**.\n\n---\n*Note : Les détails sur les données cliniques, l’efficacité ou les effets secondaires des vaccins modernes (comme ceux à ARN messager) ne sont pas couverts par les sources historiques fournies. Pour ces aspects, les publications scientifiques récentes doivent être consultées.*\n\n## Données et résultats scientifiques\n\n- La vaccination a permis d’éradiquer la variole, maladie qui ne sévit plus depuis la campagne mondiale d’éradication menée par l’Organisation mondiale de la santé.  \n- Elle a réduit de **99 %** l’incidence mondiale de la poliomyélite, passant d’une maladie endémique à un nombre de cas résiduel limité à quelques dizaines chaque année.  \n- La morbidité, les incapacités et la mortalité liées à la diphtérie, au tétanos, à la coqueluche, à la tuberculose et à la rougeole ont connu une chute spectaculaire grâce aux programmes vaccins.  \n- Selon les estimations des autorités sanitaires pour l’année **2003**, la vaccination aurait évité **plus de deux millions de décès** dans le monde.  \n\nCes chiffres sont présentés dans les articles de référence et constituent les principaux indicateurs de l’impact sanitaire de la vaccination.\n\n## Ce que les scientifiques savent\n\n- Le principe de la vaccination repose sur l’administration d’un antigène atténué ou inactivé qui déclenche une réponse immunitaire primaire et crée une mémoire immunologique.  \n- Cette mémoire permet une activation plus rapide et plus forte du système immunitaire lors d’une exposition ultérieure à l’agent pathogène naturel.  \n- Les vaccins sont généralement administrés par injection sous‑cutanée, intramusculaire ou par voie orale, selon le type de vaccin et les recommandations sanitaires.  \n- L’Organisation mondiale de la santé considère la vaccination comme l’une des interventions sanitaires les plus efficaces et les plus économiques.\n\n## Ce qui reste incertain\n\n- L’impact de la vaccination sur certaines infections émergentes ou ré‑émergentes nécessite encore des études approfondies pour déterminer l’efficacité des nouveaux vaccins.  \n- Les facteurs influençant la réponse vaccinale individuelle (âge, état de santé, génétique) restent partiellement compris et font l’objet de recherches en cours.  \n\n## Limites et controverses éventuelles\n\n- Certaines populations peuvent présenter des contre‑indications (immunodépression, allergies sévères à des composants du vaccin), ce qui limite l’applicabilité universelle du vaccin.  \n- Des débats historiques ont entouré les pratiques d’inoculation avant l’avènement des vaccins modernes, notamment concernant le risque de mortalité lié à la variolisation (1 à 2 % dans les pratiques anciennes).  \n- Aujourd’hui, les controverses portent surtout sur la perception du risque versus le bénéfice, mais les données scientifiques disponibles confirment largement le rapport bénéfice/risque favorable des vaccins.  \n\n## Conclusion\n\nLes connaissances accumulées depuis les premières pratiques d’inoculation jusqu’aux vaccins modernes montrent que la vaccination constitue une mesure de santé publique d’une efficacité démontrée, capable d’éradiquer des maladies, de réduire drastiquement l’incidence d’autres infections et de sauver des millions de vies chaque année. Si certaines incertitudes subsistent quant à la durée de l’immunité et aux réponses individuelles, les données disponibles confirment que les bénéfices dépassent largement les risques. La poursuite de la recherche et de la surveillance reste essentielle pour optimiser les stratégies vaccinales, notamment face aux nouvelles menaces infectieuses.\n\n## Sources\n- Wikipédia (fr) — Vaccination — https://fr.wikipedia.org/wiki/Vaccination\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 12,
-      "nb_mots": 1593,
+      "titre": "Des élevages aquacoles favorisent la propagation de micro-organismes résistants aux antibiotiques",
+      "contenu_markdown": "Une étude publiée dans *Nature* révèle que les élevages de poissons et autres produits de la mer pourraient contribuer à l’essor de micro-organismes résistants aux antibiotiques dans les milieux aquatiques. Des chercheurs ont analysé des échantillons prélevés dans des cours d’eau à l’échelle mondiale et découvert que **près de 80 % des prélèvements contenaient des gènes conférant une résistance à une classe d’antibiotiques incluant la pénicilline**.\n\nCes résultats soulignent un risque accru de dissémination de résistances bactériennes, notamment dans les zones où l’aquaculture est intensive. L’origine exacte de ces résistances (usage d’antibiotiques en élevage, pollution, ou autres facteurs) n’est pas précisée dans cette étude, mais les données suggèrent un lien avec les pratiques des fermes aquacoles.\n\nLes mécanismes précis par lesquels ces résistances se propagent (transfert entre bactéries, sélection par pression antibiotique, etc.) restent à approfondir dans les publications scientifiques. Les auteurs rappellent que cette découverte renforce l’urgence de surveiller l’impact environnemental des élevages aquacoles sur la santé publique, notamment face à la menace croissante des infections résistantes aux traitements.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03923-1\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Insuline\n\n## Introduction\nL’insuline est une hormone protéique essentielle au bon fonctionnement de l’organisme. Découverte au début du XXe siècle, elle est produite naturellement par des cellules spécifiques du pancréas, les cellules β des îlots de Langerhans, ainsi que dans certains tissus de poissons. Son rôle central dans la gestion des nutriments en fait un acteur majeur de la santé métabolique. Sans elle, des déséquilibres graves, comme ceux observés dans le diabète de type 1, peuvent mener à des complications potentiellement mortelles. Pourtant, son mécanisme d’action et son importance physiologique restent souvent mal compris du grand public.\n\n## Pourquoi le sujet est important\nL’insuline joue un rôle fondamental dans la régulation des niveaux de glucose dans le sang, un processus vital pour l’énergie cellulaire. En favorisant l’absorption du glucose par les tissus (muscles, foie, graisses), elle permet de stocker l’excédent sous forme de glycogène ou de triglycérides, évitant ainsi une accumulation dangereuse dans la circulation sanguine. Son absence ou un dysfonctionnement de sa sécrétion entraînent des maladies métaboliques graves, comme le diabète, qui touchent des millions de personnes dans le monde. Par ailleurs, l’insuline influence aussi le métabolisme des lipides et des protéines, soulignant son importance au-delà de la simple gestion du sucre.\n\nSon utilisation thérapeutique, notamment sous forme d’injections pour les patients diabétiques, a révolutionné la médecine. Aujourd’hui, les insulines produites par génie génétique offrent des traitements plus stables et mieux tolérés que les versions animales utilisées historiquement. Comprendre son fonctionnement permet non seulement de mieux appréhender les maladies qui en découlent, mais aussi d’envisager des pistes pour améliorer les thérapies existantes.\n\n## Explication du phénomène\nL’insuline agit comme un messager chimique entre les cellules productrices (pancréas) et les tissus cibles (muscles, foie, adipocytes). Lorsqu’un repas riche en glucides est ingéré, la digestion libère du glucose dans le sang, ce qui provoque une élévation de la glycémie. En réponse, les cellules β des îlots de Langerhans sécrètent de l’insuline dans la circulation sanguine. Cette hormone se fixe ensuite sur des récepteurs spécifiques à la surface des cellules, déclenchant une cascade de réactions qui permettent au glucose de pénétrer à l’intérieur des cellules.\n\nUne fois à l’intérieur, le glucose est soit utilisé immédiatement comme source d’énergie, soit stocké sous forme de glycogène (dans le foie et les muscles) ou transformé en graisses (triglycérides) dans le foie et les tissus adipeux. L’insuline limite également la production de glucose par le foie, réduisant ainsi son taux dans le sang. À l’inverse, en période de jeûne ou d’effort physique, la sécrétion d’insuline diminue, favorisant la libération de glucose stocké pour maintenir un apport énergétique constant.\n\n## Fonctionnement / mécanismes\nLe mécanisme d’action de l’insuline repose sur une régulation fine et dynamique, adaptée aux besoins énergétiques de l’organisme. Après un repas, la présence de glucose dans le sang stimule directement les cellules β du pancréas, qui libèrent de l’insuline en proportion de l’élévation de la glycémie. Cette sécrétion est également influencée par d’autres signaux, comme la présence d’aliments dans l’intestin, même avant que le glucose n’atteigne le sang.\n\nUne fois libérée, l’insuline se lie à ses récepteurs membranaires sur les cellules cibles, activant des voies de signalisation intracellulaires. Ces voies permettent notamment :\n- **L’absorption du glucose** : en facilitant le transport du glucose à travers la membrane cellulaire, notamment dans les muscles et les adipocytes.\n- **La synthèse de glycogène** : dans le foie et les muscles, où le glucose est stocké sous cette forme pour une utilisation ultérieure.\n- **L’inhibition de la production de glucose** : en bloquant la néoglucogenèse (formation de glucose à partir d’autres molécules) dans le foie.\n\nParallèlement, l’insuline module le métabolisme des lipides et des protéines. Elle favorise la synthèse des protéines en stimulant l’absorption des acides aminés par les cellules, tout en inhibant leur dégradation. Pour les lipides, elle réduit la lipolyse (dégradation des graisses) dans les adipocytes, limitant ainsi la libération d’acides gras dans le sang.\n\nChez les mammifères, l’insuline et le glucagon (une autre hormone pancréatique) forment un système de régulation antagoniste. Alors que l’insuline favorise le stockage des nutriments, le glucagon, sécrété en période de jeûne, stimule la libération de glucose et d’acides gras pour maintenir l’énergie disponible. Ce couple hormonal assure un équilibre métabolique essentiel à la survie.\n\n## Données et résultats scientifiques\n\nL’insuline agit comme un puissant régulateur du taux de glucose sanguin : après un repas, son augmentation favorise le transport du glucose vers les cellules adipeuses, hépatiques et musculaires, où il est stocké sous forme de glycogène ou de triglycérides. Cette action hypoglycémiante est décrite de façon qualitative dans les références encyclopédiques ; les valeurs chiffrées précises (par exemple, la diminution moyenne de la glycémie après une injection) sont disponibles dans les articles scientifiques cités dans la bibliographie.  \n\nChez les mammifères, l’absence totale d’insuline conduit à une hyperglycémie sévère et, en l’absence de traitement, à la mort en quelques mois. Cette observation repose sur des études cliniques et expérimentales décrites dans les sources.  \n\nLes insulines humaines produites par génie génétique, introduites depuis le début du XXIᵉ siècle, présentent une stabilité supérieure à celle des insulines d’origine porcine. Depuis 2010, la plupart des patients traités avec ces analogues ne sont plus considérés comme « insulinodépendants » au sens strict, car le traitement empêche l’apparition de certaines complications liées à d’autres médicaments.  \n\n## Ce que les scientifiques savent\n\n- **Mécanisme de base** : l’insuline, sécrétée par les cellules β des îlots de Langerhans, augmente la captation du glucose par les tissus cibles et stimule la synthèse de glycogène et de triglycérides.  \n- **Rôle métabolique** : elle participe à la régulation des glucides, des lipides et des protéines, favorisant l’anabolisme cellulaire et limitant la libération hépatique de glucose lorsqu son taux sanguin est élevé.  \n- **Interaction avec le glucagon** : dans le couple insulin/glucagon, l’insuline joue le rôle principal chez les mammifères, tandis que chez les oiseaux le glucagon prédomine.  \n- **Traitement du diabète** : l’insuline exogène, administrée par injection plusieurs fois par jour, permet de contrôler la glycémie chez les patients diabétiques de type 1 et, dans une moindre mesure, chez certains diabétiques de type 2.  \n- **Production biotechnologique** : les analogues humains obtenus par génie génétique offrent une plus grande stabilité et une meilleure prévisibilité pharmacologique que les préparations d’origine animale.  \n\n## Ce qui reste incertain\n\n- **Régulation fine** : les signaux exacts qui modulent la sécrétion d’insuline en fonction de la présence d’aliments dans le tube digestif, au-delà de la simple élévation de la glycémie, restent partiellement élucidés.  \n- **Variabilité inter‑individuelle** : les différences de réponse à l’insuline exogène selon les profils génétiques, l’état de santé rénal ou hépatique, et les habitudes de vie ne sont pas entièrement comprises.  \n\n## Limites et controverses éventuelles\n\n- **Accès mondial** : dans plusieurs pays d’Afrique subsaharienne, l’insuline médicament est souvent indisponible, ce qui limite l’efficacité du traitement du diabète et constitue une source de débat sur les politiques de distribution et les prix.  \n- **Comparaison entre espèces** : le rôle opposé du glucagon chez les oiseaux par rapport aux mammifères soulève des questions sur la transposabilité des données animales aux humains, notamment dans la recherche préclinique.  \n- **Stabilité des analogues** : si les analogues humains sont plus stables que les préparations porcines, certaines études suggèrent des différences subtiles dans la durée d’action qui peuvent influencer les schémas d’administration, mais les conclusions restent partagées.  \n\n## Conclusion\n\nL’insuline demeure une hormone centrale du métabolisme énergétique, dont le rôle hypoglycémiant et anabolisant est bien établi. Les connaissances actuelles permettent de maîtriser le diabète de type 1 grâce à des traitements exogènes, notamment les analogues humains à haute stabilité. Néanmoins, des zones d’ombre subsistent concernant la régulation précise de sa sécrétion, les variations individuelles de réponse et les défis d’accès équitable aux thérapies. La poursuite des recherches, tant fondamentales que cliniques, ainsi que les efforts pour améliorer la disponibilité de l’insuline dans les régions défavorisées, restent essentiels pour optimiser la prise en charge du diabète à l’échelle mondiale.\n\n## Sources\n- Wikipédia (fr) — Insuline — https://fr.wikipedia.org/wiki/Insuline\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 2,
+      "nb_mots": 1566,
       "matiere_source": "fine",
       "textes_sources_audit": [
         {
           "source": "Nature News",
-          "titre": "Cancer vaccines: how to achieve access for all",
-          "resume": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03966-4 Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed, made and tested in a different way if they are to reach all those who stand to benefit."
+          "titre": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+          "resume": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03923-1 Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global water bodies."
         },
         {
           "source": "Wikipédia (fr)",
-          "titre": "Vaccination",
-          "resume": "La vaccination est l'administration d'un agent antigénique, le vaccin, dans le but de stimuler le système immunitaire d'un organisme vivant afin d'y développer une immunité adaptative contre un agent infectieux. La substance active d'un vaccin est un antigène dont la pathogénicité du porteur est atténuée afin de stimuler les défenses naturelles de l'organisme (son système immunitaire). La réaction immunitaire primaire permet en parallèle une mise en mémoire de l'antigène présenté pour qu'à l'avenir, lors d'une vraie contamination, l'immunité acquise puisse s'activer de façon plus rapide et plus forte.\nLa vaccination s'effectue sur un individu sain soit par injection sous-cutanée ou intramusculaire soit par voie orale, selon des pratiques le plus souvent réglementées. En général, chaque acte de vaccination est documenté (par exemple dans un carnet de vaccination).\nL'Organisation mondiale de la santé estime que la vaccination est l'une des interventions sanitaires les plus efficaces et les plus économiques. Elle a permis d'éradiquer la variole, de réduire de 99 % à ce jour l'incidence mondiale de la poliomyélite et de faire baisser de façon spectaculaire la morbidité, les incapacités et la mortalité dues à la diphtérie, au tétanos, à la coqueluche, à la tuberculose et à la rougeole. Pour la seule année 2003, les autorités sanitaires estiment que la vaccination a évité plus de deux millions de décès.\n\nHistoire\n\nDes méthodes empiriques de variolisation sont apparues très tôt dans l'histoire de l'humanité, grâce à l'observation du fait qu'une personne qui survit à la maladie est épargnée lors des épidémies suivantes. L'idée de prévenir le mal par le mal se concrétise dans des pratiques populaires sur les continents asiatique et africain. La pratique de l'inoculation était en tout cas connue en Afrique depuis plusieurs siècles et c'est de son esclave Onesimus que l'apprit le pasteur américain Cotton Mather. La première mention indiscutable de la variolisation apparaît en Chine au XVIe siècle. Il s'agissait d'inoculer une forme qu'on espérait peu virulente de la variole en mettant en contact la personne à immuniser avec le contenu de la substance qui suppure des vésicules d'un malade (le pus). Le risque n'était cependant pas négligeable : le taux de mortalité pouvait atteindre 1 ou 2 %. La pratique s'est progressivement diffusée le long de la route de la soie. Elle a été importée depuis Constantinople en Occident au début du XVIIIe siècle grâce à lady Mary Wortley Montagu. Voltaire lui consacre en 1734 sa XIe lettre philosophique, « Sur la petite vérole », où il la nomme inoculation, lui attribuant une origine circassienne et précisant qu'elle se pratique aussi en Angleterre : \n« Un évêque de Worcester a depuis peu prêché à Londres l'inoculation ; il a démontré en citoyen combien cette pratique avait conservé de sujets à l'État ; il l'a recommandée en pasteur charitable. On prêcherait à Paris contre cette invention salutaire comme on a écrit vingt ans contre les expériences de Newton ; tout prouve que les Anglais sont plus philosophes et plus hardis que nous. Il faut bien du temps pour qu'une certaine raison et un certain courage d'esprit franchissent le pas de Calais. »\n\n En 1760, Daniel Bernoulli démontra que, malgré les risques, la généralisation de cette pratique permettrait de gagner un peu plus de trois ans d'espérance de vie à la naissance. La pratique de l'inoculation de la variole a suscité de nombreux débats en France et ailleurs.\nPour la première fois, des années 1770 jusqu'en 1791, au moins six personnes ont testé, chacune de façon indépendante, la possibilité d'immuniser les humains de la variole en leur inoculant la variole des vaches, qui était présente sur les pis de la vache. Parmi les personnes qui ont fait les premiers essais figurent en 1774 un fermier anglais nommé Benjamin Jesty et, en 1791, un maître d'école allemand nommé Peter Plett. En 1796, le médecin anglais Edward Jenner fit la même découverte et se battit afin que l'on reconnaisse officiellement le bon résultat de l'immunisation. Le 14 mai 1796, il inocula au jeune James Phipps, âgé de 8 ans, du pus prélevé sur la main de Sarah Nelmes, une fermière infectée par la vaccine, ou variole des vaches. Trois mois plus tard, il inocula la variole à l'enfant, qui se révéla immunisé. Cette pratique se répandit progressivement dans toute l'Europe. Le mot vaccination vient du nom de la « variole des vaches », la vaccine, elle-même dérivée du latin : vacca qui signifie « vache ». Un auteur récent — reprenant en cela un débat ancien qui avait commencé dès Jenner — fait remarquer que la pratique aurait pu s'appeler « équination » vu l'origine équine de la vaccine. Il est par ailleurs attesté qu'en de multiples occasions, des lymphes vaccinales ont été produites à partir de chevaux (l'un de ses premiers biographes rapporte même que Jenner a inoculé son fils aîné, en 1789, avec des matières extraites d'un porc malade du swinepox).\nLe principe de la vaccination a été expliqué par Louis Pasteur et ses collaborateurs Roux et Duclaux, à la suite des travaux de Robert Koch mettant en relation les microbes et les maladies. Cette découverte lui permit de développer des techniques d'atténuation des germes. Sa première vaccination fut la vaccination d'un troupeau de moutons contre le charbon le 5 mai 1881. La première vaccination humaine (hormis la vaccination au sens originel de Jenner) fut celle d'un enfant contre la rage le 6 juillet 1885. Contrairement à la plupart des vaccinations, cette dernière fut effectuée après l'exposition au risque — ici, la morsure du jeune Joseph Meister par un chien enragé — et non avant (le virus de la rage ne progressant que lentement dans le système nerveux).\n\nAspects scientifiques"
+          "titre": "Insuline",
+          "resume": "L'insuline (du latin : insula « île ») est une hormone protéique sécrétée par les cellules β des îlots de Langerhans dans le pancréas, ainsi que dans les corps de Brockmann de certains poissons téléostéens. Elle a un effet important sur le métabolisme des glucides, des lipides et des protéines en favorisant l'absorption du glucose présent dans le sang par les cellules adipeuses, les cellules du foie et celles des muscles squelettiques. Le glucose absorbé par ces tissus est converti en glycogène ou en triglycérides, voire en les deux à la fois dans le cas du foie. La libération de glucose par le foie dans le sang est très fortement limitée par un taux sanguin élevé en insuline.\nCette hormone joue de ce fait, avec le glucagon, un rôle majeur dans la régulation des substrats énergétiques, dont les principaux sont le glucose, les acides gras et les corps cétoniques. Dans le couple que forment l'insuline et le glucagon, l'insuline a le rôle principal chez les mammifères : son absence est fatale dans un délai de quelques mois. Dans d'autres espèces, en particulier chez les oiseaux, c'est l'inverse : le glucagon est l'hormone principale.\nGlobalement, l'action de l'insuline est souvent résumée par son effet hypoglycémiant (baisse du taux de glucose dans le sang). Il est probablement plus juste de dire que l'insuline est sécrétée en fonction de l'état nutritionnel et de l'activité physique, de sorte qu'après les repas, sous l'influence de l'élévation de la glycémie (la concentration de glucose dans le sang), mais aussi sous l'influence directe de la présence des aliments dans le tube digestif, la sécrétion d'insuline est stimulée, ce qui permet le stockage du glucose, produit final de la digestion des aliments glucidiques. D'une manière générale, l'insuline sanguine a pour effet de stimuler l'anabolisme des cellules, ce qui en fait une hormone anabolisante ; à l'inverse, une faible concentration en insuline dans le sang favorise le catabolisme, c'est-à-dire la dégradation des macromolécules biologiques en molécules plus petites.\nLes diabètes sucrés sont des maladies de la sécrétion d'insuline. Dans sa forme la plus sévère, le diabète insulino-dépendant (ou diabète de type 1) est mortel en quelques mois en l'absence de traitement, dans un tableau caractérisé par l'hyperglycémie, la perte de muscle et de tissu adipeux, et la production massive et non régulée non seulement de glucose mais aussi de corps cétoniques : c'est l'acidocétose diabétique. En Occident, le diabète insulinodépendant est une maladie qui n'est que très rarement fatale, grâce à l'insuline, médicament que les diabétiques doivent s'injecter plusieurs fois par jour. Ce n'est pas le cas dans la plupart des pays de l'Afrique subsahélienne où l'insuline médicament fait souvent défaut.\nLes insulines humaines obtenues par génie génétique sont, contrairement aux anciennes insulines prélevées chez le porc, d'une stabilité telle que depuis 2010 beaucoup de patients insulinotraités ne sont pas des patients insulinodépendants : l'usage de l'insuline évite l'apparition de certaines complications liées à certains médicaments tels que la metformine en cas d'insuffisance rénale."
         }
       ],
-      "nb_mots_decouverte": 304,
-      "nb_mots_approfondi": 1282,
-      "sujet_id": "vaccination",
+      "nb_mots_decouverte": 204,
+      "nb_mots_approfondi": 1355,
+      "sujet_id": "insuline",
       "origine": "encyclopedie"
     },
     "citation": {
-      "texte": "On ne naît pas femme : on le devient.",
-      "auteur": "Simone de Beauvoir",
-      "source": "Le Deuxième Sexe",
-      "annee": 1949
+      "texte": "Il faut imaginer Sisyphe heureux.",
+      "auteur": "Albert Camus",
+      "source": "Le Mythe de Sisyphe",
+      "annee": 1942
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 7.5,
-          "temperature_max": 13.8,
-          "temperature_min": 7.1,
+          "temperature_actuelle": 9.2,
+          "temperature_max": 14.9,
+          "temperature_min": 8.8,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 2.4,
-          "vent_max_kmh": 10.7,
-          "rafales_max_kmh": 21.6,
-          "weather_code": 3,
-          "description": "couvert",
+          "vent_kmh": 10.0,
+          "vent_max_kmh": 23.6,
+          "rafales_max_kmh": 40.0,
+          "weather_code": 1,
+          "description": "plutôt dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.5,
-              "temperature_max": 13.0,
+              "temperature_min": 9.2,
+              "temperature_max": 14.0,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 2,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 22,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 12.4,
-              "temperature_max": 13.8,
+              "temperature_min": 14.4,
+              "temperature_max": 14.8,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 11,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 24,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 8.8,
-              "temperature_max": 11.5,
+              "temperature_min": 9.9,
+              "temperature_max": 14.3,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 14,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 8.1,
-          "temperature_max": 13.2,
-          "temperature_min": 7.9,
+          "temperature_actuelle": 10.2,
+          "temperature_max": 14.9,
+          "temperature_min": 10.2,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 2.9,
-          "vent_max_kmh": 13.8,
-          "rafales_max_kmh": 23.8,
-          "weather_code": 3,
-          "description": "couvert",
+          "vent_kmh": 9.3,
+          "vent_max_kmh": 18.3,
+          "rafales_max_kmh": 36.4,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 8.1,
-              "temperature_max": 12.4,
+              "temperature_min": 10.2,
+              "temperature_max": 13.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
+              "vent_max_kmh": 14,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 12.4,
-              "temperature_max": 13.2,
+              "temperature_min": 14.0,
+              "temperature_max": 14.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 14,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 18,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 9.1,
-              "temperature_max": 11.8,
+              "temperature_min": 10.3,
+              "temperature_max": 13.2,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 6.2,
-          "temperature_max": 12.0,
-          "temperature_min": 5.9,
+          "temperature_actuelle": 5.7,
+          "temperature_max": 12.6,
+          "temperature_min": 5.4,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 5.5,
-          "vent_max_kmh": 6.1,
-          "rafales_max_kmh": 9.7,
-          "weather_code": 3,
-          "description": "couvert",
+          "vent_kmh": 6.1,
+          "vent_max_kmh": 13.0,
+          "rafales_max_kmh": 23.8,
+          "weather_code": 1,
+          "description": "plutôt dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 5.9,
-              "temperature_max": 10.4,
+              "temperature_min": 5.5,
+              "temperature_max": 11.7,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 8,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 9.7,
-              "temperature_max": 12.0,
+              "temperature_min": 10.4,
+              "temperature_max": 12.6,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 4,
-              "weather_code": 3,
-              "description": "couvert"
-            },
-            {
-              "label": "Soir",
-              "temperature_min": 6.8,
-              "temperature_max": 8.5,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
-              "weather_code": 3,
-              "description": "couvert"
-            }
-          ],
-          "alertes": []
-        },
-        {
-          "ville": "Grasse",
-          "temperature_actuelle": 5.5,
-          "temperature_max": 11.5,
-          "temperature_min": 5.3,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 8.8,
-          "vent_max_kmh": 8.8,
-          "rafales_max_kmh": 15.5,
-          "weather_code": 0,
-          "description": "ciel dégagé",
-          "periodes": [
-            {
-              "label": "Matin",
-              "temperature_min": 5.3,
-              "temperature_max": 9.7,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 10.0,
-              "temperature_max": 11.5,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 2,
+              "vent_max_kmh": 13,
               "weather_code": 1,
               "description": "plutôt dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 6.4,
-              "temperature_max": 8.5,
+              "temperature_min": 6.9,
+              "temperature_max": 9.0,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 7,
@@ -430,107 +384,145 @@
             }
           ],
           "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 5.4,
+          "temperature_max": 11.7,
+          "temperature_min": 5.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 7.3,
+          "vent_max_kmh": 10.4,
+          "rafales_max_kmh": 19.8,
+          "weather_code": 1,
+          "description": "plutôt dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 5.2,
+              "temperature_max": 10.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 9.6,
+              "temperature_max": 11.7,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.5,
+              "temperature_max": 9.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
         }
       ],
-      "temperature_max_zone": 13.8,
-      "temperature_min_zone": 5.3,
+      "temperature_max_zone": 14.9,
+      "temperature_min_zone": 5.1,
       "probabilite_pluie_max_pct": 0,
-      "vent_max_kmh": 13.8,
-      "description_dominante": "couvert",
+      "vent_max_kmh": 23.6,
+      "description_dominante": "plutôt dégagé",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 5.3,
-          "temperature_max": 13.0,
+          "temperature_min": 5.2,
+          "temperature_max": 14.0,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 9,
-          "weather_code": 0,
-          "description": "ciel dégagé"
+          "vent_max_kmh": 22,
+          "weather_code": 1,
+          "description": "plutôt dégagé"
         },
         {
           "label": "Après-midi",
-          "temperature_min": 9.7,
-          "temperature_max": 13.8,
+          "temperature_min": 9.6,
+          "temperature_max": 14.9,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 14,
-          "weather_code": 3,
-          "description": "couvert"
+          "vent_max_kmh": 24,
+          "weather_code": 1,
+          "description": "plutôt dégagé"
         },
         {
           "label": "Soir",
-          "temperature_min": 6.4,
-          "temperature_max": 11.8,
+          "temperature_min": 6.5,
+          "temperature_max": 14.3,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 8,
-          "weather_code": 3,
-          "description": "couvert"
+          "vent_max_kmh": 14,
+          "weather_code": 0,
+          "description": "ciel dégagé"
         }
       ],
       "alertes": [],
-      "resume": "Ciel dégagé le matin, couvert l'après-midi, couvert le soir, de 5° à 14°."
+      "resume": "Plutôt dégagé le matin, plutôt dégagé l'après-midi, ciel dégagé le soir, de 5° à 15°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "Jane Eyre",
-      "auteur": "Charlotte Brontë",
-      "annee": 1847,
+      "oeuvre": "The Great Gatsby",
+      "auteur": "F. Scott Fitzgerald",
+      "annee": 1925,
       "segments": [
         {
-          "t": "There was no possibility of taking a walk that day. We had been wandering",
-          "g": "errer"
+          "t": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind",
+          "g": "ruminer"
         },
         {
-          "t": ", indeed, in the leafless",
-          "g": "dépouillé de ses feuilles"
+          "t": " ever since. \"Whenever",
+          "g": "chaque fois que"
         },
         {
-          "t": " shrubbery",
-          "g": "bosquet d'arbustes"
+          "t": " you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages",
+          "g": "privilèges"
         },
         {
-          "t": " an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further out-door exercise was now out of the question",
-          "g": "hors de question"
+          "t": " that you've had.\" He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more",
+          "g": "bien davantage"
         },
         {
-          "t": ". I was glad of it: I never liked long walks, especially on chilly",
-          "g": "frisquets"
+          "t": " than that. In consequence",
+          "g": "par conséquent"
         },
         {
-          "t": " afternoons: dreadful",
-          "g": "pénible, affreux"
+          "t": ", I'm inclined",
+          "g": "enclin"
         },
         {
-          "t": " to me was the coming home in the raw",
-          "g": "humide et glacial"
+          "t": " to reserve all judgments",
+          "g": "suspendre tout jugement"
         },
         {
-          "t": " twilight",
-          "g": "le crépuscule"
+          "t": ", a habit that has opened up many curious natures to me and also made me the victim of not a few",
+          "g": "pas mal de"
         },
         {
-          "t": ", with nipped",
-          "g": "gelés"
+          "t": " veteran bores",
+          "g": "vieux raseurs"
         },
         {
-          "t": " fingers and toes, and a heart saddened by the chidings",
-          "g": "les réprimandes"
-        },
-        {
-          "t": " of Bessie, the nurse, and humbled",
-          "g": "humiliée"
-        },
-        {
-          "t": " by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed.",
+          "t": ".",
           "g": null
         }
       ],
-      "texte_glose": "There was no possibility of taking a walk that day. We had been wandering (= errer), indeed, in the leafless (= dépouillé de ses feuilles) shrubbery (= bosquet d'arbustes) an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further out-door exercise was now out of the question (= hors de question). I was glad of it: I never liked long walks, especially on chilly (= frisquets) afternoons: dreadful (= pénible, affreux) to me was the coming home in the raw (= humide et glacial) twilight (= le crépuscule), with nipped (= gelés) fingers and toes, and a heart saddened by the chidings (= les réprimandes) of Bessie, the nurse, and humbled (= humiliée) by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed."
+      "texte_glose": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind (= ruminer) ever since. \"Whenever (= chaque fois que) you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages (= privilèges) that you've had.\" He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more (= bien davantage) than that. In consequence (= par conséquent), I'm inclined (= enclin) to reserve all judgments (= suspendre tout jugement), a habit that has opened up many curious natures to me and also made me the victim of not a few (= pas mal de) veteran bores (= vieux raseurs)."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictualité avec les journalistes lors d’un grand oral devant la presse."
+      "resume_1_phrase": "À la une : Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -595,5 +587,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-08T06:10:38.017115+01:00"
+  "debut_run": "2026-12-09T06:10:37.314238+01:00"
 }
