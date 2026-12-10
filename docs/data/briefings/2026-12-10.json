@@ -1,0 +1,597 @@
+{
+  "date": "2026-12-10",
+  "derniere_mise_a_jour": "2026-12-10T06:14:03.759873+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
+          "resume": "Le Premier ministre est sous le coup de deux motions de censure déposées par le PS et LFI, qui seront examinées vendredi matin à l'Assemblée nationale.",
+          "pourquoi_important": "Le RN décide de ne pas déposer de motion de censure et de ne pas voter celles déposées par la gauche, ce qui influence le débat parlementaire sur le budget de la Sécurité sociale.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Les yeux vers LFI, les Écologistes votent sur la stratégie pour l’élection",
+          "resume": "",
+          "pourquoi_important": "Les Écologistes votent sur leur stratégie électorale, ce qui peut affecter l'orientation de la campagne présidentielle de 2027.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : les dates de l'élection seront fixées \"au plus tard\" fin janvier ou début février, annonce le ministre de l'Intérieur",
+          "resume": "Alors que la présidentielle devait être organisée les 18 avril et 2 mai prochains, Emmanuel Macron a chargé Laurent Nuñez de rouvrir les discussions sur ce calendrier qui fait toujours débat au sein de la classe politique, en particulier la proximité du second tour avec le 1er-Mai.",
+          "pourquoi_important": "Le ministre de l'Intérieur indique que les dates de l'élection présidentielle pourraient être avancées, ce qui suscite un débat politique sur le calendrier électoral.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "La maire de Grenoble demande l'interdiction du banquet du Canon français prévu la veille du premier tour de l'élection présidentielle",
+          "resume": "L'élue écrit à la préfecture pour \"envisager son interdiction au regard des risques qu'il est susceptible de faire peser sur les principes républicains, la tranquillité publique et le bon déroulement de la période électorale\".",
+          "pourquoi_important": "La maire de Grenoble sollicite l'interdiction d'un banquet, invoquant des risques pour les principes républicains et la tranquillité publique avant le premier tour présidentiel.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Présidentielle : Bruno Retailleau droit dans ses bottes gaulliennes",
+          "resume": "Face aux membres de l’Association de la presse diplomatique française, mercredi 9 décembre, le candidat Les Républicains a tenu une ligne dure, que ce soit face à la Russie ou l’Algérie.",
+          "pourquoi_important": "Bruno Retailleau adopte une position ferme sur les questions de politique étrangère, marquant la ligne du candidat Les Républicains.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe",
+          "resume": "La guerre en Ukraine sera abordée lors d'une conférence médiatique annuelle du président russe. La rencontre entre Volodymyr Zelensky et Emmanuel Macron, prévue jeudi à Paris, a été reportée d’un commun accord.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "En Israël, Gadi Eisenkot s’apprête à tourner la page Nétanyahou avec des ministres de rupture",
+          "resume": "L’ancien chef d’état-major va soumettre son gouvernement au vote de confiance de la Knesset jeudi. Ce nouveau cabinet marque un tournant politique avec des ministres issus de la coalition, couvrant des domaines clés comme la défense et les finances.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Une \"attaque massive\" ukrainienne fait au moins huit morts et 77 blessés dans le sud de la Russie",
+          "resume": "Le sud de la Russie a subi une attaque ukrainienne causant huit morts et 77 blessés, dans un contexte d’offensive militaire russe en Ukraine depuis février 2022.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Colombie : après une attaque qui a fait un mort, le président Abelardo de la Espriella dénonce un « attentat » contre sa personne",
+          "resume": "Un drone a frappé une maison près de la zone d’atterrissage de l’hélicoptère présidentiel à Pasto, près de la frontière avec l’Équateur, faisant un mort et un blessé grave. Le président accuse un attentat terroriste.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "La Fed relève ses taux pour contrer l’inflation, Donald Trump dénonce une volonté de « tuer l’économie américaine »",
+          "resume": "La Réserve fédérale a augmenté ses taux directeurs d’un quart de point et annonce d’éventuelles hausses supplémentaires en 2027 pour lutter contre l’inflation.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Selon 20 Minutes, Guerre en Ukraine : Le RDV ce jeudi entre Macron et Zelensky est reporté « d’un commun accord »",
+          "resume": "",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, Le président colombien dénonce un attentat meurtrier contre son hélicoptère",
+          "resume": "Un drone s'est abattu sur une maison près de la zone d'atterrissage de l'hélicoptère du président colombien, mercredi près de la frontière avec l'Équateur, où sévissent plusieurs groupes armés. Abelardo de la Espriella dénonce un \"attentat terroriste\" qui a fait un mort et un blessé en état critique.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Édouard Geffray",
+          "resume": "Le ministre de l'Éducation nationale Édouard Geffray a déclaré mercredi que 1 000 élèves ont été exclus définitivement de leur établissement en raison d'actes de violences dans le cadre de la mobilisation lycéenne . Plus de 1 000 plaintes ont par ailleurs été déposées depuis le début de la contestation en septembre.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France 24 International",
+            "Libération"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -3.06,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "football",
+          "texte": "Aston Villa a manqué la victoire alors que le Paris Saint‑Germain a inscrit un but à la 88e minute pour obtenir un match nul 1-1 à Villa Park, maintenant son record d’invincibilité en phase de groupes de la Ligue des champions."
+        },
+        {
+          "sport": "football",
+          "texte": "Le RC Lens a battu le Bodo Glimt 4-0 et le LOSC Lille a vaincu Stuttgart 1-0, relançant leurs espoirs en Ligue des champions et les obligeant à rester sans faute en janvier pour accéder aux barrages."
+        },
+        {
+          "sport": "football",
+          "texte": "Le Real Madrid a inscrit quatre buts en première mi‑temps pour battre Arsenal à l’Emirates Stadium, prolongeant la série de matchs sans victoire d’Arsenal à six."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Nanterre a remporté une victoire 84-81 contre Sabah, se qualifiant pour un match décisif afin de rejoindre les barrages de la Ligue des champions, avant d’affronter Trabzonspor à domicile."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Bourg‑en‑Bresse a gagné 77-72 à l’extérieur contre Tofas Bursa, renforçant sa position dans la course à la qualification en phase finale de l’Eurocoupe, grâce aux lancers et au dunk décisif de son capitaine Lionel Gaudoux."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Victor Wembanyama a inscrit 35 points contre les Memphis Grizzlies, assurant la qualification de son équipe pour la finale de la NBA Cup."
+        },
+        {
+          "sport": "tennis",
+          "texte": "Rafael Nadal estime que Novak Djokovic ne remportera pas un 25e titre du Grand Chelem."
+        },
+        {
+          "sport": "cyclisme",
+          "texte": "Les parcours des Championnats de France sur route 2027 à Altkirch, prévus du 24 au 27 juin, sont destinés aux puncheurs."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Hapoel Be'er – Juventus",
+          "competition": "Europa League",
+          "date_iso": "2026-12-10T17:45:00+00:00",
+          "date_texte": "jeudi 10 décembre à 18h45",
+          "sport": "football"
+        },
+        {
+          "affiche": "Golden State Warriors – Denver Nuggets",
+          "competition": "NBA",
+          "date_iso": "2026-12-11T03:00:00+00:00",
+          "date_texte": "vendredi 11 décembre à 4h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "decouverte",
+      "titre": "Des vésicules issues de macrophages jeunes pourraient renforcer l’efficacité des vaccins à ARN chez les personnes âgées",
+      "contenu_markdown": "Une étude publiée dans *Nature* le 9 décembre 2026 révèle un mécanisme prometteur pour améliorer la réponse immunitaire aux vaccins à ARN chez les personnes âgées. Des chercheurs ont observé que des vésicules libérées par des macrophages (un type de cellule immunitaire) de jeunes donneurs améliorent temporairement le fonctionnement des cellules dendritiques, essentielles pour déclencher une réponse vaccinale efficace.\n\n## Un effet lié à l’âge des cellules\nLes macrophages, activés chez des jeunes souris, produisent des vésicules qui, une fois administrées, stimulent les cellules dendritiques des animaux âgés. Ces dernières, souvent moins réactives avec l’âge, voient leur capacité à présenter l’antigène (la cible du vaccin) temporairement restaurée. Résultat : une meilleure réponse immunitaire après une vaccination à ARN.\n\n## Un mécanisme encore à préciser\nL’étude montre que cet effet est *transitoire* et dépend de la source des vésicules (macrophages jeunes). Cependant, plusieurs questions restent ouvertes :\n- **Comment isoler et produire ces vésicules en quantité suffisante** pour une application clinique ?\n- **Cette méthode est-elle applicable à d’autres types de vaccins** ou spécifiquement aux vaccins à ARN ?\n\nLes auteurs soulignent que ces résultats, obtenus chez la souris, nécessitent des investigations complémentaires avant toute translation vers l’humain. Les détails sur les protocoles expérimentaux et les données précises (doses, durée des effets, etc.) sont à consulter dans l’article original.\n\n## Sources\n- Nature News — https://www.nature.com/articles/s41586-026-11131-0\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Insuline\n\n## Introduction\nL’insuline est une hormone protéique essentielle au bon fonctionnement de l’organisme. Découverte au début du XXe siècle, elle est produite naturellement par des cellules spécifiques du pancréas, les cellules β des îlots de Langerhans, ainsi que dans certains tissus de poissons. Son nom vient du latin *insula*, qui signifie « île », en référence à sa localisation dans ces îlots pancréatiques. Sans insuline, le métabolisme des glucides, des lipides et des protéines est profondément perturbé, entraînant des conséquences graves pour la santé. Cette hormone agit comme un messager chimique, permettant aux cellules de capter le glucose circulant dans le sang pour en faire une source d’énergie ou le stocker sous forme de réserves.\n\n---\n\n## Pourquoi le sujet est important\nL’insuline joue un rôle central dans la régulation de la glycémie, c’est-à-dire du taux de glucose dans le sang. Après un repas, par exemple, la digestion des aliments libère du glucose dans la circulation sanguine. En réponse, le pancréas sécrète de l’insuline, qui permet aux cellules musculaires, adipeuses et hépatiques d’absorber ce glucose pour éviter son accumulation excessive. Sans cette régulation, le taux de sucre dans le sang peut devenir dangereux, conduisant à des complications métaboliques graves, comme le diabète.\n\nSon importance dépasse le cadre médical : elle influence aussi la synthèse des protéines et des graisses. Une carence en insuline, comme dans le diabète de type 1, perturbe l’équilibre énergétique de l’organisme, provoquant une perte de masse musculaire et une utilisation anormale des graisses, avec pour risque une acidose mortelle si elle n’est pas traitée. À l’inverse, un excès d’insuline peut favoriser le stockage des graisses et contribuer à des troubles comme l’obésité ou la résistance à l’insuline, caractéristique du diabète de type 2. Ainsi, comprendre son fonctionnement est crucial pour prévenir ou gérer ces maladies.\n\n---\n\n## Explication du phénomène\nL’insuline agit comme une clé qui ouvre les portes des cellules pour laisser entrer le glucose. Sans elle, ce sucre reste bloqué dans le sang, ce qui explique pourquoi les personnes atteintes de diabète de type 1, dont le pancréas ne produit plus assez d’insuline, doivent s’injecter cette hormone plusieurs fois par jour. Mais son rôle ne se limite pas à la gestion du glucose : elle stimule aussi la fabrication de glycogène (une réserve de glucose dans le foie et les muscles) et de triglycérides (graisses stockées dans les tissus adipeux).\n\nSon action s’oppose à celle du glucagon, une autre hormone pancréatique qui, elle, favorise la libération de glucose par le foie. Chez les mammifères, l’insuline tient le rôle principal dans cette régulation, tandis que chez les oiseaux, c’est le glucagon qui domine. Cette interaction entre les deux hormones permet de maintenir un équilibre dynamique entre stockage et utilisation des réserves énergétiques, selon les besoins de l’organisme.\n\n---\n\n## Fonctionnement / mécanismes\nLa sécrétion d’insuline est déclenchée principalement par deux facteurs : l’augmentation du taux de glucose dans le sang (glycémie) après un repas, et la présence directe d’aliments dans le tube digestif. Une fois libérée dans la circulation sanguine, l’insuline se fixe sur des récepteurs spécifiques à la surface des cellules cibles (muscles, foie, tissus adipeux). Cette fixation active une cascade de réactions chimiques à l’intérieur des cellules, permettant au glucose de franchir leur membrane.\n\nDans le foie, l’insuline favorise la conversion du glucose en glycogène, une molécule de stockage. Dans les muscles et les adipocytes (cellules graisseuses), elle active des enzymes qui transforment le glucose en énergie utilisable ou en graisses. À l’inverse, en période de jeûne ou d’effort physique, le taux d’insuline baisse, ce qui permet au glucagon de prendre le relais pour libérer du glucose stocké et maintenir l’énergie disponible.\n\nSon effet ne se limite pas aux glucides : l’insuline inhibe aussi la dégradation des protéines et stimule leur synthèse, favorisant ainsi la croissance et la réparation des tissus. Elle joue donc un rôle anabolique, c’est-à-dire qu’elle encourage la construction de molécules complexes à partir de substrats plus simples. À l’opposé, une faible concentration en insuline active les processus cataboliques, où les macromolécules sont décomposées en éléments plus petits pour fournir de l’énergie.\n\n## Données et résultats scientifiques\n\nL’insuline a été identifiée comme l’hormone principale responsable de la diminution du taux sanguin de glucose. Les études classiques ont montré que, après un repas, la concentration plasmatique d’insuline augmente rapidement, favorisant le transport du glucose vers les cellules adipeuses, hépatiques et musculaires. Dans ces tissus, le glucose est soit stocké sous forme de glycogène (principalement dans le foie et les muscles), soit transformé en triglycérides (dans le tissu adipeux et le foie).  \n\nChez les patients atteints de diabète de type 1, l’absence d’insuline entraîne une hyperglycémie sévère, une perte de masse musculaire et adipeuse, ainsi qu’une production incontrôlée de corps cétoniques, pouvant conduire à l’acidocétose diabétique. L’administration d’insuline exogène permet de rétablir la glycémie à des niveaux compatibles avec la vie, réduisant ainsi la mortalité aiguë.  \n\nLes insulines humaines produites par génie génétique, introduites depuis le début du XXIᵉ siècle, présentent une stabilité supérieure aux préparations d’origine porcine. Cette amélioration a permis de diminuer la fréquence des réactions allergiques et d’allonger la durée d’action, ce qui se traduit par une meilleure maîtrise glycémique chez de nombreux patients.  \n\n## Ce que les scientifiques savent\n\n- **Rôle métabolique** : L’insuline stimule l’anabolisme cellulaire en favorisant le stockage du glucose, la synthèse des acides gras et la protéogenèse. Elle inhibe simultanément la libération hépatique de glucose, limitant ainsi l’hyperglycémie.  \n- **Régulation** : La sécrétion d’insuline dépend du niveau de glycémie, de la présence de nutriments dans le tube digestif et de l’activité physique. Elle agit en concert avec le glucagon, dont l’effet est opposé.  \n- **Physiopathologie du diabète** : Dans le diabète de type 1, la destruction auto‑immune des cellules β empêche la production d’insuline, rendant indispensable l’injection d’insuline. Dans le diabète de type 2, une résistance à l’insuline et une sécrétion insuffisante contribuent à l’hyperglycémie chronique.  \n- **Thérapies modernes** : Les analogues d’insuline à action rapide ou prolongée, issus du génie génétique, permettent d’ajuster le profil pharmacocinétique aux besoins individuels, améliorant le contrôle glycémique et réduisant le risque d’hypoglycémie.  \n\n## Ce qui reste incertain\n\n- **Mécanismes de résistance** : Bien que la résistance à l’insuline soit reconnue comme un facteur clé du diabète de type 2, les voies moléculaires exactes qui conduisent à cette résistance restent partiellement élucidées.  \n- **Variabilité inter‑individuelle** : Les raisons pour lesquelles certains patients répondent différemment aux mêmes schémas d’insulinothérapie (par exemple, variations génétiques, état immunologique) sont encore en cours d’investigation.  \n\n## Limites et controverses éventuelles\n\n- **Accès aux traitements** : Dans plusieurs régions, notamment en Afrique subsaharienne, l’insuline médicament est parfois indisponible, ce qui limite son impact thérapeutique malgré son efficacité avérée.  \n- **Comparaison avec d’autres traitements** : Bien que l’insuline soit indispensable pour le diabète de type 1, son usage chez les patients de type 2 est parfois débattu, notamment en ce qui concerne le moment d’introduire l’insuline par rapport à d’autres agents hypoglycémiants.  \n- La gestion optimale de ce risque, notamment chez les patients âgés ou atteints de comorbidités, fait l’objet de discussions cliniques.  \n\n## Conclusion\n\nL’insuline demeure une hormone centrale du métabolisme énergétique, régulant l’équilibre entre stockage et libération du glucose. Son rôle crucial dans la survie des mammifères, illustré par la mortalité rapide en son absence, a conduit à son exploitation thérapeutique depuis plus d’un siècle. Néanmoins, des incertitudes subsistent quant aux mécanismes de résistance, aux effets à très long terme des analogues modernes et aux disparités d’accès aux traitements. La recherche continue d’affiner la compréhension de ces aspects afin d’optimiser la prise en charge du diabète et d’élargir les bénéfices de l’insuline à l’ensemble des populations concernées.\n\n## Sources\n- Wikipédia (fr) — Insuline — https://fr.wikipedia.org/wiki/Insuline\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 4,
+      "nb_mots": 1567,
+      "matiere_source": "fine",
+      "textes_sources_audit": [
+        {
+          "source": "Nature News",
+          "titre": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+          "resume": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11131-0 Extracellular vesicles from activated macrophages of young donors enhance mRNA vaccine responses in aged mice by transiently improving dendritic cell function."
+        },
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Insuline",
+          "resume": "L'insuline (du latin : insula « île ») est une hormone protéique sécrétée par les cellules β des îlots de Langerhans dans le pancréas, ainsi que dans les corps de Brockmann de certains poissons téléostéens. Elle a un effet important sur le métabolisme des glucides, des lipides et des protéines en favorisant l'absorption du glucose présent dans le sang par les cellules adipeuses, les cellules du foie et celles des muscles squelettiques. Le glucose absorbé par ces tissus est converti en glycogène ou en triglycérides, voire en les deux à la fois dans le cas du foie. La libération de glucose par le foie dans le sang est très fortement limitée par un taux sanguin élevé en insuline.\nCette hormone joue de ce fait, avec le glucagon, un rôle majeur dans la régulation des substrats énergétiques, dont les principaux sont le glucose, les acides gras et les corps cétoniques. Dans le couple que forment l'insuline et le glucagon, l'insuline a le rôle principal chez les mammifères : son absence est fatale dans un délai de quelques mois. Dans d'autres espèces, en particulier chez les oiseaux, c'est l'inverse : le glucagon est l'hormone principale.\nGlobalement, l'action de l'insuline est souvent résumée par son effet hypoglycémiant (baisse du taux de glucose dans le sang). Il est probablement plus juste de dire que l'insuline est sécrétée en fonction de l'état nutritionnel et de l'activité physique, de sorte qu'après les repas, sous l'influence de l'élévation de la glycémie (la concentration de glucose dans le sang), mais aussi sous l'influence directe de la présence des aliments dans le tube digestif, la sécrétion d'insuline est stimulée, ce qui permet le stockage du glucose, produit final de la digestion des aliments glucidiques. D'une manière générale, l'insuline sanguine a pour effet de stimuler l'anabolisme des cellules, ce qui en fait une hormone anabolisante ; à l'inverse, une faible concentration en insuline dans le sang favorise le catabolisme, c'est-à-dire la dégradation des macromolécules biologiques en molécules plus petites.\nLes diabètes sucrés sont des maladies de la sécrétion d'insuline. Dans sa forme la plus sévère, le diabète insulino-dépendant (ou diabète de type 1) est mortel en quelques mois en l'absence de traitement, dans un tableau caractérisé par l'hyperglycémie, la perte de muscle et de tissu adipeux, et la production massive et non régulée non seulement de glucose mais aussi de corps cétoniques : c'est l'acidocétose diabétique. En Occident, le diabète insulinodépendant est une maladie qui n'est que très rarement fatale, grâce à l'insuline, médicament que les diabétiques doivent s'injecter plusieurs fois par jour. Ce n'est pas le cas dans la plupart des pays de l'Afrique subsahélienne où l'insuline médicament fait souvent défaut.\nLes insulines humaines obtenues par génie génétique sont, contrairement aux anciennes insulines prélevées chez le porc, d'une stabilité telle que depuis 2010 beaucoup de patients insulinotraités ne sont pas des patients insulinodépendants : l'usage de l'insuline évite l'apparition de certaines complications liées à certains médicaments tels que la metformine en cas d'insuffisance rénale."
+        }
+      ],
+      "nb_mots_decouverte": 252,
+      "nb_mots_approfondi": 1308,
+      "sujet_id": "insuline",
+      "origine": "encyclopedie"
+    },
+    "citation": {
+      "texte": "Au milieu de l'hiver, j'apprenais enfin qu'il y avait en moi un invincible été.",
+      "auteur": "Albert Camus",
+      "source": "« Retour à Tipasa », dans L'Été",
+      "annee": 1954
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 6.9,
+          "temperature_max": 14.5,
+          "temperature_min": 6.4,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 4.6,
+          "vent_max_kmh": 7.9,
+          "rafales_max_kmh": 16.6,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 6.9,
+              "temperature_max": 12.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.2,
+              "temperature_max": 14.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.3,
+              "temperature_max": 12.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 7.8,
+          "temperature_max": 14.3,
+          "temperature_min": 7.4,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 6.0,
+          "vent_max_kmh": 11.4,
+          "rafales_max_kmh": 19.7,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.8,
+              "temperature_max": 13.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 11,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.2,
+              "temperature_max": 14.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 11.2,
+              "temperature_max": 12.7,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 7.7,
+          "temperature_max": 12.7,
+          "temperature_min": 6.9,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 4.0,
+          "vent_max_kmh": 6.2,
+          "rafales_max_kmh": 11.5,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.7,
+              "temperature_max": 11.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.4,
+              "temperature_max": 12.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 8.6,
+              "temperature_max": 9.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 7.9,
+          "temperature_max": 11.9,
+          "temperature_min": 6.3,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 3.4,
+          "vent_max_kmh": 7.0,
+          "rafales_max_kmh": 13.3,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.8,
+              "temperature_max": 10.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 9.9,
+              "temperature_max": 11.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.9,
+              "temperature_max": 8.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 14.5,
+      "temperature_min_zone": 6.3,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 11.4,
+      "description_dominante": "couvert",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 6.9,
+          "temperature_max": 13.2,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 11,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 9.9,
+          "temperature_max": 14.4,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 6,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 7.9,
+          "temperature_max": 12.8,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 3,
+          "description": "couvert"
+        }
+      ],
+      "alertes": [],
+      "resume": "Ciel dégagé le matin, ciel dégagé l'après-midi, couvert le soir, de 6° à 14°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "The Fall of the House of Usher",
+      "auteur": "Edgar Allan Poe",
+      "annee": 1839,
+      "segments": [
+        {
+          "t": "During the whole of a dull",
+          "g": "terne"
+        },
+        {
+          "t": ", dark, and soundless",
+          "g": "sans un bruit"
+        },
+        {
+          "t": " day in the autumn of the year, when the clouds hung oppressively",
+          "g": "de façon oppressante"
+        },
+        {
+          "t": " low in the heavens, I had been passing alone, on horseback",
+          "g": "à cheval"
+        },
+        {
+          "t": ", through a singularly",
+          "g": "singulièrement"
+        },
+        {
+          "t": " dreary",
+          "g": "désolée"
+        },
+        {
+          "t": " tract",
+          "g": "l'étendue"
+        },
+        {
+          "t": " of country; and at length",
+          "g": "enfin"
+        },
+        {
+          "t": " found myself, as the shades of the evening drew on",
+          "g": "le crépuscule approchait"
+        },
+        {
+          "t": ", within view of the melancholy House of Usher. I know not how it was—but, with the first glimpse",
+          "g": "l'aperçu"
+        },
+        {
+          "t": " of the building, a sense of insufferable gloom",
+          "g": "la tristesse sombre"
+        },
+        {
+          "t": " pervaded",
+          "g": "envahissait"
+        },
+        {
+          "t": " my spirit.",
+          "g": null
+        }
+      ],
+      "texte_glose": "During the whole of a dull (= terne), dark, and soundless (= sans un bruit) day in the autumn of the year, when the clouds hung oppressively (= de façon oppressante) low in the heavens, I had been passing alone, on horseback (= à cheval), through a singularly (= singulièrement) dreary (= désolée) tract (= l'étendue) of country; and at length (= enfin) found myself, as the shades of the evening drew on (= le crépuscule approchait), within view of the melancholy House of Usher. I know not how it was—but, with the first glimpse (= l'aperçu) of the building, a sense of insufferable gloom (= la tristesse sombre) pervaded (= envahissait) my spirit."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-10T06:10:42.738800+01:00"
+}
