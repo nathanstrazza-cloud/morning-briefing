@@ -1,13 +1,38 @@
 {
-  "date": "2026-12-10",
-  "derniere_mise_a_jour": "2026-12-10T06:14:03.759873+01:00",
+  "date": "2026-12-11",
+  "derniere_mise_a_jour": "2026-12-11T06:14:03.497025+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
-          "resume": "Le Premier ministre est sous le coup de deux motions de censure déposées par le PS et LFI, qui seront examinées vendredi matin à l'Assemblée nationale.",
-          "pourquoi_important": "Le RN décide de ne pas déposer de motion de censure et de ne pas voter celles déposées par la gauche, ce qui influence le débat parlementaire sur le budget de la Sécurité sociale.",
+          "titre": "David Lisnard affirme vouloir la \"déchéance de nationalité\" pour les délinquants récemment naturalisés français, dans \"L'Heure de vérité\" sur France 2",
+          "resume": "Le maire de Cannes (Alpes-Maritimes) a défendu sa candidature à l'élection présidentielle, avec \"la liberté comme source émancipatrice\" au cœur de son projet pour accéder à l'Elysée.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération",
+            "20 Minutes",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Marine Le Pen : L’examen de son pourvoi en cassation « devrait se tenir » le 4 mars, pour une décision avant le scrutin",
+          "resume": "La Cour de cassation a annoncé, jeudi 10 décembre, qu’elle examinera les pourvois de la candidate d’extrême droite et de ses coprévenus le 4 mars 2027, sauf si leurs questions prioritaires de constitutionnalité sont transmises au Conseil constitutionnel le 16 décembre.",
+          "pourquoi_important": "Le calendrier de l’examen du pourvoi en cassation peut affecter la campagne présidentielle de la candidate.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Libération",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Budget : \"En tant que candidat à la présidentielle\", Raphaël Glucksmann annonce qu'il n'est pas favorable à la censure du gouvernement",
+          "resume": "Les deux motions de censure, déposées par le PS et La France insoumise, associée aux écologistes et aux communistes, seront discutées vendredi",
+          "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
@@ -16,142 +41,170 @@
           ]
         },
         {
-          "titre": "Présidentielle 2027 : Les yeux vers LFI, les Écologistes votent sur la stratégie pour l’élection",
-          "resume": "",
-          "pourquoi_important": "Les Écologistes votent sur leur stratégie électorale, ce qui peut affecter l'orientation de la campagne présidentielle de 2027.",
+          "titre": "Avec l’IA, « nous entrons dans le cinquième âge de la guerre », annonce Emmanuel Macron",
+          "resume": "L’IA et la robotisation « engendrent des bouleversements si vertigineux qu’ils ne transforment pas seulement l’art de la guerre […] mais augurent pour notre société d’une véritable rupture anthropologique », a prévenu le président de la République",
+          "pourquoi_important": null,
           "consequences": null,
-          "statut": "information_rapportee",
+          "statut": "fait_confirme",
           "sources": [
-            "20 Minutes"
+            "20 Minutes",
+            "France 24 International"
           ]
         },
         {
-          "titre": "Présidentielle 2027 : les dates de l'élection seront fixées \"au plus tard\" fin janvier ou début février, annonce le ministre de l'Intérieur",
-          "resume": "Alors que la présidentielle devait être organisée les 18 avril et 2 mai prochains, Emmanuel Macron a chargé Laurent Nuñez de rouvrir les discussions sur ce calendrier qui fait toujours débat au sein de la classe politique, en particulier la proximité du second tour avec le 1er-Mai.",
-          "pourquoi_important": "Le ministre de l'Intérieur indique que les dates de l'élection présidentielle pourraient être avancées, ce qui suscite un débat politique sur le calendrier électoral.",
+          "titre": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
+          "resume": "Le premier ministre se prépare à faire adopter le projet de loi de financement de la Sécurité sociale grâce à l’abstention bienveillante de l’extrême droite qui s’apprête à ne pas censurer le gouvernement. Le même scénario se profile pour le projet de loi de finances.",
+          "pourquoi_important": "L’ajout de 4 milliards d’euros au budget 2027 indique une priorité politique et financière pour la Sécurité sociale.",
           "consequences": null,
-          "statut": "information_rapportee",
+          "statut": "fait_confirme",
           "sources": [
-            "France Info"
-          ]
-        },
-        {
-          "titre": "La maire de Grenoble demande l'interdiction du banquet du Canon français prévu la veille du premier tour de l'élection présidentielle",
-          "resume": "L'élue écrit à la préfecture pour \"envisager son interdiction au regard des risques qu'il est susceptible de faire peser sur les principes républicains, la tranquillité publique et le bon déroulement de la période électorale\".",
-          "pourquoi_important": "La maire de Grenoble sollicite l'interdiction d'un banquet, invoquant des risques pour les principes républicains et la tranquillité publique avant le premier tour présidentiel.",
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "France Info"
-          ]
-        },
-        {
-          "titre": "Présidentielle : Bruno Retailleau droit dans ses bottes gaulliennes",
-          "resume": "Face aux membres de l’Association de la presse diplomatique française, mercredi 9 décembre, le candidat Les Républicains a tenu une ligne dure, que ce soit face à la Russie ou l’Algérie.",
-          "pourquoi_important": "Bruno Retailleau adopte une position ferme sur les questions de politique étrangère, marquant la ligne du candidat Les Républicains.",
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
+            "Le Monde",
+            "France Info",
             "Libération"
           ]
         }
       ],
       "monde": [
         {
-          "titre": "Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe",
-          "resume": "La guerre en Ukraine sera abordée lors d'une conférence médiatique annuelle du président russe. La rencontre entre Volodymyr Zelensky et Emmanuel Macron, prévue jeudi à Paris, a été reportée d’un commun accord.",
+          "titre": "Guerre en Ukraine : des frappes russes signalées à Kiev, Dnipro et Zaporijia ; le gouverneur de la banque centrale ukrainienne démissionne",
+          "resume": "Andriy Pyshnyy, gouverneur de la Banque nationale d’Ukraine depuis octobre 2022, a démissionné en raison de divergences avec le président Volodymyr Zelensky, sans préciser leur nature.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "France 24 International"
+            "Le Monde International"
           ]
         },
         {
-          "titre": "En Israël, Gadi Eisenkot s’apprête à tourner la page Nétanyahou avec des ministres de rupture",
-          "resume": "L’ancien chef d’état-major va soumettre son gouvernement au vote de confiance de la Knesset jeudi. Ce nouveau cabinet marque un tournant politique avec des ministres issus de la coalition, couvrant des domaines clés comme la défense et les finances.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde",
-            "Libération"
-          ]
-        },
-        {
-          "titre": "Une \"attaque massive\" ukrainienne fait au moins huit morts et 77 blessés dans le sud de la Russie",
-          "resume": "Le sud de la Russie a subi une attaque ukrainienne causant huit morts et 77 blessés, dans un contexte d’offensive militaire russe en Ukraine depuis février 2022.",
+          "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël",
+          "resume": "Gadi Eisenkot a obtenu la confiance de 58 députés sur 120 à la Knesset pour former un gouvernement, écartant Benyamin Nétanyahou.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "France Info",
-            "Libération"
+            "Libération",
+            "20 Minutes",
+            "Le Monde International",
+            "France 24 International"
           ]
         },
         {
-          "titre": "Colombie : après une attaque qui a fait un mort, le président Abelardo de la Espriella dénonce un « attentat » contre sa personne",
-          "resume": "Un drone a frappé une maison près de la zone d’atterrissage de l’hélicoptère présidentiel à Pasto, près de la frontière avec l’Équateur, faisant un mort et un blessé grave. Le président accuse un attentat terroriste.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "Le Monde International"
-          ]
-        },
-        {
-          "titre": "La Fed relève ses taux pour contrer l’inflation, Donald Trump dénonce une volonté de « tuer l’économie américaine »",
-          "resume": "La Réserve fédérale a augmenté ses taux directeurs d’un quart de point et annonce d’éventuelles hausses supplémentaires en 2027 pour lutter contre l’inflation.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde"
-          ]
-        },
-        {
-          "titre": "Selon 20 Minutes, Guerre en Ukraine : Le RDV ce jeudi entre Macron et Zelensky est reporté « d’un commun accord »",
-          "resume": "",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "20 Minutes"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Selon France 24 International, Le président colombien dénonce un attentat meurtrier contre son hélicoptère",
-          "resume": "Un drone s'est abattu sur une maison près de la zone d'atterrissage de l'hélicoptère du président colombien, mercredi près de la frontière avec l'Équateur, où sévissent plusieurs groupes armés. Abelardo de la Espriella dénonce un \"attentat terroriste\" qui a fait un mort et un blessé en état critique.",
+          "titre": "Offensive anti-gangs en Haïti : à Carrefour, des centaines d'habitants fuient les combats",
+          "resume": "Des affrontements violents entre gangs et forces de sécurité se poursuivent à Carrefour, près de Port-au-Prince, depuis début décembre, forçant des centaines d'habitants à fuir ou à se réfugier chez eux.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
             "France 24 International"
+          ]
+        },
+        {
+          "titre": "Navi Pillay, lauréate du prix Nobel de la paix, condamne les sanctions américaines contre la CPI",
+          "resume": null,
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "New York Times World"
+          ]
+        },
+        {
+          "titre": "Selon France Info, Présidentielle 2027 : Teddy Riner assure que sa \"priorité\" est \"de protéger la paix\" après les propos de Vladimir Poutine sur la guerre en Ukraine",
+          "resume": "Le champion olympique, candidat à la présidentielle, s'est exprimé sur X dans la foulée des déclarations du président russe lors de sa conférence de presse annuelle.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Édouard Geffray",
-          "resume": "Le ministre de l'Éducation nationale Édouard Geffray a déclaré mercredi que 1 000 élèves ont été exclus définitivement de leur établissement en raison d'actes de violences dans le cadre de la mobilisation lycéenne . Plus de 1 000 plaintes ont par ailleurs été déposées depuis le début de la contestation en septembre.",
+          "titre": "Selon France Info, A Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes",
+          "resume": "Comment vit-on à Kiev, sous les bombes russes ? Les sirènes y retentissent jusqu’à dix fois par jour. À chaque alerte, il faut mettre les enfants à l’abri et trouver les mots pour les rassurer. Les plus jeunes n’ont connu que la guerre. Notre équipe sur place a rencontré ces familles.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon New York Times World, Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+          "resume": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "New York Times World"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Les marchés chutent à Wall Street après l’annonce de l’augmentation des taux directeurs par la Fed",
+          "resume": "Les mauvais chiffres de l’inflation publiés jeudi matin et les nouveaux signaux négatifs sur l’intelligence artificielle sont venus amplifier la panique.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "France 24 International",
-            "Libération"
+            "Le Monde International",
+            "Le Monde"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "À peine investie, l'extrême droite allemande s'attaque à l'audiovisuel public en Saxe-Anhalt",
+          "resume": "Deux jours après son investiture à la tête du Land d’ex-RDA, le dirigeant AfD Ulrich Siegmund a annoncé que son groupe au parlement régional avait déposé une motion prévoyant la résiliation des contrats avec les médias publics, conformément à sa promesse de campagne.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "France 24 International"
           ],
           "complete_par_code": true
         }
       ]
     },
     "marches": {
-      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "resume_court": "Les principaux indices boursiers ont reculé, les marchés américains affichant les baisses les plus fortes après l'annonce d'une hausse des taux directeurs par la Fed.",
       "mouvements_notables": [
         {
+          "nom": "CAC 40",
+          "variation_pct": -1.37,
+          "explication": null
+        },
+        {
+          "nom": "S&P 500",
+          "variation_pct": -2.91,
+          "explication": "Selon Le Monde Économie, les marchés ont chuté à Wall Street après l’annonce de l’augmentation des taux directeurs par la Fed."
+        },
+        {
+          "nom": "Nasdaq",
+          "variation_pct": -3.03,
+          "explication": "Selon Le Monde Économie, les marchés ont chuté à Wall Street après l’annonce de l’augmentation des taux directeurs par la Fed."
+        },
+        {
+          "nom": "DAX",
+          "variation_pct": -1.43,
+          "explication": null
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "variation_pct": -1.44,
+          "explication": null
+        },
+        {
           "nom": "Pétrole (Brent)",
-          "variation_pct": -3.06,
+          "variation_pct": -2.38,
+          "explication": null
+        },
+        {
+          "nom": "Or",
+          "variation_pct": -1.82,
           "explication": null
         }
       ]
@@ -160,104 +213,104 @@
       "items": [
         {
           "sport": "football",
-          "texte": "Aston Villa a manqué la victoire alors que le Paris Saint‑Germain a inscrit un but à la 88e minute pour obtenir un match nul 1-1 à Villa Park, maintenant son record d’invincibilité en phase de groupes de la Ligue des champions."
+          "texte": "Aucun des neuf clubs anglais n’a remporté de victoire cette semaine en compétitions européennes."
         },
         {
           "sport": "football",
-          "texte": "Le RC Lens a battu le Bodo Glimt 4-0 et le LOSC Lille a vaincu Stuttgart 1-0, relançant leurs espoirs en Ligue des champions et les obligeant à rester sans faute en janvier pour accéder aux barrages."
+          "texte": "L’Olympique Lyonnais, privé de huit joueurs blessés, a fait match nul 2-2 contre l’Union Saint‑Gilloise et reste en lice pour la qualification en Ligue Europa."
         },
         {
           "sport": "football",
-          "texte": "Le Real Madrid a inscrit quatre buts en première mi‑temps pour battre Arsenal à l’Emirates Stadium, prolongeant la série de matchs sans victoire d’Arsenal à six."
-        },
-        {
-          "sport": "basketball",
-          "texte": "Nanterre a remporté une victoire 84-81 contre Sabah, se qualifiant pour un match décisif afin de rejoindre les barrages de la Ligue des champions, avant d’affronter Trabzonspor à domicile."
-        },
-        {
-          "sport": "basketball",
-          "texte": "Bourg‑en‑Bresse a gagné 77-72 à l’extérieur contre Tofas Bursa, renforçant sa position dans la course à la qualification en phase finale de l’Eurocoupe, grâce aux lancers et au dunk décisif de son capitaine Lionel Gaudoux."
-        },
-        {
-          "sport": "basketball",
-          "texte": "Victor Wembanyama a inscrit 35 points contre les Memphis Grizzlies, assurant la qualification de son équipe pour la finale de la NBA Cup."
+          "texte": "Lyon a concédé un nul contre l’Union Saint‑Gilloise, ce qui compromet sa qualification directe pour les huitièmes de finale."
         },
         {
           "sport": "tennis",
-          "texte": "Rafael Nadal estime que Novak Djokovic ne remportera pas un 25e titre du Grand Chelem."
+          "texte": "Moïse Kouame a été battu 4‑0, 4‑1, 4‑2 par Jan Kumstat et jouera sa qualification en demi‑finales des Finales Next Gen contre Rei Sakamoto."
         },
         {
           "sport": "cyclisme",
-          "texte": "Les parcours des Championnats de France sur route 2027 à Altkirch, prévus du 24 au 27 juin, sont destinés aux puncheurs."
+          "texte": "La vente de packs de billets pour les Championnats du monde de cyclisme 2027 débutera le 15 décembre, avec 110 000 places disponibles."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Paris a battu le Real Madrid 80‑75, obtenant sa neuvième victoire consécutive en Euroligue, grâce à deux tirs à trois points de Frank Ntilikina dans les dernières minutes."
+        },
+        {
+          "sport": "basketball",
+          "texte": "L’ASVEL a perdu 81‑110 contre l’Hapoël Tel‑Aviv à Sofia, enregistrant sa septième défaite consécutive en Euroligue."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Les Spurs affrontent Boston en finale de la NBA Cup, Victor Wembanyama rencontrera Mitchell Robinson."
         }
       ],
       "rien_a_signaler": false,
       "prochains_matchs": [
         {
-          "affiche": "Hapoel Be'er – Juventus",
-          "competition": "Europa League",
-          "date_iso": "2026-12-10T17:45:00+00:00",
-          "date_texte": "jeudi 10 décembre à 18h45",
+          "affiche": "PSG – Paris FC",
+          "competition": "Ligue 1",
+          "date_iso": "2026-12-12T16:15:00+00:00",
+          "date_texte": "samedi 12 décembre à 17h15",
           "sport": "football"
         },
         {
-          "affiche": "Golden State Warriors – Denver Nuggets",
+          "affiche": "Miami Heat – New York Knicks",
           "competition": "NBA",
-          "date_iso": "2026-12-11T03:00:00+00:00",
-          "date_texte": "vendredi 11 décembre à 4h00",
+          "date_iso": "2026-12-13T01:30:00+00:00",
+          "date_texte": "dimanche 13 décembre à 2h30",
           "sport": "basketball"
         }
       ]
     },
     "science": {
       "mode": "decouverte",
-      "titre": "Des vésicules issues de macrophages jeunes pourraient renforcer l’efficacité des vaccins à ARN chez les personnes âgées",
-      "contenu_markdown": "Une étude publiée dans *Nature* le 9 décembre 2026 révèle un mécanisme prometteur pour améliorer la réponse immunitaire aux vaccins à ARN chez les personnes âgées. Des chercheurs ont observé que des vésicules libérées par des macrophages (un type de cellule immunitaire) de jeunes donneurs améliorent temporairement le fonctionnement des cellules dendritiques, essentielles pour déclencher une réponse vaccinale efficace.\n\n## Un effet lié à l’âge des cellules\nLes macrophages, activés chez des jeunes souris, produisent des vésicules qui, une fois administrées, stimulent les cellules dendritiques des animaux âgés. Ces dernières, souvent moins réactives avec l’âge, voient leur capacité à présenter l’antigène (la cible du vaccin) temporairement restaurée. Résultat : une meilleure réponse immunitaire après une vaccination à ARN.\n\n## Un mécanisme encore à préciser\nL’étude montre que cet effet est *transitoire* et dépend de la source des vésicules (macrophages jeunes). Cependant, plusieurs questions restent ouvertes :\n- **Comment isoler et produire ces vésicules en quantité suffisante** pour une application clinique ?\n- **Cette méthode est-elle applicable à d’autres types de vaccins** ou spécifiquement aux vaccins à ARN ?\n\nLes auteurs soulignent que ces résultats, obtenus chez la souris, nécessitent des investigations complémentaires avant toute translation vers l’humain. Les détails sur les protocoles expérimentaux et les données précises (doses, durée des effets, etc.) sont à consulter dans l’article original.\n\n## Sources\n- Nature News — https://www.nature.com/articles/s41586-026-11131-0\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Insuline\n\n## Introduction\nL’insuline est une hormone protéique essentielle au bon fonctionnement de l’organisme. Découverte au début du XXe siècle, elle est produite naturellement par des cellules spécifiques du pancréas, les cellules β des îlots de Langerhans, ainsi que dans certains tissus de poissons. Son nom vient du latin *insula*, qui signifie « île », en référence à sa localisation dans ces îlots pancréatiques. Sans insuline, le métabolisme des glucides, des lipides et des protéines est profondément perturbé, entraînant des conséquences graves pour la santé. Cette hormone agit comme un messager chimique, permettant aux cellules de capter le glucose circulant dans le sang pour en faire une source d’énergie ou le stocker sous forme de réserves.\n\n---\n\n## Pourquoi le sujet est important\nL’insuline joue un rôle central dans la régulation de la glycémie, c’est-à-dire du taux de glucose dans le sang. Après un repas, par exemple, la digestion des aliments libère du glucose dans la circulation sanguine. En réponse, le pancréas sécrète de l’insuline, qui permet aux cellules musculaires, adipeuses et hépatiques d’absorber ce glucose pour éviter son accumulation excessive. Sans cette régulation, le taux de sucre dans le sang peut devenir dangereux, conduisant à des complications métaboliques graves, comme le diabète.\n\nSon importance dépasse le cadre médical : elle influence aussi la synthèse des protéines et des graisses. Une carence en insuline, comme dans le diabète de type 1, perturbe l’équilibre énergétique de l’organisme, provoquant une perte de masse musculaire et une utilisation anormale des graisses, avec pour risque une acidose mortelle si elle n’est pas traitée. À l’inverse, un excès d’insuline peut favoriser le stockage des graisses et contribuer à des troubles comme l’obésité ou la résistance à l’insuline, caractéristique du diabète de type 2. Ainsi, comprendre son fonctionnement est crucial pour prévenir ou gérer ces maladies.\n\n---\n\n## Explication du phénomène\nL’insuline agit comme une clé qui ouvre les portes des cellules pour laisser entrer le glucose. Sans elle, ce sucre reste bloqué dans le sang, ce qui explique pourquoi les personnes atteintes de diabète de type 1, dont le pancréas ne produit plus assez d’insuline, doivent s’injecter cette hormone plusieurs fois par jour. Mais son rôle ne se limite pas à la gestion du glucose : elle stimule aussi la fabrication de glycogène (une réserve de glucose dans le foie et les muscles) et de triglycérides (graisses stockées dans les tissus adipeux).\n\nSon action s’oppose à celle du glucagon, une autre hormone pancréatique qui, elle, favorise la libération de glucose par le foie. Chez les mammifères, l’insuline tient le rôle principal dans cette régulation, tandis que chez les oiseaux, c’est le glucagon qui domine. Cette interaction entre les deux hormones permet de maintenir un équilibre dynamique entre stockage et utilisation des réserves énergétiques, selon les besoins de l’organisme.\n\n---\n\n## Fonctionnement / mécanismes\nLa sécrétion d’insuline est déclenchée principalement par deux facteurs : l’augmentation du taux de glucose dans le sang (glycémie) après un repas, et la présence directe d’aliments dans le tube digestif. Une fois libérée dans la circulation sanguine, l’insuline se fixe sur des récepteurs spécifiques à la surface des cellules cibles (muscles, foie, tissus adipeux). Cette fixation active une cascade de réactions chimiques à l’intérieur des cellules, permettant au glucose de franchir leur membrane.\n\nDans le foie, l’insuline favorise la conversion du glucose en glycogène, une molécule de stockage. Dans les muscles et les adipocytes (cellules graisseuses), elle active des enzymes qui transforment le glucose en énergie utilisable ou en graisses. À l’inverse, en période de jeûne ou d’effort physique, le taux d’insuline baisse, ce qui permet au glucagon de prendre le relais pour libérer du glucose stocké et maintenir l’énergie disponible.\n\nSon effet ne se limite pas aux glucides : l’insuline inhibe aussi la dégradation des protéines et stimule leur synthèse, favorisant ainsi la croissance et la réparation des tissus. Elle joue donc un rôle anabolique, c’est-à-dire qu’elle encourage la construction de molécules complexes à partir de substrats plus simples. À l’opposé, une faible concentration en insuline active les processus cataboliques, où les macromolécules sont décomposées en éléments plus petits pour fournir de l’énergie.\n\n## Données et résultats scientifiques\n\nL’insuline a été identifiée comme l’hormone principale responsable de la diminution du taux sanguin de glucose. Les études classiques ont montré que, après un repas, la concentration plasmatique d’insuline augmente rapidement, favorisant le transport du glucose vers les cellules adipeuses, hépatiques et musculaires. Dans ces tissus, le glucose est soit stocké sous forme de glycogène (principalement dans le foie et les muscles), soit transformé en triglycérides (dans le tissu adipeux et le foie).  \n\nChez les patients atteints de diabète de type 1, l’absence d’insuline entraîne une hyperglycémie sévère, une perte de masse musculaire et adipeuse, ainsi qu’une production incontrôlée de corps cétoniques, pouvant conduire à l’acidocétose diabétique. L’administration d’insuline exogène permet de rétablir la glycémie à des niveaux compatibles avec la vie, réduisant ainsi la mortalité aiguë.  \n\nLes insulines humaines produites par génie génétique, introduites depuis le début du XXIᵉ siècle, présentent une stabilité supérieure aux préparations d’origine porcine. Cette amélioration a permis de diminuer la fréquence des réactions allergiques et d’allonger la durée d’action, ce qui se traduit par une meilleure maîtrise glycémique chez de nombreux patients.  \n\n## Ce que les scientifiques savent\n\n- **Rôle métabolique** : L’insuline stimule l’anabolisme cellulaire en favorisant le stockage du glucose, la synthèse des acides gras et la protéogenèse. Elle inhibe simultanément la libération hépatique de glucose, limitant ainsi l’hyperglycémie.  \n- **Régulation** : La sécrétion d’insuline dépend du niveau de glycémie, de la présence de nutriments dans le tube digestif et de l’activité physique. Elle agit en concert avec le glucagon, dont l’effet est opposé.  \n- **Physiopathologie du diabète** : Dans le diabète de type 1, la destruction auto‑immune des cellules β empêche la production d’insuline, rendant indispensable l’injection d’insuline. Dans le diabète de type 2, une résistance à l’insuline et une sécrétion insuffisante contribuent à l’hyperglycémie chronique.  \n- **Thérapies modernes** : Les analogues d’insuline à action rapide ou prolongée, issus du génie génétique, permettent d’ajuster le profil pharmacocinétique aux besoins individuels, améliorant le contrôle glycémique et réduisant le risque d’hypoglycémie.  \n\n## Ce qui reste incertain\n\n- **Mécanismes de résistance** : Bien que la résistance à l’insuline soit reconnue comme un facteur clé du diabète de type 2, les voies moléculaires exactes qui conduisent à cette résistance restent partiellement élucidées.  \n- **Variabilité inter‑individuelle** : Les raisons pour lesquelles certains patients répondent différemment aux mêmes schémas d’insulinothérapie (par exemple, variations génétiques, état immunologique) sont encore en cours d’investigation.  \n\n## Limites et controverses éventuelles\n\n- **Accès aux traitements** : Dans plusieurs régions, notamment en Afrique subsaharienne, l’insuline médicament est parfois indisponible, ce qui limite son impact thérapeutique malgré son efficacité avérée.  \n- **Comparaison avec d’autres traitements** : Bien que l’insuline soit indispensable pour le diabète de type 1, son usage chez les patients de type 2 est parfois débattu, notamment en ce qui concerne le moment d’introduire l’insuline par rapport à d’autres agents hypoglycémiants.  \n- La gestion optimale de ce risque, notamment chez les patients âgés ou atteints de comorbidités, fait l’objet de discussions cliniques.  \n\n## Conclusion\n\nL’insuline demeure une hormone centrale du métabolisme énergétique, régulant l’équilibre entre stockage et libération du glucose. Son rôle crucial dans la survie des mammifères, illustré par la mortalité rapide en son absence, a conduit à son exploitation thérapeutique depuis plus d’un siècle. Néanmoins, des incertitudes subsistent quant aux mécanismes de résistance, aux effets à très long terme des analogues modernes et aux disparités d’accès aux traitements. La recherche continue d’affiner la compréhension de ces aspects afin d’optimiser la prise en charge du diabète et d’élargir les bénéfices de l’insuline à l’ensemble des populations concernées.\n\n## Sources\n- Wikipédia (fr) — Insuline — https://fr.wikipedia.org/wiki/Insuline\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 4,
-      "nb_mots": 1567,
+      "titre": "La valeur réelle du prix Nobel : entre inflation et ajustements",
+      "contenu_markdown": "L’article publié dans *Nature* le 10 décembre 2026 souligne que la valeur financière du prix Nobel, souvent perçue comme un symbole de prestige scientifique, est en réalité affectée par plusieurs facteurs. La **Fondation Nobel** ajuste régulièrement le montant du prix, mais ces ajustements ne suffisent pas toujours à compenser l’**inflation** ou les **impôts** auxquels les lauréats sont soumis.\n\nLe prix Nobel, bien que prestigieux, ne représente donc pas toujours la somme symbolique qu’on pourrait imaginer. Cette analyse rappelle que, malgré son aura, le prix Nobel reste soumis aux réalités économiques et juridiques qui modulent sa valeur effective.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03850-1\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Cholestérol\n\n## Introduction\nLe cholestérol est une molécule souvent associée à des idées reçues, notamment celle d’un « mauvais lipide » responsable des maladies cardiovasculaires. Pourtant, il s’agit d’un constituant fondamental du fonctionnement cellulaire chez presque tous les animaux. Découvert en 1758 sous forme solide dans les calculs biliaires par le chimiste français François Poulletier de La Salle, puis étudié plus en détail au XIXe siècle, le cholestérol est aujourd’hui reconnu comme un acteur clé de la structure cellulaire et de nombreux processus biochimiques. Son rôle dépasse largement la simple image d’un « ennemi » de la santé : il est indispensable à la vie, mais son déséquilibre peut effectivement poser problème.\n\n## Pourquoi le sujet est-il important ?\nComprendre le cholestérol est essentiel pour saisir les mécanismes à l’origine de certaines maladies chroniques, en particulier les affections cardiovasculaires. Pourtant, le cholestérol n’est pas un simple « coupable » : son transport dans le sang, assuré par des protéines spécifiques, détermine en réalité son impact sur la santé. Les termes de « bon cholestérol » (HDL) et de « mauvais cholestérol » (LDL) renvoient à ces transporteurs, et non à la molécule elle-même. Cette distinction explique pourquoi des taux élevés de LDL sont associés à un risque accru de maladies cardiovasculaires, tandis que des niveaux suffisants de HDL semblent protecteurs.\n\nLes recherches des décennies suivantes, comme l’étude de Framingham (1948–1961), ont permis d’identifier d’autres facteurs de risque (tabac, hypertension, diabète) et de proposer des outils de prévention, tels que le *score de risques* élaboré en 1976.\n\n## Explication du phénomène : qu’est-ce que le cholestérol ?\nLe cholestérol est un **lipide de la famille des stérols**, c’est-à-dire une molécule organique composée d’un noyau stéroïdien (quatre cycles d’atomes de carbone) et d’une chaîne latérale. Sa structure plate et rigide lui confère des propriétés physiques uniques :\n- En s’intercalant entre les phospholipides, il module la fluidité, la rigidité et la perméabilité de la membrane, essentiels pour le maintien de l’intégrité cellulaire et le transport de substances.\n- **Précurseur de molécules vitales** : le cholestérol est aussi la base de synthèse des **hormones stéroïdiennes** (comme le cortisol ou les œstrogènes), de la **vitamine D** et des **sels biliaires**, qui interviennent dans la digestion des graisses.\n\nContrairement à une idée répandue, le cholestérol n’est pas soluble dans le sang, qui est un milieu aqueux. Pour être transporté, il doit donc être associé à des **lipoprotéines**, des complexes formés de protéines et de lipides. Ces transporteurs permettent de distinguer deux fractions majeures :\n- **Les LDL (lipoprotéines de basse densité)** : riches en cholestérol et en triglycérides, elles livrent le cholestérol aux tissus. Un excès de LDL favorise son accumulation dans les parois artérielles, formant des plaques d’athérome.\n- **Les HDL (lipoprotéines de haute densité)** : plus riches en protéines, elles ramènent le cholestérol vers le foie pour être éliminé. Un taux élevé de HDL est généralement considéré comme protecteur.\n\n## Fonctionnement et mécanismes : comment le cholestérol circule-t-il dans l’organisme ?\nUne partie provient également de l’alimentation (viandes, produits laitiers, œufs). Une fois sécrété dans le sang, il est encapsulé dans des lipoprotéines pour être acheminé vers ses destinations.\n\n## Synthèse et sécrétion hépatique\nLe foie régule finement la production de cholestérol via un mécanisme de rétrocontrôle : plus les taux sanguins sont élevés, moins la synthèse est active.\n\n## Transport et utilisation tissulaire\nLes LDL se fixent sur des **récepteurs spécifiques** à la surface des cellules (notamment les cellules hépatiques et musculaires). Par endocytose, la cellule internalise la lipoprotéine et récupère le cholestérol pour ses besoins structurels ou métaboliques. Un dysfonctionnement de ce mécanisme — par exemple, une surproduction de LDL ou un défaut des récepteurs — peut entraîner une accumulation de cholestérol dans les artères.\n\n## Élimination par les HDL\nLes HDL, synthétisés principalement par le foie et l’intestin, captent le cholestérol excédentaire dans les tissus et le ramènent vers le foie pour être éliminé sous forme de **sels biliaires** (excréés dans les selles) ou recyclé. Ce processus, appelé **reverse cholesterol transport**, est crucial pour prévenir l’accumulation de cholestérol dans les parois vasculaires.\n\n## Rôle dans l’athérosclérose\nLorsque les LDL sont oxydés (par exemple sous l’effet de radicaux libres ou d’inflammations), ils peuvent être reconnus comme des corps étrangers par le système immunitaire. Les macrophages les phagocytent alors pour former des **cellules spumeuses**, qui s’accumulent dans la paroi artérielle et forment une **plaque d’athérome**. Avec le temps, cette plaque peut obstruer partiellement ou totalement le vaisseau, réduisant le flux sanguin et augmentant le risque d’infarctus ou d’AVC.\n\nLes mécanismes précis de cette oxydation et de la réponse immunitaire restent à approfondir dans les publications scientifiques, mais ils illustrent pourquoi un déséquilibre entre LDL et HDL est associé à un risque cardiovasculaire accru.\n\n## Données et résultats scientifiques\n\nLes valeurs de référence considérées comme normales en l’absence de facteurs de risque cardiovasculaire sont :  \n- Cholestérol total < 2 g / L  \n- LDL‑cholestérol < 1,6 g / L  \n- HDL‑cholestérol > 0,4 g / L  \n- Triglycérides < 1,5 g / L  \n\nL’étude de Framingham (débutée en 1948, publiée en 1961) a montré que le taux de LDL‑cholestérol était l’un des facteurs de risque associés aux maladies cardio‑vasculaires, aux côtés du tabac, du diabète, de l’hypertension artérielle et d’un régime riche en cholestérol.  \n\nL’essai clinique de 1968 mené dans un hôpital de vétérans (VA) à Los Angeles a indiqué qu’un régime pauvre en acides gras saturés et en cholestérol, mais riche en acides gras insaturés, réduisait l’incidence des événements cardiovasculaires par rapport à un groupe contrôle. L’impact sur la mortalité n’a pas été établi dans cet essai.  \n\nL’essai de l’OMS publié en 1978, portant sur plus de 15 000 Européens, a évalué plusieurs traitements hypolipémiants. Le clofibrate a diminué l’incidence d’événements cardiovasculaires d’environ 20 %, mais le groupe traité a présenté une mortalité supérieure, tandis que la niacine a donné de meilleurs résultats en termes de mortalité.  \n\nDes études des années 1990 sur la simvastatine et la pravastatine ont démontré une prévention des événements cardiovasculaires chez des hommes présentant un taux élevé de LDL‑cholestérol. Depuis la fin des années 1990, un large consensus repose sur l’effet positif du traitement par statines sur la mortalité cardio‑vasculaire, corrélée aux niveaux de LDL‑cholestérol.  \n\n## Ce que les scientifiques savent\n\n- Le cholestérol est un constituant essentiel des membranes cellulaires, influençant leur rigidité, courbure et perméabilité.  \n- Deux principales classes de lipoprotéines transportent le cholestérol dans le sang : les HDL (« bon cholestérol ») et les LDL (« mauvais cholestérol »).  \n- Des corrélations fortes existent entre des taux élevés de LDL‑cholestérol et le développement de lésions athéroscléreuses, comme le montre la découverte d’Anichkov (1913‑1933) chez le lapin.  \n- Les études épidémiologiques (par exemple l’étude de Framingham et l’étude des sept pays d’Ancel Keys) ont mis en évidence une association entre le cholestérol sanguin et les accidents cardiovasculaires.  \n- Les statines, découvertes à l’origine par Akira Endō en 1973, réduisent les taux de LDL‑cholestérol et, selon les essais cliniques des années 1990, diminuent la mortalité cardio‑vasculaire.  \n- Les effets bénéfiques des statines peuvent également inclure des propriétés anti‑inflammatoires, indépendantes de la réduction du cholestérol.  \n\n## Ce qui reste incertain\n\n- Le degré exact de contribution du cholestérol alimentaire aux taux sanguins de LDL‑cholestérol reste débattu, notamment en raison des biais et facteurs de confusion relevés dans certaines études épidémiologiques (ex. l’étude des sept pays).  \n- La relation précise entre les niveaux cibles de LDL‑cholestérol et la réduction de la mortalité n’est pas totalement résolue ; certaines controverses subsistent quant à l’objectif thérapeutique optimal.  \n- L’impact à long terme des traitements hypolipémiants autres que les statines (par exemple le clofibrate) sur la mortalité reste incertain, comme le suggère l’essai de l’OMS où la réduction d’événements n’a pas été accompagnée d’une amélioration de la survie.  \n- Les mécanismes exacts des effets « pléiotropes » des statines (anti‑inflammatoires, stabilisation de la plaque) sont encore à préciser.  \n\n## Limites et controverses éventuelles\n\n- Les premières études observationnelles (ex. celle d’Ancel Keys) comportaient des biais de sélection et de comparaison, ce qui limite la force de leurs conclusions sur le rôle causal du cholestérol.  \n- Certains essais cliniques antérieurs (ex. le régime pauvre en cholestérol de 1968) n’ont pas mesuré la mortalité, ce qui empêche d’évaluer l’impact réel sur la survie.  \n- La découverte de médicaments hypolipémiants comme le clofibrate a montré que la réduction du taux de cholestérol ne garantit pas nécessairement une amélioration de la mortalité, soulevant la question de la pertinence des biomarqueurs seuls.  \n- La définition des seuils « normaux » du cholestérol repose sur des données populationnelles et peut ne pas s’appliquer à tous les groupes d’âge ou à toutes les conditions cliniques.  \n\n## Conclusion\n\nLe cholestérol, élément structural clé des membranes cellulaires, joue un rôle central dans la physiopathologie des maladies cardio‑vasculaires. Les données accumulées depuis le XIXᵉ siècle, notamment les études de Framingham, les essais cliniques sur les statines et les observations épidémiologiques, établissent une relation solide entre des taux élevés de LDL‑cholestérol et le risque d’athérosclérose et d’événements cardiovasculaires. Les traitements par statines sont aujourd’hui soutenus par un consensus scientifique quant à leur efficacité à réduire la mortalité cardio‑vasculaire, même si des incertitudes subsistent concernant les objectifs de taux précis, les effets indépendants du cholestérol et les limites des études antérieures. La recherche continue d’affiner la compréhension des mécanismes sous‑jacents et d’optimiser les stratégies de prévention.\n\n## Sources\n- Wikipédia (fr) — Cholestérol — https://fr.wikipedia.org/wiki/Cholest%C3%A9rol\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 7,
+      "nb_mots": 1737,
       "matiere_source": "fine",
       "textes_sources_audit": [
         {
           "source": "Nature News",
-          "titre": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
-          "resume": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11131-0 Extracellular vesicles from activated macrophages of young donors enhance mRNA vaccine responses in aged mice by transiently improving dendritic cell function."
+          "titre": "What’s a Nobel prize really worth?",
+          "resume": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1 Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems."
         },
         {
           "source": "Wikipédia (fr)",
-          "titre": "Insuline",
-          "resume": "L'insuline (du latin : insula « île ») est une hormone protéique sécrétée par les cellules β des îlots de Langerhans dans le pancréas, ainsi que dans les corps de Brockmann de certains poissons téléostéens. Elle a un effet important sur le métabolisme des glucides, des lipides et des protéines en favorisant l'absorption du glucose présent dans le sang par les cellules adipeuses, les cellules du foie et celles des muscles squelettiques. Le glucose absorbé par ces tissus est converti en glycogène ou en triglycérides, voire en les deux à la fois dans le cas du foie. La libération de glucose par le foie dans le sang est très fortement limitée par un taux sanguin élevé en insuline.\nCette hormone joue de ce fait, avec le glucagon, un rôle majeur dans la régulation des substrats énergétiques, dont les principaux sont le glucose, les acides gras et les corps cétoniques. Dans le couple que forment l'insuline et le glucagon, l'insuline a le rôle principal chez les mammifères : son absence est fatale dans un délai de quelques mois. Dans d'autres espèces, en particulier chez les oiseaux, c'est l'inverse : le glucagon est l'hormone principale.\nGlobalement, l'action de l'insuline est souvent résumée par son effet hypoglycémiant (baisse du taux de glucose dans le sang). Il est probablement plus juste de dire que l'insuline est sécrétée en fonction de l'état nutritionnel et de l'activité physique, de sorte qu'après les repas, sous l'influence de l'élévation de la glycémie (la concentration de glucose dans le sang), mais aussi sous l'influence directe de la présence des aliments dans le tube digestif, la sécrétion d'insuline est stimulée, ce qui permet le stockage du glucose, produit final de la digestion des aliments glucidiques. D'une manière générale, l'insuline sanguine a pour effet de stimuler l'anabolisme des cellules, ce qui en fait une hormone anabolisante ; à l'inverse, une faible concentration en insuline dans le sang favorise le catabolisme, c'est-à-dire la dégradation des macromolécules biologiques en molécules plus petites.\nLes diabètes sucrés sont des maladies de la sécrétion d'insuline. Dans sa forme la plus sévère, le diabète insulino-dépendant (ou diabète de type 1) est mortel en quelques mois en l'absence de traitement, dans un tableau caractérisé par l'hyperglycémie, la perte de muscle et de tissu adipeux, et la production massive et non régulée non seulement de glucose mais aussi de corps cétoniques : c'est l'acidocétose diabétique. En Occident, le diabète insulinodépendant est une maladie qui n'est que très rarement fatale, grâce à l'insuline, médicament que les diabétiques doivent s'injecter plusieurs fois par jour. Ce n'est pas le cas dans la plupart des pays de l'Afrique subsahélienne où l'insuline médicament fait souvent défaut.\nLes insulines humaines obtenues par génie génétique sont, contrairement aux anciennes insulines prélevées chez le porc, d'une stabilité telle que depuis 2010 beaucoup de patients insulinotraités ne sont pas des patients insulinodépendants : l'usage de l'insuline évite l'apparition de certaines complications liées à certains médicaments tels que la metformine en cas d'insuffisance rénale."
+          "titre": "Cholestérol",
+          "resume": "Le cholestérol est un lipide de la famille des stérols. Sa molécule, plate et rigide, est un constituant essentiel de la membrane des cellules de presque tous les animaux, contrôlant ses propriétés physiques (rigidité, courbure, perméabilité). Le cholestérol joue un rôle central dans de nombreux processus biochimiques.\nLe mot cholestérol désigne une molécule unique. Les termes « bon cholestérol » (lipoprotéine de haute densité, HDL) et « mauvais cholestérol » (lipoprotéine de basse densité, LDL) désignent en réalité deux types de transporteurs du cholestérol dans le sang (voir notamment la teneur en cholestérol dans l'alimentation et l'athérosclérose).\nOn considère qu'en l'absence de facteurs de risque cardiovasculaire, les taux normaux de cholestérol sont les suivants :\n\ntaux de « cholestérol total » inférieur à 2 g/l ;\ntaux de LDL-cholestérol inférieur à 1,6 g/l ;\ntaux de HDL-cholestérol supérieur à 0,4 g/l ;\ntaux de triglycérides inférieur à 1,5 g/l.\n\nHistoire et étymologie\nLe cholestérol est découvert en 1758 par le chimiste français François Poulletier de La Salle, sous forme solide dans les calculs biliaires.\nIl est d'abord nommé cholestérine en 1814 par le chimiste français Michel-Eugène Chevreul, du grec ancien χολή / kholế (« bile ») et στερεός / stereós (« solide »). En 1929, il est renommé cholestérol en raison de sa structure chimique.\nAu début du XXe siècle, la communauté scientifique pensait que les maladies cardiovasculaires fussent principalement la conséquence naturelle du vieillissement. Néanmoins, entre 1913 et 1933, le pathologiste russe Nikolai Anichkov découvre que les lésions d'athérosclérose de lapins étaient majoritairement composées de cholestérol et qu'il existe une relation entre les taux sanguins de cholestérol et la survenue de ces lésions,,.\nEn 1929, Machebœuf et son équipe découvrent que les lipides du sang sont solubilisés par des lipoprotéines et plusieurs équipent découvrent durant la Seconde Guerre mondiale qu'il existe plusieurs types de lipoprotéines, migrant principalement dans les bandes α et β durant l'électrophorèse des protéines,.\nDe plus, des observations depuis la fin du XIXe siècle avaient montré que des patients souffrant de Xanthomes (accumulation de lipides sous-cutanés) mourraient souvent jeunes d'affections cardiovasculaires.\nIl faut attendre les années 1940 pour que la recherche s'intéresse de près au rôle du cholestérol dans la physiopathologie des maladies cardiovasculaires : l'étude de Framingham, qui débute en 1948 et publiée en 1961, montre l'importance de plusieurs facteurs de risque : le tabac, le diabète, l'hypertension artérielle, un régime alimentaire riche en cholestérol (cette étude suggère en 1961 le rôle du LDL) et démontre que ces risques s'additionnent.\nEn 1976 est élaboré à partir de cette étude un « score de risques » (amélioré en 1998) permettant de détecter les personnes les plus susceptibles de déclencher une maladie cardio-vasculaire en fonction de ces différents éléments.\nLe nutritionniste américain Ancel Keys réalise après la Seconde Guerre mondiale l'étude des sept pays (ne prenant pas en compte la France ni la Finlande qui ne valident pas la courbe présentée pour ces sept pays), une étude épidémiologique sur plusieurs décennies qui met en évidence une corrélation entre le taux de cholestérol sanguin et les accidents cardiovasculaires. Ces résultats lui font émettre l'« hypothèse lipidique » selon laquelle le cholestérol est le facteur de risque majeur responsable de la forte mortalité cardiovasculaire, mais cette étude souffre de biais de comparaison ou de facteurs de confusion.\nÀ la suite de cette étude longitudinale, plusieurs essais cliniques sont menés : en 1968 un tel essai mené dans un hôpital de vétérans (VA) à Los Angeles montre qu'un régime pauvre en acides gras saturés et en cholestérol mais riche en acides gras insaturés diminue l'incidence des événements cardiovasculaires par rapport au groupe contrôle. L'effet sur la mortalité n'est toutefois pas établi. \nEn 1954, le chercheur français Jean Cottet découvre que des ouvriers agricoles intoxiqués par le pesticide qu'ils répandent dans les champs ont un taux de cholestérol qui s'est effondré. Un de ses amis chimiste de l'Imperial Chemical Industries (Michael Oliver) synthétise un médicament dérivé de ce pesticide, le clofibrate. Le test de cette molécule sur des rats puis des patients confirme son effet hypolipémiant. \nDurant les années 1970, plusieurs études sont menées : L'OMS réalise un essai clinique (publié en 1978) sur plus de 15 000 Européens pour évaluer l'effet de plusieurs traitements, dont le clofibrate et la Niacine (Vitamine B3) : bien qu'il réduise l'incidence d'événements cardiovasculaires de près de 20%, le groupe traité par clofibrate présente une mortalité supérieure alors que la Niacine présente de meilleurs résultats. L'utilisation du clofibrate est alors progressivement abandonnée.\nEn 1973, le biochimiste Akira Endō découvre la première statine. Dans les années 1990, deux études sur la simvastatine et la pravastatine montrent leur effet de prévention sur des hommes ayant un taux de cholestérol élevé. Malgré une vive controverse sur l'intérêt de viser un niveau de LDL précis,,, il existe depuis la fin des années 1990 un large consensus sur l'effet positif du traitement par statines sur la mortalité cardio-vasculaire,, cette dernière étant corrélée aux niveaux de LDL-cholestérol. De plus, il semblerait que les statines aient un effet positif sur la prévention cardiovasculaire qui ne soit pas lié au taux de cholestérol (effet pléiotrope), peut-être du fait d'effets anti-inflammatoires."
         }
       ],
-      "nb_mots_decouverte": 252,
-      "nb_mots_approfondi": 1308,
-      "sujet_id": "insuline",
+      "nb_mots_decouverte": 131,
+      "nb_mots_approfondi": 1599,
+      "sujet_id": "cholesterol",
       "origine": "encyclopedie"
     },
     "citation": {
-      "texte": "Au milieu de l'hiver, j'apprenais enfin qu'il y avait en moi un invincible été.",
-      "auteur": "Albert Camus",
-      "source": "« Retour à Tipasa », dans L'Été",
-      "annee": 1954
+      "texte": "Le cœur a ses raisons que la raison ne connaît point.",
+      "auteur": "Blaise Pascal",
+      "source": "Pensées",
+      "annee": 1670
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 6.9,
-          "temperature_max": 14.5,
-          "temperature_min": 6.4,
+          "temperature_actuelle": 9.0,
+          "temperature_max": 16.4,
+          "temperature_min": 9.0,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 4.6,
-          "vent_max_kmh": 7.9,
-          "rafales_max_kmh": 16.6,
+          "vent_kmh": 2.7,
+          "vent_max_kmh": 11.9,
+          "rafales_max_kmh": 32.0,
           "weather_code": 0,
           "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 6.9,
-              "temperature_max": 12.8,
+              "temperature_min": 9.0,
+              "temperature_max": 14.8,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 7,
@@ -266,269 +319,269 @@
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.2,
-              "temperature_max": 14.4,
+              "temperature_min": 15.1,
+              "temperature_max": 16.3,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 5,
+              "vent_max_kmh": 10,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 10.3,
-              "temperature_max": 12.8,
+              "temperature_min": 10.7,
+              "temperature_max": 15.0,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 7.8,
-          "temperature_max": 14.3,
-          "temperature_min": 7.4,
+          "temperature_actuelle": 15.1,
+          "temperature_max": 16.3,
+          "temperature_min": 10.7,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 6.0,
-          "vent_max_kmh": 11.4,
-          "rafales_max_kmh": 19.7,
-          "weather_code": 3,
-          "description": "couvert",
+          "vent_kmh": 31.5,
+          "vent_max_kmh": 35.4,
+          "rafales_max_kmh": 54.7,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.8,
-              "temperature_max": 13.2,
+              "temperature_min": 12.5,
+              "temperature_max": 15.1,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 11,
+              "vent_max_kmh": 32,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.2,
-              "temperature_max": 14.3,
+              "temperature_min": 14.7,
+              "temperature_max": 16.2,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 11.2,
-              "temperature_max": 12.7,
+              "temperature_min": 10.9,
+              "temperature_max": 14.1,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 7.7,
-          "temperature_max": 12.7,
-          "temperature_min": 6.9,
+          "temperature_actuelle": 6.2,
+          "temperature_max": 13.1,
+          "temperature_min": 6.2,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 4.0,
-          "vent_max_kmh": 6.2,
-          "rafales_max_kmh": 11.5,
-          "weather_code": 3,
-          "description": "couvert",
+          "vent_kmh": 3.3,
+          "vent_max_kmh": 7.8,
+          "rafales_max_kmh": 14.8,
+          "weather_code": 1,
+          "description": "plutôt dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.7,
-              "temperature_max": 11.3,
+              "temperature_min": 6.2,
+              "temperature_max": 10.7,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 5,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 7,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 10.4,
-              "temperature_max": 12.6,
+              "temperature_min": 11.3,
+              "temperature_max": 13.1,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
-              "weather_code": 2,
-              "description": "partiellement nuageux"
+              "vent_max_kmh": 8,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 8.6,
-              "temperature_max": 9.2,
+              "temperature_min": 7.8,
+              "temperature_max": 10.5,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 5,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Grasse",
-          "temperature_actuelle": 7.9,
-          "temperature_max": 11.9,
-          "temperature_min": 6.3,
+          "temperature_actuelle": 5.9,
+          "temperature_max": 12.9,
+          "temperature_min": 5.2,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 3.4,
-          "vent_max_kmh": 7.0,
-          "rafales_max_kmh": 13.3,
-          "weather_code": 3,
-          "description": "couvert",
+          "vent_kmh": 7.2,
+          "vent_max_kmh": 9.4,
+          "rafales_max_kmh": 18.4,
+          "weather_code": 1,
+          "description": "plutôt dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.8,
-              "temperature_max": 10.1,
+              "temperature_min": 5.2,
+              "temperature_max": 10.8,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 5,
-              "weather_code": 3,
-              "description": "couvert"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 9.9,
-              "temperature_max": 11.9,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 4,
+              "vent_max_kmh": 7,
               "weather_code": 1,
               "description": "plutôt dégagé"
             },
             {
-              "label": "Soir",
-              "temperature_min": 7.9,
-              "temperature_max": 8.4,
+              "label": "Après-midi",
+              "temperature_min": 10.1,
+              "temperature_max": 12.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.5,
+              "temperature_max": 9.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         }
       ],
-      "temperature_max_zone": 14.5,
-      "temperature_min_zone": 6.3,
+      "temperature_max_zone": 16.4,
+      "temperature_min_zone": 5.2,
       "probabilite_pluie_max_pct": 0,
-      "vent_max_kmh": 11.4,
-      "description_dominante": "couvert",
+      "vent_max_kmh": 35.4,
+      "description_dominante": "ciel dégagé",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 6.9,
-          "temperature_max": 13.2,
+          "temperature_min": 5.2,
+          "temperature_max": 15.1,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 11,
+          "vent_max_kmh": 32,
           "weather_code": 0,
           "description": "ciel dégagé"
         },
         {
           "label": "Après-midi",
-          "temperature_min": 9.9,
-          "temperature_max": 14.4,
+          "temperature_min": 10.1,
+          "temperature_max": 16.3,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 6,
+          "vent_max_kmh": 10,
           "weather_code": 0,
           "description": "ciel dégagé"
         },
         {
           "label": "Soir",
-          "temperature_min": 7.9,
-          "temperature_max": 12.8,
+          "temperature_min": 7.5,
+          "temperature_max": 15.0,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 8,
-          "weather_code": 3,
-          "description": "couvert"
+          "vent_max_kmh": 9,
+          "weather_code": 0,
+          "description": "ciel dégagé"
         }
       ],
       "alertes": [],
-      "resume": "Ciel dégagé le matin, ciel dégagé l'après-midi, couvert le soir, de 6° à 14°."
+      "resume": "Ciel dégagé toute la journée, de 5° à 16°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "The Fall of the House of Usher",
-      "auteur": "Edgar Allan Poe",
-      "annee": 1839,
+      "oeuvre": "A Christmas Carol",
+      "auteur": "Charles Dickens",
+      "annee": 1843,
       "segments": [
         {
-          "t": "During the whole of a dull",
-          "g": "terne"
+          "t": "Marley was dead: to begin with",
+          "g": "pour commencer"
         },
         {
-          "t": ", dark, and soundless",
-          "g": "sans un bruit"
+          "t": ". There is no doubt whatever about that. The register of his burial",
+          "g": "l'enterrement"
         },
         {
-          "t": " day in the autumn of the year, when the clouds hung oppressively",
-          "g": "de façon oppressante"
+          "t": " was signed by the clergyman",
+          "g": "le pasteur"
         },
         {
-          "t": " low in the heavens, I had been passing alone, on horseback",
-          "g": "à cheval"
+          "t": ", the clerk, the undertaker",
+          "g": "le croque-mort"
         },
         {
-          "t": ", through a singularly",
-          "g": "singulièrement"
+          "t": ", and the chief mourner",
+          "g": "le principal parent en deuil"
         },
         {
-          "t": " dreary",
-          "g": "désolée"
+          "t": ". Scrooge signed it: and Scrooge's name was good upon 'Change",
+          "g": "la Bourse"
         },
         {
-          "t": " tract",
-          "g": "l'étendue"
+          "t": ", for anything he chose to put his hand to",
+          "g": "apposer sa signature à"
         },
         {
-          "t": " of country; and at length",
-          "g": "enfin"
+          "t": ". Old Marley was as dead as a door-nail",
+          "g": "bel et bien mort"
         },
         {
-          "t": " found myself, as the shades of the evening drew on",
-          "g": "le crépuscule approchait"
+          "t": ". Mind! I don't mean to say that I know, of my own knowledge, what there is particularly dead about a door-nail. I might have been inclined, myself, to regard a coffin-nail as the deadest piece of ironmongery",
+          "g": "la quincaillerie"
         },
         {
-          "t": ", within view of the melancholy House of Usher. I know not how it was—but, with the first glimpse",
-          "g": "l'aperçu"
+          "t": " in the trade. But the wisdom of our ancestors is in the simile",
+          "g": "la comparaison"
         },
         {
-          "t": " of the building, a sense of insufferable gloom",
-          "g": "la tristesse sombre"
+          "t": "; and my unhallowed",
+          "g": "profanes"
         },
         {
-          "t": " pervaded",
-          "g": "envahissait"
+          "t": " hands shall not disturb it, or the Country's done for",
+          "g": "fichu"
         },
         {
-          "t": " my spirit.",
+          "t": ".",
           "g": null
         }
       ],
-      "texte_glose": "During the whole of a dull (= terne), dark, and soundless (= sans un bruit) day in the autumn of the year, when the clouds hung oppressively (= de façon oppressante) low in the heavens, I had been passing alone, on horseback (= à cheval), through a singularly (= singulièrement) dreary (= désolée) tract (= l'étendue) of country; and at length (= enfin) found myself, as the shades of the evening drew on (= le crépuscule approchait), within view of the melancholy House of Usher. I know not how it was—but, with the first glimpse (= l'aperçu) of the building, a sense of insufferable gloom (= la tristesse sombre) pervaded (= envahissait) my spirit."
+      "texte_glose": "Marley was dead: to begin with (= pour commencer). There is no doubt whatever about that. The register of his burial (= l'enterrement) was signed by the clergyman (= le pasteur), the clerk, the undertaker (= le croque-mort), and the chief mourner (= le principal parent en deuil). Scrooge signed it: and Scrooge's name was good upon 'Change (= la Bourse), for anything he chose to put his hand to (= apposer sa signature à). Old Marley was as dead as a door-nail (= bel et bien mort). Mind! I don't mean to say that I know, of my own knowledge, what there is particularly dead about a door-nail. I might have been inclined, myself, to regard a coffin-nail as the deadest piece of ironmongery (= la quincaillerie) in the trade. But the wisdom of our ancestors is in the simile (= la comparaison); and my unhallowed (= profanes) hands shall not disturb it, or the Country's done for (= fichu)."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche."
+      "resume_1_phrase": "À la une : David Lisnard affirme vouloir la \"déchéance de nationalité\" pour les délinquants récemment naturalisés français, dans \"L'Heure de vérité\" sur France 2."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -593,5 +646,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-10T06:10:42.738800+01:00"
+  "debut_run": "2026-12-11T06:10:40.432931+01:00"
 }
