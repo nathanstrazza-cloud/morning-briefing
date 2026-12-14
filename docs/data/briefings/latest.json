@@ -1,210 +1,172 @@
 {
-  "date": "2026-12-11",
-  "derniere_mise_a_jour": "2026-12-11T06:14:03.497025+01:00",
+  "date": "2026-12-14",
+  "derniere_mise_a_jour": "2026-12-14T06:14:06.361630+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "David Lisnard affirme vouloir la \"déchéance de nationalité\" pour les délinquants récemment naturalisés français, dans \"L'Heure de vérité\" sur France 2",
-          "resume": "Le maire de Cannes (Alpes-Maritimes) a défendu sa candidature à l'élection présidentielle, avec \"la liberté comme source émancipatrice\" au cœur de son projet pour accéder à l'Elysée.",
-          "pourquoi_important": null,
+          "titre": "Présidentielle 2027 : Laurent Nuñez réunira mardi les partis politiques pour une \"nouvelle consultation\" sur les dates du scrutin",
+          "resume": "À la demande du chef de l’État, le ministre de l’Intérieur réunira mardi 15 décembre les formations politiques pour une nouvelle consultation sur les dates de l’élection présidentielle de 2027. Le calendrier du scrutin, dont le second tour est prévu le 2 mai, au lendemain de la fête du Travail, fait l’objet de contestations.",
+          "pourquoi_important": "Déterminer les dates du second tour de l’élection présidentielle de 2027, sujet de contestations.",
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "France Info",
-            "Libération",
-            "20 Minutes",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "Marine Le Pen : L’examen de son pourvoi en cassation « devrait se tenir » le 4 mars, pour une décision avant le scrutin",
-          "resume": "La Cour de cassation a annoncé, jeudi 10 décembre, qu’elle examinera les pourvois de la candidate d’extrême droite et de ses coprévenus le 4 mars 2027, sauf si leurs questions prioritaires de constitutionnalité sont transmises au Conseil constitutionnel le 16 décembre.",
-          "pourquoi_important": "Le calendrier de l’examen du pourvoi en cassation peut affecter la campagne présidentielle de la candidate.",
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde",
             "Libération",
             "20 Minutes"
           ]
         },
         {
-          "titre": "Budget : \"En tant que candidat à la présidentielle\", Raphaël Glucksmann annonce qu'il n'est pas favorable à la censure du gouvernement",
-          "resume": "Les deux motions de censure, déposées par le PS et La France insoumise, associée aux écologistes et aux communistes, seront discutées vendredi",
-          "pourquoi_important": null,
+          "titre": "Présidentielle 2027 : « Il rallume la flamme… » A Lyon, David Lisnard a-t-il réussi sa « démonstration de force ? »",
+          "resume": "Pour son premier grand meeting, le candidat libéral a réuni 15 000 personnes, dimanche, dans la capitale des Gaules. Une démonstration de force. Sur le fond, l’homme de l’automne a déroulé ses classiques, fustigeant la bureaucratie, prônant « le bon sens » et s’attaquant aussi à la gauche de Jean-Luc Mélenchon.",
+          "pourquoi_important": "Présenter le programme du candidat libéral et mesurer son soutien lors d’un grand meeting.",
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "France Info",
-            "Libération"
-          ]
-        },
-        {
-          "titre": "Avec l’IA, « nous entrons dans le cinquième âge de la guerre », annonce Emmanuel Macron",
-          "resume": "L’IA et la robotisation « engendrent des bouleversements si vertigineux qu’ils ne transforment pas seulement l’art de la guerre […] mais augurent pour notre société d’une véritable rupture anthropologique », a prévenu le président de la République",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
+            "Le Monde",
             "20 Minutes",
             "France 24 International"
           ]
         },
         {
-          "titre": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
-          "resume": "Le premier ministre se prépare à faire adopter le projet de loi de financement de la Sécurité sociale grâce à l’abstention bienveillante de l’extrême droite qui s’apprête à ne pas censurer le gouvernement. Le même scénario se profile pour le projet de loi de finances.",
-          "pourquoi_important": "L’ajout de 4 milliards d’euros au budget 2027 indique une priorité politique et financière pour la Sécurité sociale.",
+          "titre": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe",
+          "resume": "Samedi, les autorités du pays avaient d'abord recensé 11 morts et près de 1 800 blessés.",
+          "pourquoi_important": "Actualiser le nombre de victimes de l’explosion d’une usine près de la capitale serbe.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Serbie : lourd bilan humain, état d’urgence, hypothèses… Ce que l’on sait de l’explosion d’une usine près de Belgrade",
+          "resume": "La catastrophe survenue samedi matin a fait au moins 14 morts et 1 800 blessés, selon un bilan encore provisoire ce dimanche des secours serbes. Les causes sont encore inconnues, mais le gouvernement n’exclut pas la piste d’un «sabotage».",
+          "pourquoi_important": "Informer sur le bilan humain et les hypothèses concernant l’explosion d’une usine près de Belgrade.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Comparaison de l’ADN de sa fille avec d’autres affaires : le père de Marion Wagon en appelle à Emmanuel Macron",
+          "resume": "D'une intensité sans précédent sur l'Atlantique, avec des vents de plus de 350 km/h, l'ouragan avait fait 11 morts à Saint-Martin.",
+          "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "Le Monde",
             "France Info",
+            "France 24 International",
             "Libération"
           ]
         }
       ],
       "monde": [
         {
-          "titre": "Guerre en Ukraine : des frappes russes signalées à Kiev, Dnipro et Zaporijia ; le gouverneur de la banque centrale ukrainienne démissionne",
-          "resume": "Andriy Pyshnyy, gouverneur de la Banque nationale d’Ukraine depuis octobre 2022, a démissionné en raison de divergences avec le président Volodymyr Zelensky, sans préciser leur nature.",
+          "titre": "Un séisme de magnitude 5,8 fait au moins 39 morts dans le nord-ouest de la Chine",
+          "resume": "Un séisme de magnitude 5,8 a frappé la province du Gansu tôt lundi, provoquant au moins 39 morts et des dizaines de blessés. Le président Xi Jinping a ordonné que toutes les ressources soient mobilisées pour les secours.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "Le Monde International"
-          ]
-        },
-        {
-          "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël",
-          "resume": "Gadi Eisenkot a obtenu la confiance de 58 députés sur 120 à la Knesset pour former un gouvernement, écartant Benyamin Nétanyahou.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "France Info",
-            "Libération",
             "20 Minutes",
             "Le Monde International",
             "France 24 International"
           ]
         },
         {
-          "titre": "Offensive anti-gangs en Haïti : à Carrefour, des centaines d'habitants fuient les combats",
-          "resume": "Des affrontements violents entre gangs et forces de sécurité se poursuivent à Carrefour, près de Port-au-Prince, depuis début décembre, forçant des centaines d'habitants à fuir ou à se réfugier chez eux.",
+          "titre": "Guerre en Ukraine : Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le « soutien » à apporter à Kiev, avant le sommet du G20",
+          "resume": "Le président ukrainien, Volodymyr Zelenzky, qui n’a pas été invité à la réunion des dirigeants organisée lundi et mardi en Floride, a appelé ses partenaires à « ne pas oublier » que la Russie est l’agresseur et à soutenir Kiev.",
           "pourquoi_important": null,
           "consequences": null,
-          "statut": "information_rapportee",
+          "statut": "fait_confirme",
           "sources": [
+            "20 Minutes",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "En Inde, le gouvernement prévient qu'une quarantaine de mineurs sont piégés dans une mine de charbon après une explosion",
+          "resume": "Une explosion dans une mine près d'Asansol, à 230 km de Kolkata, a piégé une quarantaine de mineurs.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
             "France 24 International"
           ]
         },
         {
-          "titre": "Navi Pillay, lauréate du prix Nobel de la paix, condamne les sanctions américaines contre la CPI",
-          "resume": null,
+          "titre": "Les Houthis du Yémen annoncent avoir frappé Riyad et le port saoudien de Jeddah",
+          "resume": "Les Houthis ont revendiqué des frappes contre Riyad et Jeddah, en réponse aux bombardements saoudiens au Yémen.",
           "pourquoi_important": null,
           "consequences": null,
-          "statut": "information_rapportee",
+          "statut": "fait_confirme",
           "sources": [
-            "New York Times World"
+            "Libération",
+            "France 24 International"
           ]
         },
         {
-          "titre": "Selon France Info, Présidentielle 2027 : Teddy Riner assure que sa \"priorité\" est \"de protéger la paix\" après les propos de Vladimir Poutine sur la guerre en Ukraine",
-          "resume": "Le champion olympique, candidat à la présidentielle, s'est exprimé sur X dans la foulée des déclarations du président russe lors de sa conférence de presse annuelle.",
+          "titre": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+          "resume": "L'explosion dans une usine d'explosifs en Serbie a causé 14 morts. Les autorités ignorent si l'accident est dû à un sabotage, un accident ou une erreur humaine.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Le palais de Buckingham s’était inquiété en 2019 des liens financiers de l’ex-prince Andrew, selon la BBC",
+          "resume": "Selon le groupe audiovisuel britannique, le palais a alerté le premier ministre luxembourgeois de l’époque après avoir appris que David Rowland, homme d’affaires et banquier proche d’Andrew, s’était rendu en Corée du Nord pour discuter d’opérations financières, alors que le pays est soumis à d’importantes sanctions internationales.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "20 Minutes",
+            "Le Monde International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+          "resume": "Le candidat de la droite libérale à la présidentielle David Lisnard a dénoncé dimanche à Lyon, lors de son premier grand meeting, la \"violence politique portée par l'extrême-gauche\" ainsi que le \"meurtre atroce\" dans la même ville du militant d'extrême droite radicale Quentin Deranque.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France 24 International",
             "France Info"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Selon France Info, A Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes",
-          "resume": "Comment vit-on à Kiev, sous les bombes russes ? Les sirènes y retentissent jusqu’à dix fois par jour. À chaque alerte, il faut mettre les enfants à l’abri et trouver les mots pour les rassurer. Les plus jeunes n’ont connu que la guerre. Notre équipe sur place a rencontré ces familles.",
+          "titre": "Selon 20 Minutes, Guerre en Ukraine : « Il faudrait être fou pour ne pas avoir peur »… Alan est Français et se bat contre la Russie",
+          "resume": "Alan, 30 ans, combat depuis deux ans en Ukraine contre les forces russes. Il raconte à « 20 Minutes » ses motivations, ses missions, et la blessure qui l’empêche de se battre depuis huit mois",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France Info"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Selon New York Times World, Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
-          "resume": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "New York Times World"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Les marchés chutent à Wall Street après l’annonce de l’augmentation des taux directeurs par la Fed",
-          "resume": "Les mauvais chiffres de l’inflation publiés jeudi matin et les nouveaux signaux négatifs sur l’intelligence artificielle sont venus amplifier la panique.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde International",
-            "Le Monde"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "À peine investie, l'extrême droite allemande s'attaque à l'audiovisuel public en Saxe-Anhalt",
-          "resume": "Deux jours après son investiture à la tête du Land d’ex-RDA, le dirigeant AfD Ulrich Siegmund a annoncé que son groupe au parlement régional avait déposé une motion prévoyant la résiliation des contrats avec les médias publics, conformément à sa promesse de campagne.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde International",
-            "France 24 International"
+            "20 Minutes"
           ],
           "complete_par_code": true
         }
       ]
     },
     "marches": {
-      "resume_court": "Les principaux indices boursiers ont reculé, les marchés américains affichant les baisses les plus fortes après l'annonce d'une hausse des taux directeurs par la Fed.",
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
       "mouvements_notables": [
         {
-          "nom": "CAC 40",
-          "variation_pct": -1.37,
-          "explication": null
-        },
-        {
-          "nom": "S&P 500",
-          "variation_pct": -2.91,
-          "explication": "Selon Le Monde Économie, les marchés ont chuté à Wall Street après l’annonce de l’augmentation des taux directeurs par la Fed."
-        },
-        {
           "nom": "Nasdaq",
-          "variation_pct": -3.03,
-          "explication": "Selon Le Monde Économie, les marchés ont chuté à Wall Street après l’annonce de l’augmentation des taux directeurs par la Fed."
+          "variation_pct": 1.09,
+          "explication": null
         },
         {
           "nom": "DAX",
-          "variation_pct": -1.43,
-          "explication": null
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "variation_pct": -1.44,
-          "explication": null
-        },
-        {
-          "nom": "Pétrole (Brent)",
-          "variation_pct": -2.38,
-          "explication": null
-        },
-        {
-          "nom": "Or",
-          "variation_pct": -1.82,
+          "variation_pct": -1.13,
           "explication": null
         }
       ]
@@ -213,104 +175,97 @@
       "items": [
         {
           "sport": "football",
-          "texte": "Aucun des neuf clubs anglais n’a remporté de victoire cette semaine en compétitions européennes."
+          "texte": "Le Bayern Munich a perdu 1-3 à Hoffenheim, après une défaite 3-5 contre le Slavia Prague en Ligue des champions."
         },
         {
           "sport": "football",
-          "texte": "L’Olympique Lyonnais, privé de huit joueurs blessés, a fait match nul 2-2 contre l’Union Saint‑Gilloise et reste en lice pour la qualification en Ligue Europa."
+          "texte": "Le PSG est arrivé à Doha avec des joueurs blessés et sera accompagné de 1000 supporters pour la finale de la Coupe intercontinentale."
         },
         {
           "sport": "football",
-          "texte": "Lyon a concédé un nul contre l’Union Saint‑Gilloise, ce qui compromet sa qualification directe pour les huitièmes de finale."
+          "texte": "Le Real Madrid a battu Osasuna 5-0 au Bernabéu, grâce à des buts de Kylian Mbappé et Arda Güler, revenant à huit points du Barça."
         },
         {
           "sport": "tennis",
-          "texte": "Moïse Kouame a été battu 4‑0, 4‑1, 4‑2 par Jan Kumstat et jouera sa qualification en demi‑finales des Finales Next Gen contre Rei Sakamoto."
+          "texte": "Arthur Cazaux a remporté le Challenger de Copenhague en battant Johannus Monday (5-7, 7-6 [4], 6-3) après plus de huit mois d'absence."
         },
         {
-          "sport": "cyclisme",
-          "texte": "La vente de packs de billets pour les Championnats du monde de cyclisme 2027 débutera le 15 décembre, avec 110 000 places disponibles."
+          "sport": "tennis",
+          "texte": "Martin Landaluce, 71e mondial, a gagné les Finales ATP Next Gen en battant Darwin Blanch (4-0, 4-2, 3-4 [4], 4-2) et a terminé le tournoi invaincu."
         },
         {
-          "sport": "basketball",
-          "texte": "Paris a battu le Real Madrid 80‑75, obtenant sa neuvième victoire consécutive en Euroligue, grâce à deux tirs à trois points de Frank Ntilikina dans les dernières minutes."
+          "sport": "tennis",
+          "texte": "Arthur Cazaux s'est qualifié pour la finale du Challenger ATP 50 de Copenhague en dominant Buvaysar Gadamauri (6-2, 6-4) après huit mois et demi d'absence."
         },
         {
-          "sport": "basketball",
-          "texte": "L’ASVEL a perdu 81‑110 contre l’Hapoël Tel‑Aviv à Sofia, enregistrant sa septième défaite consécutive en Euroligue."
+          "sport": "rugby",
+          "texte": "Vannes a remporté une victoire de prestige 22-20 contre Édimbourg en Challenge Cup, grâce à un exploit d'Enzo Benmegal."
         },
         {
-          "sport": "basketball",
-          "texte": "Les Spurs affrontent Boston en finale de la NBA Cup, Victor Wembanyama rencontrera Mitchell Robinson."
+          "sport": "formule 1",
+          "texte": "Red Bull conserve sa 3e place au Championnat des constructeurs après le rejet de la réclamation de McLaren, qui reste quatrième, un point derrière Red Bull."
         }
       ],
       "rien_a_signaler": false,
       "prochains_matchs": [
         {
-          "affiche": "PSG – Paris FC",
-          "competition": "Ligue 1",
-          "date_iso": "2026-12-12T16:15:00+00:00",
-          "date_texte": "samedi 12 décembre à 17h15",
-          "sport": "football"
-        },
-        {
-          "affiche": "Miami Heat – New York Knicks",
+          "affiche": "Denver Nuggets – Los Angeles Lakers",
           "competition": "NBA",
-          "date_iso": "2026-12-13T01:30:00+00:00",
-          "date_texte": "dimanche 13 décembre à 2h30",
+          "date_iso": "2026-12-20T02:00:00+00:00",
+          "date_texte": "dimanche 20 décembre à 3h00",
           "sport": "basketball"
         }
       ]
     },
     "science": {
       "mode": "decouverte",
-      "titre": "La valeur réelle du prix Nobel : entre inflation et ajustements",
-      "contenu_markdown": "L’article publié dans *Nature* le 10 décembre 2026 souligne que la valeur financière du prix Nobel, souvent perçue comme un symbole de prestige scientifique, est en réalité affectée par plusieurs facteurs. La **Fondation Nobel** ajuste régulièrement le montant du prix, mais ces ajustements ne suffisent pas toujours à compenser l’**inflation** ou les **impôts** auxquels les lauréats sont soumis.\n\nLe prix Nobel, bien que prestigieux, ne représente donc pas toujours la somme symbolique qu’on pourrait imaginer. Cette analyse rappelle que, malgré son aura, le prix Nobel reste soumis aux réalités économiques et juridiques qui modulent sa valeur effective.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03850-1\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Cholestérol\n\n## Introduction\nLe cholestérol est une molécule souvent associée à des idées reçues, notamment celle d’un « mauvais lipide » responsable des maladies cardiovasculaires. Pourtant, il s’agit d’un constituant fondamental du fonctionnement cellulaire chez presque tous les animaux. Découvert en 1758 sous forme solide dans les calculs biliaires par le chimiste français François Poulletier de La Salle, puis étudié plus en détail au XIXe siècle, le cholestérol est aujourd’hui reconnu comme un acteur clé de la structure cellulaire et de nombreux processus biochimiques. Son rôle dépasse largement la simple image d’un « ennemi » de la santé : il est indispensable à la vie, mais son déséquilibre peut effectivement poser problème.\n\n## Pourquoi le sujet est-il important ?\nComprendre le cholestérol est essentiel pour saisir les mécanismes à l’origine de certaines maladies chroniques, en particulier les affections cardiovasculaires. Pourtant, le cholestérol n’est pas un simple « coupable » : son transport dans le sang, assuré par des protéines spécifiques, détermine en réalité son impact sur la santé. Les termes de « bon cholestérol » (HDL) et de « mauvais cholestérol » (LDL) renvoient à ces transporteurs, et non à la molécule elle-même. Cette distinction explique pourquoi des taux élevés de LDL sont associés à un risque accru de maladies cardiovasculaires, tandis que des niveaux suffisants de HDL semblent protecteurs.\n\nLes recherches des décennies suivantes, comme l’étude de Framingham (1948–1961), ont permis d’identifier d’autres facteurs de risque (tabac, hypertension, diabète) et de proposer des outils de prévention, tels que le *score de risques* élaboré en 1976.\n\n## Explication du phénomène : qu’est-ce que le cholestérol ?\nLe cholestérol est un **lipide de la famille des stérols**, c’est-à-dire une molécule organique composée d’un noyau stéroïdien (quatre cycles d’atomes de carbone) et d’une chaîne latérale. Sa structure plate et rigide lui confère des propriétés physiques uniques :\n- En s’intercalant entre les phospholipides, il module la fluidité, la rigidité et la perméabilité de la membrane, essentiels pour le maintien de l’intégrité cellulaire et le transport de substances.\n- **Précurseur de molécules vitales** : le cholestérol est aussi la base de synthèse des **hormones stéroïdiennes** (comme le cortisol ou les œstrogènes), de la **vitamine D** et des **sels biliaires**, qui interviennent dans la digestion des graisses.\n\nContrairement à une idée répandue, le cholestérol n’est pas soluble dans le sang, qui est un milieu aqueux. Pour être transporté, il doit donc être associé à des **lipoprotéines**, des complexes formés de protéines et de lipides. Ces transporteurs permettent de distinguer deux fractions majeures :\n- **Les LDL (lipoprotéines de basse densité)** : riches en cholestérol et en triglycérides, elles livrent le cholestérol aux tissus. Un excès de LDL favorise son accumulation dans les parois artérielles, formant des plaques d’athérome.\n- **Les HDL (lipoprotéines de haute densité)** : plus riches en protéines, elles ramènent le cholestérol vers le foie pour être éliminé. Un taux élevé de HDL est généralement considéré comme protecteur.\n\n## Fonctionnement et mécanismes : comment le cholestérol circule-t-il dans l’organisme ?\nUne partie provient également de l’alimentation (viandes, produits laitiers, œufs). Une fois sécrété dans le sang, il est encapsulé dans des lipoprotéines pour être acheminé vers ses destinations.\n\n## Synthèse et sécrétion hépatique\nLe foie régule finement la production de cholestérol via un mécanisme de rétrocontrôle : plus les taux sanguins sont élevés, moins la synthèse est active.\n\n## Transport et utilisation tissulaire\nLes LDL se fixent sur des **récepteurs spécifiques** à la surface des cellules (notamment les cellules hépatiques et musculaires). Par endocytose, la cellule internalise la lipoprotéine et récupère le cholestérol pour ses besoins structurels ou métaboliques. Un dysfonctionnement de ce mécanisme — par exemple, une surproduction de LDL ou un défaut des récepteurs — peut entraîner une accumulation de cholestérol dans les artères.\n\n## Élimination par les HDL\nLes HDL, synthétisés principalement par le foie et l’intestin, captent le cholestérol excédentaire dans les tissus et le ramènent vers le foie pour être éliminé sous forme de **sels biliaires** (excréés dans les selles) ou recyclé. Ce processus, appelé **reverse cholesterol transport**, est crucial pour prévenir l’accumulation de cholestérol dans les parois vasculaires.\n\n## Rôle dans l’athérosclérose\nLorsque les LDL sont oxydés (par exemple sous l’effet de radicaux libres ou d’inflammations), ils peuvent être reconnus comme des corps étrangers par le système immunitaire. Les macrophages les phagocytent alors pour former des **cellules spumeuses**, qui s’accumulent dans la paroi artérielle et forment une **plaque d’athérome**. Avec le temps, cette plaque peut obstruer partiellement ou totalement le vaisseau, réduisant le flux sanguin et augmentant le risque d’infarctus ou d’AVC.\n\nLes mécanismes précis de cette oxydation et de la réponse immunitaire restent à approfondir dans les publications scientifiques, mais ils illustrent pourquoi un déséquilibre entre LDL et HDL est associé à un risque cardiovasculaire accru.\n\n## Données et résultats scientifiques\n\nLes valeurs de référence considérées comme normales en l’absence de facteurs de risque cardiovasculaire sont :  \n- Cholestérol total < 2 g / L  \n- LDL‑cholestérol < 1,6 g / L  \n- HDL‑cholestérol > 0,4 g / L  \n- Triglycérides < 1,5 g / L  \n\nL’étude de Framingham (débutée en 1948, publiée en 1961) a montré que le taux de LDL‑cholestérol était l’un des facteurs de risque associés aux maladies cardio‑vasculaires, aux côtés du tabac, du diabète, de l’hypertension artérielle et d’un régime riche en cholestérol.  \n\nL’essai clinique de 1968 mené dans un hôpital de vétérans (VA) à Los Angeles a indiqué qu’un régime pauvre en acides gras saturés et en cholestérol, mais riche en acides gras insaturés, réduisait l’incidence des événements cardiovasculaires par rapport à un groupe contrôle. L’impact sur la mortalité n’a pas été établi dans cet essai.  \n\nL’essai de l’OMS publié en 1978, portant sur plus de 15 000 Européens, a évalué plusieurs traitements hypolipémiants. Le clofibrate a diminué l’incidence d’événements cardiovasculaires d’environ 20 %, mais le groupe traité a présenté une mortalité supérieure, tandis que la niacine a donné de meilleurs résultats en termes de mortalité.  \n\nDes études des années 1990 sur la simvastatine et la pravastatine ont démontré une prévention des événements cardiovasculaires chez des hommes présentant un taux élevé de LDL‑cholestérol. Depuis la fin des années 1990, un large consensus repose sur l’effet positif du traitement par statines sur la mortalité cardio‑vasculaire, corrélée aux niveaux de LDL‑cholestérol.  \n\n## Ce que les scientifiques savent\n\n- Le cholestérol est un constituant essentiel des membranes cellulaires, influençant leur rigidité, courbure et perméabilité.  \n- Deux principales classes de lipoprotéines transportent le cholestérol dans le sang : les HDL (« bon cholestérol ») et les LDL (« mauvais cholestérol »).  \n- Des corrélations fortes existent entre des taux élevés de LDL‑cholestérol et le développement de lésions athéroscléreuses, comme le montre la découverte d’Anichkov (1913‑1933) chez le lapin.  \n- Les études épidémiologiques (par exemple l’étude de Framingham et l’étude des sept pays d’Ancel Keys) ont mis en évidence une association entre le cholestérol sanguin et les accidents cardiovasculaires.  \n- Les statines, découvertes à l’origine par Akira Endō en 1973, réduisent les taux de LDL‑cholestérol et, selon les essais cliniques des années 1990, diminuent la mortalité cardio‑vasculaire.  \n- Les effets bénéfiques des statines peuvent également inclure des propriétés anti‑inflammatoires, indépendantes de la réduction du cholestérol.  \n\n## Ce qui reste incertain\n\n- Le degré exact de contribution du cholestérol alimentaire aux taux sanguins de LDL‑cholestérol reste débattu, notamment en raison des biais et facteurs de confusion relevés dans certaines études épidémiologiques (ex. l’étude des sept pays).  \n- La relation précise entre les niveaux cibles de LDL‑cholestérol et la réduction de la mortalité n’est pas totalement résolue ; certaines controverses subsistent quant à l’objectif thérapeutique optimal.  \n- L’impact à long terme des traitements hypolipémiants autres que les statines (par exemple le clofibrate) sur la mortalité reste incertain, comme le suggère l’essai de l’OMS où la réduction d’événements n’a pas été accompagnée d’une amélioration de la survie.  \n- Les mécanismes exacts des effets « pléiotropes » des statines (anti‑inflammatoires, stabilisation de la plaque) sont encore à préciser.  \n\n## Limites et controverses éventuelles\n\n- Les premières études observationnelles (ex. celle d’Ancel Keys) comportaient des biais de sélection et de comparaison, ce qui limite la force de leurs conclusions sur le rôle causal du cholestérol.  \n- Certains essais cliniques antérieurs (ex. le régime pauvre en cholestérol de 1968) n’ont pas mesuré la mortalité, ce qui empêche d’évaluer l’impact réel sur la survie.  \n- La découverte de médicaments hypolipémiants comme le clofibrate a montré que la réduction du taux de cholestérol ne garantit pas nécessairement une amélioration de la mortalité, soulevant la question de la pertinence des biomarqueurs seuls.  \n- La définition des seuils « normaux » du cholestérol repose sur des données populationnelles et peut ne pas s’appliquer à tous les groupes d’âge ou à toutes les conditions cliniques.  \n\n## Conclusion\n\nLe cholestérol, élément structural clé des membranes cellulaires, joue un rôle central dans la physiopathologie des maladies cardio‑vasculaires. Les données accumulées depuis le XIXᵉ siècle, notamment les études de Framingham, les essais cliniques sur les statines et les observations épidémiologiques, établissent une relation solide entre des taux élevés de LDL‑cholestérol et le risque d’athérosclérose et d’événements cardiovasculaires. Les traitements par statines sont aujourd’hui soutenus par un consensus scientifique quant à leur efficacité à réduire la mortalité cardio‑vasculaire, même si des incertitudes subsistent concernant les objectifs de taux précis, les effets indépendants du cholestérol et les limites des études antérieures. La recherche continue d’affiner la compréhension des mécanismes sous‑jacents et d’optimiser les stratégies de prévention.\n\n## Sources\n- Wikipédia (fr) — Cholestérol — https://fr.wikipedia.org/wiki/Cholest%C3%A9rol\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 7,
-      "nb_mots": 1737,
+      "titre": "Aux États-Unis, un projet de réforme scientifique controversé reporté par le Congrès",
+      "contenu_markdown": "Le Congrès américain a bloqué, le 12 décembre 2026, un plan de réorganisation majeure de la politique scientifique fédérale proposé par la Maison-Blanche.\n\nLes scientifiques saluent cette décision, qui leur laisse un délai supplémentaire pour exprimer leurs craintes, notamment sur une possible réduction des budgets alloués à certaines disciplines ou une centralisation accrue des décisions.\n\nLes détails précis des modifications envisagées et leur impact sur les programmes de recherche restent à consulter dans les documents officiels. La question des priorités scientifiques et de leur gouvernance continue de faire débat, notamment sur l’équilibre entre innovation, transparence et indépendance des chercheurs.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-04068-x\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Trou noir\n\n## Introduction\nUn trou noir est l’un des phénomènes les plus fascinants et les plus mystérieux de l’astrophysique. Il s’agit d’un objet céleste dont la gravité est si intense que rien, pas même la lumière, ne peut s’en échapper une fois passé une limite appelée *horizon des événements*. Bien qu’invisible par définition, son existence est aujourd’hui solidement établie grâce à des observations indirectes et à des prédictions théoriques. Ces objets, dont l’idée a germé dès le XVIIIe siècle, ont été formalisés par la relativité générale d’Einstein au XXe siècle. Leur étude a révolutionné notre compréhension de l’Univers, des lois de la gravité aux limites de la physique quantique.\n\n---\n\n## Pourquoi le sujet est-il important ?\nLes trous noirs ne sont pas seulement des curiosités théoriques : ils jouent un rôle clé dans la structure et l’évolution des galaxies. Au centre de la plupart des galaxies, y compris la Voie lactée, se trouvent des *trous noirs supermassifs*, dont la masse peut atteindre des milliards de fois celle du Soleil. Leur influence gravitationnelle façonne la dynamique des étoiles et du gaz environnants, et leur activité (comme les jets de particules relativistes) peut réguler la formation des étoiles dans leur galaxie hôte.\n\nPar ailleurs, les trous noirs sont des laboratoires naturels pour tester les théories physiques dans des conditions extrêmes. Leur étude permet d’explorer les limites de la relativité générale, notamment près de leur *singularité* (un point où la matière est infiniment comprimée), et d’interroger les interactions entre gravité et physique quantique.\n\n---\n\n## Explication du phénomène : qu’est-ce qu’un trou noir ?\nUn trou noir se forme lorsque la matière est comprimée à une densité si élevée que son propre champ gravitationnel l’emporte sur toutes les autres forces. Selon la relativité générale, cette compression aboutit à une *singularité* : un point où les lois de la physique telles que nous les connaissons cessent de s’appliquer. Autour de cette singularité s’étend l’*horizon des événements*, une frontière invisible au-delà de laquelle toute matière ou rayonnement est irrémédiablement attiré.\n\nLa taille de cet horizon dépend uniquement de la masse du trou noir. Pour un trou noir *stellaire* (issu de l’effondrement d’une étoile massive), le rayon de l’horizon est d’environ **3 kilomètres par masse solaire**.\n\nL’idée que la lumière ne puisse s’échapper d’un tel objet explique pourquoi les trous noirs sont noirs : ils n’émettent ni ne réfléchissent la lumière. Cependant, leur présence se révèle par leurs effets sur l’environnement. La matière environnante, comme du gaz ou des étoiles, peut être attirée vers le trou noir et former un *disque d’accrétion*, une structure en spirale où la matière, chauffée à des millions de degrés, émet des rayons X avant d’être absorbée.\n\n---\n\n## Formation\nLorsque le combustible nucléaire de l’étoile est épuisé, son cœur s’effondre sous l’effet de sa propre gravité. Si la masse résiduelle dépasse une certaine limite (environ 2 à 3 masses solaires), aucune force connue ne peut contrer cet effondrement, et une singularité se forme, entourée de son horizon.\n\nLes *trous noirs supermassifs*, en revanche, ne peuvent pas résulter de l’effondrement d’une seule étoile. Leur origine reste partiellement mystérieuse, mais les scénarios les plus plausibles suggèrent qu’ils se forment soit par l’accrétion progressive de matière sur un trou noir de taille intermédiaire, soit par la fusion de plusieurs trous noirs plus petits au cœur des galaxies. Une autre hypothèse évoque leur formation directe dans les jeunes Univers, peu après le Big Bang, bien que cette idée (les *trous noirs primordiaux*) n’ait pas encore été confirmée.\n\n## Comportement et interactions\nUne fois formé, un trou noir interagit avec son environnement de plusieurs manières :\n1. **Accrétion de matière** : Le gaz, les poussières ou même les étoiles qui s’approchent trop sont attirés vers le trou noir. En tombant vers le centre, cette matière forme un disque d’accrétion, où les frottements et la compression la chauffent à des températures extrêmes (jusqu’à des millions de degrés), provoquant l’émission de rayons X et d’autres radiations. Une partie de cette énergie peut être éjectée sous forme de *jets relativistes* (des flux de particules voyageant à une vitesse proche de celle de la lumière), observés dans les quasars et les noyaux actifs de galaxies.\n\n2. **Ondes gravitationnelles** : Lorsque deux trous noirs entrent en collision, leur fusion libère une quantité colossale d’énergie sous forme d’*ondes gravitationnelles*, des ondulations de l’espace-temps prédites par Einstein.\n\n3. **Évaporation quantique** : Selon la théorie de la physique quantique appliquée aux trous noirs, ceux-ci ne sont pas parfaitement stables. Près de l’horizon, des paires de particules virtuelles peuvent se former, dont l’une est attirée par le trou noir tandis que l’autre s’échappe, emportant de l’énergie. Ce phénomène, appelé *rayonnement de Hawking*, prédit que les trous noirs s’évaporent très lentement sur des échelles de temps astronomiques (un trou noir de masse solaire mettrait environ **10⁶⁷ années** à s’évaporer, soit bien plus que l’âge actuel de l’Univers).\n\n## Observation indirecte\nComme les trous noirs sont invisibles, leur détection repose sur l’étude de leurs effets :\n- **Trajectoires des étoiles** : Au centre de notre galaxie, les mouvements des étoiles proches de Sagittarius A* (le trou noir supermassif de la Voie lactée) trahissent la présence d’un objet massif et compact.\n\nCes méthodes permettent non seulement de confirmer leur existence, mais aussi d’étudier leurs propriétés, comme leur masse, leur spin (rotation) et leur charge électrique (bien que les trous noirs astrophysiques semblent neutres).\n\n## Données et résultats scientifiques\n\nLes observations indirectes ont permis de caractériser plusieurs propriétés des trous noirs.  \n- **Rayonnement X** : la matière qui s’accumule dans le disque d’accrétion autour d’un trou noir est chauffée à des températures très élevées et émet une forte quantité de rayons X, détectable par les télescopes spatiaux.  \n- **Ondes gravitationnelles** : la première détection directe d’ondes gravitationnelles en 2015 (événement GW150914) a confirmé la coalescence de deux trous noirs de plusieurs dizaines de masses solaires.  \n- Ces images montrent une silhouette sombre entourée d’un anneau lumineux, correspondant aux prévisions de la relativité générale.  \n\nCes résultats confirment l’existence de trous noirs et permettent de mesurer leurs masses (par exemple, M87* possède une masse de plusieurs milliards de fois celle du Soleil) ainsi que la taille de leur horizon, proportionnelle à la masse (environ 3 km par masse solaire pour un trou noir de Schwarzschild).\n\n## Ce que les scientifiques savent\n\n- **Existence** : la quasi‑totalité des astrophysiciens accepte l’existence des trous noirs, prédites par la relativité générale.  \n- **Structure** : un trou noir possède une singularité gravitationnelle entourée d’un horizon des événements, dont le rayon dépend uniquement de la masse centrale.  \n- **Classification** : on distingue les trous noirs stellaires (quelques masses solaires), les supermassifs (millions à milliards de masses solaires) et les intermédiaires. Les trous noirs primordiaux restent hypothétiques.  \n- **Effets gravitationnels** : à grande distance, l’attraction d’un trou noir est identique à celle de tout autre corps de même masse ; il ne s’agit pas d’un « aspirateur » universel.  \n- **Rayonnement de Hawking** : la théorie quantique prédit que les trous noirs émettent un rayonnement thermique très faible, entraînant une évaporation lente, mais ce phénomène n’a pas encore été observé directement.\n\n## Ce qui reste incertain\n\n- **Nature de la singularité** : la description de la singularité centrale échappe aux lois actuelles de la physique, car la relativité générale et la mécanique quantique ne sont pas encore unifiées.  \n- **Existence des trous noirs primordiaux** : aucune observation ne confirme à ce jour l’existence de ces objets formés peu après le Big Bang.  \n- **Rayonnement de Hawking** : bien que prédit théoriquement, il n’a pas été détecté expérimentalement ; sa mesure reste hors de portée des observations actuelles.  \n- **Mécanismes détaillés d’accrétion** : la physique précise du transfert de matière et de l’émission de rayons X dans les disques d’accrétion, ainsi que la formation des jets relativistes, fait encore l’objet de recherches intensives.\n\n## Limites et controverses éventuelles\n\n- **Interprétation des ondes gravitationnelles** : les paramètres des systèmes de fusion (masses, spins) sont déduits à partir de modèles théoriques ; des alternatives exotiques (par exemple, objets compacts différents des trous noirs) sont parfois évoquées, bien que les données actuelles favorisent l’interprétation en termes de trous noirs.  \n- **Détection indirecte** : la plupart des preuves reposent sur des effets gravitationnels observés à distance ; aucune mesure directe de l’intérieur de l’horizon n’est possible, ce qui laisse une marge d’incertitude quant à la physique intérieure.\n\n## Conclusion\n\nLes observations accumulées – rayonnement X, ondes gravitationnelles, images d’horizons – confirment de façon robuste l’existence des trous noirs et valident les grandes prédictions de la relativité générale concernant leur masse, leur horizon et leur influence gravitationnelle. Cependant, des questions fondamentales subsistent, notamment la nature de la singularité, la possible existence de trous noirs primordiaux et la vérification expérimentale du rayonnement de Hawking. Les avancées futures, tant au niveau des télescopes à haute résolution qu’au niveau des détecteurs d’ondes gravitationnelles, seront essentielles pour explorer ces zones d’ombre et approfondir notre compréhension de ces objets extrêmes.\n\n## Sources\n- Wikipédia (fr) — Trou noir — https://fr.wikipedia.org/wiki/Trou_noir\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 11,
+      "nb_mots": 1670,
       "matiere_source": "fine",
       "textes_sources_audit": [
         {
           "source": "Nature News",
-          "titre": "What’s a Nobel prize really worth?",
-          "resume": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1 Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems."
+          "titre": "US lawmakers block controversial White House science overhaul",
+          "resume": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March."
         },
         {
           "source": "Wikipédia (fr)",
-          "titre": "Cholestérol",
-          "resume": "Le cholestérol est un lipide de la famille des stérols. Sa molécule, plate et rigide, est un constituant essentiel de la membrane des cellules de presque tous les animaux, contrôlant ses propriétés physiques (rigidité, courbure, perméabilité). Le cholestérol joue un rôle central dans de nombreux processus biochimiques.\nLe mot cholestérol désigne une molécule unique. Les termes « bon cholestérol » (lipoprotéine de haute densité, HDL) et « mauvais cholestérol » (lipoprotéine de basse densité, LDL) désignent en réalité deux types de transporteurs du cholestérol dans le sang (voir notamment la teneur en cholestérol dans l'alimentation et l'athérosclérose).\nOn considère qu'en l'absence de facteurs de risque cardiovasculaire, les taux normaux de cholestérol sont les suivants :\n\ntaux de « cholestérol total » inférieur à 2 g/l ;\ntaux de LDL-cholestérol inférieur à 1,6 g/l ;\ntaux de HDL-cholestérol supérieur à 0,4 g/l ;\ntaux de triglycérides inférieur à 1,5 g/l.\n\nHistoire et étymologie\nLe cholestérol est découvert en 1758 par le chimiste français François Poulletier de La Salle, sous forme solide dans les calculs biliaires.\nIl est d'abord nommé cholestérine en 1814 par le chimiste français Michel-Eugène Chevreul, du grec ancien χολή / kholế (« bile ») et στερεός / stereós (« solide »). En 1929, il est renommé cholestérol en raison de sa structure chimique.\nAu début du XXe siècle, la communauté scientifique pensait que les maladies cardiovasculaires fussent principalement la conséquence naturelle du vieillissement. Néanmoins, entre 1913 et 1933, le pathologiste russe Nikolai Anichkov découvre que les lésions d'athérosclérose de lapins étaient majoritairement composées de cholestérol et qu'il existe une relation entre les taux sanguins de cholestérol et la survenue de ces lésions,,.\nEn 1929, Machebœuf et son équipe découvrent que les lipides du sang sont solubilisés par des lipoprotéines et plusieurs équipent découvrent durant la Seconde Guerre mondiale qu'il existe plusieurs types de lipoprotéines, migrant principalement dans les bandes α et β durant l'électrophorèse des protéines,.\nDe plus, des observations depuis la fin du XIXe siècle avaient montré que des patients souffrant de Xanthomes (accumulation de lipides sous-cutanés) mourraient souvent jeunes d'affections cardiovasculaires.\nIl faut attendre les années 1940 pour que la recherche s'intéresse de près au rôle du cholestérol dans la physiopathologie des maladies cardiovasculaires : l'étude de Framingham, qui débute en 1948 et publiée en 1961, montre l'importance de plusieurs facteurs de risque : le tabac, le diabète, l'hypertension artérielle, un régime alimentaire riche en cholestérol (cette étude suggère en 1961 le rôle du LDL) et démontre que ces risques s'additionnent.\nEn 1976 est élaboré à partir de cette étude un « score de risques » (amélioré en 1998) permettant de détecter les personnes les plus susceptibles de déclencher une maladie cardio-vasculaire en fonction de ces différents éléments.\nLe nutritionniste américain Ancel Keys réalise après la Seconde Guerre mondiale l'étude des sept pays (ne prenant pas en compte la France ni la Finlande qui ne valident pas la courbe présentée pour ces sept pays), une étude épidémiologique sur plusieurs décennies qui met en évidence une corrélation entre le taux de cholestérol sanguin et les accidents cardiovasculaires. Ces résultats lui font émettre l'« hypothèse lipidique » selon laquelle le cholestérol est le facteur de risque majeur responsable de la forte mortalité cardiovasculaire, mais cette étude souffre de biais de comparaison ou de facteurs de confusion.\nÀ la suite de cette étude longitudinale, plusieurs essais cliniques sont menés : en 1968 un tel essai mené dans un hôpital de vétérans (VA) à Los Angeles montre qu'un régime pauvre en acides gras saturés et en cholestérol mais riche en acides gras insaturés diminue l'incidence des événements cardiovasculaires par rapport au groupe contrôle. L'effet sur la mortalité n'est toutefois pas établi. \nEn 1954, le chercheur français Jean Cottet découvre que des ouvriers agricoles intoxiqués par le pesticide qu'ils répandent dans les champs ont un taux de cholestérol qui s'est effondré. Un de ses amis chimiste de l'Imperial Chemical Industries (Michael Oliver) synthétise un médicament dérivé de ce pesticide, le clofibrate. Le test de cette molécule sur des rats puis des patients confirme son effet hypolipémiant. \nDurant les années 1970, plusieurs études sont menées : L'OMS réalise un essai clinique (publié en 1978) sur plus de 15 000 Européens pour évaluer l'effet de plusieurs traitements, dont le clofibrate et la Niacine (Vitamine B3) : bien qu'il réduise l'incidence d'événements cardiovasculaires de près de 20%, le groupe traité par clofibrate présente une mortalité supérieure alors que la Niacine présente de meilleurs résultats. L'utilisation du clofibrate est alors progressivement abandonnée.\nEn 1973, le biochimiste Akira Endō découvre la première statine. Dans les années 1990, deux études sur la simvastatine et la pravastatine montrent leur effet de prévention sur des hommes ayant un taux de cholestérol élevé. Malgré une vive controverse sur l'intérêt de viser un niveau de LDL précis,,, il existe depuis la fin des années 1990 un large consensus sur l'effet positif du traitement par statines sur la mortalité cardio-vasculaire,, cette dernière étant corrélée aux niveaux de LDL-cholestérol. De plus, il semblerait que les statines aient un effet positif sur la prévention cardiovasculaire qui ne soit pas lié au taux de cholestérol (effet pléiotrope), peut-être du fait d'effets anti-inflammatoires."
+          "titre": "Trou noir",
+          "resume": "En astrophysique, un trou noir est un objet céleste si compact que l'intensité de son champ gravitationnel empêche toute forme de matière ou de rayonnement de s'en échapper.\nDe tels objets ne peuvent ni émettre, ni diffuser la lumière et sont donc noirs, ce qui revient à dire qu'ils sont invisibles. Toutefois, plusieurs techniques d’observation indirecte dans différentes longueurs d'onde ont été mises au point et permettent d’étudier de nombreux phénomènes qu’ils induisent. En particulier, la matière happée par un trou noir est chauffée à des températures très élevées dans le disque d'accrétion et émet une quantité importante de rayons X, avant d’être « absorbée ».\nEnvisagée dès le XVIIIe siècle, dans le cadre de la mécanique classique, leur existence — prédite par la relativité générale — est une certitude pour la quasi-totalité des astrophysiciens et des physiciens théoriciens. Un trou noir n'étant détectable que par les effets de son champ gravitationnel, une observation quasi directe de trous noirs a pu être établie en 2015 par le biais de la première observation directe des ondes gravitationnelles, GW150914. Le 10 avril 2019, les premières images d'un trou noir sont publiées, celle de M87*, trou noir supermassif situé au cœur de la galaxie M87. Elles sont suivies, le 12 mai 2022, d'images provenant de Sagittarius A*, au centre de la Voie lactée. Ces différentes observations apportent ainsi une nouvelle confirmation de leur existence.\nDans le cadre et, donc, les limites de la relativité générale, un trou noir est une singularité gravitationnelle entourée d'une zone d'espace dont rien ne peut s'échapper, limitée par une surface appelée horizon. La physique quantique, appliquée aux couples de particules virtuelles apparaissant à proximité de l'horizon, prédit que les trous noirs s'« évaporent » lentement, par émission d'un rayonnement de corps noir appelé rayonnement de Hawking.\n\nPrésentation et terminologie\n\nUn trou noir est un objet astrophysique dont la relativité générale dit qu'il est provoqué par une masse suffisamment concentrée pour qu'elle ne cesse de s'effondrer sur elle-même du fait de sa propre gravitation, arrivant même à se concentrer en un point appelé singularité gravitationnelle. Les effets de la concentration de cette masse permettent de définir une sphère, appelée l'horizon des événements du trou noir, dont aucun rayonnement et a fortiori aucune matière ne peut s’échapper. En effet, sa masse est telle que même la lumière ne peut échapper à son attraction gravitationnelle et parvenir à notre rétine (ou tout appareil d'observation). La vitesse de libération d'un trou noir n'étant pas atteignable par la lumière dont la vitesse est une constante physique indépassable, on convient qu'il est impossible d'échapper à l'attraction gravitationnelle d'un trou noir. Cette sphère est centrée sur la singularité et son rayon ne dépend que de la masse centrale ; elle représente en quelque sorte l’extension spatiale du trou noir. À proximité de cette sphère, les effets gravitationnels sont observables et extrêmes.\nLe rayon d'un trou noir est proportionnel à sa masse : environ 3 km par masse solaire pour un trou noir de Schwarzschild. À une distance interstellaire (en millions de kilomètres), un trou noir n’exerce pas plus d’attraction que n’importe quel autre corps de même masse ; il ne s’agit donc pas d’un « aspirateur » irrésistible. Par exemple, si le Soleil se trouvait remplacé par un trou noir de même masse, les orbites des corps tournant autour (planètes et autres) resteraient pour l'essentiel inchangées (seuls les passages à proximité de l'horizon induiraient un changement notable). Il existe plusieurs sortes de trous noirs. Lorsqu’ils se forment à la suite de l’effondrement gravitationnel d’une étoile massive, on parle de trou noir stellaire, dont la masse équivaut à quelques masses solaires. Ceux qui se trouvent au centre des galaxies possèdent une masse bien plus importante pouvant atteindre plusieurs milliards de fois celle du Soleil ; on parle alors de trou noir supermassif (ou trou noir galactique). Entre ces deux échelles de masse, il existerait des trous noirs intermédiaires avec une masse de quelques milliers de masses solaires. Des trous noirs de masse bien plus faible, formés au début de l’histoire de l’Univers, peu après le Big Bang, sont aussi envisagés et sont appelés trous noirs primordiaux. Leur existence n’est, à l’heure actuelle, pas confirmée.\nIl est par définition impossible d’observer directement un trou noir. Il est cependant possible de déduire sa présence de son action gravitationnelle : soit par les effets sur les trajectoires des étoiles proches ; soit au sein des microquasars et des noyaux actifs de galaxies, où de la matière, située à proximité, tombant sur le trou noir va se trouver considérablement chauffée et émettre un fort rayonnement X. Les observations permettent ainsi de déceler l’existence d’objets massifs et de très petite taille. Les seuls objets correspondant à ces observations et entrant dans le cadre de la relativité générale sont les trous noirs."
         }
       ],
-      "nb_mots_decouverte": 131,
-      "nb_mots_approfondi": 1599,
-      "sujet_id": "cholesterol",
+      "nb_mots_decouverte": 133,
+      "nb_mots_approfondi": 1529,
+      "sujet_id": "trou-noir",
       "origine": "encyclopedie"
     },
     "citation": {
-      "texte": "Le cœur a ses raisons que la raison ne connaît point.",
-      "auteur": "Blaise Pascal",
-      "source": "Pensées",
-      "annee": 1670
+      "texte": "Patience et longueur de temps font plus que force ni que rage.",
+      "auteur": "Jean de La Fontaine",
+      "source": "Fables, « Le Lion et le Rat »",
+      "annee": 1668
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 9.0,
-          "temperature_max": 16.4,
-          "temperature_min": 9.0,
+          "temperature_actuelle": 8.5,
+          "temperature_max": 15.7,
+          "temperature_min": 7.5,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 2.7,
-          "vent_max_kmh": 11.9,
-          "rafales_max_kmh": 32.0,
+          "vent_kmh": 6.9,
+          "vent_max_kmh": 8.4,
+          "rafales_max_kmh": 16.6,
           "weather_code": 0,
           "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 9.0,
-              "temperature_max": 14.8,
+              "temperature_min": 8.3,
+              "temperature_max": 14.2,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 7,
@@ -319,21 +274,21 @@
             },
             {
               "label": "Après-midi",
-              "temperature_min": 15.1,
-              "temperature_max": 16.3,
+              "temperature_min": 14.2,
+              "temperature_max": 15.7,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 10,
+              "vent_max_kmh": 8,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 10.7,
-              "temperature_max": 15.0,
+              "temperature_min": 9.7,
+              "temperature_max": 13.3,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
+              "vent_max_kmh": 8,
               "weather_code": 0,
               "description": "ciel dégagé"
             }
@@ -342,44 +297,44 @@
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 15.1,
-          "temperature_max": 16.3,
-          "temperature_min": 10.7,
+          "temperature_actuelle": 8.6,
+          "temperature_max": 15.1,
+          "temperature_min": 8.4,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 31.5,
-          "vent_max_kmh": 35.4,
-          "rafales_max_kmh": 54.7,
+          "vent_kmh": 6.8,
+          "vent_max_kmh": 10.5,
+          "rafales_max_kmh": 15.5,
           "weather_code": 0,
           "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 12.5,
-              "temperature_max": 15.1,
+              "temperature_min": 8.6,
+              "temperature_max": 13.2,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 32,
+              "vent_max_kmh": 10,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 14.7,
-              "temperature_max": 16.2,
+              "temperature_min": 13.6,
+              "temperature_max": 15.1,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
+              "vent_max_kmh": 7,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 10.9,
-              "temperature_max": 14.1,
+              "temperature_min": 10.2,
+              "temperature_max": 13.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
+              "vent_max_kmh": 6,
               "weather_code": 0,
               "description": "ciel dégagé"
             }
@@ -388,41 +343,41 @@
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 6.2,
-          "temperature_max": 13.1,
+          "temperature_actuelle": 6.8,
+          "temperature_max": 15.3,
           "temperature_min": 6.2,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 3.3,
-          "vent_max_kmh": 7.8,
-          "rafales_max_kmh": 14.8,
-          "weather_code": 1,
-          "description": "plutôt dégagé",
+          "vent_kmh": 6.4,
+          "vent_max_kmh": 6.4,
+          "rafales_max_kmh": 10.4,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 6.2,
-              "temperature_max": 10.7,
+              "temperature_min": 6.3,
+              "temperature_max": 12.4,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
+              "vent_max_kmh": 6,
               "weather_code": 1,
               "description": "plutôt dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 11.3,
-              "temperature_max": 13.1,
+              "temperature_min": 12.3,
+              "temperature_max": 15.2,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "vent_max_kmh": 4,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 7.8,
-              "temperature_max": 10.5,
+              "temperature_min": 8.6,
+              "temperature_max": 10.1,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 6,
@@ -434,44 +389,44 @@
         },
         {
           "ville": "Grasse",
-          "temperature_actuelle": 5.9,
-          "temperature_max": 12.9,
-          "temperature_min": 5.2,
+          "temperature_actuelle": 7.0,
+          "temperature_max": 15.0,
+          "temperature_min": 6.1,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 7.2,
+          "vent_kmh": 6.2,
           "vent_max_kmh": 9.4,
-          "rafales_max_kmh": 18.4,
-          "weather_code": 1,
-          "description": "plutôt dégagé",
+          "rafales_max_kmh": 14.8,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 5.2,
-              "temperature_max": 10.8,
+              "temperature_min": 6.1,
+              "temperature_max": 11.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
+              "vent_max_kmh": 9,
               "weather_code": 1,
               "description": "plutôt dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 10.1,
-              "temperature_max": 12.9,
+              "temperature_min": 12.8,
+              "temperature_max": 15.0,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
+              "vent_max_kmh": 5,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 7.5,
-              "temperature_max": 9.3,
+              "temperature_min": 8.8,
+              "temperature_max": 9.8,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
+              "vent_max_kmh": 9,
               "weather_code": 0,
               "description": "ciel dégagé"
             }
@@ -479,26 +434,16 @@
           "alertes": []
         }
       ],
-      "temperature_max_zone": 16.4,
-      "temperature_min_zone": 5.2,
+      "temperature_max_zone": 15.7,
+      "temperature_min_zone": 6.1,
       "probabilite_pluie_max_pct": 0,
-      "vent_max_kmh": 35.4,
+      "vent_max_kmh": 10.5,
       "description_dominante": "ciel dégagé",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 5.2,
-          "temperature_max": 15.1,
-          "probabilite_pluie_pct": 0,
-          "precipitation_mm": 0.0,
-          "vent_max_kmh": 32,
-          "weather_code": 0,
-          "description": "ciel dégagé"
-        },
-        {
-          "label": "Après-midi",
-          "temperature_min": 10.1,
-          "temperature_max": 16.3,
+          "temperature_min": 6.1,
+          "temperature_max": 14.2,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
           "vent_max_kmh": 10,
@@ -506,9 +451,19 @@
           "description": "ciel dégagé"
         },
         {
+          "label": "Après-midi",
+          "temperature_min": 12.3,
+          "temperature_max": 15.7,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
           "label": "Soir",
-          "temperature_min": 7.5,
-          "temperature_max": 15.0,
+          "temperature_min": 8.6,
+          "temperature_max": 13.9,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
           "vent_max_kmh": 9,
@@ -517,71 +472,67 @@
         }
       ],
       "alertes": [],
-      "resume": "Ciel dégagé toute la journée, de 5° à 16°."
+      "resume": "Ciel dégagé toute la journée, de 6° à 16°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "A Christmas Carol",
-      "auteur": "Charles Dickens",
-      "annee": 1843,
+      "oeuvre": "Moby-Dick",
+      "auteur": "Herman Melville",
+      "annee": 1851,
       "segments": [
         {
-          "t": "Marley was dead: to begin with",
-          "g": "pour commencer"
+          "t": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse",
+          "g": "la bourse, le porte-monnaie"
         },
         {
-          "t": ". There is no doubt whatever about that. The register of his burial",
-          "g": "l'enterrement"
+          "t": ", and nothing particular to interest me on shore",
+          "g": "à terre"
         },
         {
-          "t": " was signed by the clergyman",
-          "g": "le pasteur"
+          "t": ", I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen",
+          "g": "la mauvaise humeur, le spleen"
         },
         {
-          "t": ", the clerk, the undertaker",
-          "g": "le croque-mort"
+          "t": " and regulating the circulation. Whenever I find myself growing grim",
+          "g": "sombre, renfrogné"
         },
         {
-          "t": ", and the chief mourner",
-          "g": "le principal parent en deuil"
+          "t": " about the mouth; whenever it is a damp, drizzly",
+          "g": "bruineux"
         },
         {
-          "t": ". Scrooge signed it: and Scrooge's name was good upon 'Change",
-          "g": "la Bourse"
+          "t": " November in my soul; whenever I find myself involuntarily pausing before coffin warehouses",
+          "g": "entrepôts de cercueils"
         },
         {
-          "t": ", for anything he chose to put his hand to",
-          "g": "apposer sa signature à"
+          "t": ", and bringing up the rear",
+          "g": "fermer la marche"
         },
         {
-          "t": ". Old Marley was as dead as a door-nail",
-          "g": "bel et bien mort"
+          "t": " of every funeral I meet; and especially whenever my hypos",
+          "g": "idées noires"
         },
         {
-          "t": ". Mind! I don't mean to say that I know, of my own knowledge, what there is particularly dead about a door-nail. I might have been inclined, myself, to regard a coffin-nail as the deadest piece of ironmongery",
-          "g": "la quincaillerie"
+          "t": " get such an upper hand",
+          "g": "le dessus"
         },
         {
-          "t": " in the trade. But the wisdom of our ancestors is in the simile",
-          "g": "la comparaison"
+          "t": " of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off",
+          "g": "faire voler le chapeau des passants"
         },
         {
-          "t": "; and my unhallowed",
-          "g": "profanes"
+          "t": "—then, I account it high time",
+          "g": "juge qu'il est grand temps"
         },
         {
-          "t": " hands shall not disturb it, or the Country's done for",
-          "g": "fichu"
-        },
-        {
-          "t": ".",
+          "t": " to get to sea as soon as I can.",
           "g": null
         }
       ],
-      "texte_glose": "Marley was dead: to begin with (= pour commencer). There is no doubt whatever about that. The register of his burial (= l'enterrement) was signed by the clergyman (= le pasteur), the clerk, the undertaker (= le croque-mort), and the chief mourner (= le principal parent en deuil). Scrooge signed it: and Scrooge's name was good upon 'Change (= la Bourse), for anything he chose to put his hand to (= apposer sa signature à). Old Marley was as dead as a door-nail (= bel et bien mort). Mind! I don't mean to say that I know, of my own knowledge, what there is particularly dead about a door-nail. I might have been inclined, myself, to regard a coffin-nail as the deadest piece of ironmongery (= la quincaillerie) in the trade. But the wisdom of our ancestors is in the simile (= la comparaison); and my unhallowed (= profanes) hands shall not disturb it, or the Country's done for (= fichu)."
+      "texte_glose": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse (= la bourse, le porte-monnaie), and nothing particular to interest me on shore (= à terre), I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen (= la mauvaise humeur, le spleen) and regulating the circulation. Whenever I find myself growing grim (= sombre, renfrogné) about the mouth; whenever it is a damp, drizzly (= bruineux) November in my soul; whenever I find myself involuntarily pausing before coffin warehouses (= entrepôts de cercueils), and bringing up the rear (= fermer la marche) of every funeral I meet; and especially whenever my hypos (= idées noires) get such an upper hand (= le dessus) of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off (= faire voler le chapeau des passants)—then, I account it high time (= juge qu'il est grand temps) to get to sea as soon as I can."
     },
     "meta": {
-      "resume_1_phrase": "À la une : David Lisnard affirme vouloir la \"déchéance de nationalité\" pour les délinquants récemment naturalisés français, dans \"L'Heure de vérité\" sur France 2."
+      "resume_1_phrase": "À la une : Présidentielle 2027 : Laurent Nuñez réunira mardi les partis politiques pour une \"nouvelle consultation\" sur les dates du scrutin."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -646,5 +597,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-11T06:10:40.432931+01:00"
+  "debut_run": "2026-12-14T06:10:44.482114+01:00"
 }
