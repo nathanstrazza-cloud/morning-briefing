@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-14",
-  "derniere_mise_a_jour": "2026-12-14T06:14:06.361630+01:00",
+  "date": "2026-12-15",
+  "derniere_mise_a_jour": "2026-12-15T06:13:40.098658+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Présidentielle 2027 : Laurent Nuñez réunira mardi les partis politiques pour une \"nouvelle consultation\" sur les dates du scrutin",
-          "resume": "À la demande du chef de l’État, le ministre de l’Intérieur réunira mardi 15 décembre les formations politiques pour une nouvelle consultation sur les dates de l’élection présidentielle de 2027. Le calendrier du scrutin, dont le second tour est prévu le 2 mai, au lendemain de la fête du Travail, fait l’objet de contestations.",
-          "pourquoi_important": "Déterminer les dates du second tour de l’élection présidentielle de 2027, sujet de contestations.",
+          "titre": "Trente ans après la disparition de Marion Wagon, le gouvernement va prendre un décret \"dans les prochains jours\" pour faire avancer l'enquête",
+          "resume": "Le père de la jeune fille disparue en 1996 a demandé au chef de l'Etat de permettre l'intégration de l'ADN de sa fille au fichier national automatisé des empreintes génétiques.",
+          "pourquoi_important": "L'intégration de l'ADN de Marion Wagon au fichier national pourrait faire progresser l'enquête sur sa disparition.",
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
@@ -17,21 +17,29 @@
           ]
         },
         {
-          "titre": "Présidentielle 2027 : « Il rallume la flamme… » A Lyon, David Lisnard a-t-il réussi sa « démonstration de force ? »",
-          "resume": "Pour son premier grand meeting, le candidat libéral a réuni 15 000 personnes, dimanche, dans la capitale des Gaules. Une démonstration de force. Sur le fond, l’homme de l’automne a déroulé ses classiques, fustigeant la bureaucratie, prônant « le bon sens » et s’attaquant aussi à la gauche de Jean-Luc Mélenchon.",
-          "pourquoi_important": "Présenter le programme du candidat libéral et mesurer son soutien lors d’un grand meeting.",
+          "titre": "Grippe, Covid-19, bronchiolite… Une triple épidémie menace les fêtes",
+          "resume": "À l’approche des vacances de Noël, l’épidémie de grippe touche une large part de l’Hexagone. Le Covid-19 et la bronchiolite gagnent aussi du terrain",
+          "pourquoi_important": null,
           "consequences": null,
-          "statut": "fait_confirme",
+          "statut": "information_rapportee",
           "sources": [
-            "Le Monde",
-            "20 Minutes",
-            "France 24 International"
+            "20 Minutes"
           ]
         },
         {
-          "titre": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe",
-          "resume": "Samedi, les autorités du pays avaient d'abord recensé 11 morts et près de 1 800 blessés.",
-          "pourquoi_important": "Actualiser le nombre de victimes de l’explosion d’une usine près de la capitale serbe.",
+          "titre": "Présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage », affirme Jean-Luc Mélenchon sur l’île de la Martinique",
+          "resume": "« L’esclavage a été la volonté des puissants », a affirmé lundi le candidat de La France insoumise à la présidentielle, qui effectue un déplacement aux Antilles.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Gabriel Attal acte l'impossibilité d'une primaire de la droite et du centre et assure qu'il maintiendra sa candidature \"jusqu'au bout\"",
+          "resume": "Le candidat de Renaissance à l'élection présidentielle affirme au \"Figaro\" qu'il a \"toutes les raisons de poursuivre\" sa campagne.",
+          "pourquoi_important": "Le candidat de Renaissance confirme sa candidature et indique l'absence de primaire de la droite et du centre, influençant la dynamique électorale.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
@@ -39,56 +47,55 @@
           ]
         },
         {
-          "titre": "Serbie : lourd bilan humain, état d’urgence, hypothèses… Ce que l’on sait de l’explosion d’une usine près de Belgrade",
-          "resume": "La catastrophe survenue samedi matin a fait au moins 14 morts et 1 800 blessés, selon un bilan encore provisoire ce dimanche des secours serbes. Les causes sont encore inconnues, mais le gouvernement n’exclut pas la piste d’un «sabotage».",
-          "pourquoi_important": "Informer sur le bilan humain et les hypothèses concernant l’explosion d’une usine près de Belgrade.",
+          "titre": "Présidentielle : la bataille du calendrier en dit long sur le délitement démocratique français",
+          "resume": "Impact des vacances, proximité avec le 1er mai, crainte de débordements : les dates du 18 avril et du 2 mai sont contestées. Une polémique révélatrice des tensions que fait peser la perspective d’une victoire de l’extrême droite et du déficit de confiance dans nos institutions.",
+          "pourquoi_important": "Le débat sur les dates du scrutin reflète les tensions politiques et le manque de confiance dans les institutions françaises.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "Libération"
-          ]
-        },
-        {
-          "titre": "Comparaison de l’ADN de sa fille avec d’autres affaires : le père de Marion Wagon en appelle à Emmanuel Macron",
-          "resume": "D'une intensité sans précédent sur l'Atlantique, avec des vents de plus de 350 km/h, l'ouragan avait fait 11 morts à Saint-Martin.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "France Info",
-            "France 24 International",
             "Libération"
           ]
         }
       ],
       "monde": [
         {
-          "titre": "Un séisme de magnitude 5,8 fait au moins 39 morts dans le nord-ouest de la Chine",
-          "resume": "Un séisme de magnitude 5,8 a frappé la province du Gansu tôt lundi, provoquant au moins 39 morts et des dizaines de blessés. Le président Xi Jinping a ordonné que toutes les ressources soient mobilisées pour les secours.",
+          "titre": "Guerre en Ukraine : La Russie et l’Ukraine confirment des cessez-le-feu pendant les fêtes",
+          "resume": "La Russie et l’Ukraine ont confirmé des trêves bilatérales pour Noël, le jour de l’An et le Noël orthodoxe russe.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
+            "Libération",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "En Israël, le gouvernement Eisenkot approuve une commission d'enquête indépendante sur les attentats terroristes du 7-Octobre",
+          "resume": "Le gouvernement israélien a validé la création d’une commission indépendante pour analyser les attentats du 7-Octobre, visant à éviter une répétition.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme",
+          "resume": "Kim Jong-un annonce une accélération du programme nucléaire nord-coréen en réponse aux menaces perçues des États-Unis, de la Corée du Sud et du Japon.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
             "20 Minutes",
             "Le Monde International",
             "France 24 International"
           ]
         },
         {
-          "titre": "Guerre en Ukraine : Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le « soutien » à apporter à Kiev, avant le sommet du G20",
-          "resume": "Le président ukrainien, Volodymyr Zelenzky, qui n’a pas été invité à la réunion des dirigeants organisée lundi et mardi en Floride, a appelé ses partenaires à « ne pas oublier » que la Russie est l’agresseur et à soutenir Kiev.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "20 Minutes",
-            "Le Monde International"
-          ]
-        },
-        {
-          "titre": "En Inde, le gouvernement prévient qu'une quarantaine de mineurs sont piégés dans une mine de charbon après une explosion",
-          "resume": "Une explosion dans une mine près d'Asansol, à 230 km de Kolkata, a piégé une quarantaine de mineurs.",
+          "titre": "Le Maroc nomme pour la première fois une ambassadrice en Israël après l'arrivée au pouvoir de Gadi Eisenkot",
+          "resume": "Le Maroc nomme une ambassadrice en Israël, marquant une normalisation des relations diplomatiques après le départ de la coalition Nétanyahou.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
@@ -98,59 +105,50 @@
           ]
         },
         {
-          "titre": "Les Houthis du Yémen annoncent avoir frappé Riyad et le port saoudien de Jeddah",
-          "resume": "Les Houthis ont revendiqué des frappes contre Riyad et Jeddah, en réponse aux bombardements saoudiens au Yémen.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Libération",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
-          "resume": "L'explosion dans une usine d'explosifs en Serbie a causé 14 morts. Les autorités ignorent si l'accident est dû à un sabotage, un accident ou une erreur humaine.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "Le Monde International"
-          ]
-        },
-        {
-          "titre": "Le palais de Buckingham s’était inquiété en 2019 des liens financiers de l’ex-prince Andrew, selon la BBC",
-          "resume": "Selon le groupe audiovisuel britannique, le palais a alerté le premier ministre luxembourgeois de l’époque après avoir appris que David Rowland, homme d’affaires et banquier proche d’Andrew, s’était rendu en Corée du Nord pour discuter d’opérations financières, alors que le pays est soumis à d’importantes sanctions internationales.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde",
-            "20 Minutes",
-            "Le Monde International"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
-          "resume": "Le candidat de la droite libérale à la présidentielle David Lisnard a dénoncé dimanche à Lyon, lors de son premier grand meeting, la \"violence politique portée par l'extrême-gauche\" ainsi que le \"meurtre atroce\" dans la même ville du militant d'extrême droite radicale Quentin Deranque.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "France 24 International",
-            "France Info"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Selon 20 Minutes, Guerre en Ukraine : « Il faudrait être fou pour ne pas avoir peur »… Alan est Français et se bat contre la Russie",
-          "resume": "Alan, 30 ans, combat depuis deux ans en Ukraine contre les forces russes. Il raconte à « 20 Minutes » ses motivations, ses missions, et la blessure qui l’empêche de se battre depuis huit mois",
+          "titre": "Guerre en Ukraine : Trump riposte aux critiques des Européens vis-à-vis de Poutine",
+          "resume": null,
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
             "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Bagayoko, Fedorova, Gaza : l’Arcom inflige à CNews trois sanctions pour 650 000 euros d’amendes cumulées",
+          "resume": "Le régulateur de l’audiovisuel a publié ce lundi 14 décembre trois décisions concernant la chaîne de Vincent Bolloré, imposant deux sanctions pécuniaires et la lecture d’un communiqué à l’antenne.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "20 Minutes"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institutions européennes",
+          "resume": "Après cinq années de comités et de consultations, la Banque centrale européenne a suivi l’avis du grand public et rejeté l’idée de faire figurer des personnalités sur les nouveaux billets de banque, présentés lundi, qui seront en circulation au début des années 2030.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "Le Monde",
+            "France Info",
+            "Libération"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "L’arrivée au pouvoir de la droite et de l’extrême droite en Espagne bloque plusieurs réformes en Europe",
+          "resume": "Contrairement à l’usage, la droite et l’extrême droite espagnoles utilisent la période de transition du pouvoir pour geler les discussions au sein de l’UE. La première ministre italienne, Giorgia Meloni, en profite pour peser sur la politique environnementale des Vingt-Sept.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
           ],
           "complete_par_code": true
         }
@@ -160,13 +158,13 @@
       "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
       "mouvements_notables": [
         {
-          "nom": "Nasdaq",
-          "variation_pct": 1.09,
+          "nom": "S&P 500",
+          "variation_pct": -1.15,
           "explication": null
         },
         {
-          "nom": "DAX",
-          "variation_pct": -1.13,
+          "nom": "Nasdaq",
+          "variation_pct": -1.18,
           "explication": null
         }
       ]
@@ -175,35 +173,35 @@
       "items": [
         {
           "sport": "football",
-          "texte": "Le Bayern Munich a perdu 1-3 à Hoffenheim, après une défaite 3-5 contre le Slavia Prague en Ligue des champions."
+          "texte": "Hull City a battu Tottenham 2-0 en finale de la 15e journée de Premier League, ce qui le place à la 6e place et replonge les Spurs dans leurs difficultés."
         },
         {
           "sport": "football",
-          "texte": "Le PSG est arrivé à Doha avec des joueurs blessés et sera accompagné de 1000 supporters pour la finale de la Coupe intercontinentale."
+          "texte": "Manchester United reste 19e de Premier League après une nouvelle défaite 1-2 à Crystal Palace, à deux points du 17e et du premier club hors du relégué."
         },
         {
           "sport": "football",
-          "texte": "Le Real Madrid a battu Osasuna 5-0 au Bernabéu, grâce à des buts de Kylian Mbappé et Arda Güler, revenant à huit points du Barça."
+          "texte": "Roberto De Zerbi indique que deux grosses erreurs ont permis à Hull de remporter la victoire 2-0 contre Tottenham."
+        },
+        {
+          "sport": "autres",
+          "texte": "Alex Fitzpatrick et Lottie Woad ont égalé le record du tournoi de 28 sous‑18 pour remporter le Grant Thornton Invitational 2026."
+        },
+        {
+          "sport": "autres",
+          "texte": "Le championnat du monde de fléchettes 2027 se déroulera à l'Alexandra Palace de Londres."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Paris Basketball, passé du bas du classement à la course européenne, affrontera le champion en titre Olympiakos pour égaler le record du club de dix victoires consécutives."
         },
         {
           "sport": "tennis",
-          "texte": "Arthur Cazaux a remporté le Challenger de Copenhague en battant Johannus Monday (5-7, 7-6 [4], 6-3) après plus de huit mois d'absence."
-        },
-        {
-          "sport": "tennis",
-          "texte": "Martin Landaluce, 71e mondial, a gagné les Finales ATP Next Gen en battant Darwin Blanch (4-0, 4-2, 3-4 [4], 4-2) et a terminé le tournoi invaincu."
-        },
-        {
-          "sport": "tennis",
-          "texte": "Arthur Cazaux s'est qualifié pour la finale du Challenger ATP 50 de Copenhague en dominant Buvaysar Gadamauri (6-2, 6-4) après huit mois et demi d'absence."
+          "texte": "La WTA a décerné le titre de joueuse de l'année à Elena Rybakina et la palme des plus grands progrès à Marta Kostyuk pour 2026."
         },
         {
           "sport": "rugby",
-          "texte": "Vannes a remporté une victoire de prestige 22-20 contre Édimbourg en Challenge Cup, grâce à un exploit d'Enzo Benmegal."
-        },
-        {
-          "sport": "formule 1",
-          "texte": "Red Bull conserve sa 3e place au Championnat des constructeurs après le rejet de la réclamation de McLaren, qui reste quatrième, un point derrière Red Bull."
+          "texte": "Fabien Galthié envisage un troisième mandat comme sélectionneur des Bleus jusqu'à la Coupe du monde 2031 et le retour de Pierre Mignoni comme adjoint."
         }
       ],
       "rien_a_signaler": false,
@@ -219,53 +217,53 @@
     },
     "science": {
       "mode": "decouverte",
-      "titre": "Aux États-Unis, un projet de réforme scientifique controversé reporté par le Congrès",
-      "contenu_markdown": "Le Congrès américain a bloqué, le 12 décembre 2026, un plan de réorganisation majeure de la politique scientifique fédérale proposé par la Maison-Blanche.\n\nLes scientifiques saluent cette décision, qui leur laisse un délai supplémentaire pour exprimer leurs craintes, notamment sur une possible réduction des budgets alloués à certaines disciplines ou une centralisation accrue des décisions.\n\nLes détails précis des modifications envisagées et leur impact sur les programmes de recherche restent à consulter dans les documents officiels. La question des priorités scientifiques et de leur gouvernance continue de faire débat, notamment sur l’équilibre entre innovation, transparence et indépendance des chercheurs.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-04068-x\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Trou noir\n\n## Introduction\nUn trou noir est l’un des phénomènes les plus fascinants et les plus mystérieux de l’astrophysique. Il s’agit d’un objet céleste dont la gravité est si intense que rien, pas même la lumière, ne peut s’en échapper une fois passé une limite appelée *horizon des événements*. Bien qu’invisible par définition, son existence est aujourd’hui solidement établie grâce à des observations indirectes et à des prédictions théoriques. Ces objets, dont l’idée a germé dès le XVIIIe siècle, ont été formalisés par la relativité générale d’Einstein au XXe siècle. Leur étude a révolutionné notre compréhension de l’Univers, des lois de la gravité aux limites de la physique quantique.\n\n---\n\n## Pourquoi le sujet est-il important ?\nLes trous noirs ne sont pas seulement des curiosités théoriques : ils jouent un rôle clé dans la structure et l’évolution des galaxies. Au centre de la plupart des galaxies, y compris la Voie lactée, se trouvent des *trous noirs supermassifs*, dont la masse peut atteindre des milliards de fois celle du Soleil. Leur influence gravitationnelle façonne la dynamique des étoiles et du gaz environnants, et leur activité (comme les jets de particules relativistes) peut réguler la formation des étoiles dans leur galaxie hôte.\n\nPar ailleurs, les trous noirs sont des laboratoires naturels pour tester les théories physiques dans des conditions extrêmes. Leur étude permet d’explorer les limites de la relativité générale, notamment près de leur *singularité* (un point où la matière est infiniment comprimée), et d’interroger les interactions entre gravité et physique quantique.\n\n---\n\n## Explication du phénomène : qu’est-ce qu’un trou noir ?\nUn trou noir se forme lorsque la matière est comprimée à une densité si élevée que son propre champ gravitationnel l’emporte sur toutes les autres forces. Selon la relativité générale, cette compression aboutit à une *singularité* : un point où les lois de la physique telles que nous les connaissons cessent de s’appliquer. Autour de cette singularité s’étend l’*horizon des événements*, une frontière invisible au-delà de laquelle toute matière ou rayonnement est irrémédiablement attiré.\n\nLa taille de cet horizon dépend uniquement de la masse du trou noir. Pour un trou noir *stellaire* (issu de l’effondrement d’une étoile massive), le rayon de l’horizon est d’environ **3 kilomètres par masse solaire**.\n\nL’idée que la lumière ne puisse s’échapper d’un tel objet explique pourquoi les trous noirs sont noirs : ils n’émettent ni ne réfléchissent la lumière. Cependant, leur présence se révèle par leurs effets sur l’environnement. La matière environnante, comme du gaz ou des étoiles, peut être attirée vers le trou noir et former un *disque d’accrétion*, une structure en spirale où la matière, chauffée à des millions de degrés, émet des rayons X avant d’être absorbée.\n\n---\n\n## Formation\nLorsque le combustible nucléaire de l’étoile est épuisé, son cœur s’effondre sous l’effet de sa propre gravité. Si la masse résiduelle dépasse une certaine limite (environ 2 à 3 masses solaires), aucune force connue ne peut contrer cet effondrement, et une singularité se forme, entourée de son horizon.\n\nLes *trous noirs supermassifs*, en revanche, ne peuvent pas résulter de l’effondrement d’une seule étoile. Leur origine reste partiellement mystérieuse, mais les scénarios les plus plausibles suggèrent qu’ils se forment soit par l’accrétion progressive de matière sur un trou noir de taille intermédiaire, soit par la fusion de plusieurs trous noirs plus petits au cœur des galaxies. Une autre hypothèse évoque leur formation directe dans les jeunes Univers, peu après le Big Bang, bien que cette idée (les *trous noirs primordiaux*) n’ait pas encore été confirmée.\n\n## Comportement et interactions\nUne fois formé, un trou noir interagit avec son environnement de plusieurs manières :\n1. **Accrétion de matière** : Le gaz, les poussières ou même les étoiles qui s’approchent trop sont attirés vers le trou noir. En tombant vers le centre, cette matière forme un disque d’accrétion, où les frottements et la compression la chauffent à des températures extrêmes (jusqu’à des millions de degrés), provoquant l’émission de rayons X et d’autres radiations. Une partie de cette énergie peut être éjectée sous forme de *jets relativistes* (des flux de particules voyageant à une vitesse proche de celle de la lumière), observés dans les quasars et les noyaux actifs de galaxies.\n\n2. **Ondes gravitationnelles** : Lorsque deux trous noirs entrent en collision, leur fusion libère une quantité colossale d’énergie sous forme d’*ondes gravitationnelles*, des ondulations de l’espace-temps prédites par Einstein.\n\n3. **Évaporation quantique** : Selon la théorie de la physique quantique appliquée aux trous noirs, ceux-ci ne sont pas parfaitement stables. Près de l’horizon, des paires de particules virtuelles peuvent se former, dont l’une est attirée par le trou noir tandis que l’autre s’échappe, emportant de l’énergie. Ce phénomène, appelé *rayonnement de Hawking*, prédit que les trous noirs s’évaporent très lentement sur des échelles de temps astronomiques (un trou noir de masse solaire mettrait environ **10⁶⁷ années** à s’évaporer, soit bien plus que l’âge actuel de l’Univers).\n\n## Observation indirecte\nComme les trous noirs sont invisibles, leur détection repose sur l’étude de leurs effets :\n- **Trajectoires des étoiles** : Au centre de notre galaxie, les mouvements des étoiles proches de Sagittarius A* (le trou noir supermassif de la Voie lactée) trahissent la présence d’un objet massif et compact.\n\nCes méthodes permettent non seulement de confirmer leur existence, mais aussi d’étudier leurs propriétés, comme leur masse, leur spin (rotation) et leur charge électrique (bien que les trous noirs astrophysiques semblent neutres).\n\n## Données et résultats scientifiques\n\nLes observations indirectes ont permis de caractériser plusieurs propriétés des trous noirs.  \n- **Rayonnement X** : la matière qui s’accumule dans le disque d’accrétion autour d’un trou noir est chauffée à des températures très élevées et émet une forte quantité de rayons X, détectable par les télescopes spatiaux.  \n- **Ondes gravitationnelles** : la première détection directe d’ondes gravitationnelles en 2015 (événement GW150914) a confirmé la coalescence de deux trous noirs de plusieurs dizaines de masses solaires.  \n- Ces images montrent une silhouette sombre entourée d’un anneau lumineux, correspondant aux prévisions de la relativité générale.  \n\nCes résultats confirment l’existence de trous noirs et permettent de mesurer leurs masses (par exemple, M87* possède une masse de plusieurs milliards de fois celle du Soleil) ainsi que la taille de leur horizon, proportionnelle à la masse (environ 3 km par masse solaire pour un trou noir de Schwarzschild).\n\n## Ce que les scientifiques savent\n\n- **Existence** : la quasi‑totalité des astrophysiciens accepte l’existence des trous noirs, prédites par la relativité générale.  \n- **Structure** : un trou noir possède une singularité gravitationnelle entourée d’un horizon des événements, dont le rayon dépend uniquement de la masse centrale.  \n- **Classification** : on distingue les trous noirs stellaires (quelques masses solaires), les supermassifs (millions à milliards de masses solaires) et les intermédiaires. Les trous noirs primordiaux restent hypothétiques.  \n- **Effets gravitationnels** : à grande distance, l’attraction d’un trou noir est identique à celle de tout autre corps de même masse ; il ne s’agit pas d’un « aspirateur » universel.  \n- **Rayonnement de Hawking** : la théorie quantique prédit que les trous noirs émettent un rayonnement thermique très faible, entraînant une évaporation lente, mais ce phénomène n’a pas encore été observé directement.\n\n## Ce qui reste incertain\n\n- **Nature de la singularité** : la description de la singularité centrale échappe aux lois actuelles de la physique, car la relativité générale et la mécanique quantique ne sont pas encore unifiées.  \n- **Existence des trous noirs primordiaux** : aucune observation ne confirme à ce jour l’existence de ces objets formés peu après le Big Bang.  \n- **Rayonnement de Hawking** : bien que prédit théoriquement, il n’a pas été détecté expérimentalement ; sa mesure reste hors de portée des observations actuelles.  \n- **Mécanismes détaillés d’accrétion** : la physique précise du transfert de matière et de l’émission de rayons X dans les disques d’accrétion, ainsi que la formation des jets relativistes, fait encore l’objet de recherches intensives.\n\n## Limites et controverses éventuelles\n\n- **Interprétation des ondes gravitationnelles** : les paramètres des systèmes de fusion (masses, spins) sont déduits à partir de modèles théoriques ; des alternatives exotiques (par exemple, objets compacts différents des trous noirs) sont parfois évoquées, bien que les données actuelles favorisent l’interprétation en termes de trous noirs.  \n- **Détection indirecte** : la plupart des preuves reposent sur des effets gravitationnels observés à distance ; aucune mesure directe de l’intérieur de l’horizon n’est possible, ce qui laisse une marge d’incertitude quant à la physique intérieure.\n\n## Conclusion\n\nLes observations accumulées – rayonnement X, ondes gravitationnelles, images d’horizons – confirment de façon robuste l’existence des trous noirs et valident les grandes prédictions de la relativité générale concernant leur masse, leur horizon et leur influence gravitationnelle. Cependant, des questions fondamentales subsistent, notamment la nature de la singularité, la possible existence de trous noirs primordiaux et la vérification expérimentale du rayonnement de Hawking. Les avancées futures, tant au niveau des télescopes à haute résolution qu’au niveau des détecteurs d’ondes gravitationnelles, seront essentielles pour explorer ces zones d’ombre et approfondir notre compréhension de ces objets extrêmes.\n\n## Sources\n- Wikipédia (fr) — Trou noir — https://fr.wikipedia.org/wiki/Trou_noir\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 11,
-      "nb_mots": 1670,
+      "titre": "Pourquoi Marie Curie reste-t-elle la seule scientifique féminine largement connue ?",
+      "contenu_markdown": "La chimiste et physicienne **Marie Skłodowska-Curie**, lauréate de deux prix Nobel, incarne une figure majeure de la science. Pourtant, selon une analyse publiée dans *Nature* le **14 décembre 2026**, elle reste souvent la seule scientifique féminine que le grand public peut nommer spontanément. Cette observation soulève une question : comment diversifier les modèles féminins dans le domaine scientifique pour inspirer davantage de jeunes femmes ?\n\nL’article souligne que la visibilité limitée des femmes scientifiques, en dehors de quelques exceptions historiques, peut décourager les futures générations. Marie Curie, avec ses découvertes sur la radioactivité et son engagement pionnier, a marqué l’histoire, mais son cas isolé ne reflète pas la diversité des contributions féminines en science. Pour encourager une plus grande représentation, il serait nécessaire de mettre en avant d’autres figures, comme **Lise Meitner** (physicienne nucléaire) ou **Rosalind Franklin** (cristallographe, clé pour la découverte de l’ADN), dont les travaux restent moins connus malgré leur importance.\n\nUne meilleure diffusion de ces parcours, notamment dans l’éducation et les médias, pourrait aider à briser ce déséquilibre. Les détails sur les mécanismes précis de cette sous-représentation, ainsi que des propositions concrètes pour y remédier, sont à consulter dans l’article source.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03458-5\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Antibiotique\n\n## Introduction\nLes antibiotiques ont marqué un tournant décisif dans l’histoire de la médecine. Depuis leur découverte au début du XXe siècle, ces substances ont permis de traiter des infections autrefois mortelles, augmentant significativement l’espérance de vie. Mais comment fonctionnent-ils exactement ? Pourquoi leur usage soulève-t-il aujourd’hui des défis majeurs ? Pour comprendre leur rôle, il faut d’abord saisir ce qui distingue un antibiotique des autres molécules utilisées contre les infections, et comment il agit sur les bactéries.\n\n---\n\n## Pourquoi le sujet est important\nL’impact des antibiotiques sur la santé publique est sans équivalent. Leur introduction généralisée après la Seconde Guerre mondiale a permis de soigner des maladies comme la pneumonie, la tuberculose ou les infections postopératoires, contribuant à une hausse de l’espérance de vie de plus de dix ans. Pourtant, leur utilisation massive – en médecine humaine, vétérinaire, ou même dans l’agriculture – a aussi accéléré l’émergence de bactéries résistantes. Aujourd’hui, certaines infections, autrefois faciles à traiter, deviennent difficiles à combattre, notamment dans les hôpitaux où les germes résistants prolifèrent.\n\n---\n\n## Explication du phénomène : cibler les bactéries, épargner l’organisme\nContrairement aux antiseptiques, qui tuent ou inhibent une large gamme de micro-organismes (bactéries, champignons, virus) par contact externe, les antibiotiques agissent de manière **spécifique** sur les bactéries. Leur particularité réside dans leur **toxicité sélective** : ils ciblent des processus métaboliques essentiels aux bactéries, sans endommager les cellules humaines. Cette sélectivité repose sur des différences fondamentales entre les bactéries et les cellules eucaryotes (comme celles de l’homme) :\n- Les bactéries possèdent une **paroi cellulaire** (composée de peptidoglycane), absente chez les cellules humaines.\n- Leur **synthèse des protéines** ou de l’**ADN** repose sur des enzymes différentes de celles des cellules humaines.\n- Leur **métabolisme énergétique** (par exemple, la synthèse de la paroi bactérienne) offre des cibles uniques.\n\nUn antibiotique ne peut donc pas agir sur les virus (qui n’ont pas de métabolisme propre) ou les champignons (dont les cellules sont eucaryotes), d’où la nécessité d’utiliser des **antiviraux** ou des **antimycosiques** pour ces infections.\n\n---\n## Fonctionnement : comment un antibiotique bloque-t-il une bactérie ?\nPour exercer son effet, un antibiotique doit se **fixer sur une cible précise** dans la bactérie, une molécule impliquée dans un processus vital. Selon sa nature, il peut :\n1. **Tuer la bactérie directement** (effet **bactéricide**) :\n   - En **détruisant sa paroi cellulaire** (ex. : les bêta-lactamines comme la pénicilline), ce qui provoque sa lyse (éclatement).\n   - En **perturbant la synthèse de l’ADN** (ex. : certains antibiotiques bloquent les enzymes nécessaires à la réplication de l’ADN bactérien).\n   - En **désorganisant la membrane cytoplasmique**, rendant la bactérie perméable et non viable.\n\n2. **Bloquer sa croissance** (effet **bactériostatique**) :\n   - En **inhibant la synthèse des protéines** (ex. : les tétracyclines ou les macrolides se fixent sur les ribosomes bactériens, empêchant la lecture de l’ARN messager).\n   - En **interférant avec la production d’énergie** (ex. : certains antibiotiques ciblent la chaîne respiratoire bactérienne).\n\nUn même antibiotique peut avoir les deux effets selon sa **dose** : à faible dose, il peut seulement ralentir la bactérie, tandis qu’à haute dose, il la détruit. Cette dualité explique pourquoi certains traitements combinent plusieurs antibiotiques aux mécanismes différents pour maximiser leur efficacité.\n\n---\n*Note : La suite de l’article abordera les données scientifiques sur l’efficacité et les limites des antibiotiques, les mécanismes de résistance, ainsi que les controverses liées à leur usage.*\n\n## Données et résultats scientifiques\n\nLes études historiques montrent que l’introduction massive des antibiotiques après la Seconde Guerre mondiale a permis d’allonger l’espérance de vie de plus de dix ans, constituant l’un des progrès thérapeutiques majeurs du XXᵉ siècle.  \n\nLes recherches ont également mis en évidence une hausse de la résistance bactérienne liée à l’usage intensif et parfois abusif des antibiotiques, que ce soit en médecine humaine, vétérinaire, en agriculture ou comme pesticide. Cette pression de sélection a favorisé l’émergence de souches résistantes, réduisant l’efficacité des traitements classiques et augmentant le risque d’infections nosocomiales.  \n\nLes données chiffrées détaillées sur l’incidence de la résistance, la prévalence des souches multirésistantes ou les taux de mortalité associés sont disponibles dans les publications scientifiques spécialisées et les rapports de santé publique.  \n\n## Ce que les scientifiques savent\n\n- **Mode d’action sélectif** : les antibiotiques ciblent des processus essentiels à la bactérie (synthèse de la paroi cellulaire, réplication de l’ADN, production de protéines ou métabolisme énergétique). Cette spécificité repose sur la fixation de la molécule antibiotique sur une cible bactérienne, ce qui n’affecte généralement pas les cellules humaines.  \n\n- **Origine des molécules** : la majorité des antibiotiques découverts proviennent de micro‑organismes (champignons ou bactéries) qui les produisent naturellement pour éliminer leurs concurrents. Un petit nombre seulement de ces molécules naturelles est exploitable en thérapeutique humaine, en raison de contraintes de disponibilité ou d’effets indésirables.  \n\n- **Développement de molécules synthétiques** : pour contourner les problèmes de résistance, de nombreuses molécules commercialisées aujourd’hui sont de synthèse, dérivées ou non d’antibiotiques naturels.  \n\n- **Impact sur la santé publique** : l’usage généralisé des antibiotiques a contribué à une amélioration notable de la mortalité liée aux infections bactériennes, tout en créant un défi majeur de résistance qui menace l’efficacité des traitements actuels.  \n\n## Ce qui reste incertain\n\n- **Mécanismes exacts de la résistance** : bien que les principales voies de résistance (modifications enzymatiques, efflux, altération de la cible) soient décrites, la dynamique évolutive des populations bactériennes sous pression antibiotique reste partiellement comprise, notamment dans les environnements complexes comme les microbiotes humains.  \n\n- **Efficacité de certains antibiotiques contre des agents non bactériens** : des études exploratoires suggèrent que quelques antibiotiques pourraient avoir une activité limitée contre des virus (par exemple, la teicoplanine contre le virus Ebola), mais ces observations sont préliminaires et nécessitent des validations approfondies.  \n\n- **Impact à long terme de l’usage prophylactique** : l’effet exact de l’administration d’antibiotiques à titre préventif, notamment dans l’alimentation animale ou la pisciculture, sur la propagation de la résistance à l’échelle mondiale n’est pas encore quantifié de façon précise.  \n\n## Limites et controverses éventuelles\n\n- **Sélectivité et toxicité** : bien que les antibiotiques soient décrits comme possédant une toxicité sélective, les effets indésirables chez l’hôte (réactions allergiques, perturbation du microbiote) varient selon les molécules et les doses, et certaines utilisations peuvent entraîner des complications.  \n\n- **Définition et classification** : la frontière entre antibiotique et antiseptique repose sur le mode d’administration (interne vs externe). Cette distinction peut prêter à confusion dans certains contextes (ex. usage topique de substances antibactérielles).  \n\n- **Débat sur l’usage en agriculture** : la pratique d’ajouter des antibiotiques aux aliments pour animaux ou aux cultures végétales suscite des controverses quant à son rôle dans l’accélération de la résistance, sans consensus universel sur les mesures réglementaires optimales.  \n\n## Conclusion\n\nLes antibiotiques constituent une classe de substances essentielles qui ont transformé la médecine moderne en permettant de traiter efficacement les infections bactériennes et en augmentant l’espérance de vie. Leur mode d’action sélectif, issu majoritairement de molécules naturelles puis de dérivés synthétiques, explique leur efficacité et leur spécificité.  \n\nCependant, l’usage intensif et parfois inapproprié a généré une pression de sélection favorisant l’émergence de bactéries résistantes, un phénomène qui compromet aujourd’hui la capacité de ces médicaments à sauver des vies.\n\nFaire face à ces défis requiert une utilisation prudente des antibiotiques, le développement continu de nouvelles molécules et une meilleure compréhension des mécanismes de résistance, afin de préserver l’efficacité de ces outils thérapeutiques pour les générations futures.\n\n## Sources\n- Wikipédia (fr) — Antibiotique — https://fr.wikipedia.org/wiki/Antibiotique\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 3,
+      "nb_mots": 1490,
       "matiere_source": "fine",
       "textes_sources_audit": [
         {
           "source": "Nature News",
-          "titre": "US lawmakers block controversial White House science overhaul",
-          "resume": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March."
+          "titre": "Beyond Marie Skłodowska-Curie: women in science need more than one role model",
+          "resume": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03458-5 The Nobel prize-winning chemist’s achievements are amazing. But why is she the only female scientist that many people can name?"
         },
         {
           "source": "Wikipédia (fr)",
-          "titre": "Trou noir",
-          "resume": "En astrophysique, un trou noir est un objet céleste si compact que l'intensité de son champ gravitationnel empêche toute forme de matière ou de rayonnement de s'en échapper.\nDe tels objets ne peuvent ni émettre, ni diffuser la lumière et sont donc noirs, ce qui revient à dire qu'ils sont invisibles. Toutefois, plusieurs techniques d’observation indirecte dans différentes longueurs d'onde ont été mises au point et permettent d’étudier de nombreux phénomènes qu’ils induisent. En particulier, la matière happée par un trou noir est chauffée à des températures très élevées dans le disque d'accrétion et émet une quantité importante de rayons X, avant d’être « absorbée ».\nEnvisagée dès le XVIIIe siècle, dans le cadre de la mécanique classique, leur existence — prédite par la relativité générale — est une certitude pour la quasi-totalité des astrophysiciens et des physiciens théoriciens. Un trou noir n'étant détectable que par les effets de son champ gravitationnel, une observation quasi directe de trous noirs a pu être établie en 2015 par le biais de la première observation directe des ondes gravitationnelles, GW150914. Le 10 avril 2019, les premières images d'un trou noir sont publiées, celle de M87*, trou noir supermassif situé au cœur de la galaxie M87. Elles sont suivies, le 12 mai 2022, d'images provenant de Sagittarius A*, au centre de la Voie lactée. Ces différentes observations apportent ainsi une nouvelle confirmation de leur existence.\nDans le cadre et, donc, les limites de la relativité générale, un trou noir est une singularité gravitationnelle entourée d'une zone d'espace dont rien ne peut s'échapper, limitée par une surface appelée horizon. La physique quantique, appliquée aux couples de particules virtuelles apparaissant à proximité de l'horizon, prédit que les trous noirs s'« évaporent » lentement, par émission d'un rayonnement de corps noir appelé rayonnement de Hawking.\n\nPrésentation et terminologie\n\nUn trou noir est un objet astrophysique dont la relativité générale dit qu'il est provoqué par une masse suffisamment concentrée pour qu'elle ne cesse de s'effondrer sur elle-même du fait de sa propre gravitation, arrivant même à se concentrer en un point appelé singularité gravitationnelle. Les effets de la concentration de cette masse permettent de définir une sphère, appelée l'horizon des événements du trou noir, dont aucun rayonnement et a fortiori aucune matière ne peut s’échapper. En effet, sa masse est telle que même la lumière ne peut échapper à son attraction gravitationnelle et parvenir à notre rétine (ou tout appareil d'observation). La vitesse de libération d'un trou noir n'étant pas atteignable par la lumière dont la vitesse est une constante physique indépassable, on convient qu'il est impossible d'échapper à l'attraction gravitationnelle d'un trou noir. Cette sphère est centrée sur la singularité et son rayon ne dépend que de la masse centrale ; elle représente en quelque sorte l’extension spatiale du trou noir. À proximité de cette sphère, les effets gravitationnels sont observables et extrêmes.\nLe rayon d'un trou noir est proportionnel à sa masse : environ 3 km par masse solaire pour un trou noir de Schwarzschild. À une distance interstellaire (en millions de kilomètres), un trou noir n’exerce pas plus d’attraction que n’importe quel autre corps de même masse ; il ne s’agit donc pas d’un « aspirateur » irrésistible. Par exemple, si le Soleil se trouvait remplacé par un trou noir de même masse, les orbites des corps tournant autour (planètes et autres) resteraient pour l'essentiel inchangées (seuls les passages à proximité de l'horizon induiraient un changement notable). Il existe plusieurs sortes de trous noirs. Lorsqu’ils se forment à la suite de l’effondrement gravitationnel d’une étoile massive, on parle de trou noir stellaire, dont la masse équivaut à quelques masses solaires. Ceux qui se trouvent au centre des galaxies possèdent une masse bien plus importante pouvant atteindre plusieurs milliards de fois celle du Soleil ; on parle alors de trou noir supermassif (ou trou noir galactique). Entre ces deux échelles de masse, il existerait des trous noirs intermédiaires avec une masse de quelques milliers de masses solaires. Des trous noirs de masse bien plus faible, formés au début de l’histoire de l’Univers, peu après le Big Bang, sont aussi envisagés et sont appelés trous noirs primordiaux. Leur existence n’est, à l’heure actuelle, pas confirmée.\nIl est par définition impossible d’observer directement un trou noir. Il est cependant possible de déduire sa présence de son action gravitationnelle : soit par les effets sur les trajectoires des étoiles proches ; soit au sein des microquasars et des noyaux actifs de galaxies, où de la matière, située à proximité, tombant sur le trou noir va se trouver considérablement chauffée et émettre un fort rayonnement X. Les observations permettent ainsi de déceler l’existence d’objets massifs et de très petite taille. Les seuls objets correspondant à ces observations et entrant dans le cadre de la relativité générale sont les trous noirs."
+          "titre": "Antibiotique",
+          "resume": "Un antibiotique (du grec anti : « contre », et bios : « la vie ») est une substance naturelle ou synthétique qui tue les bactéries ou bloque leur croissance. Dans le premier cas, on parle d'antibiotique bactéricide et dans le second cas d'antibiotique bactériostatique. Lorsque la substance est utilisée de manière externe pour tuer la bactérie par contact, on ne parle pas d'antibiotique mais d'antiseptique.\nUn antibiotique peut être à la fois bactéricide et bactériostatique, selon sa dose.\nUn grand nombre des antibiotiques existants sont constitués de molécules naturelles, fabriquées par des micro-organismes : des champignons ou d'autres bactéries. Ces dernières les produisent pour éliminer les bactéries concurrentes avec lesquelles elles sont en compétition dans leur biotope. Cependant, seul un petit nombre des antibiotiques naturels est utilisable en thérapeutique humaine, pour des raisons de disponibilité dans l'organisme ou d'effets indésirables. Un grand nombre de molécules aujourd'hui sur le marché sont des molécules de synthèse, dérivées ou non d'antibiotiques naturels, en particulier pour contourner les problèmes de résistance.\nLes antibiotiques agissent de manière spécifique sur les bactéries, en bloquant une étape essentielle de leur développement : synthèse de leur paroi, de l'ADN, des protéines, ou la production d'énergie, etc.. Ce blocage se produit lorsque l'antibiotique se fixe sur sa cible, une molécule de la bactérie qui participe à l'un de ces processus métaboliques essentiels. Cette interaction entre l'antibiotique et sa cible est très sélective, spécifique des bactéries et ces composés ne sont en général actifs ni sur les champignons ni sur les virus. Il existe d'autres molécules actives sur ces autres types d'agents infectieux que l'on appelle des antimycosiques ou des antiviraux, distincts des antibiotiques.\nL'introduction généralisée des antibiotiques après la Seconde Guerre mondiale a été l'un des progrès thérapeutiques les plus importants du XXe siècle. Les traitements antibiotiques ont fait progresser l'espérance de vie de plus de dix ans, soit plus qu'aucun autre traitement médical. Cependant, l'usage généralisé, voire abusif de certains antibiotiques, y compris en traitement préventif, curatif ou en complément alimentaire dans l'alimentation animale, en pisciculture, en médecine vétérinaire et humaine, ou encore comme pesticides pour le traitement des végétaux (contre le feu bactérien par exemple) a introduit une pression de sélection qui a conduit au développement de populations de micro-organismes antibiorésistants et à une baisse générale de l'efficacité thérapeutique. En milieu hospitalier, ceci conduit à une augmentation du risque nosocomial, faute de traitement adapté contre certains germes particulièrement résistants.\n\nGénéralités\n\nDéfinition\nDe manière simplifiée un antibiotique est, dans le domaine médical, « une substance chimique organique d’origine naturelle ou synthétique inhibant ou tuant les bactéries pathogènes à faible concentration et possédant une toxicité sélective ». Par toxicité sélective, on entend que celle-ci est spécifique des bactéries et que la molécule antibiotique n'affecte pas l'hôte infecté, au moins aux doses utilisées pour le traitement.\nPlus généralement, pour les microbiologistes et les chimistes, un antibiotique est une substance anti-bactérienne.\nIl a existé des variantes dans cette définition qui diffèrent par la présence ou non des concepts de toxicité sélective, d’origine microbienne et de limitation de cible aux seules bactéries.\nLes antiseptiques ne sont pas des antibiotiques. Leur fonction est de tuer un maximum de germes (bactéries, champignons, virus), leur mode d'action n'est pas spécifique, ils ne s'utilisent que localement en application externe et mal employés (trop concentrés par exemple) ils peuvent provoquer des lésions et/ou retarder la cicatrisation.\nLes antibiotiques ne sont généralement pas actifs contre les virus. Un produit luttant contre les virus est un antiviral. Toutefois, des études en cours tendent à démontrer une certaine efficacité de quelques antibiotiques dans des cas particuliers comme l'effet de la teicoplanine sur la maladie à virus Ebola.\n\nAvant l'ère moderne\nLes plus anciennes traces d’exposition à des antibiotiques remontent à la période 350–550 apr. J.-C., dans le nord du Soudan. Des analyses chimiques de squelettes ont révélé des concentrations élevées de tétracycline, un antibiotique à large spectre. Ces concentrations suggèrent une exposition répétée à cette molécule. Les chercheurs ont proposé que celle-ci provienne d'une consommation de boissons fermentées à base de céréales contenant des bactéries du genre Streptomyces, naturellement productrices de tétracycline.\n\nDécouverte\n\nLe premier antibiotique identifié fut la pénicilline. Si dès la fin du XIXe siècle Ernest Duchesne découvrit les propriétés curatives de Penicillium glaucum, la découverte de la pénicilline est à mettre au crédit de Sir Alexander Fleming qui s’aperçut en 1928 que certaines de ses cultures bactériennes dans des boîtes oubliées avaient été contaminées par les expériences de son voisin de paillasse étudiant le champignon Penicillium notatum et que celui-ci inhibait leur reproduction. Mais l’importance de cette découverte, ses implications et ses utilisations médicales ne furent comprises et élaborées qu’après sa redécouverte, entre les deux grandes guerres notamment à la suite des travaux de Howard Walter Florey, Ernst Chain, et Norman Heatley en 1939."
         }
       ],
-      "nb_mots_decouverte": 133,
-      "nb_mots_approfondi": 1529,
-      "sujet_id": "trou-noir",
+      "nb_mots_decouverte": 228,
+      "nb_mots_approfondi": 1255,
+      "sujet_id": "antibiotiques",
       "origine": "encyclopedie"
     },
     "citation": {
-      "texte": "Patience et longueur de temps font plus que force ni que rage.",
-      "auteur": "Jean de La Fontaine",
-      "source": "Fables, « Le Lion et le Rat »",
-      "annee": 1668
+      "texte": "Hâtez-vous lentement, et sans perdre courage, vingt fois sur le métier remettez votre ouvrage.",
+      "auteur": "Nicolas Boileau",
+      "source": "L'Art poétique, chant I",
+      "annee": 1674
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 8.5,
-          "temperature_max": 15.7,
-          "temperature_min": 7.5,
+          "temperature_actuelle": 9.4,
+          "temperature_max": 15.6,
+          "temperature_min": 9.1,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 6.9,
-          "vent_max_kmh": 8.4,
-          "rafales_max_kmh": 16.6,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "vent_kmh": 6.6,
+          "vent_max_kmh": 11.4,
+          "rafales_max_kmh": 20.2,
+          "weather_code": 3,
+          "description": "couvert",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 8.3,
-              "temperature_max": 14.2,
+              "temperature_min": 9.4,
+              "temperature_max": 14.3,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 7,
@@ -274,54 +272,44 @@
             },
             {
               "label": "Après-midi",
-              "temperature_min": 14.2,
-              "temperature_max": 15.7,
+              "temperature_min": 14.9,
+              "temperature_max": 15.6,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 8,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Soir",
-              "temperature_min": 9.7,
-              "temperature_max": 13.3,
+              "temperature_min": 13.0,
+              "temperature_max": 14.6,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 11,
+              "weather_code": 3,
+              "description": "couvert"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 8.6,
-          "temperature_max": 15.1,
-          "temperature_min": 8.4,
+          "temperature_actuelle": 9.7,
+          "temperature_max": 15.7,
+          "temperature_min": 9.5,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 6.8,
-          "vent_max_kmh": 10.5,
-          "rafales_max_kmh": 15.5,
+          "vent_kmh": 7.3,
+          "vent_max_kmh": 11.8,
+          "rafales_max_kmh": 20.9,
           "weather_code": 0,
           "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 8.6,
-              "temperature_max": 13.2,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 10,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 13.6,
-              "temperature_max": 15.1,
+              "temperature_min": 9.7,
+              "temperature_max": 15.0,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 7,
@@ -329,35 +317,55 @@
               "description": "ciel dégagé"
             },
             {
-              "label": "Soir",
-              "temperature_min": 10.2,
-              "temperature_max": 13.9,
+              "label": "Après-midi",
+              "temperature_min": 14.6,
+              "temperature_max": 15.7,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
+              "vent_max_kmh": 9,
               "weather_code": 0,
               "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 13.2,
+              "temperature_max": 14.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 12,
+              "weather_code": 3,
+              "description": "couvert"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 6.8,
-          "temperature_max": 15.3,
-          "temperature_min": 6.2,
+          "temperature_actuelle": 8.0,
+          "temperature_max": 13.7,
+          "temperature_min": 7.8,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 6.4,
-          "vent_max_kmh": 6.4,
-          "rafales_max_kmh": 10.4,
+          "vent_kmh": 5.8,
+          "vent_max_kmh": 7.6,
+          "rafales_max_kmh": 13.0,
           "weather_code": 0,
           "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 6.3,
-              "temperature_max": 12.4,
+              "temperature_min": 7.8,
+              "temperature_max": 12.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 11.7,
+              "temperature_max": 13.6,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 6,
@@ -365,174 +373,152 @@
               "description": "plutôt dégagé"
             },
             {
-              "label": "Après-midi",
-              "temperature_min": 12.3,
-              "temperature_max": 15.2,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 4,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
               "label": "Soir",
-              "temperature_min": 8.6,
-              "temperature_max": 10.1,
+              "temperature_min": 9.4,
+              "temperature_max": 10.7,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 8,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Grasse",
-          "temperature_actuelle": 7.0,
-          "temperature_max": 15.0,
-          "temperature_min": 6.1,
+          "temperature_actuelle": 7.8,
+          "temperature_max": 12.8,
+          "temperature_min": 7.6,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 6.2,
-          "vent_max_kmh": 9.4,
-          "rafales_max_kmh": 14.8,
+          "vent_kmh": 6.9,
+          "vent_max_kmh": 8.0,
+          "rafales_max_kmh": 14.0,
           "weather_code": 0,
           "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 6.1,
-              "temperature_max": 11.9,
+              "temperature_min": 7.6,
+              "temperature_max": 10.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.6,
+              "temperature_max": 12.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
               "weather_code": 1,
               "description": "plutôt dégagé"
             },
             {
-              "label": "Après-midi",
-              "temperature_min": 12.8,
-              "temperature_max": 15.0,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 5,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
               "label": "Soir",
-              "temperature_min": 8.8,
+              "temperature_min": 9.0,
               "temperature_max": 9.8,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 8,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
             }
           ],
           "alertes": []
         }
       ],
       "temperature_max_zone": 15.7,
-      "temperature_min_zone": 6.1,
+      "temperature_min_zone": 7.6,
       "probabilite_pluie_max_pct": 0,
-      "vent_max_kmh": 10.5,
+      "vent_max_kmh": 11.8,
       "description_dominante": "ciel dégagé",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 6.1,
-          "temperature_max": 14.2,
+          "temperature_min": 7.6,
+          "temperature_max": 15.0,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 10,
+          "vent_max_kmh": 7,
           "weather_code": 0,
           "description": "ciel dégagé"
         },
         {
           "label": "Après-midi",
-          "temperature_min": 12.3,
+          "temperature_min": 10.6,
           "temperature_max": 15.7,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 8,
-          "weather_code": 0,
-          "description": "ciel dégagé"
+          "vent_max_kmh": 9,
+          "weather_code": 1,
+          "description": "plutôt dégagé"
         },
         {
           "label": "Soir",
-          "temperature_min": 8.6,
-          "temperature_max": 13.9,
+          "temperature_min": 9.0,
+          "temperature_max": 14.6,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 9,
-          "weather_code": 0,
-          "description": "ciel dégagé"
+          "vent_max_kmh": 12,
+          "weather_code": 3,
+          "description": "couvert"
         }
       ],
       "alertes": [],
-      "resume": "Ciel dégagé toute la journée, de 6° à 16°."
+      "resume": "Ciel dégagé le matin, plutôt dégagé l'après-midi, couvert le soir, de 8° à 16°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "Moby-Dick",
-      "auteur": "Herman Melville",
-      "annee": 1851,
+      "oeuvre": "Alice's Adventures in Wonderland",
+      "auteur": "Lewis Carroll",
+      "annee": 1865,
       "segments": [
         {
-          "t": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse",
-          "g": "la bourse, le porte-monnaie"
+          "t": "Alice was beginning to get very tired of sitting by her sister on the bank",
+          "g": "la berge"
         },
         {
-          "t": ", and nothing particular to interest me on shore",
-          "g": "à terre"
+          "t": ", and of having nothing to do: once or twice she had peeped into",
+          "g": "jeté un coup d'œil dans"
         },
         {
-          "t": ", I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen",
-          "g": "la mauvaise humeur, le spleen"
+          "t": " the book her sister was reading, but it had no pictures or conversations in it, \"and what is the use of",
+          "g": "à quoi bon"
         },
         {
-          "t": " and regulating the circulation. Whenever I find myself growing grim",
-          "g": "sombre, renfrogné"
+          "t": " a book,\" thought Alice \"without pictures or conversations?\" So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid",
+          "g": "hébétée"
         },
         {
-          "t": " about the mouth; whenever it is a damp, drizzly",
-          "g": "bruineux"
+          "t": "), whether the pleasure of making a daisy-chain",
+          "g": "collier de pâquerettes"
         },
         {
-          "t": " November in my soul; whenever I find myself involuntarily pausing before coffin warehouses",
-          "g": "entrepôts de cercueils"
+          "t": " would be worth the trouble",
+          "g": "valoir la peine"
         },
         {
-          "t": ", and bringing up the rear",
-          "g": "fermer la marche"
+          "t": " of getting up and picking",
+          "g": "cueillir"
         },
         {
-          "t": " of every funeral I meet; and especially whenever my hypos",
-          "g": "idées noires"
+          "t": " the daisies, when suddenly a White Rabbit with pink eyes ran close by",
+          "g": "tout près de"
         },
         {
-          "t": " get such an upper hand",
-          "g": "le dessus"
-        },
-        {
-          "t": " of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off",
-          "g": "faire voler le chapeau des passants"
-        },
-        {
-          "t": "—then, I account it high time",
-          "g": "juge qu'il est grand temps"
-        },
-        {
-          "t": " to get to sea as soon as I can.",
+          "t": " her.",
           "g": null
         }
       ],
-      "texte_glose": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse (= la bourse, le porte-monnaie), and nothing particular to interest me on shore (= à terre), I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen (= la mauvaise humeur, le spleen) and regulating the circulation. Whenever I find myself growing grim (= sombre, renfrogné) about the mouth; whenever it is a damp, drizzly (= bruineux) November in my soul; whenever I find myself involuntarily pausing before coffin warehouses (= entrepôts de cercueils), and bringing up the rear (= fermer la marche) of every funeral I meet; and especially whenever my hypos (= idées noires) get such an upper hand (= le dessus) of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off (= faire voler le chapeau des passants)—then, I account it high time (= juge qu'il est grand temps) to get to sea as soon as I can."
+      "texte_glose": "Alice was beginning to get very tired of sitting by her sister on the bank (= la berge), and of having nothing to do: once or twice she had peeped into (= jeté un coup d'œil dans) the book her sister was reading, but it had no pictures or conversations in it, \"and what is the use of (= à quoi bon) a book,\" thought Alice \"without pictures or conversations?\" So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid (= hébétée)), whether the pleasure of making a daisy-chain (= collier de pâquerettes) would be worth the trouble (= valoir la peine) of getting up and picking (= cueillir) the daisies, when suddenly a White Rabbit with pink eyes ran close by (= tout près de) her."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Présidentielle 2027 : Laurent Nuñez réunira mardi les partis politiques pour une \"nouvelle consultation\" sur les dates du scrutin."
+      "resume_1_phrase": "À la une : Trente ans après la disparition de Marion Wagon, le gouvernement va prendre un décret \"dans les prochains jours\" pour faire avancer l'enquête."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -597,5 +583,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-14T06:10:44.482114+01:00"
+  "debut_run": "2026-12-15T06:10:38.822159+01:00"
 }

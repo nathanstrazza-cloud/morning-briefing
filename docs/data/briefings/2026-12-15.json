@@ -1,0 +1,587 @@
+{
+  "date": "2026-12-15",
+  "derniere_mise_a_jour": "2026-12-15T06:13:40.098658+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Trente ans après la disparition de Marion Wagon, le gouvernement va prendre un décret \"dans les prochains jours\" pour faire avancer l'enquête",
+          "resume": "Le père de la jeune fille disparue en 1996 a demandé au chef de l'Etat de permettre l'intégration de l'ADN de sa fille au fichier national automatisé des empreintes génétiques.",
+          "pourquoi_important": "L'intégration de l'ADN de Marion Wagon au fichier national pourrait faire progresser l'enquête sur sa disparition.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Grippe, Covid-19, bronchiolite… Une triple épidémie menace les fêtes",
+          "resume": "À l’approche des vacances de Noël, l’épidémie de grippe touche une large part de l’Hexagone. Le Covid-19 et la bronchiolite gagnent aussi du terrain",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage », affirme Jean-Luc Mélenchon sur l’île de la Martinique",
+          "resume": "« L’esclavage a été la volonté des puissants », a affirmé lundi le candidat de La France insoumise à la présidentielle, qui effectue un déplacement aux Antilles.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Gabriel Attal acte l'impossibilité d'une primaire de la droite et du centre et assure qu'il maintiendra sa candidature \"jusqu'au bout\"",
+          "resume": "Le candidat de Renaissance à l'élection présidentielle affirme au \"Figaro\" qu'il a \"toutes les raisons de poursuivre\" sa campagne.",
+          "pourquoi_important": "Le candidat de Renaissance confirme sa candidature et indique l'absence de primaire de la droite et du centre, influençant la dynamique électorale.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Présidentielle : la bataille du calendrier en dit long sur le délitement démocratique français",
+          "resume": "Impact des vacances, proximité avec le 1er mai, crainte de débordements : les dates du 18 avril et du 2 mai sont contestées. Une polémique révélatrice des tensions que fait peser la perspective d’une victoire de l’extrême droite et du déficit de confiance dans nos institutions.",
+          "pourquoi_important": "Le débat sur les dates du scrutin reflète les tensions politiques et le manque de confiance dans les institutions françaises.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Guerre en Ukraine : La Russie et l’Ukraine confirment des cessez-le-feu pendant les fêtes",
+          "resume": "La Russie et l’Ukraine ont confirmé des trêves bilatérales pour Noël, le jour de l’An et le Noël orthodoxe russe.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Libération",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "En Israël, le gouvernement Eisenkot approuve une commission d'enquête indépendante sur les attentats terroristes du 7-Octobre",
+          "resume": "Le gouvernement israélien a validé la création d’une commission indépendante pour analyser les attentats du 7-Octobre, visant à éviter une répétition.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme",
+          "resume": "Kim Jong-un annonce une accélération du programme nucléaire nord-coréen en réponse aux menaces perçues des États-Unis, de la Corée du Sud et du Japon.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "20 Minutes",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Le Maroc nomme pour la première fois une ambassadrice en Israël après l'arrivée au pouvoir de Gadi Eisenkot",
+          "resume": "Le Maroc nomme une ambassadrice en Israël, marquant une normalisation des relations diplomatiques après le départ de la coalition Nétanyahou.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : Trump riposte aux critiques des Européens vis-à-vis de Poutine",
+          "resume": null,
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Bagayoko, Fedorova, Gaza : l’Arcom inflige à CNews trois sanctions pour 650 000 euros d’amendes cumulées",
+          "resume": "Le régulateur de l’audiovisuel a publié ce lundi 14 décembre trois décisions concernant la chaîne de Vincent Bolloré, imposant deux sanctions pécuniaires et la lecture d’un communiqué à l’antenne.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "20 Minutes"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institutions européennes",
+          "resume": "Après cinq années de comités et de consultations, la Banque centrale européenne a suivi l’avis du grand public et rejeté l’idée de faire figurer des personnalités sur les nouveaux billets de banque, présentés lundi, qui seront en circulation au début des années 2030.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "Le Monde",
+            "France Info",
+            "Libération"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "L’arrivée au pouvoir de la droite et de l’extrême droite en Espagne bloque plusieurs réformes en Europe",
+          "resume": "Contrairement à l’usage, la droite et l’extrême droite espagnoles utilisent la période de transition du pouvoir pour geler les discussions au sein de l’UE. La première ministre italienne, Giorgia Meloni, en profite pour peser sur la politique environnementale des Vingt-Sept.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "S&P 500",
+          "variation_pct": -1.15,
+          "explication": null
+        },
+        {
+          "nom": "Nasdaq",
+          "variation_pct": -1.18,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "football",
+          "texte": "Hull City a battu Tottenham 2-0 en finale de la 15e journée de Premier League, ce qui le place à la 6e place et replonge les Spurs dans leurs difficultés."
+        },
+        {
+          "sport": "football",
+          "texte": "Manchester United reste 19e de Premier League après une nouvelle défaite 1-2 à Crystal Palace, à deux points du 17e et du premier club hors du relégué."
+        },
+        {
+          "sport": "football",
+          "texte": "Roberto De Zerbi indique que deux grosses erreurs ont permis à Hull de remporter la victoire 2-0 contre Tottenham."
+        },
+        {
+          "sport": "autres",
+          "texte": "Alex Fitzpatrick et Lottie Woad ont égalé le record du tournoi de 28 sous‑18 pour remporter le Grant Thornton Invitational 2026."
+        },
+        {
+          "sport": "autres",
+          "texte": "Le championnat du monde de fléchettes 2027 se déroulera à l'Alexandra Palace de Londres."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Paris Basketball, passé du bas du classement à la course européenne, affrontera le champion en titre Olympiakos pour égaler le record du club de dix victoires consécutives."
+        },
+        {
+          "sport": "tennis",
+          "texte": "La WTA a décerné le titre de joueuse de l'année à Elena Rybakina et la palme des plus grands progrès à Marta Kostyuk pour 2026."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Fabien Galthié envisage un troisième mandat comme sélectionneur des Bleus jusqu'à la Coupe du monde 2031 et le retour de Pierre Mignoni comme adjoint."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Denver Nuggets – Los Angeles Lakers",
+          "competition": "NBA",
+          "date_iso": "2026-12-20T02:00:00+00:00",
+          "date_texte": "dimanche 20 décembre à 3h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "decouverte",
+      "titre": "Pourquoi Marie Curie reste-t-elle la seule scientifique féminine largement connue ?",
+      "contenu_markdown": "La chimiste et physicienne **Marie Skłodowska-Curie**, lauréate de deux prix Nobel, incarne une figure majeure de la science. Pourtant, selon une analyse publiée dans *Nature* le **14 décembre 2026**, elle reste souvent la seule scientifique féminine que le grand public peut nommer spontanément. Cette observation soulève une question : comment diversifier les modèles féminins dans le domaine scientifique pour inspirer davantage de jeunes femmes ?\n\nL’article souligne que la visibilité limitée des femmes scientifiques, en dehors de quelques exceptions historiques, peut décourager les futures générations. Marie Curie, avec ses découvertes sur la radioactivité et son engagement pionnier, a marqué l’histoire, mais son cas isolé ne reflète pas la diversité des contributions féminines en science. Pour encourager une plus grande représentation, il serait nécessaire de mettre en avant d’autres figures, comme **Lise Meitner** (physicienne nucléaire) ou **Rosalind Franklin** (cristallographe, clé pour la découverte de l’ADN), dont les travaux restent moins connus malgré leur importance.\n\nUne meilleure diffusion de ces parcours, notamment dans l’éducation et les médias, pourrait aider à briser ce déséquilibre. Les détails sur les mécanismes précis de cette sous-représentation, ainsi que des propositions concrètes pour y remédier, sont à consulter dans l’article source.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-03458-5\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Antibiotique\n\n## Introduction\nLes antibiotiques ont marqué un tournant décisif dans l’histoire de la médecine. Depuis leur découverte au début du XXe siècle, ces substances ont permis de traiter des infections autrefois mortelles, augmentant significativement l’espérance de vie. Mais comment fonctionnent-ils exactement ? Pourquoi leur usage soulève-t-il aujourd’hui des défis majeurs ? Pour comprendre leur rôle, il faut d’abord saisir ce qui distingue un antibiotique des autres molécules utilisées contre les infections, et comment il agit sur les bactéries.\n\n---\n\n## Pourquoi le sujet est important\nL’impact des antibiotiques sur la santé publique est sans équivalent. Leur introduction généralisée après la Seconde Guerre mondiale a permis de soigner des maladies comme la pneumonie, la tuberculose ou les infections postopératoires, contribuant à une hausse de l’espérance de vie de plus de dix ans. Pourtant, leur utilisation massive – en médecine humaine, vétérinaire, ou même dans l’agriculture – a aussi accéléré l’émergence de bactéries résistantes. Aujourd’hui, certaines infections, autrefois faciles à traiter, deviennent difficiles à combattre, notamment dans les hôpitaux où les germes résistants prolifèrent.\n\n---\n\n## Explication du phénomène : cibler les bactéries, épargner l’organisme\nContrairement aux antiseptiques, qui tuent ou inhibent une large gamme de micro-organismes (bactéries, champignons, virus) par contact externe, les antibiotiques agissent de manière **spécifique** sur les bactéries. Leur particularité réside dans leur **toxicité sélective** : ils ciblent des processus métaboliques essentiels aux bactéries, sans endommager les cellules humaines. Cette sélectivité repose sur des différences fondamentales entre les bactéries et les cellules eucaryotes (comme celles de l’homme) :\n- Les bactéries possèdent une **paroi cellulaire** (composée de peptidoglycane), absente chez les cellules humaines.\n- Leur **synthèse des protéines** ou de l’**ADN** repose sur des enzymes différentes de celles des cellules humaines.\n- Leur **métabolisme énergétique** (par exemple, la synthèse de la paroi bactérienne) offre des cibles uniques.\n\nUn antibiotique ne peut donc pas agir sur les virus (qui n’ont pas de métabolisme propre) ou les champignons (dont les cellules sont eucaryotes), d’où la nécessité d’utiliser des **antiviraux** ou des **antimycosiques** pour ces infections.\n\n---\n## Fonctionnement : comment un antibiotique bloque-t-il une bactérie ?\nPour exercer son effet, un antibiotique doit se **fixer sur une cible précise** dans la bactérie, une molécule impliquée dans un processus vital. Selon sa nature, il peut :\n1. **Tuer la bactérie directement** (effet **bactéricide**) :\n   - En **détruisant sa paroi cellulaire** (ex. : les bêta-lactamines comme la pénicilline), ce qui provoque sa lyse (éclatement).\n   - En **perturbant la synthèse de l’ADN** (ex. : certains antibiotiques bloquent les enzymes nécessaires à la réplication de l’ADN bactérien).\n   - En **désorganisant la membrane cytoplasmique**, rendant la bactérie perméable et non viable.\n\n2. **Bloquer sa croissance** (effet **bactériostatique**) :\n   - En **inhibant la synthèse des protéines** (ex. : les tétracyclines ou les macrolides se fixent sur les ribosomes bactériens, empêchant la lecture de l’ARN messager).\n   - En **interférant avec la production d’énergie** (ex. : certains antibiotiques ciblent la chaîne respiratoire bactérienne).\n\nUn même antibiotique peut avoir les deux effets selon sa **dose** : à faible dose, il peut seulement ralentir la bactérie, tandis qu’à haute dose, il la détruit. Cette dualité explique pourquoi certains traitements combinent plusieurs antibiotiques aux mécanismes différents pour maximiser leur efficacité.\n\n---\n*Note : La suite de l’article abordera les données scientifiques sur l’efficacité et les limites des antibiotiques, les mécanismes de résistance, ainsi que les controverses liées à leur usage.*\n\n## Données et résultats scientifiques\n\nLes études historiques montrent que l’introduction massive des antibiotiques après la Seconde Guerre mondiale a permis d’allonger l’espérance de vie de plus de dix ans, constituant l’un des progrès thérapeutiques majeurs du XXᵉ siècle.  \n\nLes recherches ont également mis en évidence une hausse de la résistance bactérienne liée à l’usage intensif et parfois abusif des antibiotiques, que ce soit en médecine humaine, vétérinaire, en agriculture ou comme pesticide. Cette pression de sélection a favorisé l’émergence de souches résistantes, réduisant l’efficacité des traitements classiques et augmentant le risque d’infections nosocomiales.  \n\nLes données chiffrées détaillées sur l’incidence de la résistance, la prévalence des souches multirésistantes ou les taux de mortalité associés sont disponibles dans les publications scientifiques spécialisées et les rapports de santé publique.  \n\n## Ce que les scientifiques savent\n\n- **Mode d’action sélectif** : les antibiotiques ciblent des processus essentiels à la bactérie (synthèse de la paroi cellulaire, réplication de l’ADN, production de protéines ou métabolisme énergétique). Cette spécificité repose sur la fixation de la molécule antibiotique sur une cible bactérienne, ce qui n’affecte généralement pas les cellules humaines.  \n\n- **Origine des molécules** : la majorité des antibiotiques découverts proviennent de micro‑organismes (champignons ou bactéries) qui les produisent naturellement pour éliminer leurs concurrents. Un petit nombre seulement de ces molécules naturelles est exploitable en thérapeutique humaine, en raison de contraintes de disponibilité ou d’effets indésirables.  \n\n- **Développement de molécules synthétiques** : pour contourner les problèmes de résistance, de nombreuses molécules commercialisées aujourd’hui sont de synthèse, dérivées ou non d’antibiotiques naturels.  \n\n- **Impact sur la santé publique** : l’usage généralisé des antibiotiques a contribué à une amélioration notable de la mortalité liée aux infections bactériennes, tout en créant un défi majeur de résistance qui menace l’efficacité des traitements actuels.  \n\n## Ce qui reste incertain\n\n- **Mécanismes exacts de la résistance** : bien que les principales voies de résistance (modifications enzymatiques, efflux, altération de la cible) soient décrites, la dynamique évolutive des populations bactériennes sous pression antibiotique reste partiellement comprise, notamment dans les environnements complexes comme les microbiotes humains.  \n\n- **Efficacité de certains antibiotiques contre des agents non bactériens** : des études exploratoires suggèrent que quelques antibiotiques pourraient avoir une activité limitée contre des virus (par exemple, la teicoplanine contre le virus Ebola), mais ces observations sont préliminaires et nécessitent des validations approfondies.  \n\n- **Impact à long terme de l’usage prophylactique** : l’effet exact de l’administration d’antibiotiques à titre préventif, notamment dans l’alimentation animale ou la pisciculture, sur la propagation de la résistance à l’échelle mondiale n’est pas encore quantifié de façon précise.  \n\n## Limites et controverses éventuelles\n\n- **Sélectivité et toxicité** : bien que les antibiotiques soient décrits comme possédant une toxicité sélective, les effets indésirables chez l’hôte (réactions allergiques, perturbation du microbiote) varient selon les molécules et les doses, et certaines utilisations peuvent entraîner des complications.  \n\n- **Définition et classification** : la frontière entre antibiotique et antiseptique repose sur le mode d’administration (interne vs externe). Cette distinction peut prêter à confusion dans certains contextes (ex. usage topique de substances antibactérielles).  \n\n- **Débat sur l’usage en agriculture** : la pratique d’ajouter des antibiotiques aux aliments pour animaux ou aux cultures végétales suscite des controverses quant à son rôle dans l’accélération de la résistance, sans consensus universel sur les mesures réglementaires optimales.  \n\n## Conclusion\n\nLes antibiotiques constituent une classe de substances essentielles qui ont transformé la médecine moderne en permettant de traiter efficacement les infections bactériennes et en augmentant l’espérance de vie. Leur mode d’action sélectif, issu majoritairement de molécules naturelles puis de dérivés synthétiques, explique leur efficacité et leur spécificité.  \n\nCependant, l’usage intensif et parfois inapproprié a généré une pression de sélection favorisant l’émergence de bactéries résistantes, un phénomène qui compromet aujourd’hui la capacité de ces médicaments à sauver des vies.\n\nFaire face à ces défis requiert une utilisation prudente des antibiotiques, le développement continu de nouvelles molécules et une meilleure compréhension des mécanismes de résistance, afin de préserver l’efficacité de ces outils thérapeutiques pour les générations futures.\n\n## Sources\n- Wikipédia (fr) — Antibiotique — https://fr.wikipedia.org/wiki/Antibiotique\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 3,
+      "nb_mots": 1490,
+      "matiere_source": "fine",
+      "textes_sources_audit": [
+        {
+          "source": "Nature News",
+          "titre": "Beyond Marie Skłodowska-Curie: women in science need more than one role model",
+          "resume": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03458-5 The Nobel prize-winning chemist’s achievements are amazing. But why is she the only female scientist that many people can name?"
+        },
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Antibiotique",
+          "resume": "Un antibiotique (du grec anti : « contre », et bios : « la vie ») est une substance naturelle ou synthétique qui tue les bactéries ou bloque leur croissance. Dans le premier cas, on parle d'antibiotique bactéricide et dans le second cas d'antibiotique bactériostatique. Lorsque la substance est utilisée de manière externe pour tuer la bactérie par contact, on ne parle pas d'antibiotique mais d'antiseptique.\nUn antibiotique peut être à la fois bactéricide et bactériostatique, selon sa dose.\nUn grand nombre des antibiotiques existants sont constitués de molécules naturelles, fabriquées par des micro-organismes : des champignons ou d'autres bactéries. Ces dernières les produisent pour éliminer les bactéries concurrentes avec lesquelles elles sont en compétition dans leur biotope. Cependant, seul un petit nombre des antibiotiques naturels est utilisable en thérapeutique humaine, pour des raisons de disponibilité dans l'organisme ou d'effets indésirables. Un grand nombre de molécules aujourd'hui sur le marché sont des molécules de synthèse, dérivées ou non d'antibiotiques naturels, en particulier pour contourner les problèmes de résistance.\nLes antibiotiques agissent de manière spécifique sur les bactéries, en bloquant une étape essentielle de leur développement : synthèse de leur paroi, de l'ADN, des protéines, ou la production d'énergie, etc.. Ce blocage se produit lorsque l'antibiotique se fixe sur sa cible, une molécule de la bactérie qui participe à l'un de ces processus métaboliques essentiels. Cette interaction entre l'antibiotique et sa cible est très sélective, spécifique des bactéries et ces composés ne sont en général actifs ni sur les champignons ni sur les virus. Il existe d'autres molécules actives sur ces autres types d'agents infectieux que l'on appelle des antimycosiques ou des antiviraux, distincts des antibiotiques.\nL'introduction généralisée des antibiotiques après la Seconde Guerre mondiale a été l'un des progrès thérapeutiques les plus importants du XXe siècle. Les traitements antibiotiques ont fait progresser l'espérance de vie de plus de dix ans, soit plus qu'aucun autre traitement médical. Cependant, l'usage généralisé, voire abusif de certains antibiotiques, y compris en traitement préventif, curatif ou en complément alimentaire dans l'alimentation animale, en pisciculture, en médecine vétérinaire et humaine, ou encore comme pesticides pour le traitement des végétaux (contre le feu bactérien par exemple) a introduit une pression de sélection qui a conduit au développement de populations de micro-organismes antibiorésistants et à une baisse générale de l'efficacité thérapeutique. En milieu hospitalier, ceci conduit à une augmentation du risque nosocomial, faute de traitement adapté contre certains germes particulièrement résistants.\n\nGénéralités\n\nDéfinition\nDe manière simplifiée un antibiotique est, dans le domaine médical, « une substance chimique organique d’origine naturelle ou synthétique inhibant ou tuant les bactéries pathogènes à faible concentration et possédant une toxicité sélective ». Par toxicité sélective, on entend que celle-ci est spécifique des bactéries et que la molécule antibiotique n'affecte pas l'hôte infecté, au moins aux doses utilisées pour le traitement.\nPlus généralement, pour les microbiologistes et les chimistes, un antibiotique est une substance anti-bactérienne.\nIl a existé des variantes dans cette définition qui diffèrent par la présence ou non des concepts de toxicité sélective, d’origine microbienne et de limitation de cible aux seules bactéries.\nLes antiseptiques ne sont pas des antibiotiques. Leur fonction est de tuer un maximum de germes (bactéries, champignons, virus), leur mode d'action n'est pas spécifique, ils ne s'utilisent que localement en application externe et mal employés (trop concentrés par exemple) ils peuvent provoquer des lésions et/ou retarder la cicatrisation.\nLes antibiotiques ne sont généralement pas actifs contre les virus. Un produit luttant contre les virus est un antiviral. Toutefois, des études en cours tendent à démontrer une certaine efficacité de quelques antibiotiques dans des cas particuliers comme l'effet de la teicoplanine sur la maladie à virus Ebola.\n\nAvant l'ère moderne\nLes plus anciennes traces d’exposition à des antibiotiques remontent à la période 350–550 apr. J.-C., dans le nord du Soudan. Des analyses chimiques de squelettes ont révélé des concentrations élevées de tétracycline, un antibiotique à large spectre. Ces concentrations suggèrent une exposition répétée à cette molécule. Les chercheurs ont proposé que celle-ci provienne d'une consommation de boissons fermentées à base de céréales contenant des bactéries du genre Streptomyces, naturellement productrices de tétracycline.\n\nDécouverte\n\nLe premier antibiotique identifié fut la pénicilline. Si dès la fin du XIXe siècle Ernest Duchesne découvrit les propriétés curatives de Penicillium glaucum, la découverte de la pénicilline est à mettre au crédit de Sir Alexander Fleming qui s’aperçut en 1928 que certaines de ses cultures bactériennes dans des boîtes oubliées avaient été contaminées par les expériences de son voisin de paillasse étudiant le champignon Penicillium notatum et que celui-ci inhibait leur reproduction. Mais l’importance de cette découverte, ses implications et ses utilisations médicales ne furent comprises et élaborées qu’après sa redécouverte, entre les deux grandes guerres notamment à la suite des travaux de Howard Walter Florey, Ernst Chain, et Norman Heatley en 1939."
+        }
+      ],
+      "nb_mots_decouverte": 228,
+      "nb_mots_approfondi": 1255,
+      "sujet_id": "antibiotiques",
+      "origine": "encyclopedie"
+    },
+    "citation": {
+      "texte": "Hâtez-vous lentement, et sans perdre courage, vingt fois sur le métier remettez votre ouvrage.",
+      "auteur": "Nicolas Boileau",
+      "source": "L'Art poétique, chant I",
+      "annee": 1674
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 9.4,
+          "temperature_max": 15.6,
+          "temperature_min": 9.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 6.6,
+          "vent_max_kmh": 11.4,
+          "rafales_max_kmh": 20.2,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.4,
+              "temperature_max": 14.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 14.9,
+              "temperature_max": 15.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 13.0,
+              "temperature_max": 14.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 11,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 9.7,
+          "temperature_max": 15.7,
+          "temperature_min": 9.5,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 7.3,
+          "vent_max_kmh": 11.8,
+          "rafales_max_kmh": 20.9,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.7,
+              "temperature_max": 15.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 14.6,
+              "temperature_max": 15.7,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 13.2,
+              "temperature_max": 14.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 12,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 8.0,
+          "temperature_max": 13.7,
+          "temperature_min": 7.8,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 5.8,
+          "vent_max_kmh": 7.6,
+          "rafales_max_kmh": 13.0,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.8,
+              "temperature_max": 12.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 11.7,
+              "temperature_max": 13.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.4,
+              "temperature_max": 10.7,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 7.8,
+          "temperature_max": 12.8,
+          "temperature_min": 7.6,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 6.9,
+          "vent_max_kmh": 8.0,
+          "rafales_max_kmh": 14.0,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.6,
+              "temperature_max": 10.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.6,
+              "temperature_max": 12.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.0,
+              "temperature_max": 9.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 15.7,
+      "temperature_min_zone": 7.6,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 11.8,
+      "description_dominante": "ciel dégagé",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 7.6,
+          "temperature_max": 15.0,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 7,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 10.6,
+          "temperature_max": 15.7,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 9,
+          "weather_code": 1,
+          "description": "plutôt dégagé"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 9.0,
+          "temperature_max": 14.6,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 12,
+          "weather_code": 3,
+          "description": "couvert"
+        }
+      ],
+      "alertes": [],
+      "resume": "Ciel dégagé le matin, plutôt dégagé l'après-midi, couvert le soir, de 8° à 16°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "Alice's Adventures in Wonderland",
+      "auteur": "Lewis Carroll",
+      "annee": 1865,
+      "segments": [
+        {
+          "t": "Alice was beginning to get very tired of sitting by her sister on the bank",
+          "g": "la berge"
+        },
+        {
+          "t": ", and of having nothing to do: once or twice she had peeped into",
+          "g": "jeté un coup d'œil dans"
+        },
+        {
+          "t": " the book her sister was reading, but it had no pictures or conversations in it, \"and what is the use of",
+          "g": "à quoi bon"
+        },
+        {
+          "t": " a book,\" thought Alice \"without pictures or conversations?\" So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid",
+          "g": "hébétée"
+        },
+        {
+          "t": "), whether the pleasure of making a daisy-chain",
+          "g": "collier de pâquerettes"
+        },
+        {
+          "t": " would be worth the trouble",
+          "g": "valoir la peine"
+        },
+        {
+          "t": " of getting up and picking",
+          "g": "cueillir"
+        },
+        {
+          "t": " the daisies, when suddenly a White Rabbit with pink eyes ran close by",
+          "g": "tout près de"
+        },
+        {
+          "t": " her.",
+          "g": null
+        }
+      ],
+      "texte_glose": "Alice was beginning to get very tired of sitting by her sister on the bank (= la berge), and of having nothing to do: once or twice she had peeped into (= jeté un coup d'œil dans) the book her sister was reading, but it had no pictures or conversations in it, \"and what is the use of (= à quoi bon) a book,\" thought Alice \"without pictures or conversations?\" So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid (= hébétée)), whether the pleasure of making a daisy-chain (= collier de pâquerettes) would be worth the trouble (= valoir la peine) of getting up and picking (= cueillir) the daisies, when suddenly a White Rabbit with pink eyes ran close by (= tout près de) her."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Trente ans après la disparition de Marion Wagon, le gouvernement va prendre un décret \"dans les prochains jours\" pour faire avancer l'enquête."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-15T06:10:38.822159+01:00"
+}
