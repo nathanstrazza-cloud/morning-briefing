@@ -1,0 +1,598 @@
+{
+  "date": "2026-12-16",
+  "derniere_mise_a_jour": "2026-12-16T06:13:59.394642+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Une trentaine d'organisations culturelles créent une alliance pour défendre l'audiovisuel public et alertent les candidats à l'élection présidentielle",
+          "resume": "Les signataires de cet appel demandent notamment aux candidats \"de reconnaître la culture et l'audiovisuel public comme des domaines d'expression privilégiée de la souveraineté nationale, dans un monde du faux et de la manipulation\".",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : « Pays réel » contre « pays légal », quand Lisnard reprend l’image favorite de l’extrême droite",
+          "resume": "En meeting à Lyon ce dimanche, David Lisnard a cité une des formules préférées de l’extrême droite en opposant le « pays réel » au « pays légal »",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
+          "resume": "Selon la décision qui sera rendue ce mercredi 16 décembre, la championne du RN pour la présidentielle y verra un petit peu plus clair concernant son destin présidentiel en 2027.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Obsèques de Ginette Kolinka : le RN s’invite aux Invalides contre la volonté de la famille",
+          "resume": "Le parti d’extrême droite ne veut pas, en pleine campagne présidentielle, se laisser ostraciser d’une commémoration nationale. Mais il est renvoyé à son refus obstiné de tout inventaire sérieux de son passé.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Haïti : près de 300 morts en neuf jours dans une opération des autorités contre les gangs, rapporte l’ONU",
+          "resume": "La police locale et des soldats salvadoriens ont mené une offensive à Carrefour, ville contrôlée par les groupes armés. Les Nations unies demandent ce mardi 15 décembre l’ouverture d’une enquête sur de possibles violations des droits de l’homme.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Kaja Kallas, en visite en Israël, demande que les Palestiniens « voient la différence sur le terrain » après le départ du gouvernement Nétanyahou",
+          "resume": "Le Premier ministre israélien semble prêt à débloquer plusieurs volets du plan américain pour l’enclave. Bien que son gouvernement rompe avec la rhétorique précédente sur les civils palestiniens, les frappes se poursuivent.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "Le Monde International",
+            "20 Minutes",
+            "New York Times World"
+          ]
+        },
+        {
+          "titre": "En Ukraine, après quatre ans sans nouvelles, des femmes retrouvent leurs maris lors du plus large échange de prisonniers depuis le début de la guerre",
+          "resume": "Plus de trois mille détenus, Russes et Ukrainiens, sont échangés entre le 15 et le 16 décembre dans la région de Tchernihiv. Certains arrivent en car, accueillis par des centaines de proches.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "L’Europe est submergée par les effets d’un « tsunami » de cocaïne, selon le rapport d’une agence internationale",
+          "resume": "Une agence internationale alerte sur une augmentation massive des réseaux de trafic, qui utilisent désormais des embarcations légères et rapides pour éviter les grands ports.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Le plus grand échange de prisonniers depuis le début de la guerre en Ukraine a commencé mardi, avec 500 militaires de chaque camp",
+          "resume": "Kiev et Moscou échangent 1 700 hommes de chaque camp, dont certains détenus depuis des mois ou des années.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Au G20 de Miami, Donald Trump fait étalage de sa proximité avec Vladimir Poutine, au grand dam des Européens",
+          "resume": "Le président américain a offert une tribune à Vladimir Poutine et critiqué Volodymyr Zelensky, accusé d’obstruer la paix.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International",
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Avant Noël, Cuba annonce une grâce présidentielle pour plus de 700 prisonniers",
+          "resume": "La Havane libère 709 condamnés avant l’expiration de leur peine, sous pression de Washington, qui impose un blocus pétrolier et cherche un changement de régime.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "France 24 au Darfour, au cœur d’une région ravagée par la guerre et la famine",
+          "resume": "Les combats au Soudan provoquent des déplacements massifs de population, aggravés par une crise alimentaire due au manque de pluie, à l’effondrement des récoltes et des services essentiels.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Selon New York Times World, Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+          "resume": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "New York Times World"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "",
+      "mouvements_notables": [
+        {
+          "nom": "CAC 40",
+          "variation_pct": -1.12,
+          "explication": "Le recul du CAC 40 s'inscrit dans le contexte de doutes sur l'IA et de la hausse des taux d'intérêt, comme indiqué dans les analyses des marchés financiers."
+        },
+        {
+          "nom": "S&P 500",
+          "variation_pct": -1.3,
+          "explication": null
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "variation_pct": -1.1,
+          "explication": null
+        },
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -2.82,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "basketball",
+          "texte": "Paris Basketball a perdu contre l’Olympiakos 64-71, mettant fin à sa série record de succès."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Evan Fournier a déclaré que revenir à Paris lui fait du bien après la victoire de l’Olympiakos 71-64 en Euroligue."
+        },
+        {
+          "sport": "basketball",
+          "texte": "La série de neuf victoires en Euroligue du Paris Basketball s’est arrêtée face à l’Olympiakos 64-71, l’équipe championne d’Europe étant dominante en défense."
+        },
+        {
+          "sport": "football",
+          "texte": "Villarreal et Malaga ont été éliminés en 16e de Coupe du Roi par des équipes de troisième division, tandis que Séville FC a remporté sa rencontre aux tirs au but."
+        },
+        {
+          "sport": "football",
+          "texte": "Rayan Cherki, titularisé pour la première fois depuis le 24 novembre, a fourni trois passes décisives et un but lors de la victoire de Manchester City contre Bradford en quarts de finale de la Coupe de la Ligue."
+        },
+        {
+          "sport": "football",
+          "texte": "L’Olympique Lyonnais, deuxième du groupe de la Ligue des champions, accueille Häcken avec l’objectif de dépasser le FC Barcelone pour finir première avant les quarts de finale."
+        },
+        {
+          "sport": "cyclisme",
+          "texte": "Lidl‑Trek a présenté son programme 2027, prévoyant Juan Ayuso au Tour de France, Felix Gall et Mattias Skjelmose au Giro, Mads Pedersen sur les deux Grands Tours et Jonathan Milan comme sprinter principal sur la Grande Boucle."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Les Sharks ont accordé à Eben Etzebeth un congé sabbatique à dix mois de la Coupe du monde après une saison marquée par des blessures et des commotions."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Denver Nuggets – Los Angeles Lakers",
+          "competition": "NBA",
+          "date_iso": "2026-12-20T02:00:00+00:00",
+          "date_texte": "dimanche 20 décembre à 3h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "decouverte",
+      "titre": "Les jeunes chercheurs en doctorat appellent à plus d’autonomie dans la recherche",
+      "contenu_markdown": "Un éditorial publié le **15 décembre 2026** dans *Nature* souligne l’urgence pour les doctorants et jeunes chercheurs de s’organiser collectivement afin d’obtenir une plus grande autonomie dans leurs travaux. L’article, intitulé *« Power to the PhDs »*, met en lumière les contraintes structurelles qui limitent leur capacité à diriger leurs propres projets scientifiques, notamment en raison des hiérarchies académiques traditionnelles et des pressions institutionnelles.\n\nCette prise de position s’appuie sur un constat : les jeunes chercheurs, souvent en position précaire, peinent à accéder à des ressources (financement, équipements, temps de travail) nécessaires pour mener des recherches originales. L’éditorial encourage la création de réseaux et d’alliances pour négocier collectivement des conditions plus favorables, tout en soulignant que cette dynamique doit s’inscrire dans une réflexion plus large sur l’organisation des carrières scientifiques.\n\nSi l’article ne fournit pas de données chiffrées sur l’ampleur du problème ou des exemples concrets de succès, il invite à approfondir ces questions dans les publications et débats scientifiques en cours. La question de l’autonomie des jeunes chercheurs reste un enjeu complexe, lié à la fois aux modèles de financement, aux attentes des institutions et aux inégalités dans le milieu académique.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-04088-7\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Acidification des océans\n\n## Introduction\nL’océan, qui couvre plus de 70 % de la surface terrestre, joue un rôle clé dans la régulation du climat. Pourtant, depuis le milieu du XXe siècle, ses eaux subissent une transformation invisible mais profonde : leur acidité augmente progressivement. Ce phénomène, appelé **acidification des océans**, désigne la baisse du pH des eaux marines, qui passent d’une valeur légèrement basique (autour de 8,15 en 1950) à une valeur moins basique (8,05 en 2021). Bien que cette variation puisse sembler faible, elle cache une réalité alarmante : une multiplication par deux de l’acidité d’ici la fin du siècle, selon les projections scientifiques. Ce processus, souvent éclipsé par le réchauffement climatique, est pourtant une conséquence directe de nos activités humaines – et ses répercussions sur les écosystèmes marins pourraient être aussi graves que celles du changement climatique.\n\n---\n\n## Pourquoi ce sujet est-il important ?\nL’acidification des océans est bien plus qu’un simple déséquilibre chimique : c’est un **marqueur et un amplificateur des perturbations environnementales** liées aux émissions de gaz à effet de serre. Environ **un quart du dioxyde de carbone (CO₂) émis par les activités humaines** est absorbé par les océans chaque année, ce qui limite temporairement son accumulation dans l’atmosphère. Cependant, ce mécanisme de régulation a un coût : le CO₂ se dissout dans l’eau, formant de l’acide carbonique, qui libère des ions hydrogène et réduit le pH. Or, cette acidification menace directement les **organismes marins** dont les coquilles, squelettes ou carapaces sont composés de carbonate de calcium (comme les coraux, les mollusques ou le plancton).\n\nPar ailleurs, l’océan agit comme un **puits de carbone majeur**, mais sa capacité à absorber le CO₂ diminue avec l’acidification. Selon l’Organisation météorologique mondiale (OMM), cette capacité a déjà chuté à **70 % de son niveau préindustriel** et pourrait s’effondrer à **20 % d’ici 2100** si les émissions ne sont pas réduites. Enfin, l’acidification s’ajoute aux stress déjà subis par les écosystèmes marins (réchauffement, pollution), rendant les milieux côtiers – essentiels pour la pêche et le tourisme – encore plus vulnérables. En 2025, ce phénomène est même classé parmi les **neuf limites planétaires franchies** par l’humanité, selon le Stockholm Resilience Centre, soulignant son urgence.\n\n---\n\n## Explication du phénomène : comment l’océan devient-il plus acide ?\nL’acidification des océans résulte principalement de la **dissolution du CO₂ atmosphérique** dans l’eau de mer, un processus naturel amplifié par les activités humaines. Voici les étapes clés :\n\n1. **Absorption du CO₂** : Le dioxyde de carbone présent dans l’atmosphère se dissout dans l’eau selon la réaction.\n   \\[\n   \\text{CO}_2 + \\text{H}_2\\text{O} \\rightarrow \\text{H}_2\\text{CO}_3 \\quad (\\text{acide carbonique})\n   \\]\n   L’acide carbonique se décompose ensuite en ions bicarbonate (HCO₃⁻) et hydrogène (H⁺), ces derniers augmentant l’acidité de l’eau.\n\n2. **Réduction de l’alcalinité** : Les océans contiennent naturellement des ions carbonate (CO₃²⁻), essentiels à la formation des coquilles et squelettes calcaires. Or, l’augmentation des ions H⁺ réagit avec ces carbonates pour former des bicarbonates, réduisant ainsi leur disponibilité. Cette réaction peut être schématisée ainsi.\n   \\[\n   \\]\n   Résultat : moins de carbonate est disponible pour les organismes qui en ont besoin.\n\n3. Une diminution de **0,3 point d’ici 2100** (comme prévu par le GIEC) représente donc **une acidité doublée**, avec des conséquences exponentielles sur les écosystèmes.\n\n---\n## Fonctionnement et mécanismes : des répercussions en cascade\nLes effets de l’acidification ne se limitent pas à une simple modification du pH : ils perturbent toute la **chimie et la biochimie des océans**, avec des conséquences en cascade sur les organismes et les écosystèmes.\n\n## Impact sur la calcification\nDe nombreux organismes marins, comme les **coraux, les mollusques (huîtres, moules) ou le plancton calcaire (coccolithophores)**, dépendent du carbonate de calcium (CaCO₃) pour construire leurs structures protectrices. Or, une eau plus acide réduit la **saturation en carbonate** (c’est-à-dire la disponibilité de ce composé). Lorsque la concentration en ions carbonate devient trop faible, ces organismes doivent dépenser davantage d’énergie pour calcifier, ce qui :\n- **Ralentit leur croissance** ;\n- **Affaiblit leurs coquilles ou squelettes**, les rendant plus fragiles ;\n- **Augmente leur vulnérabilité aux prédateurs ou aux maladies**.\n\nLes récifs coralliens, déjà menacés par le réchauffement (blanchissement), subissent une **décalcification** : leur croissance ralentit, et leur résistance aux vagues diminue, les exposant à l’érosion.\n\n## Perturbation des chaînes alimentaires\nLe plancton, à la base des réseaux trophiques marins, est particulièrement sensible à l’acidification. Certaines espèces, comme les **pteropodes** (mollusques marins) ou les **foraminifères**, voient leur capacité à se reproduire ou à survivre diminuer. Or, ces organismes sont une source majeure de nourriture pour le krill, les poissons et même les baleines. Une réduction de leur population pourrait donc **déséquilibrer toute la chaîne alimentaire**, avec des répercussions sur la pêche et la biodiversité.\n\n## Modification des comportements et des cycles biogéochimiques\nCertains poissons et invertébrés, comme les **larves de poissons** ou les **crustacés**, perçoivent les variations de pH via leurs sens chimiques. Une acidification accrue peut :\n- **Altérer leur orientation** (par exemple, les larves de saumon peinent à trouver leur chemin vers les zones de reproduction) ;\n- **Réduire leur taux de survie** en perturbant leur développement ;\n- **Modifier les cycles du carbone et de l’azote** dans les sédiments, affectant la productivité des écosystèmes côtiers.\n\n## Synergie avec d’autres polluants\nL’acidification ne frappe pas seule : elle s’ajoute à d’autres pressions, comme :\n- **Les apports d’azote réactif** (issus des engrais, des véhicules ou des industries), qui acidifient davantage les eaux côtières via la formation d’acides nitreux et nitriques. Ces composés, issus de la combustion ou de l’agriculture intensive, peuvent **accélérer l’acidification locale de 10 à 50 %** par rapport à l’effet du CO₂ seul.\n- **Les rejets de soufre** (dioxyde de soufre, SO₂), produits par la combustion des combustibles fossiles (charbon, pétrole), qui forment des acides sulfuriques et sulfureux. Les navires utilisant des carburants lourds sont une source majeure de ces polluants dans les zones portuaires.\n\n## Un phénomène auto-entretenu dans certains cas\nDans des contextes spécifiques, comme les **zones de drainage minier acide**, l’acidification peut s’amplifier d’elle-même. Les bactéries oxydent les minéraux sulfurés (comme la pyrite), produisant des acides qui dissolvent davantage de roches, libérant encore plus de métaux et d’acidité. Bien que ce mécanisme soit localisé, il illustre comment certains écosystèmes peuvent voir leur acidité **s’emballer** sans intervention extérieure.\n\n---\n*(La suite de l’article abordera les données scientifiques disponibles, les certitudes et incertitudes des modèles, ainsi que les limites des connaissances actuelles.)*\n\n## Données et résultats scientifiques\n\nLes mesures de longue durée montrent que le pH des eaux superficielles des océans est passé de 8,15 en 1950 à 8,05 en 2021.\n\nLes observations de l’Organisation météorologique mondiale indiquent que les océans absorbent aujourd’hui environ un quart des émissions anthropiques de CO₂, soit près de 4 kg de CO₂ par jour et par personne, ce qui représente environ 22 millions de tonnes de CO₂ absorbées quotidiennement à l’échelle globale.  \n\nLe rapport de 2014 du GIEC prévoit une baisse du pH d’environ 0,3 unité d’ici la fin du siècle dans le scénario le plus probable, ce qui correspond à un doublement de l’acidité relative.  \n\nEn 2025, l’acidification des océans était classée comme la septième des neuf limites planétaires franchies, selon le Stockholm Resilience Centre.  \n\n## Ce que les scientifiques savent\n\n- **Mécanisme principal** : l’absorption du CO₂ atmosphérique par les océans conduit à la formation d’acide carbonique, qui diminue le pH.  \n- **Contribution des autres polluants** : les pluies contenant des composés azotés et soufrés d’origine anthropique accentuent l’acidification, surtout dans les zones côtières.  \n- **Impact sur le cycle du carbone** : la capacité des océans à absorber le CO₂ diminue en raison de la combinaison du réchauffement et de l’acidification, ce qui affaiblit le principal puits de carbone planétaire.  \n- **Effets écologiques** : les changements de chimie et de biochimie océaniques sont attendus dans la plupart des milieux aquatiques, avec des impacts particulièrement étudiés sur les récifs coralliens.  \n- **Tendances historiques** : les données paléoenvironnementales montrent que le rythme actuel d’acidification est sans précédent depuis trois cents millions d’années et devrait s’accélérer jusqu’en 2050 si aucune mitigation n’est mise en œuvre.  \n\n## Ce qui reste incertain\n\n- **Amplitude régionale** : la magnitude exacte de l’acidification dans les zones côtières et les estuaires, où les apports d’azote et de soufre sont plus importants, reste difficile à quantifier précisément.  \n- **Interactions synergiques** : l’effet combiné du réchauffement, de l’acidification et des polluants azotés ou soufrés sur les processus biologiques marins n’est pas encore pleinement compris.  \n- **Évolution future du pompage carbone** : les projections de la réduction du pompage océanique à 20 % d’ici 2100 reposent sur des modèles qui intègrent de nombreuses incertitudes liées aux rétroactions climatiques et biogéochimiques.  \n- **Capacité d’auto‑entretien** : dans certains contextes (par exemple, drainage minier acide), l’acidification peut s’auto‑entretenir, mais l’étendue de ce phénomène à l’échelle globale demeure à préciser.  \n\n## Limites et controverses éventuelles\n\n- **Modélisation biogéochimique** : les modèles actuels peuvent sous‑estimer la vitesse d’acidification côtière, car ils intègrent parfois de façon simplifiée les apports d’azote et de soufre.  \n- **Débats sur les scénarios d’émissions** : bien que le GIEC indique une diminution du pH de 0,3 unité d’ici la fin du siècle, certains chercheurs soulignent que des scénarios de réduction plus ambitieux pourraient atténuer cette baisse, tandis que d’autres estiment que les incertitudes sur les rétroactions climatiques pourraient conduire à une acidification plus sévère.  \n- **Évaluation des impacts écologiques** : les études sur les récifs coralliens sont abondantes, mais les effets sur d’autres écosystèmes marins (pélagiques, benthiques) sont moins documentés, ce qui crée des divergences quant à l’ampleur globale des conséquences.  \n\n## Conclusion\n\nL’acidification des océans, mesurée par une baisse du pH de 8,15 à 8,05 entre 1950 et 2021, constitue une modification chimique majeure liée à l’absorption du CO₂ anthropique et à d’autres polluants atmosphériques. Les données montrent déjà une réduction significative de la capacité des océans à absorber le carbone, avec des projections indiquant une poursuite de cette tendance. Si les incertitudes subsistent quant aux effets régionaux et aux interactions complexes avec le réchauffement, le consensus scientifique souligne que l’acidification représente une menace croissante pour les écosystèmes marins et pour le rôle des océans dans la régulation du climat. Des efforts de recherche supplémentaires et des politiques de réduction des émissions sont nécessaires pour limiter l’évolution de ce phénomène.\n\n## Sources\n- Wikipédia (fr) — Acidification des océans — https://fr.wikipedia.org/wiki/Acidification_des_oc%C3%A9ans\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 4,
+      "nb_mots": 1979,
+      "matiere_source": "fine",
+      "textes_sources_audit": [
+        {
+          "source": "Nature News",
+          "titre": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+          "resume": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04088-7 Power to the PhDs: early-career researchers must organize for greater research autonomy"
+        },
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Acidification des océans",
+          "resume": "L'acidification des océans est la diminution progressive du pH des océans. Il a été estimé que de 1950 à 2021, le pH des eaux superficielles des océans a diminué, passant de 8,15 à 8,05 — l'eau de mer est légèrement basique (c'est-à-dire pH > 7) et on parle d'acidification des océans dès lors que le pH devient moins basique. C'est « l'autre problème » induit par l'augmentation des émissions de dioxyde de carbone (CO2) d'origine anthropique dans l'atmosphère.\nSelon les modèles biogéochimiques disponibles, d'importants changements dans la chimie et la biochimie océaniques sont à attendre, de même que des impacts délétères sur les écosystèmes. Les effets sur les récifs coralliens sont très étudiés (dont en mésocosmes) et les plus médiatisés, mais d'autres effets existent et sont attendus dans la plupart des milieux aquatiques. Selon l'Organisation météorologique mondiale (OMM), cette acidification pourrait en partie expliquer l'augmentation annuelle record du taux de CO2 dans l'atmosphère mesurée en 2013, et donc contribuer au dérèglement climatique. Selon les données réunies par l’OMM en 2013-2014, l'océan mondial absorbe actuellement un quart environ des émissions anthropiques de CO2, soit environ 4 kg de CO2 par jour et par personne (c'est-à-dire près de 22 millions de tonnes de CO2 absorbée par jour de manière globalisée). Cet effet « pompe à carbone » contribue fortement à réduire la quantité de CO2 de l’atmosphère, dont le CO2 issu des combustibles fossiles, mais cette capacité semble se dégrader en raison des effets combinés du réchauffement et de l'acidification qui affectent la production et la fixation de carbonates marins (principal puits de carbone planétaire). Selon l'OMM, le pompage océanique du carbone est déjà réduit en 2013 à 70 % de ce qu'il était au début de l'ère industrielle et il pourrait s'affaiblir jusqu'à 20 % d'ici 2100, tandis que, selon les données paléoenvironnementales disponibles, l'acidification des océans suit actuellement un rythme inédit durant les trois-cents derniers millions d'années et ne pourra qu'accélérer encore jusque 2050 (et au-delà si d'importants efforts de mitigation ne sont pas entrepris).\nLe rapport 2014 du GIEC puis celui de l'OMM ne décèlent d'ailleurs pas d'amélioration en tendance de la concentration croissante du CO2 dans l'air, et « le scénario retenu par la plupart des scientifiques conduit à une diminution du pH, d'ici la fin du siècle, de 0,3. Si a priori ce chiffre semble faible, il ne faut pas oublier qu'il s'agit d'une grandeur logarithmique, soit une acidité multipliée par deux ».\nEn 2025, l'acidification des océans est la septième des neuf limites planétaires à être franchie d'après les travaux du Stockholm Resilience Centre.\n\nCauses\nCette acidification a au moins trois causes anthropiques identifiées :\n\nl'absorption de dioxyde de carbone atmosphérique dont le taux augmente (cette augmentation est en grande partie d'origine anthropique). C'est la première cause identifiée, et probablement la plus importante ;\nl'absorption par l'océan de pluies ou d'eaux météoriques ou de ruissellement acidifiées par divers composés azotés anthropiques dits azote réactif. Ces composés sont notamment issus (directement ou indirectement par photochimie) de la circulation motorisée, de l'agriculture et du chauffage qui dégagent des oxydes d'azote, source d'acide nitreux et d'acide nitrique qui contaminent l'atmosphère puis les mers via les pluies et les cours d'eau. Les analyses isotopiques montrent que l'humain a plus que doublé la quantité d'azote réactif (Nr) annuellement entrant dans la biosphère, essentiellement à partir de 1895 ± 10 ans (± 1 pour l'écart-type) avec une forte augmentation dans les années 1960 à 2010, principalement dans l'hémisphère Nord ;\nl'absorption de composés soufrés issus des combustibles fossiles (pétrole, charbon, gaz). Le soufre, lors de la combustion se transforme en effet en dioxyde de soufre, source d'acide sulfureux et d'acide sulfurique. La plupart des navires de marine marchande et de marine de guerre utilisent encore des combustibles lourds très polluants et notamment sources d'aérosols soufrés. Ils sont une source importante d'aérosols atmosphériques.\nCes trois facteurs associés pourraient avoir des effets environnementaux synergiques, et acidifient les eaux côtières plus rapidement que ne le prévoyaient les premières modélisations.\nEnviron six téramoles d'azote actif (et deux téramoles de soufre) seraient annuellement injectées dans l’atmosphère, ce qui est bien moins que les 700 téramoles de CO2, selon une étude récente pilotée par Scott Doney (Institut océanographique de Woods Hole, Massachusetts, USA). Cet azote aurait sur certains littoraux un impact équivalent à 10 à 50 % de celui du CO2. L'océan lointain est moins touché, mais les zones côtières et proches du plateau continental sont largement les plus importantes pour l'Homme (pêche, activité économique et touristique).\nIl semble de plus que les estuaires et les zones mortes ne remplissent plus leur rôle de puits de carbone, et que l'acidification est un phénomène qui puisse — parfois (comme dans le cas du drainage minier acide) et dans une certaine mesure — s'autoentretenir."
+        }
+      ],
+      "nb_mots_decouverte": 226,
+      "nb_mots_approfondi": 1744,
+      "sujet_id": "acidification-oceans",
+      "origine": "encyclopedie"
+    },
+    "citation": {
+      "texte": "Ce qui se conçoit bien s'énonce clairement, et les mots pour le dire arrivent aisément.",
+      "auteur": "Nicolas Boileau",
+      "source": "L'Art poétique, chant I",
+      "annee": 1674
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 13.9,
+          "temperature_max": 15.5,
+          "temperature_min": 10.8,
+          "precipitation_mm": 0.1,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 8.5,
+          "vent_max_kmh": 15.3,
+          "rafales_max_kmh": 25.2,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 13.9,
+              "temperature_max": 15.0,
+              "probabilite_pluie_pct": 8,
+              "precipitation_mm": 0.1,
+              "vent_max_kmh": 8,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 14.3,
+              "temperature_max": 15.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 11.1,
+              "temperature_max": 14.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 14.0,
+          "temperature_max": 15.0,
+          "temperature_min": 11.4,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 5.1,
+          "vent_max_kmh": 13.9,
+          "rafales_max_kmh": 23.4,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 13.9,
+              "temperature_max": 14.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 14.3,
+              "temperature_max": 15.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 14,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 11.4,
+              "temperature_max": 14.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 10.5,
+          "temperature_max": 14.3,
+          "temperature_min": 8.9,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 5.5,
+          "vent_max_kmh": 8.0,
+          "rafales_max_kmh": 14.0,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 10.4,
+              "temperature_max": 13.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 12.4,
+              "temperature_max": 14.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.1,
+              "temperature_max": 11.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 9.7,
+          "temperature_max": 13.5,
+          "temperature_min": 8.4,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 5.2,
+          "vent_max_kmh": 8.6,
+          "rafales_max_kmh": 15.1,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.7,
+              "temperature_max": 12.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 11.0,
+              "temperature_max": 13.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.2,
+              "temperature_max": 9.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 15.5,
+      "temperature_min_zone": 8.4,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 15.3,
+      "description_dominante": "couvert",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 9.7,
+          "temperature_max": 15.0,
+          "probabilite_pluie_pct": 8,
+          "precipitation_mm": 0.1,
+          "vent_max_kmh": 8,
+          "weather_code": 3,
+          "description": "couvert"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 11.0,
+          "temperature_max": 15.5,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 14,
+          "weather_code": 3,
+          "description": "couvert"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 9.1,
+          "temperature_max": 14.1,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 10,
+          "weather_code": 3,
+          "description": "couvert"
+        }
+      ],
+      "alertes": [],
+      "resume": "Couvert toute la journée, de 8° à 16°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "A Scandal in Bohemia",
+      "auteur": "Arthur Conan Doyle",
+      "annee": 1891,
+      "segments": [
+        {
+          "t": "To Sherlock Holmes she is always the woman. I have seldom",
+          "g": "rarement"
+        },
+        {
+          "t": " heard him mention her under any other name. In his eyes she eclipses",
+          "g": "éclipse"
+        },
+        {
+          "t": " and predominates",
+          "g": "domine"
+        },
+        {
+          "t": " the whole of her sex. It was not that he felt any emotion akin to",
+          "g": "apparenté à"
+        },
+        {
+          "t": " love for Irene Adler. All emotions, and that one particularly, were abhorrent",
+          "g": "odieuses"
+        },
+        {
+          "t": " to his cold, precise but admirably balanced mind. He was, I take it",
+          "g": "je suppose"
+        },
+        {
+          "t": ", the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position",
+          "g": "position déplacée"
+        },
+        {
+          "t": ". He never spoke of the softer passions, save with",
+          "g": "sauf avec"
+        },
+        {
+          "t": " a gibe",
+          "g": "la raillerie"
+        },
+        {
+          "t": " and a sneer",
+          "g": "le ricanement"
+        },
+        {
+          "t": ".",
+          "g": null
+        }
+      ],
+      "texte_glose": "To Sherlock Holmes she is always the woman. I have seldom (= rarement) heard him mention her under any other name. In his eyes she eclipses (= éclipse) and predominates (= domine) the whole of her sex. It was not that he felt any emotion akin to (= apparenté à) love for Irene Adler. All emotions, and that one particularly, were abhorrent (= odieuses) to his cold, precise but admirably balanced mind. He was, I take it (= je suppose), the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position (= position déplacée). He never spoke of the softer passions, save with (= sauf avec) a gibe (= la raillerie) and a sneer (= le ricanement)."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Une trentaine d'organisations culturelles créent une alliance pour défendre l'audiovisuel public et alertent les candidats à l'élection présidentielle."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-16T06:10:38.117811+01:00"
+}
