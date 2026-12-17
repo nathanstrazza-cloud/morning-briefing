@@ -1,0 +1,620 @@
+{
+  "date": "2026-12-17",
+  "derniere_mise_a_jour": "2026-12-17T06:14:18.778679+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Marine Le Pen peut-elle être écartée de la présidentielle 2027 ? Les scénarios qui attendent la candidate après la décision de la Cour de cassation",
+          "resume": "La Cour de cassation a annoncé la date du 4 mars 2027, qui sera retenue si aucune question prioritaire de constitutionnalité (QPC) n'est jugée \"nouvelle ou sérieuse\", à l'issue de l'audience dédiée mercredi. Ce qui permet de revenir sur les scénarios qui se présentent pour Marine Le Pen.",
+          "pourquoi_important": "La décision de la Cour de cassation détermine la possibilité pour Marine Le Pen de se présenter à l'élection présidentielle de 2027.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Le Pen prête à faire « campagne avec un boulet au pied » s’il « s’agit de sauver » la France",
+          "resume": "Bientôt fixée sur le calendrier de l'examen de son pourvoi en cassation dans l'affaire des assistants des eurodéputés FN, la candidate du Rassemblement national a estimé que les Français seraient \"scandalisés\" en cas d'exécution de sa peine d'un an sous bracelet électronique.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : « Aujourd’hui, c’est Cachou la star »… Teddy Riner tente de relancer une campagne au point mort",
+          "resume": "Le candidat-judoka à la présidentielle est sorti du bois ce mercredi 16 décembre dans la ville rose. Avec une campagne à bout de souffle, il a annoncé un plan fourre-tout pour «redonner de l’oxygène à l’industrie française».",
+          "pourquoi_important": "Teddy Riner relance sa campagne présidentielle en proposant un plan pour soutenir l'industrie française.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Le Pen toujours en tête, Mélenchon et Lisnard au coude à coude, selon un dernier sondage",
+          "resume": "Les insoumis misent sur la perspective d’un second tour Marine Le Pen-David Lisnard pour appeler, comme en 2022, au vote utile à gauche. Le camp de Raphaël Glucksmann pense y résister et voit un espace au centre s’ouvrir.",
+          "pourquoi_important": "Le sondage montre Marine Le Pen en tête et indique les positions concurrentes de Mélenchon, Lisnard et Glucksmann, influençant les stratégies électorales.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite que son projet de loi s'applique dès le 1er avril",
+          "resume": "Le texte, retravaillé par l'exécutif après la censure d'une précédente version par le Conseil constitutionnel cet été, sera soumis à l'Assemblée nationale la semaine du 18 janvier.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération",
+            "20 Minutes"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
+          "resume": "Les Vingt-Sept ont réitéré leur soutien à Kiev et autorisé l’Ukraine à avancer dans les négociations d’adhésion à l’Union européenne lors d’un sommet organisé mercredi 16 décembre.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : Un millier de prisonniers supplémentaires échangés ce mercredi, sous les yeux des émissaires américains",
+          "resume": "Kiev et Moscou ont échangé 502 prisonniers de chaque camp au Bélarus mercredi 16 décembre, en présence des émissaires américains Steve Witkoff et Jared Kushner, portant le total à 3 404 prisonniers libérés.",
+          "pourquoi_important": "Cet échange humanitaire, le seul résultat concret des pourparlers récents, pourrait apaiser temporairement les tensions et relancer les discussions sur une issue au conflit.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "20 Minutes",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Syrie : quatre Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne sur une position de l'ONU",
+          "resume": "Tsahal a reconnu avoir accidentellement frappé une installation de l’ONU en Syrie mercredi 16 décembre, tuant quatre soldats népalais, et annoncé une enquête.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "France 24 International",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Canada : les services de renseignement pointent l’implication de l’Iran dans des attaques contre des sites juifs et le consulat américain à Toronto",
+          "resume": "Le premier ministre canadien, Mark Carney, a prévenu que le Canada se défendrait contre les attaques attribuées à l’Iran contre des cibles juives et le consulat américain à Toronto.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "France 24 International",
+            "New York Times World"
+          ]
+        },
+        {
+          "titre": "L’ONU face à une crise inédite, faute de successeur désigné à Antonio Guterres",
+          "resume": "Les pays membres du Conseil de sécurité de l’ONU échouent pour la onzième fois depuis juillet à désigner un successeur à Antonio Guterres, dont le mandat expire fin décembre.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Howard Lutnick, secrétaire au commerce de l’administration américaine, dans le cyclone de l’affaire Nvidia",
+          "resume": "Attendu le 17 décembre devant une commission parlementaire, le financier proche de Donald Trump doit répondre du contournement des restrictions imposées aux entreprises américaines, en matière d’exportation de puces dernier cri.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Le président algérien relance la France sur l’indemnisation des victimes des essais nucléaires",
+          "resume": "La France « doit payer, qu’elle le veuille ou non, et nettoyer » les sites contaminés, a déclaré Abdelmadjid Tebboune, mercredi, alors que le gouvernement français a saisi le Conseil constitutionnel après l’adoption d’une loi sur l’indemnisation des victimes des essais menés notamment en Algérie dans les années 1960.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "France 24 International",
+            "Le Monde"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Union européenne : C’est officiel… L’Espagnol Pablo Hernandez de Cos va prendre la tête de la BCE",
+          "resume": "L’ancien gouverneur de la Banque d’Espagne prendra ses fonctions à la BCE le 8 février 2027, au lendemain du départ de Christine Lagarde",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "20 Minutes",
+            "Le Monde International",
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "CAC 40",
+          "variation_pct": -1.37,
+          "explication": null
+        },
+        {
+          "nom": "S&P 500",
+          "variation_pct": 1.17,
+          "explication": null
+        },
+        {
+          "nom": "Nasdaq",
+          "variation_pct": 1.48,
+          "explication": null
+        },
+        {
+          "nom": "DAX",
+          "variation_pct": -1.27,
+          "explication": null
+        },
+        {
+          "nom": "Or",
+          "variation_pct": 1.57,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "football",
+          "texte": "Selon L'Équipe Football, l'Atlético de Madrid s'est qualifié aisément pour les huitièmes de finale de la Coupe du Roi, tandis que Valence et la Real Sociedad ont eu chaud et qu'Osasuna a été éliminé par une équipe de D3."
+        },
+        {
+          "sport": "football",
+          "texte": "Selon France Info, le Paris Saint-Germain et le Paris FC se sont qualifiés pour les barrages de la Ligue des champions féminine après des victoires respectives contre la Juventus (1-0) et le Servette (0-1)."
+        },
+        {
+          "sport": "football",
+          "texte": "Selon L'Équipe Football, l'OL Lyonnes a terminé la phase de ligue en tête après une victoire 2-0 à domicile contre Häcken, et le PSG ainsi que le Paris FC ont assuré leur qualification en play‑offs grâce à leurs succès contre la Juventus et le Servette."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Selon L'Équipe Basket, Paris a perdu contre l'Olympiakos 64-71, mettant fin à sa série record de succès."
+        },
+        {
+          "sport": "cricket",
+          "texte": "Selon BBC Sport, l'Inde, championne en titre de la Coupe du monde féminine de cricket, effectuera une tournée en Irlande pour la première fois depuis 21 ans, avec deux séries de cricket blanc prévues l'été prochain."
+        },
+        {
+          "sport": "darts",
+          "texte": "Selon BBC Sport, le championnat du monde de fléchettes 2027 se déroulera à l'Alexandra Palace de Londres, avec tous les détails du tournoi fournis."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Selon L'Équipe Rugby, la Ligue nationale a enregistré une hausse de 4 % de ses revenus pour la saison 2025‑2026, augmentant ainsi le partage financier avec les clubs du Top 14 et de Pro D2, et deux dépassements du salary‑cap ont été constatés pour la saison 2024‑2025."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Selon L'Équipe Rugby, Georges‑Henri Colombe, seul pilier du Stade Toulousain formé ailleurs, peine à s'imposer dans l'effectif, suscitant des interrogations sur son potentiel futur."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Denver Nuggets – Los Angeles Lakers",
+          "competition": "NBA",
+          "date_iso": "2026-12-20T02:00:00+00:00",
+          "date_texte": "dimanche 20 décembre à 3h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "decouverte",
+      "titre": "Une molécule naturelle réduit l’appétit et la prise de poids chez la souris, sans effets secondaires de type nausée",
+      "contenu_markdown": "Une étude publiée dans *Nature* le 17 décembre 2026 rapporte qu’un peptide naturel administré à des souris obèses a permis de diminuer leur consommation alimentaire et leur taux de graisse corporelle, sans provoquer de comportements associés à la nausée.\n\n**Pourquoi cette découverte est-elle importante ?**\nLes traitements contre l’obésité reposent souvent sur des molécules qui imitent ou bloquent des signaux hormonaux régulant l’appétit. Cependant, ces approches sont parfois limitées par des effets secondaires, comme des troubles digestifs (nausées, vomissements). La molécule étudiée ici, d’origine naturelle, ouvre une piste alternative en agissant différemment, sans déclencher ces symptômes chez l’animal.\n\n**Ce qui reste à élucider**\nL’étude ne précise pas encore :\n- le nom exact de ce peptide ni son origine biologique ;\n- les doses utilisées ou la durée du traitement chez les souris ;\n- les mécanismes précis par lesquels il agit (par exemple, s’il influence directement le cerveau ou le système digestif) ;\n- son efficacité potentielle sur d’autres espèces, y compris les humains.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-04072-1\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Circulation thermohaline\n\nLa circulation thermohaline, aussi appelée circulation océanique profonde, est l’un des mécanismes les plus puissants de régulation du climat sur Terre. Son fonctionnement repose sur un principe simple mais fondamental : les différences de densité de l’eau, liées à sa température et à sa salinité, qui créent des mouvements verticaux et horizontaux à l’échelle planétaire.\n\n---\n\n## Pourquoi ce sujet est-il important ?\n\nLa circulation thermohaline joue un rôle clé dans la redistribution de la chaleur à la surface de la Terre. Sans elle, les régions polaires seraient encore plus froides et les zones tropicales bien plus chaudes. Elle influence également les écosystèmes marins en renouvelant les nutriments et en oxygénant les profondeurs. Par exemple, les eaux froides et riches en nutriments qui remontent près des côtes africaines ou sud-américaines nourrissent des zones de pêche parmi les plus productives du monde.\n\nDe plus, cette circulation est étroitement liée au climat. Des variations de son intensité, comme celles suspectées lors des périodes glaciaires, pourraient expliquer des changements climatiques brutaux observés dans le passé. Aujourd’hui, les scientifiques s’interrogent sur son évolution face au réchauffement climatique, qui modifie à la fois la température et la salinité des océans.\n\n---\n\n## Explication du phénomène\n\nLa circulation thermohaline tire son nom des mots grecs *thermo* (chaleur) et *halin* (sel). Elle repose sur deux facteurs principaux :\n1. **La température** : l’eau froide est plus dense que l’eau chaude.\n2. **La salinité** : l’eau salée est plus dense que l’eau douce.\n\nCes deux paramètres déterminent la *densité* de l’eau, qui elle-même contrôle sa capacité à couler ou à rester en surface. Par exemple, dans les régions polaires, l’eau de mer se refroidit et devient plus salée (par évaporation ou formation de glace, qui rejette le sel). Elle s’alourdit alors et plonge vers les profondeurs, créant des courants descendants.\n\nÀ l’inverse, dans d’autres régions, des processus comme l’évaporation ou la fonte des glaces peuvent réduire la salinité de l’eau, la rendant moins dense et favorisant sa remontée en surface. Ces mouvements verticaux s’intègrent dans une boucle géante, la *boucle thermohaline*, qui relie les océans du globe.\n\n---\n\n## Fonctionnement et mécanismes\n\nLa circulation thermohaline se manifeste principalement dans deux zones clés :\n- Ce phénomène forme l’*eau profonde nord-atlantique*, qui migre ensuite vers le sud.\n- **L’océan Austral** : autour de l’Antarctique, notamment dans les mers de Ross et de Weddell, des eaux encore plus denses, appelées *eaux de fond*, se forment et glissent le long des fonds océaniques avant de remonter progressivement vers la surface, notamment dans l’océan Austral.\n\nCes mouvements ne sont pas isolés : ils s’inscrivent dans une *circulation méridienne de retournement* (CMR ou MOC), un concept plus large qui inclut aussi l’influence du vent et des marées. La MOC permet de quantifier ces flux en utilisant une unité appelée *Sverdrup* (1 Sv = 1 million de mètres cubes d’eau par seconde). Par exemple, dans l’Atlantique, la branche supérieure de la MOC transporte environ 18,7 Sv d’eau vers le nord, tandis que la branche profonde en déplace 2 Sv vers le sud.\n\nUn détail fascinant : une molécule d’eau met en moyenne **1 000 à 1 500 ans** pour accomplir ce voyage complet à travers la boucle thermohaline. Ce cycle lent mais puissant est essentiel pour équilibrer les températures et les nutriments à l’échelle planétaire.\n\n## Données et résultats scientifiques\n\nLes observations et les modèles montrent que la circulation thermohaline forme une boucle globale qui transporte l’eau de surface vers les hautes latitudes, où elle se refroidit et s’enrichit en sel, puis plonge à des profondeurs de 1 à 3 km dans l’Atlantique Nord. Cette eau profonde descend ensuite vers le sud et remonte principalement par mélange vertical réparti dans l’ensemble des océans.  \n\nUne estimation courante indique qu’une molécule d’eau accomplit le circuit complet en **environ 1 000 à 1 500 ans**.  \n\nDans l’Atlantique, la circulation méridienne de retournement (AMOC) comporte deux cellules convectives. Les débits moyens mesurés à 26,5° N sont de :\n\n- **Cellule inférieure** : 2 ± 0,5 Sv  \n\nCes valeurs proviennent d’observations directes et de reconstitutions à partir de mesures de vitesse de courant intégrées sur la zone atlantique.  \n\n## Ce que les scientifiques savent\n\n- La **densité de l’eau de mer** dépend conjointement de sa température et de sa salinité ; les zones où l’eau est à la fois froide et salée deviennent plus denses et plongent, générant le mouvement vertical caractéristique de la circulation thermohaline.  \n- La **circulation méridienne de retournement (MOC)** est aujourd’hui la façon la plus précise de quantifier ce phénomène, car elle intègre toutes les composantes de mouvement (vent, marées, gradients de densité).  \n- L’**AMOC** est la partie la plus étudiée de la MOC, avec un transport de chaleur et de masse qui influence le climat global, notamment en redistribuant la chaleur des régions tropicales vers les hautes latitudes.  \n\n## Ce qui reste incertain\n\n- **Quantification précise de l’impact climatique** : bien que la circulation thermohaline contribue à la redistribution de la chaleur, son influence exacte sur le climat global reste mal estimée.  \n- **Rôle relatif des forces** : les contributions exactes du vent, des marées et des processus de mélange turbulent à la remontée des eaux profondes ne sont pas entièrement séparées dans les observations.  \n- **Variabilité à long terme** : la durée exacte du cycle complet (1 000–1 500 ans) est une estimation moyenne ; les variations possibles sur des échelles de plusieurs millénaires restent à préciser.  \n\n## Limites et controverses éventuelles\n\n- **Définition de la circulation thermohaline** : le terme est parfois utilisé de façon imprécise, englobant à la fois les effets thermiques/halins et d’autres forces (vent, marées). Cette ambiguïté conduit à des débats sur la portée exacte du concept.  \n- **Mesures directes** : la plupart des débits sont obtenus par intégration de données de vitesse de courant sur de larges zones et sur des périodes limitées, ce qui introduit des incertitudes liées à la couverture spatiale et temporelle des observations.  \n- **Modélisation** : les modèles océaniques reproduisent globalement les structures observées, mais la sensibilité des simulations aux paramètres de mélange turbulent et aux conditions de surface peut varier, ce qui alimente des discussions sur la robustesse des prévisions futures.  \n\n## Conclusion\n\nLa circulation thermohaline, ou circulation océanique profonde, constitue le moteur principal du transport vertical de masse et de chaleur dans les océans. Les scientifiques comprennent aujourd’hui que les gradients de température et de salinité, combinés aux forces de vent et de marée, assurent le fonctionnement de ce système.  \n\nNéanmoins, des incertitudes subsistent quant à l’impact climatique précis, à la répartition des contributions dynamiques et à la variabilité à très long terme. Les débats portent surtout sur la définition même du phénomène et sur la précision des mesures. Des observations continues et des modèles améliorés restent essentiels pour affiner notre compréhension de ce pilier du climat terrestre.\n\n## Sources\n- Wikipédia (fr) — Circulation thermohaline — https://fr.wikipedia.org/wiki/Circulation_thermohaline\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 8,
+      "nb_mots": 1379,
+      "matiere_source": "fine",
+      "textes_sources_audit": [
+        {
+          "source": "Nature News",
+          "titre": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+          "resume": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea."
+        },
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Circulation thermohaline",
+          "resume": "La circulation thermohaline, appelée aussi circulation océanique profonde, est la circulation océanique engendrée par les différences de densité (masse volumique) de l'eau de mer, à l'origine de courants marins de profondeur. Ces différences de densité proviennent des écarts de température et de salinité des masses d'eau, d'où le terme de thermo — pour température — et halin — pour salinité.\nÀ l'échelle de la Terre, la circulation océanique de surface et la circulation océanique profonde forment une immense boucle de circulation que l’on nomme boucle thermohaline à l'origine d'un grand cycle qui brasse les eaux et convoie la chaleur à l'échelle du globe.\n\nCaractéristiques\nTempérature, salinité et densité sont reliées par la fonction d'état de l'eau de mer. Les eaux refroidies et salées plongent au niveau des hautes latitudes dans l'Atlantique-Nord (Norvège, Groenland, et mer du Labrador) et descendent vers le sud, à des profondeurs comprises entre 1 et 3 km, formant l'eau profonde Nord-Atlantique. La remontée de ces eaux se fait principalement par mélange vertical dans tout l'océan. Les scientifiques estiment qu'une molécule d'eau fait ce circuit entier en environ 1 000 à 1 500 ans. Il existe également des zones de formation d'eau dense dans l'océan Austral, au niveau des mers de Ross et de Weddell. Dans la réalité, il est difficile de séparer la circulation engendrée par les gradients de densité seuls des autres sources de mouvement des masses d'eau, telles que le vent ou les marées. Pour étudier cette circulation à grande échelle, les scientifiques préfèrent donc utiliser une notion mieux définie : la circulation méridienne de retournement (CMR ou MOC pour Meridional Overturning Circulation).\nLa circulation thermohaline a des conséquences encore mal estimées aujourd'hui sur le climat.\n\nCirculation méridienne de retournement\nLa notion de circulation thermohaline est imprécise et il en existe plusieurs définitions. Si elle est majoritairement vue comme la circulation liée aux forçages thermique et halin qui lui donnent son nom, il est maintenant établi que ces seuls forçages ne sont pas suffisants pour maintenir cette circulation et que le mélange turbulent lié au vent et aux marées joue un rôle primordial, notamment dans la remontée des eaux profondes. Progressivement, la notion de circulation méridienne de retournement, ou MOC, s'est substituée à celle de circulation thermohaline.\n\nDéfinition\nLa MOC correspond à la fonction de courant méridien. Elle s'obtient en intégrant la composante méridienne de la vitesse de courant suivant la longitude et la profondeur :\nΨ(y,z,t)=∫z0dz∫ouestestv(x,y,z,t)dx\noù Ψ désigne la fonction de courant, x la longitude, y la latitude, z la profondeur et t le temps. Son unité est le Sverdrup (i.e. 106 m3/s).\nContrairement à la circulation thermohaline, elle correspond à l'intégration de la vitesse, tous processus physiques confondus, et par conséquent, inclut la circulation liée au vent. L'intégration suivant la longitude peut être globale, ou être restreinte à un bassin, comme c'est le cas pour la circulation méridienne de retournement Atlantique, ou AMOC pour Atlantic Meridional Overturning Circulation. Elle peut également être définie comme la valeur maximale de la fonction de courant, ou la valeur maximale à une latitude donnée. Ces définitions permettent de réduire l'information à une simple série temporelle, mais suppriment toute information sur la structure méridienne et verticale de cette circulation. L'utilisation de l'une ou l'autre définition dépend du problème posé. La MOC est beaucoup utilisée dans la communauté scientifique, car elle est bien définie et facilement calculable par les modèles d'océan.\n\nCirculation méridienne de retournement Atlantique (AMOC)\nLorsque l'intégration zonale de la vitesse se limite au bassin atlantique, on parle d'AMOC pour « Atlantic MOC ».\nC'est dans l'océan Atlantique que la circulation méridienne de retournement est la plus intense et la plus étudiée. Elle est constituée de deux cellules convectives. Dans la cellule supérieure, les eaux chaudes et salées de surface sont transportées vers le nord, où elles se densifient sous l'effet de leur refroidissement. La perte de flottabilité de ce flux d'eau l'amène alors à plonger pour devenir l'eau profonde nord-atlantique. Cette eau profonde est transportée vers le sud à une profondeur comprise entre 1 et 4 km. Une partie finit par remonter en surface dans l'océan Austral, fermant ainsi la cellule. Le transport vers le sud de l'eau profonde nord-atlantique et sa remontée au niveau de la divergence antarctique forment également la branche supérieure de la seconde cellule convective. Cette cellule est alors fermée par la formation d'eau profonde et d'eau de fond au niveau de la mer de Weddell, qui tapissent le fond de l'océan Atlantique.\nÀ 26,5° N, les débits moyens des cellules supérieure et inférieure sont estimés à 18,7 ± 2,1 Sv et 2 ± 0,5 Sv respectivement."
+        }
+      ],
+      "nb_mots_decouverte": 199,
+      "nb_mots_approfondi": 1172,
+      "sujet_id": "circulation-thermohaline",
+      "origine": "encyclopedie"
+    },
+    "citation": {
+      "texte": "L'homme est né libre, et partout il est dans les fers.",
+      "auteur": "Jean-Jacques Rousseau",
+      "source": "Du contrat social, livre I, chapitre 1",
+      "annee": 1762
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 10.8,
+          "temperature_max": 15.2,
+          "temperature_min": 9.9,
+          "precipitation_mm": 4.8,
+          "probabilite_pluie_pct": 90,
+          "vent_kmh": 4.0,
+          "vent_max_kmh": 29.0,
+          "rafales_max_kmh": 47.5,
+          "weather_code": 61,
+          "description": "pluie légère",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 10.8,
+              "temperature_max": 14.2,
+              "probabilite_pluie_pct": 40,
+              "precipitation_mm": 0.7,
+              "vent_max_kmh": 14,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 12.6,
+              "temperature_max": 14.9,
+              "probabilite_pluie_pct": 73,
+              "precipitation_mm": 1.1,
+              "vent_max_kmh": 26,
+              "weather_code": 53,
+              "description": "bruine"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 14.6,
+              "temperature_max": 15.2,
+              "probabilite_pluie_pct": 90,
+              "precipitation_mm": 3.0,
+              "vent_max_kmh": 29,
+              "weather_code": 61,
+              "description": "pluie légère"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 12.5,
+          "temperature_max": 14.7,
+          "temperature_min": 11.4,
+          "precipitation_mm": 9.1,
+          "probabilite_pluie_pct": 88,
+          "vent_kmh": 4.4,
+          "vent_max_kmh": 26.4,
+          "rafales_max_kmh": 48.6,
+          "weather_code": 63,
+          "description": "pluie",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 12.3,
+              "temperature_max": 13.4,
+              "probabilite_pluie_pct": 8,
+              "precipitation_mm": 1.0,
+              "vent_max_kmh": 15,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 12.6,
+              "temperature_max": 14.4,
+              "probabilite_pluie_pct": 63,
+              "precipitation_mm": 1.6,
+              "vent_max_kmh": 20,
+              "weather_code": 53,
+              "description": "bruine"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 14.0,
+              "temperature_max": 14.6,
+              "probabilite_pluie_pct": 88,
+              "precipitation_mm": 6.5,
+              "vent_max_kmh": 26,
+              "weather_code": 63,
+              "description": "pluie"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 9.7,
+          "temperature_max": 12.6,
+          "temperature_min": 8.0,
+          "precipitation_mm": 7.6,
+          "probabilite_pluie_pct": 80,
+          "vent_kmh": 4.8,
+          "vent_max_kmh": 9.9,
+          "rafales_max_kmh": 17.6,
+          "weather_code": 61,
+          "description": "pluie légère",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.7,
+              "temperature_max": 12.5,
+              "probabilite_pluie_pct": 3,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 11.4,
+              "temperature_max": 12.5,
+              "probabilite_pluie_pct": 60,
+              "precipitation_mm": 1.4,
+              "vent_max_kmh": 9,
+              "weather_code": 61,
+              "description": "pluie légère"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 11.1,
+              "temperature_max": 11.4,
+              "probabilite_pluie_pct": 80,
+              "precipitation_mm": 6.2,
+              "vent_max_kmh": 10,
+              "weather_code": 61,
+              "description": "pluie légère"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 9.4,
+          "temperature_max": 11.7,
+          "temperature_min": 8.8,
+          "precipitation_mm": 7.2,
+          "probabilite_pluie_pct": 85,
+          "vent_kmh": 5.1,
+          "vent_max_kmh": 10.2,
+          "rafales_max_kmh": 18.7,
+          "weather_code": 61,
+          "description": "pluie légère",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.2,
+              "temperature_max": 11.2,
+              "probabilite_pluie_pct": 3,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.5,
+              "temperature_max": 11.7,
+              "probabilite_pluie_pct": 58,
+              "precipitation_mm": 0.9,
+              "vent_max_kmh": 8,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.1,
+              "temperature_max": 10.7,
+              "probabilite_pluie_pct": 85,
+              "precipitation_mm": 6.3,
+              "vent_max_kmh": 10,
+              "weather_code": 61,
+              "description": "pluie légère"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 15.2,
+      "temperature_min_zone": 8.0,
+      "probabilite_pluie_max_pct": 90,
+      "vent_max_kmh": 29.0,
+      "description_dominante": "pluie",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 9.2,
+          "temperature_max": 14.2,
+          "probabilite_pluie_pct": 40,
+          "precipitation_mm": 1.0,
+          "vent_max_kmh": 15,
+          "weather_code": 3,
+          "description": "couvert"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 10.5,
+          "temperature_max": 14.9,
+          "probabilite_pluie_pct": 73,
+          "precipitation_mm": 1.6,
+          "vent_max_kmh": 26,
+          "weather_code": 61,
+          "description": "pluie légère"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 10.1,
+          "temperature_max": 15.2,
+          "probabilite_pluie_pct": 90,
+          "precipitation_mm": 6.5,
+          "vent_max_kmh": 29,
+          "weather_code": 63,
+          "description": "pluie"
+        }
+      ],
+      "alertes": [],
+      "resume": "Couvert le matin, pluie légère l'après-midi, pluie le soir, de 8° à 15°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "Jane Eyre",
+      "auteur": "Charlotte Brontë",
+      "annee": 1847,
+      "segments": [
+        {
+          "t": "There was no possibility of taking a walk that day. We had been wandering",
+          "g": "errer"
+        },
+        {
+          "t": ", indeed, in the leafless",
+          "g": "dépouillé de ses feuilles"
+        },
+        {
+          "t": " shrubbery",
+          "g": "bosquet d'arbustes"
+        },
+        {
+          "t": " an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further out-door exercise was now out of the question",
+          "g": "hors de question"
+        },
+        {
+          "t": ". I was glad of it: I never liked long walks, especially on chilly",
+          "g": "frisquets"
+        },
+        {
+          "t": " afternoons: dreadful",
+          "g": "pénible, affreux"
+        },
+        {
+          "t": " to me was the coming home in the raw",
+          "g": "humide et glacial"
+        },
+        {
+          "t": " twilight",
+          "g": "le crépuscule"
+        },
+        {
+          "t": ", with nipped",
+          "g": "gelés"
+        },
+        {
+          "t": " fingers and toes, and a heart saddened by the chidings",
+          "g": "les réprimandes"
+        },
+        {
+          "t": " of Bessie, the nurse, and humbled",
+          "g": "humiliée"
+        },
+        {
+          "t": " by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed.",
+          "g": null
+        }
+      ],
+      "texte_glose": "There was no possibility of taking a walk that day. We had been wandering (= errer), indeed, in the leafless (= dépouillé de ses feuilles) shrubbery (= bosquet d'arbustes) an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further out-door exercise was now out of the question (= hors de question). I was glad of it: I never liked long walks, especially on chilly (= frisquets) afternoons: dreadful (= pénible, affreux) to me was the coming home in the raw (= humide et glacial) twilight (= le crépuscule), with nipped (= gelés) fingers and toes, and a heart saddened by the chidings (= les réprimandes) of Bessie, the nurse, and humbled (= humiliée) by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Marine Le Pen peut-elle être écartée de la présidentielle 2027 ? Les scénarios qui attendent la candidate après la décision de la Cour de cassation."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 2
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-17T06:10:39.430510+01:00"
+}
