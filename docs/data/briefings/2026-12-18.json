@@ -1,0 +1,623 @@
+{
+  "date": "2026-12-18",
+  "derniere_mise_a_jour": "2026-12-18T06:14:39.712848+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
+          "resume": "En déplacement en Moselle, jeudi 17 décembre, dans un lieu hautement symbolique pour la gauche, le candidat du Parti socialiste et de Place publique a réaffirmé sa volonté de relancer l’industrie française. Avant de tenir, vendredi, une conférence de presse commune avec Bernard Cazeneuve pour acter leur rapprochement.",
+          "pourquoi_important": "Le candidat réaffirme son engagement pour relancer l’industrie française, enjeu économique majeur.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Manifestations du 19 décembre : « Une déclaration de guerre »… Les gilets jaunes dénoncent l’interdiction de défiler",
+          "resume": "Les gilets jaunes ont dénoncé jeudi une « déclaration de guerre » du préfet de police après l’interdiction de leur défilé contre la vie chère prévu samedi à Paris. Ils se sont associés au recours déposé par la CGT",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : les anciens insoumis de l’Après appellent à voter Mélenchon",
+          "resume": "Le mouvement des «purgés» de LFI en 2024 a voté à 67 % en faveur d’un soutien au leader insoumis. Les ex-députés avaient essayé fin novembre de proposer une coalition avec leur ancien parti, sans succès.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Course à la présidentielle, pourvoi en cassation, décision du Conseil constitutionnel… Notre journaliste a répondu à vos questions sur les prochaines étapes pour Marine Le Pen",
+          "resume": "Le pourvoi formé par Marine Le Pen contre sa condamnation en appel dans l'affaire des assistants d'eurodéputés du FN sera bien examiné le 4 mars, car la Cour de cassation n'a pas transmis de question prioritaire de constitutionnalité au Conseil constitutionnel. Au lendemain de cette décision, franceinfo a organisé un échange sur le sujet avec ses internautes.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
+          "resume": "Malgré sa chute dans les sondages, les doutes sur sa campagne, et la dynamique Lisnard, le candidat Horizons conserve sa stratégie. Ses proches croient en une trajectoire à la Chirac en 1995.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Attentat antisémite de Sydney : un raté dans le port d’armes octroyé à l’un des auteurs, selon l’enquête",
+          "resume": "Elle appelle à renforcer la sécurité des institutions juives et alerte sur la menace persistante envers la communauté juive.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump",
+          "resume": "Cette mesure vise à accroître la transparence sur les activités du prédateur sexuel.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France Info",
+            "Libération",
+            "20 Minutes",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : Kiev s’apprête à franchir une nouvelle étape du processus d’adhésion à l’UE",
+          "resume": "L’Ukraine prépare une avancée significative dans son processus d’adhésion à l’Union européenne, selon des informations rapportées.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : Poutine tente de rassurer les Européens sur ses intentions",
+          "resume": "Le Kremlin a affirmé que la Russie n’avait pas l’intention d’attaquer d’autres pays, tout en soulignant que la Biélorussie appelait à la paix.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+          "resume": "L’Iran utilise des milliards de dollars en or pour contourner les sanctions américaines, via sa banque centrale, des financiers militaires et des entreprises liées au guide suprême.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "New York Times World"
+          ]
+        },
+        {
+          "titre": "How the Ebola Response Collapsed in This Congolese Town",
+          "resume": "La réponse à l’épidémie d’Ebola dans la ville congolaise de Bafwasende s’est effondrée après l’assassinat d’une infirmière et l’incendie d’un centre de traitement. Les travailleurs humanitaires et le personnel médical ont quitté la zone, et les patients suspects sont désormais rejetés, risquant une propagation vers Kinshasa.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "New York Times World"
+          ]
+        },
+        {
+          "titre": "Etats-Unis : « Ce serait super »… Trump mise encore sur le duo Vance et Rubio pour la présidentielle 2028",
+          "resume": "Donald Trump a évoqué, jeudi, une candidature commune de J.D. Vance et Marco Rubio à la présidentielle américaine de 2028 sans préciser lequel des deux il souhaiterait voir lui succéder",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "20 Minutes",
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs",
+          "resume": "Un an après l'attentat antisémite qui a fait 16 morts à Bondi Beach, près de Sydney, la commission d'enquête australienne a pointé vendredi un raté de la police locale dans l'octroi d'un permis de port d'armes à l'un des tireurs. Tout en dédouanant les services de renseignement, le rapport alerte sur la persistance de la menace pesant sur la communauté juive.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "S&P 500",
+          "variation_pct": 3.19,
+          "explication": null
+        },
+        {
+          "nom": "Nasdaq",
+          "variation_pct": 4.14,
+          "explication": null
+        },
+        {
+          "nom": "DAX",
+          "variation_pct": 1.42,
+          "explication": null
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "variation_pct": 1.72,
+          "explication": null
+        },
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": 1.47,
+          "explication": null
+        },
+        {
+          "nom": "Or",
+          "variation_pct": -1.19,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "athlétisme",
+          "texte": "Julia Cherot, 5e du 800 m aux Championnats de France 2026, a annoncé être atteinte d’un lymphome B de haut grade, un cancer du système immunitaire, et met sa carrière en pause."
+        },
+        {
+          "sport": "football",
+          "texte": "Monaco a terminé premier de la phase de ligue de la Ligue Conférence après une victoire 6-0 contre Lincoln Red Imps, se qualifiant directement pour les huitièmes de finale."
+        },
+        {
+          "sport": "football",
+          "texte": "Alessia Russo a inscrit un triplé alors qu’Arsenal a battu Inter Milan en Italie, mais l’équipe doit encore se contenter d’une place dans les barrages de la Women's Champions League."
+        },
+        {
+          "sport": "football",
+          "texte": "Chelsea a battu OH Leuven 4-0 grâce aux buts de Nelly Las et Lola Brown, se qualifiant pour les quarts de finale de la Women's Champions League."
+        },
+        {
+          "sport": "cyclisme",
+          "texte": "Tim Merlier participera à cinq cyclo‑cross cet hiver, dont le Championnat de Belgique le 10 janvier et Diegem le 30 décembre, aux côtés de Wout Van Aert."
+        },
+        {
+          "sport": "tennis",
+          "texte": "Selon Front Office Sports, la WTA a licencié une vingtaine de personnes après la fin, il y a un an, de son contrat avec l’Arabie saoudite pour les Finales WTA."
+        },
+        {
+          "sport": "autres",
+          "texte": "Netflix a obtenu les droits de diffusion aux États-Unis pour les Coupes du monde masculines 2030 et 2034."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Tyrese Haliburton, revenu après une année d’absence, s’est de nouveau blessé à l’ischio‑jambier gauche."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Denver Nuggets – Los Angeles Lakers",
+          "competition": "NBA",
+          "date_iso": "2026-12-20T02:00:00+00:00",
+          "date_texte": "dimanche 20 décembre à 3h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "decouverte",
+      "titre": "Une initiative inédite pour accélérer la recherche en biologie moléculaire grâce à l’IA",
+      "contenu_markdown": "La société Anthropic, spécialisée dans l’intelligence artificielle, a annoncé le 17 décembre 2026 la publication de **270 hypothèses** (appelées *« conjectures »*) générées par ses modèles. Ces propositions concernent des pistes potentielles en **biologie moléculaire**, fondées sur des analyses computationnelles mais **non encore validées expérimentalement**.\n\nPour encourager leur vérification, Anthropic propose un financement total de **100 millions de dollars** : chaque chercheur ou équipe dont les travaux confirmeront ou infirmeront une de ces hypothèses recevra **120 000 dollars** en cash, complétés par **100 000 dollars** en crédits pour utiliser les outils d’IA de l’entreprise. Cette démarche vise à combler l’écart entre les prédictions algorithmiques et les preuves expérimentales, un défi récurrent en sciences biologiques.\n\n**Pourquoi cette initiative est-elle importante ?**\nLes conjectures générées par IA pourraient révéler des mécanismes biologiques inédits, comme des interactions entre molécules ou des processus cellulaires mal compris. Cependant, leur validité dépendra des **expériences en laboratoire**, étape indispensable pour distinguer les prédictions fiables des erreurs algorithmiques. Les détails des hypothèses et les critères de sélection des projets financés sont à consulter dans les publications d’Anthropic et les articles sources.\n\n**Ce qui reste incertain**\n- Les **méthodes expérimentales** retenues pour tester ces hypothèses, qui varieront selon les équipes.\n- L’impact réel de cette initiative sur les découvertes concrètes, qui ne pourra être évalué qu’après plusieurs années de recherche.\n\nCette approche hybride, mêlant intelligence artificielle et travail expérimental, illustre une nouvelle façon de collaborer entre informatique et sciences de la vie. Les résultats, une fois publiés, pourraient ouvrir des perspectives en médecine, en biochimie ou en biotechnologie.\n\n## Sources\n- Le Monde Sciences — https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html\n- Nature News — https://www.nature.com/articles/d41586-026-04156-y\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Supraconductivité\n\n## Introduction\nLa supraconductivité est un phénomène physique fascinant où certains matériaux perdent toute résistance électrique et expulsent les champs magnétiques lorsqu’ils sont refroidis à des températures extrêmement basses. Aujourd’hui, deux grandes familles de supraconducteurs coexistent : les *supraconducteurs conventionnels*, expliqués par la théorie BCS, et les *supraconducteurs non conventionnels*, dont les mécanismes restent partiellement mystérieux.\n\n## Pourquoi le sujet est important\nLa supraconductivité représente un enjeu scientifique et industriel majeur. En éliminant les pertes d’énergie liées à la résistance électrique, elle permettrait de révolutionner les réseaux de distribution d’électricité, les systèmes de stockage d’énergie, ou encore les aimants ultra-puissants utilisés en médecine (comme ceux des IRM). Par ailleurs, la compréhension de ce phénomène interroge les lois fondamentales de la physique quantique, notamment la façon dont les électrons, normalement répulsifs, forment des paires cohérentes à basse température. Enfin, les *supraconducteurs à haute température critique* (comme les cuprates, découverts en 1986), bien que fonctionnant toujours à des températures cryogéniques, offrent des perspectives pour des technologies plus accessibles que les supraconducteurs classiques.\n\n## Explication du phénomène\nLa supraconductivité repose sur deux propriétés distinctes mais liées :\n1. **L’absence de résistance électrique** : Dans un matériau supraconducteur, les électrons libres ne subissent plus de collisions avec le réseau cristallin, permettant un courant électrique permanent sans dissipation d’énergie.\n2. **L’effet Meissner** : Le matériau expulse les champs magnétiques appliqués, créant une sorte de bouclier magnétique parfait. Ces deux effets disparaissent au-dessus d’une *température critique* (Tc), caractéristique de chaque matériau.\n\nAu niveau microscopique, ces propriétés s’expliquent par la formation de *paires de Cooper* : sous l’effet des basses températures, des électrons, normalement isolés, s’associent par paires grâce à des interactions médiées par les vibrations du réseau atomique (dans les supraconducteurs conventionnels). Ces paires, bien que chargées négativement, se comportent comme des particules sans charge nette (bosons), ce qui leur permet de se condenser dans un même état quantique, formant un *superfluide électronique*.\n\n## Fonctionnement / mécanismes\nLe mécanisme de la supraconductivité conventionnelle repose sur trois étapes clés :\n1. **L’appariement des électrons** : À basse température, les électrons attirent indirectement des ions du réseau cristallin, déformant localement la structure atomique. Cette déformation attire à son tour d’autres électrons, formant des paires liées (les paires de Cooper). Ce processus, bien que faible, domine à très basse température.\n2. **La condensation de Bose-Einstein** : Les paires de Cooper, qui se comportent comme des bosons, occupent le même état quantique, créant un état cohérent à l’échelle macroscopique. Cet état est extrêmement stable et permet un transport d’électricité sans perte.\n3. **L’expulsion du magnétisme** : Tout champ magnétique appliqué est repoussé du supraconducteur, car les courants de surface génèrent un champ opposé. Ce phénomène, appelé effet Meissner, est une conséquence directe de la cohérence quantique des paires de Cooper.\n\nPour les *supraconducteurs non conventionnels* (comme les cuprates), le mécanisme diffère : les paires d’électrons ne s’associent pas par échange de phonons (vibrations du réseau), mais possiblement via d’autres interactions, telles que des fluctuations de spin ou des effets électroniques complexes. Ces matériaux, bien que fonctionnant à des températures légèrement plus élevées (jusqu’à −140 °C pour les cuprates), défient encore une explication théorique unifiée. Leur étude reste un domaine actif de recherche, avec des pistes comme la théorie des fluctuations de spin, qui pourrait aussi expliquer la supraconductivité dans d’autres classes de matériaux, comme certains supraconducteurs à base de fer.\n\n## Données et résultats scientifiques\n\nCette observation, réalisée le 8 avril 1911, constitue le premier résultat quantitatif de la supraconductivité.  \n\nDans les matériaux dits « conventionnels », les températures critiques restent très proches du zéro absolu, typiquement de l’ordre de quelques kelvins.  \n\nLes cuprates, découverts en 1986, affichent des températures critiques nettement supérieures, atteignant un maximum de **133 K** (‑140 °C). Certaines de ces phases restent supraconductrices au-dessus de la température de liquéfaction de l’azote (77 K, soit ‑196 °C).  \n\nCes valeurs numériques sont tirées directement des descriptions historiques et descriptives de la supraconductivité. Les détails chiffrés plus fins (largeurs de transition, champs critiques, etc.) sont à consulter dans les publications scientifiques spécialisées.\n\n## Ce que les scientifiques savent\n\n- **Mécanisme des supraconducteurs conventionnels** : les électrons libres forment des paires liées, appelées paires de Cooper. Bien que les électrons soient des fermions, les paires se comportent comme des bosons de spin nul, se condensant dans un même état quantique et créant un « superfluide » de paires qui circule sans résistance.  \n\n- **Effet Meissner** : dans l’état supraconducteur, le champ magnétique est expulsé du volume du matériau, ce qui distingue la supraconductivité d’un simple conducteur idéal.  \n\n- **Superfluidité** : le phénomène d’écoulement sans friction observé dans certains liquides quantiques (par exemple l’hélium‑3) est analogue à la circulation sans résistance des paires de Cooper dans un solide.  \n\n- **Classification** : on distingue les supraconducteurs conventionnels, dont le comportement est expliqué par la théorie BCS (Bardeen‑Cooper‑Schrieffer), et les supraconducteurs non conventionnels, dont les cuprates et certains composés à base de fer ne sont pas entièrement décrits par cette théorie.  \n\n- **Historique** : la découverte initiale par Heike Kamerlingh Onnes en 1911 a ouvert le champ d’étude de la matière à très basse température, conduisant à la reconnaissance du phénomène comme une nouvelle phase de la matière.\n\n## Ce qui reste incertain\n\n- **Supraconductivité non conventionnelle** : aucune théorie unique ne rend compte de façon satisfaisante les propriétés des cuprates et des matériaux à base de fer. La théorie des fluctuations de spin est l’une des approches les plus prometteuses, mais elle n’a pas encore obtenu de consensus parmi les physiciens.  \n\n- **Mécanisme d’appariement** : dans les matériaux non conventionnels, le processus qui conduit à la formation des paires d’électrons (ou d’entités analogues) n’est pas clairement identifié. Les échanges de fluctuations de spin sont proposés, mais la preuve expérimentale définitive fait encore défaut.  \n\n- **Limite supérieure de la température critique** : bien que les cuprates atteignent 133 K, aucune supraconductivité n’a été observée à des températures proches de celles de la surface terrestre. La recherche d’un matériau supraconducteur à température ambiante reste ouverte.\n\n## Limites et controverses éventuelles\n\n- **Portée des théories existantes** : la théorie BCS explique parfaitement les supraconducteurs conventionnels, mais son domaine d’application ne couvre pas les matériaux à haute température critique. Cette limitation alimente des débats sur la nécessité d’une nouvelle cadre théorique unifiant les deux classes.  \n\n- **Interprétation de l’effet Meissner** : si l’expulsion du champ magnétique est bien établie, les détails quantiques de la transition entre l’état normal et l’état supraconducteur, notamment la dynamique des vortex magnétiques dans les matériaux à champ critique élevé, restent sujets à discussion.  \n\n- **Applications pratiques** : bien que la supraconductivité permette le transport d’électricité sans perte, les exigences de refroidissement à des températures très basses constituent une contrainte technologique majeure. Le débat porte sur la viabilité économique des systèmes basés sur les supraconducteurs conventionnels versus les matériaux à haute température critique, dont les performances restent à optimiser.\n\n## Conclusion\n\nLa supraconductivité représente une phase de la matière où la résistance électrique disparaît et le champ magnétique est expulsé, grâce à la formation de paires d’électrons qui se comportent comme des bosons. Les expériences historiques ont établi des températures critiques précises pour les premiers matériaux étudiés, tandis que les découvertes ultérieures de cuprates ont montré que des températures nettement plus élevées sont possibles, bien que toujours loin des conditions ambiantes.  \n\nLes connaissances actuelles sont solides pour les supraconducteurs conventionnels, mais les matériaux non conventionnels, notamment ceux à haute température critique, posent encore de nombreuses questions ouvertes : mécanisme d’appariement, cadre théorique unificateur et perspectives d’applications à grande échelle. La recherche continue d’explorer ces incertitudes, avec l’espoir de dépasser les limites thermiques actuelles et de rendre la supraconductivité plus accessible aux technologies du futur.\n\n## Sources\n- Wikipédia (fr) — Supraconductivité — https://fr.wikipedia.org/wiki/Supraconductivit%C3%A9\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 4,
+      "nb_mots": 1623,
+      "matiere_source": "fine",
+      "textes_sources_audit": [
+        {
+          "source": "Le Monde Sciences",
+          "titre": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et offre jusqu’à 100 millions de dollars pour des chercheurs prêts à les tester",
+          "resume": "La start-up californienne a présenté, jeudi, 270 « conjectures », et prévoit d’attribuer aux chercheurs qui souhaitent les tester à une bourse de 120 000 dollars en numéraire, assortie de 100 000 dollars en crédits d’utilisation de son intelligence artificielle."
+        },
+        {
+          "source": "Nature News",
+          "titre": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+          "resume": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04156-y Conjectures are AI-generated insights supported by computational evidence but not yet confirmed experimentally."
+        },
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Supraconductivité",
+          "resume": "La supraconductivité, ou supraconduction, est un phénomène physique caractérisé par l'absence de résistance électrique et l'expulsion du champ magnétique — l'effet Meissner — à l'intérieur de certains matériaux dits supraconducteurs.\nLa supraconductivité découverte historiquement en premier, et que l'on nomme communément supraconductivité conventionnelle, se manifeste à des températures très basses, proches du zéro absolu (−273,15 °C). La supraconductivité permet notamment de transporter de l'électricité sans perte d'énergie. Ses applications potentielles sont stratégiques.\nDans les supraconducteurs conventionnels, des interactions complexes se produisent entre les atomes et les électrons libres et conduisent à l'apparition de paires liées d'électrons, appelées paires de Cooper. L'explication de la supraconductivité est intimement liée aux caractéristiques quantiques de la matière. Alors que les électrons sont des fermions, les paires d'électrons se comportent comme des bosons de spin égal à 0 nommé singulet, et sont « condensées » dans un seul état quantique, sous la forme d'un superfluide de paires de Cooper.\nUn effet similaire de la supraconductivité est la superfluidité, caractérisant un écoulement sans aucune résistance, c'est-à-dire qu'une petite perturbation que l'on soumet à ce type de liquide ne s'arrête jamais, de la même façon que les paires de Cooper se déplacent sans aucune résistance dans un supraconducteur.\nIl existe également d'autres classes de matériaux, collectivement appelés « supraconducteurs non conventionnels » (par opposition à la dénomination de supraconductivité conventionnelle), dont les propriétés ne sont pas expliquées par la théorie BCS. En particulier, la classe des cuprates (ou « supraconducteurs à haute température critique »), découverte en 1986, présente des propriétés supraconductrices à des températures bien plus élevées que les supraconducteurs conventionnels. Toutefois, ce que les physiciens nomment « haute température » reste extrêmement bas comparativement aux températures à la surface de la Terre (le maximum est 133 K, soit −140 °C), mais sont parfois au-dessus de la température de liquéfaction de l'azote en azote liquide à 77 K (−196 °C).\nBien que ce sujet soit, depuis le début des années 1990, l'un des plus étudiés de la physique du solide, en 2010 aucune théorie unique ne décrit de façon satisfaisante le phénomène de la supraconductivité non conventionnelle. La théorie des fluctuations de spin est une des plus prometteuses et permet de reproduire beaucoup des propriétés de l'hélium 3, des fermions lourds ainsi que des cuprates. Dans cette théorie, l'appariement se fait par échange de fluctuations de spin ; toutefois, aucun consensus n'est à ce jour établi. Cette théorie pourrait également permettre d'expliquer la supraconductivité des supraconducteurs à base de fer.\n\nHistorique\n\nLe phénomène est découvert en 1911 par le physicien néerlandais Heike Kamerlingh Onnes et son équipe composée de Gilles Holst, Cornelis Dorsman et Gerit Flim. Kamerlingh Onnes avait réussi à liquéfier pour la première fois de l'hélium en 1908, ce qui lui avait permis de mener des mesures physiques jusqu'à des températures de 1,5 K (−271,6 °C). Il avait alors entrepris un programme de mesures systématiques des propriétés de la matière à très basse température, en particulier la mesure de la résistance électrique des métaux. Le 8 avril 1911, l'équipe mesure que la résistivité électrique (ou résistance électrique) du mercure devient nulle en dessous d’une certaine température appelée température critique Tc, de l'ordre de 4,2 K pour le mercure. C'est la première observation d'un état supraconducteur, bien qu'à cette époque on pût le confondre avec un conducteur idéal. Une rumeur attribue le mérite de la découverte au seul Gilles Holst (un étudiant de K. Onnes), mais le cahier d'expérience découvert ensuite, écrit de la main même de Kamerlingh Onnes, montre que ce dernier était bien aux commandes de l'expérience ce jour-là, Gilles Holst mesurant la résistance électrique avec un pont de Wheatstone, Cornelis Dorsman et Gerit Flim s'occupant des aspects de cryogénie. Pour l'ensemble de son travail sur la liquéfaction de l'hélium et l'utilisation de l'hélium liquide, Kamerlingh Onnes reçoit le prix Nobel de physique en 1913."
+        }
+      ],
+      "nb_mots_decouverte": 299,
+      "nb_mots_approfondi": 1317,
+      "sujet_id": "supraconductivite",
+      "origine": "encyclopedie"
+    },
+    "citation": {
+      "texte": "Pour qu'on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir.",
+      "auteur": "Montesquieu",
+      "source": "De l'esprit des lois, livre XI, chapitre 4",
+      "annee": 1748
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 11.5,
+          "temperature_max": 15.2,
+          "temperature_min": 10.8,
+          "precipitation_mm": 33.3,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 18.9,
+          "vent_max_kmh": 35.3,
+          "rafales_max_kmh": 62.3,
+          "weather_code": 65,
+          "description": "forte pluie",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 10.8,
+              "temperature_max": 12.4,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 19.1,
+              "vent_max_kmh": 19,
+              "weather_code": 65,
+              "description": "forte pluie"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.0,
+              "temperature_max": 15.2,
+              "probabilite_pluie_pct": 83,
+              "precipitation_mm": 2.6,
+              "vent_max_kmh": 19,
+              "weather_code": 61,
+              "description": "pluie légère"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 11.3,
+              "temperature_max": 12.8,
+              "probabilite_pluie_pct": 98,
+              "precipitation_mm": 11.6,
+              "vent_max_kmh": 11,
+              "weather_code": 63,
+              "description": "pluie"
+            }
+          ],
+          "alertes": [
+            "Rafales jusqu'à 62 km/h",
+            "Pluie abondante (33 mm sur la journée)"
+          ]
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 11.2,
+          "temperature_max": 15.2,
+          "temperature_min": 10.4,
+          "precipitation_mm": 25.0,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 16.1,
+          "vent_max_kmh": 28.0,
+          "rafales_max_kmh": 51.5,
+          "weather_code": 63,
+          "description": "pluie",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 10.6,
+              "temperature_max": 12.4,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 9.8,
+              "vent_max_kmh": 20,
+              "weather_code": 63,
+              "description": "pluie"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 12.8,
+              "temperature_max": 15.2,
+              "probabilite_pluie_pct": 78,
+              "precipitation_mm": 4.2,
+              "vent_max_kmh": 26,
+              "weather_code": 63,
+              "description": "pluie"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.7,
+              "temperature_max": 12.7,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 11.0,
+              "vent_max_kmh": 9,
+              "weather_code": 63,
+              "description": "pluie"
+            }
+          ],
+          "alertes": [
+            "Pluie abondante (25 mm sur la journée)"
+          ]
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 10.6,
+          "temperature_max": 11.9,
+          "temperature_min": 7.9,
+          "precipitation_mm": 23.0,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 9.2,
+          "vent_max_kmh": 13.0,
+          "rafales_max_kmh": 22.7,
+          "weather_code": 63,
+          "description": "pluie",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 10.2,
+              "temperature_max": 10.6,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 10.1,
+              "vent_max_kmh": 13,
+              "weather_code": 63,
+              "description": "pluie"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.5,
+              "temperature_max": 11.9,
+              "probabilite_pluie_pct": 75,
+              "precipitation_mm": 0.3,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.0,
+              "temperature_max": 10.1,
+              "probabilite_pluie_pct": 95,
+              "precipitation_mm": 12.6,
+              "vent_max_kmh": 5,
+              "weather_code": 63,
+              "description": "pluie"
+            }
+          ],
+          "alertes": [
+            "Pluie abondante (23 mm sur la journée)"
+          ]
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 9.8,
+          "temperature_max": 11.2,
+          "temperature_min": 7.0,
+          "precipitation_mm": 22.8,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 8.6,
+          "vent_max_kmh": 15.3,
+          "rafales_max_kmh": 26.3,
+          "weather_code": 63,
+          "description": "pluie",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.3,
+              "temperature_max": 9.8,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 9.3,
+              "vent_max_kmh": 11,
+              "weather_code": 63,
+              "description": "pluie"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 9.6,
+              "temperature_max": 11.2,
+              "probabilite_pluie_pct": 93,
+              "precipitation_mm": 0.2,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.6,
+              "temperature_max": 9.1,
+              "probabilite_pluie_pct": 98,
+              "precipitation_mm": 13.3,
+              "vent_max_kmh": 7,
+              "weather_code": 63,
+              "description": "pluie"
+            }
+          ],
+          "alertes": [
+            "Pluie abondante (23 mm sur la journée)"
+          ]
+        }
+      ],
+      "temperature_max_zone": 15.2,
+      "temperature_min_zone": 7.0,
+      "probabilite_pluie_max_pct": 100,
+      "vent_max_kmh": 35.3,
+      "description_dominante": "forte pluie",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 9.3,
+          "temperature_max": 12.4,
+          "probabilite_pluie_pct": 100,
+          "precipitation_mm": 19.1,
+          "vent_max_kmh": 20,
+          "weather_code": 65,
+          "description": "forte pluie"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 9.6,
+          "temperature_max": 15.2,
+          "probabilite_pluie_pct": 93,
+          "precipitation_mm": 4.2,
+          "vent_max_kmh": 26,
+          "weather_code": 63,
+          "description": "pluie"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 7.6,
+          "temperature_max": 12.8,
+          "probabilite_pluie_pct": 100,
+          "precipitation_mm": 13.3,
+          "vent_max_kmh": 11,
+          "weather_code": 63,
+          "description": "pluie"
+        }
+      ],
+      "alertes": [
+        "Rafales jusqu'à 62 km/h",
+        "Pluie abondante (33 mm sur la journée)",
+        "Pluie abondante (25 mm sur la journée)",
+        "Pluie abondante (23 mm sur la journée)"
+      ],
+      "resume": "Forte pluie le matin, pluie l'après-midi, pluie le soir, de 7° à 15°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "The Great Gatsby",
+      "auteur": "F. Scott Fitzgerald",
+      "annee": 1925,
+      "segments": [
+        {
+          "t": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind",
+          "g": "ruminer"
+        },
+        {
+          "t": " ever since. \"Whenever",
+          "g": "chaque fois que"
+        },
+        {
+          "t": " you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages",
+          "g": "privilèges"
+        },
+        {
+          "t": " that you've had.\" He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more",
+          "g": "bien davantage"
+        },
+        {
+          "t": " than that. In consequence",
+          "g": "par conséquent"
+        },
+        {
+          "t": ", I'm inclined",
+          "g": "enclin"
+        },
+        {
+          "t": " to reserve all judgments",
+          "g": "suspendre tout jugement"
+        },
+        {
+          "t": ", a habit that has opened up many curious natures to me and also made me the victim of not a few",
+          "g": "pas mal de"
+        },
+        {
+          "t": " veteran bores",
+          "g": "vieux raseurs"
+        },
+        {
+          "t": ".",
+          "g": null
+        }
+      ],
+      "texte_glose": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind (= ruminer) ever since. \"Whenever (= chaque fois que) you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages (= privilèges) that you've had.\" He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more (= bien davantage) than that. In consequence (= par conséquent), I'm inclined (= enclin) to reserve all judgments (= suspendre tout jugement), a habit that has opened up many curious natures to me and also made me the victim of not a few (= pas mal de) veteran bores (= vieux raseurs)."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-18T06:11:04.342630+01:00"
+}

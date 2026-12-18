@@ -1,159 +1,146 @@
 {
-  "date": "2026-12-17",
-  "derniere_mise_a_jour": "2026-12-17T06:14:18.778679+01:00",
+  "date": "2026-12-18",
+  "derniere_mise_a_jour": "2026-12-18T06:14:39.712848+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Marine Le Pen peut-elle être écartée de la présidentielle 2027 ? Les scénarios qui attendent la candidate après la décision de la Cour de cassation",
-          "resume": "La Cour de cassation a annoncé la date du 4 mars 2027, qui sera retenue si aucune question prioritaire de constitutionnalité (QPC) n'est jugée \"nouvelle ou sérieuse\", à l'issue de l'audience dédiée mercredi. Ce qui permet de revenir sur les scénarios qui se présentent pour Marine Le Pen.",
-          "pourquoi_important": "La décision de la Cour de cassation détermine la possibilité pour Marine Le Pen de se présenter à l'élection présidentielle de 2027.",
+          "titre": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
+          "resume": "En déplacement en Moselle, jeudi 17 décembre, dans un lieu hautement symbolique pour la gauche, le candidat du Parti socialiste et de Place publique a réaffirmé sa volonté de relancer l’industrie française. Avant de tenir, vendredi, une conférence de presse commune avec Bernard Cazeneuve pour acter leur rapprochement.",
+          "pourquoi_important": "Le candidat réaffirme son engagement pour relancer l’industrie française, enjeu économique majeur.",
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "France Info",
-            "Libération",
-            "20 Minutes"
+            "Le Monde",
+            "Libération"
           ]
         },
         {
-          "titre": "Présidentielle 2027 : Le Pen prête à faire « campagne avec un boulet au pied » s’il « s’agit de sauver » la France",
-          "resume": "Bientôt fixée sur le calendrier de l'examen de son pourvoi en cassation dans l'affaire des assistants des eurodéputés FN, la candidate du Rassemblement national a estimé que les Français seraient \"scandalisés\" en cas d'exécution de sa peine d'un an sous bracelet électronique.",
+          "titre": "Manifestations du 19 décembre : « Une déclaration de guerre »… Les gilets jaunes dénoncent l’interdiction de défiler",
+          "resume": "Les gilets jaunes ont dénoncé jeudi une « déclaration de guerre » du préfet de police après l’interdiction de leur défilé contre la vie chère prévu samedi à Paris. Ils se sont associés au recours déposé par la CGT",
           "pourquoi_important": null,
           "consequences": null,
-          "statut": "fait_confirme",
+          "statut": "information_rapportee",
           "sources": [
-            "France Info",
             "20 Minutes"
           ]
         },
         {
-          "titre": "Présidentielle 2027 : « Aujourd’hui, c’est Cachou la star »… Teddy Riner tente de relancer une campagne au point mort",
-          "resume": "Le candidat-judoka à la présidentielle est sorti du bois ce mercredi 16 décembre dans la ville rose. Avec une campagne à bout de souffle, il a annoncé un plan fourre-tout pour «redonner de l’oxygène à l’industrie française».",
-          "pourquoi_important": "Teddy Riner relance sa campagne présidentielle en proposant un plan pour soutenir l'industrie française.",
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Libération",
-            "20 Minutes"
-          ]
-        },
-        {
-          "titre": "Présidentielle 2027 : Le Pen toujours en tête, Mélenchon et Lisnard au coude à coude, selon un dernier sondage",
-          "resume": "Les insoumis misent sur la perspective d’un second tour Marine Le Pen-David Lisnard pour appeler, comme en 2022, au vote utile à gauche. Le camp de Raphaël Glucksmann pense y résister et voit un espace au centre s’ouvrir.",
-          "pourquoi_important": "Le sondage montre Marine Le Pen en tête et indique les positions concurrentes de Mélenchon, Lisnard et Glucksmann, influençant les stratégies électorales.",
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Libération",
-            "20 Minutes"
-          ]
-        },
-        {
-          "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite que son projet de loi s'applique dès le 1er avril",
-          "resume": "Le texte, retravaillé par l'exécutif après la censure d'une précédente version par le Conseil constitutionnel cet été, sera soumis à l'Assemblée nationale la semaine du 18 janvier.",
+          "titre": "Présidentielle 2027 : les anciens insoumis de l’Après appellent à voter Mélenchon",
+          "resume": "Le mouvement des «purgés» de LFI en 2024 a voté à 67 % en faveur d’un soutien au leader insoumis. Les ex-députés avaient essayé fin novembre de proposer une coalition avec leur ancien parti, sans succès.",
           "pourquoi_important": null,
           "consequences": null,
-          "statut": "fait_confirme",
+          "statut": "information_rapportee",
           "sources": [
-            "France Info",
-            "Libération",
-            "20 Minutes"
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Course à la présidentielle, pourvoi en cassation, décision du Conseil constitutionnel… Notre journaliste a répondu à vos questions sur les prochaines étapes pour Marine Le Pen",
+          "resume": "Le pourvoi formé par Marine Le Pen contre sa condamnation en appel dans l'affaire des assistants d'eurodéputés du FN sera bien examiné le 4 mars, car la Cour de cassation n'a pas transmis de question prioritaire de constitutionnalité au Conseil constitutionnel. Au lendemain de cette décision, franceinfo a organisé un échange sur le sujet avec ses internautes.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
+          "resume": "Malgré sa chute dans les sondages, les doutes sur sa campagne, et la dynamique Lisnard, le candidat Horizons conserve sa stratégie. Ses proches croient en une trajectoire à la Chirac en 1995.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
           ]
         }
       ],
       "monde": [
         {
-          "titre": "Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
-          "resume": "Les Vingt-Sept ont réitéré leur soutien à Kiev et autorisé l’Ukraine à avancer dans les négociations d’adhésion à l’Union européenne lors d’un sommet organisé mercredi 16 décembre.",
+          "titre": "Attentat antisémite de Sydney : un raté dans le port d’armes octroyé à l’un des auteurs, selon l’enquête",
+          "resume": "Elle appelle à renforcer la sécurité des institutions juives et alerte sur la menace persistante envers la communauté juive.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump",
+          "resume": "Cette mesure vise à accroître la transparence sur les activités du prédateur sexuel.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
+            "France Info",
+            "Libération",
+            "20 Minutes",
             "Le Monde International"
           ]
         },
         {
-          "titre": "Guerre en Ukraine : Un millier de prisonniers supplémentaires échangés ce mercredi, sous les yeux des émissaires américains",
-          "resume": "Kiev et Moscou ont échangé 502 prisonniers de chaque camp au Bélarus mercredi 16 décembre, en présence des émissaires américains Steve Witkoff et Jared Kushner, portant le total à 3 404 prisonniers libérés.",
-          "pourquoi_important": "Cet échange humanitaire, le seul résultat concret des pourparlers récents, pourrait apaiser temporairement les tensions et relancer les discussions sur une issue au conflit.",
+          "titre": "Guerre en Ukraine : Kiev s’apprête à franchir une nouvelle étape du processus d’adhésion à l’UE",
+          "resume": "L’Ukraine prépare une avancée significative dans son processus d’adhésion à l’Union européenne, selon des informations rapportées.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : Poutine tente de rassurer les Européens sur ses intentions",
+          "resume": "Le Kremlin a affirmé que la Russie n’avait pas l’intention d’attaquer d’autres pays, tout en soulignant que la Biélorussie appelait à la paix.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+          "resume": "L’Iran utilise des milliards de dollars en or pour contourner les sanctions américaines, via sa banque centrale, des financiers militaires et des entreprises liées au guide suprême.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "New York Times World"
+          ]
+        },
+        {
+          "titre": "How the Ebola Response Collapsed in This Congolese Town",
+          "resume": "La réponse à l’épidémie d’Ebola dans la ville congolaise de Bafwasende s’est effondrée après l’assassinat d’une infirmière et l’incendie d’un centre de traitement. Les travailleurs humanitaires et le personnel médical ont quitté la zone, et les patients suspects sont désormais rejetés, risquant une propagation vers Kinshasa.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "New York Times World"
+          ]
+        },
+        {
+          "titre": "Etats-Unis : « Ce serait super »… Trump mise encore sur le duo Vance et Rubio pour la présidentielle 2028",
+          "resume": "Donald Trump a évoqué, jeudi, une candidature commune de J.D. Vance et Marco Rubio à la présidentielle américaine de 2028 sans préciser lequel des deux il souhaiterait voir lui succéder",
+          "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "20 Minutes",
             "France 24 International"
-          ]
-        },
-        {
-          "titre": "Syrie : quatre Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne sur une position de l'ONU",
-          "resume": "Tsahal a reconnu avoir accidentellement frappé une installation de l’ONU en Syrie mercredi 16 décembre, tuant quatre soldats népalais, et annoncé une enquête.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Libération",
-            "France 24 International",
-            "20 Minutes"
-          ]
-        },
-        {
-          "titre": "Canada : les services de renseignement pointent l’implication de l’Iran dans des attaques contre des sites juifs et le consulat américain à Toronto",
-          "resume": "Le premier ministre canadien, Mark Carney, a prévenu que le Canada se défendrait contre les attaques attribuées à l’Iran contre des cibles juives et le consulat américain à Toronto.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde International",
-            "France 24 International",
-            "New York Times World"
-          ]
-        },
-        {
-          "titre": "L’ONU face à une crise inédite, faute de successeur désigné à Antonio Guterres",
-          "resume": "Les pays membres du Conseil de sécurité de l’ONU échouent pour la onzième fois depuis juillet à désigner un successeur à Antonio Guterres, dont le mandat expire fin décembre.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde International",
-            "Le Monde"
-          ]
-        },
-        {
-          "titre": "Howard Lutnick, secrétaire au commerce de l’administration américaine, dans le cyclone de l’affaire Nvidia",
-          "resume": "Attendu le 17 décembre devant une commission parlementaire, le financier proche de Donald Trump doit répondre du contournement des restrictions imposées aux entreprises américaines, en matière d’exportation de puces dernier cri.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde",
-            "Le Monde International"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Le président algérien relance la France sur l’indemnisation des victimes des essais nucléaires",
-          "resume": "La France « doit payer, qu’elle le veuille ou non, et nettoyer » les sites contaminés, a déclaré Abdelmadjid Tebboune, mercredi, alors que le gouvernement français a saisi le Conseil constitutionnel après l’adoption d’une loi sur l’indemnisation des victimes des essais menés notamment en Algérie dans les années 1960.",
+          "titre": "Selon France 24 International, Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs",
+          "resume": "Un an après l'attentat antisémite qui a fait 16 morts à Bondi Beach, près de Sydney, la commission d'enquête australienne a pointé vendredi un raté de la police locale dans l'octroi d'un permis de port d'armes à l'un des tireurs. Tout en dédouanant les services de renseignement, le rapport alerte sur la persistance de la menace pesant sur la communauté juive.",
           "pourquoi_important": null,
           "consequences": null,
-          "statut": "fait_confirme",
+          "statut": "information_rapportee",
           "sources": [
-            "Le Monde International",
-            "France 24 International",
-            "Le Monde"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Union européenne : C’est officiel… L’Espagnol Pablo Hernandez de Cos va prendre la tête de la BCE",
-          "resume": "L’ancien gouverneur de la Banque d’Espagne prendra ses fonctions à la BCE le 8 février 2027, au lendemain du départ de Christine Lagarde",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "20 Minutes",
-            "Le Monde International",
             "France 24 International"
           ],
           "complete_par_code": true
@@ -164,28 +151,33 @@
       "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
       "mouvements_notables": [
         {
-          "nom": "CAC 40",
-          "variation_pct": -1.37,
-          "explication": null
-        },
-        {
           "nom": "S&P 500",
-          "variation_pct": 1.17,
+          "variation_pct": 3.19,
           "explication": null
         },
         {
           "nom": "Nasdaq",
-          "variation_pct": 1.48,
+          "variation_pct": 4.14,
           "explication": null
         },
         {
           "nom": "DAX",
-          "variation_pct": -1.27,
+          "variation_pct": 1.42,
+          "explication": null
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "variation_pct": 1.72,
+          "explication": null
+        },
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": 1.47,
           "explication": null
         },
         {
           "nom": "Or",
-          "variation_pct": 1.57,
+          "variation_pct": -1.19,
           "explication": null
         }
       ]
@@ -193,36 +185,36 @@
     "sport": {
       "items": [
         {
-          "sport": "football",
-          "texte": "Selon L'Équipe Football, l'Atlético de Madrid s'est qualifié aisément pour les huitièmes de finale de la Coupe du Roi, tandis que Valence et la Real Sociedad ont eu chaud et qu'Osasuna a été éliminé par une équipe de D3."
+          "sport": "athlétisme",
+          "texte": "Julia Cherot, 5e du 800 m aux Championnats de France 2026, a annoncé être atteinte d’un lymphome B de haut grade, un cancer du système immunitaire, et met sa carrière en pause."
         },
         {
           "sport": "football",
-          "texte": "Selon France Info, le Paris Saint-Germain et le Paris FC se sont qualifiés pour les barrages de la Ligue des champions féminine après des victoires respectives contre la Juventus (1-0) et le Servette (0-1)."
+          "texte": "Monaco a terminé premier de la phase de ligue de la Ligue Conférence après une victoire 6-0 contre Lincoln Red Imps, se qualifiant directement pour les huitièmes de finale."
         },
         {
           "sport": "football",
-          "texte": "Selon L'Équipe Football, l'OL Lyonnes a terminé la phase de ligue en tête après une victoire 2-0 à domicile contre Häcken, et le PSG ainsi que le Paris FC ont assuré leur qualification en play‑offs grâce à leurs succès contre la Juventus et le Servette."
+          "texte": "Alessia Russo a inscrit un triplé alors qu’Arsenal a battu Inter Milan en Italie, mais l’équipe doit encore se contenter d’une place dans les barrages de la Women's Champions League."
+        },
+        {
+          "sport": "football",
+          "texte": "Chelsea a battu OH Leuven 4-0 grâce aux buts de Nelly Las et Lola Brown, se qualifiant pour les quarts de finale de la Women's Champions League."
+        },
+        {
+          "sport": "cyclisme",
+          "texte": "Tim Merlier participera à cinq cyclo‑cross cet hiver, dont le Championnat de Belgique le 10 janvier et Diegem le 30 décembre, aux côtés de Wout Van Aert."
+        },
+        {
+          "sport": "tennis",
+          "texte": "Selon Front Office Sports, la WTA a licencié une vingtaine de personnes après la fin, il y a un an, de son contrat avec l’Arabie saoudite pour les Finales WTA."
+        },
+        {
+          "sport": "autres",
+          "texte": "Netflix a obtenu les droits de diffusion aux États-Unis pour les Coupes du monde masculines 2030 et 2034."
         },
         {
           "sport": "basketball",
-          "texte": "Selon L'Équipe Basket, Paris a perdu contre l'Olympiakos 64-71, mettant fin à sa série record de succès."
-        },
-        {
-          "sport": "cricket",
-          "texte": "Selon BBC Sport, l'Inde, championne en titre de la Coupe du monde féminine de cricket, effectuera une tournée en Irlande pour la première fois depuis 21 ans, avec deux séries de cricket blanc prévues l'été prochain."
-        },
-        {
-          "sport": "darts",
-          "texte": "Selon BBC Sport, le championnat du monde de fléchettes 2027 se déroulera à l'Alexandra Palace de Londres, avec tous les détails du tournoi fournis."
-        },
-        {
-          "sport": "rugby",
-          "texte": "Selon L'Équipe Rugby, la Ligue nationale a enregistré une hausse de 4 % de ses revenus pour la saison 2025‑2026, augmentant ainsi le partage financier avec les clubs du Top 14 et de Pro D2, et deux dépassements du salary‑cap ont été constatés pour la saison 2024‑2025."
-        },
-        {
-          "sport": "rugby",
-          "texte": "Selon L'Équipe Rugby, Georges‑Henri Colombe, seul pilier du Stade Toulousain formé ailleurs, peine à s'imposer dans l'effectif, suscitant des interrogations sur son potentiel futur."
+          "texte": "Tyrese Haliburton, revenu après une année d’absence, s’est de nouveau blessé à l’ischio‑jambier gauche."
         }
       ],
       "rien_a_signaler": false,
@@ -238,320 +230,331 @@
     },
     "science": {
       "mode": "decouverte",
-      "titre": "Une molécule naturelle réduit l’appétit et la prise de poids chez la souris, sans effets secondaires de type nausée",
-      "contenu_markdown": "Une étude publiée dans *Nature* le 17 décembre 2026 rapporte qu’un peptide naturel administré à des souris obèses a permis de diminuer leur consommation alimentaire et leur taux de graisse corporelle, sans provoquer de comportements associés à la nausée.\n\n**Pourquoi cette découverte est-elle importante ?**\nLes traitements contre l’obésité reposent souvent sur des molécules qui imitent ou bloquent des signaux hormonaux régulant l’appétit. Cependant, ces approches sont parfois limitées par des effets secondaires, comme des troubles digestifs (nausées, vomissements). La molécule étudiée ici, d’origine naturelle, ouvre une piste alternative en agissant différemment, sans déclencher ces symptômes chez l’animal.\n\n**Ce qui reste à élucider**\nL’étude ne précise pas encore :\n- le nom exact de ce peptide ni son origine biologique ;\n- les doses utilisées ou la durée du traitement chez les souris ;\n- les mécanismes précis par lesquels il agit (par exemple, s’il influence directement le cerveau ou le système digestif) ;\n- son efficacité potentielle sur d’autres espèces, y compris les humains.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-04072-1\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Circulation thermohaline\n\nLa circulation thermohaline, aussi appelée circulation océanique profonde, est l’un des mécanismes les plus puissants de régulation du climat sur Terre. Son fonctionnement repose sur un principe simple mais fondamental : les différences de densité de l’eau, liées à sa température et à sa salinité, qui créent des mouvements verticaux et horizontaux à l’échelle planétaire.\n\n---\n\n## Pourquoi ce sujet est-il important ?\n\nLa circulation thermohaline joue un rôle clé dans la redistribution de la chaleur à la surface de la Terre. Sans elle, les régions polaires seraient encore plus froides et les zones tropicales bien plus chaudes. Elle influence également les écosystèmes marins en renouvelant les nutriments et en oxygénant les profondeurs. Par exemple, les eaux froides et riches en nutriments qui remontent près des côtes africaines ou sud-américaines nourrissent des zones de pêche parmi les plus productives du monde.\n\nDe plus, cette circulation est étroitement liée au climat. Des variations de son intensité, comme celles suspectées lors des périodes glaciaires, pourraient expliquer des changements climatiques brutaux observés dans le passé. Aujourd’hui, les scientifiques s’interrogent sur son évolution face au réchauffement climatique, qui modifie à la fois la température et la salinité des océans.\n\n---\n\n## Explication du phénomène\n\nLa circulation thermohaline tire son nom des mots grecs *thermo* (chaleur) et *halin* (sel). Elle repose sur deux facteurs principaux :\n1. **La température** : l’eau froide est plus dense que l’eau chaude.\n2. **La salinité** : l’eau salée est plus dense que l’eau douce.\n\nCes deux paramètres déterminent la *densité* de l’eau, qui elle-même contrôle sa capacité à couler ou à rester en surface. Par exemple, dans les régions polaires, l’eau de mer se refroidit et devient plus salée (par évaporation ou formation de glace, qui rejette le sel). Elle s’alourdit alors et plonge vers les profondeurs, créant des courants descendants.\n\nÀ l’inverse, dans d’autres régions, des processus comme l’évaporation ou la fonte des glaces peuvent réduire la salinité de l’eau, la rendant moins dense et favorisant sa remontée en surface. Ces mouvements verticaux s’intègrent dans une boucle géante, la *boucle thermohaline*, qui relie les océans du globe.\n\n---\n\n## Fonctionnement et mécanismes\n\nLa circulation thermohaline se manifeste principalement dans deux zones clés :\n- Ce phénomène forme l’*eau profonde nord-atlantique*, qui migre ensuite vers le sud.\n- **L’océan Austral** : autour de l’Antarctique, notamment dans les mers de Ross et de Weddell, des eaux encore plus denses, appelées *eaux de fond*, se forment et glissent le long des fonds océaniques avant de remonter progressivement vers la surface, notamment dans l’océan Austral.\n\nCes mouvements ne sont pas isolés : ils s’inscrivent dans une *circulation méridienne de retournement* (CMR ou MOC), un concept plus large qui inclut aussi l’influence du vent et des marées. La MOC permet de quantifier ces flux en utilisant une unité appelée *Sverdrup* (1 Sv = 1 million de mètres cubes d’eau par seconde). Par exemple, dans l’Atlantique, la branche supérieure de la MOC transporte environ 18,7 Sv d’eau vers le nord, tandis que la branche profonde en déplace 2 Sv vers le sud.\n\nUn détail fascinant : une molécule d’eau met en moyenne **1 000 à 1 500 ans** pour accomplir ce voyage complet à travers la boucle thermohaline. Ce cycle lent mais puissant est essentiel pour équilibrer les températures et les nutriments à l’échelle planétaire.\n\n## Données et résultats scientifiques\n\nLes observations et les modèles montrent que la circulation thermohaline forme une boucle globale qui transporte l’eau de surface vers les hautes latitudes, où elle se refroidit et s’enrichit en sel, puis plonge à des profondeurs de 1 à 3 km dans l’Atlantique Nord. Cette eau profonde descend ensuite vers le sud et remonte principalement par mélange vertical réparti dans l’ensemble des océans.  \n\nUne estimation courante indique qu’une molécule d’eau accomplit le circuit complet en **environ 1 000 à 1 500 ans**.  \n\nDans l’Atlantique, la circulation méridienne de retournement (AMOC) comporte deux cellules convectives. Les débits moyens mesurés à 26,5° N sont de :\n\n- **Cellule inférieure** : 2 ± 0,5 Sv  \n\nCes valeurs proviennent d’observations directes et de reconstitutions à partir de mesures de vitesse de courant intégrées sur la zone atlantique.  \n\n## Ce que les scientifiques savent\n\n- La **densité de l’eau de mer** dépend conjointement de sa température et de sa salinité ; les zones où l’eau est à la fois froide et salée deviennent plus denses et plongent, générant le mouvement vertical caractéristique de la circulation thermohaline.  \n- La **circulation méridienne de retournement (MOC)** est aujourd’hui la façon la plus précise de quantifier ce phénomène, car elle intègre toutes les composantes de mouvement (vent, marées, gradients de densité).  \n- L’**AMOC** est la partie la plus étudiée de la MOC, avec un transport de chaleur et de masse qui influence le climat global, notamment en redistribuant la chaleur des régions tropicales vers les hautes latitudes.  \n\n## Ce qui reste incertain\n\n- **Quantification précise de l’impact climatique** : bien que la circulation thermohaline contribue à la redistribution de la chaleur, son influence exacte sur le climat global reste mal estimée.  \n- **Rôle relatif des forces** : les contributions exactes du vent, des marées et des processus de mélange turbulent à la remontée des eaux profondes ne sont pas entièrement séparées dans les observations.  \n- **Variabilité à long terme** : la durée exacte du cycle complet (1 000–1 500 ans) est une estimation moyenne ; les variations possibles sur des échelles de plusieurs millénaires restent à préciser.  \n\n## Limites et controverses éventuelles\n\n- **Définition de la circulation thermohaline** : le terme est parfois utilisé de façon imprécise, englobant à la fois les effets thermiques/halins et d’autres forces (vent, marées). Cette ambiguïté conduit à des débats sur la portée exacte du concept.  \n- **Mesures directes** : la plupart des débits sont obtenus par intégration de données de vitesse de courant sur de larges zones et sur des périodes limitées, ce qui introduit des incertitudes liées à la couverture spatiale et temporelle des observations.  \n- **Modélisation** : les modèles océaniques reproduisent globalement les structures observées, mais la sensibilité des simulations aux paramètres de mélange turbulent et aux conditions de surface peut varier, ce qui alimente des discussions sur la robustesse des prévisions futures.  \n\n## Conclusion\n\nLa circulation thermohaline, ou circulation océanique profonde, constitue le moteur principal du transport vertical de masse et de chaleur dans les océans. Les scientifiques comprennent aujourd’hui que les gradients de température et de salinité, combinés aux forces de vent et de marée, assurent le fonctionnement de ce système.  \n\nNéanmoins, des incertitudes subsistent quant à l’impact climatique précis, à la répartition des contributions dynamiques et à la variabilité à très long terme. Les débats portent surtout sur la définition même du phénomène et sur la précision des mesures. Des observations continues et des modèles améliorés restent essentiels pour affiner notre compréhension de ce pilier du climat terrestre.\n\n## Sources\n- Wikipédia (fr) — Circulation thermohaline — https://fr.wikipedia.org/wiki/Circulation_thermohaline\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 8,
-      "nb_mots": 1379,
+      "titre": "Une initiative inédite pour accélérer la recherche en biologie moléculaire grâce à l’IA",
+      "contenu_markdown": "La société Anthropic, spécialisée dans l’intelligence artificielle, a annoncé le 17 décembre 2026 la publication de **270 hypothèses** (appelées *« conjectures »*) générées par ses modèles. Ces propositions concernent des pistes potentielles en **biologie moléculaire**, fondées sur des analyses computationnelles mais **non encore validées expérimentalement**.\n\nPour encourager leur vérification, Anthropic propose un financement total de **100 millions de dollars** : chaque chercheur ou équipe dont les travaux confirmeront ou infirmeront une de ces hypothèses recevra **120 000 dollars** en cash, complétés par **100 000 dollars** en crédits pour utiliser les outils d’IA de l’entreprise. Cette démarche vise à combler l’écart entre les prédictions algorithmiques et les preuves expérimentales, un défi récurrent en sciences biologiques.\n\n**Pourquoi cette initiative est-elle importante ?**\nLes conjectures générées par IA pourraient révéler des mécanismes biologiques inédits, comme des interactions entre molécules ou des processus cellulaires mal compris. Cependant, leur validité dépendra des **expériences en laboratoire**, étape indispensable pour distinguer les prédictions fiables des erreurs algorithmiques. Les détails des hypothèses et les critères de sélection des projets financés sont à consulter dans les publications d’Anthropic et les articles sources.\n\n**Ce qui reste incertain**\n- Les **méthodes expérimentales** retenues pour tester ces hypothèses, qui varieront selon les équipes.\n- L’impact réel de cette initiative sur les découvertes concrètes, qui ne pourra être évalué qu’après plusieurs années de recherche.\n\nCette approche hybride, mêlant intelligence artificielle et travail expérimental, illustre une nouvelle façon de collaborer entre informatique et sciences de la vie. Les résultats, une fois publiés, pourraient ouvrir des perspectives en médecine, en biochimie ou en biotechnologie.\n\n## Sources\n- Le Monde Sciences — https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html\n- Nature News — https://www.nature.com/articles/d41586-026-04156-y\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Supraconductivité\n\n## Introduction\nLa supraconductivité est un phénomène physique fascinant où certains matériaux perdent toute résistance électrique et expulsent les champs magnétiques lorsqu’ils sont refroidis à des températures extrêmement basses. Aujourd’hui, deux grandes familles de supraconducteurs coexistent : les *supraconducteurs conventionnels*, expliqués par la théorie BCS, et les *supraconducteurs non conventionnels*, dont les mécanismes restent partiellement mystérieux.\n\n## Pourquoi le sujet est important\nLa supraconductivité représente un enjeu scientifique et industriel majeur. En éliminant les pertes d’énergie liées à la résistance électrique, elle permettrait de révolutionner les réseaux de distribution d’électricité, les systèmes de stockage d’énergie, ou encore les aimants ultra-puissants utilisés en médecine (comme ceux des IRM). Par ailleurs, la compréhension de ce phénomène interroge les lois fondamentales de la physique quantique, notamment la façon dont les électrons, normalement répulsifs, forment des paires cohérentes à basse température. Enfin, les *supraconducteurs à haute température critique* (comme les cuprates, découverts en 1986), bien que fonctionnant toujours à des températures cryogéniques, offrent des perspectives pour des technologies plus accessibles que les supraconducteurs classiques.\n\n## Explication du phénomène\nLa supraconductivité repose sur deux propriétés distinctes mais liées :\n1. **L’absence de résistance électrique** : Dans un matériau supraconducteur, les électrons libres ne subissent plus de collisions avec le réseau cristallin, permettant un courant électrique permanent sans dissipation d’énergie.\n2. **L’effet Meissner** : Le matériau expulse les champs magnétiques appliqués, créant une sorte de bouclier magnétique parfait. Ces deux effets disparaissent au-dessus d’une *température critique* (Tc), caractéristique de chaque matériau.\n\nAu niveau microscopique, ces propriétés s’expliquent par la formation de *paires de Cooper* : sous l’effet des basses températures, des électrons, normalement isolés, s’associent par paires grâce à des interactions médiées par les vibrations du réseau atomique (dans les supraconducteurs conventionnels). Ces paires, bien que chargées négativement, se comportent comme des particules sans charge nette (bosons), ce qui leur permet de se condenser dans un même état quantique, formant un *superfluide électronique*.\n\n## Fonctionnement / mécanismes\nLe mécanisme de la supraconductivité conventionnelle repose sur trois étapes clés :\n1. **L’appariement des électrons** : À basse température, les électrons attirent indirectement des ions du réseau cristallin, déformant localement la structure atomique. Cette déformation attire à son tour d’autres électrons, formant des paires liées (les paires de Cooper). Ce processus, bien que faible, domine à très basse température.\n2. **La condensation de Bose-Einstein** : Les paires de Cooper, qui se comportent comme des bosons, occupent le même état quantique, créant un état cohérent à l’échelle macroscopique. Cet état est extrêmement stable et permet un transport d’électricité sans perte.\n3. **L’expulsion du magnétisme** : Tout champ magnétique appliqué est repoussé du supraconducteur, car les courants de surface génèrent un champ opposé. Ce phénomène, appelé effet Meissner, est une conséquence directe de la cohérence quantique des paires de Cooper.\n\nPour les *supraconducteurs non conventionnels* (comme les cuprates), le mécanisme diffère : les paires d’électrons ne s’associent pas par échange de phonons (vibrations du réseau), mais possiblement via d’autres interactions, telles que des fluctuations de spin ou des effets électroniques complexes. Ces matériaux, bien que fonctionnant à des températures légèrement plus élevées (jusqu’à −140 °C pour les cuprates), défient encore une explication théorique unifiée. Leur étude reste un domaine actif de recherche, avec des pistes comme la théorie des fluctuations de spin, qui pourrait aussi expliquer la supraconductivité dans d’autres classes de matériaux, comme certains supraconducteurs à base de fer.\n\n## Données et résultats scientifiques\n\nCette observation, réalisée le 8 avril 1911, constitue le premier résultat quantitatif de la supraconductivité.  \n\nDans les matériaux dits « conventionnels », les températures critiques restent très proches du zéro absolu, typiquement de l’ordre de quelques kelvins.  \n\nLes cuprates, découverts en 1986, affichent des températures critiques nettement supérieures, atteignant un maximum de **133 K** (‑140 °C). Certaines de ces phases restent supraconductrices au-dessus de la température de liquéfaction de l’azote (77 K, soit ‑196 °C).  \n\nCes valeurs numériques sont tirées directement des descriptions historiques et descriptives de la supraconductivité. Les détails chiffrés plus fins (largeurs de transition, champs critiques, etc.) sont à consulter dans les publications scientifiques spécialisées.\n\n## Ce que les scientifiques savent\n\n- **Mécanisme des supraconducteurs conventionnels** : les électrons libres forment des paires liées, appelées paires de Cooper. Bien que les électrons soient des fermions, les paires se comportent comme des bosons de spin nul, se condensant dans un même état quantique et créant un « superfluide » de paires qui circule sans résistance.  \n\n- **Effet Meissner** : dans l’état supraconducteur, le champ magnétique est expulsé du volume du matériau, ce qui distingue la supraconductivité d’un simple conducteur idéal.  \n\n- **Superfluidité** : le phénomène d’écoulement sans friction observé dans certains liquides quantiques (par exemple l’hélium‑3) est analogue à la circulation sans résistance des paires de Cooper dans un solide.  \n\n- **Classification** : on distingue les supraconducteurs conventionnels, dont le comportement est expliqué par la théorie BCS (Bardeen‑Cooper‑Schrieffer), et les supraconducteurs non conventionnels, dont les cuprates et certains composés à base de fer ne sont pas entièrement décrits par cette théorie.  \n\n- **Historique** : la découverte initiale par Heike Kamerlingh Onnes en 1911 a ouvert le champ d’étude de la matière à très basse température, conduisant à la reconnaissance du phénomène comme une nouvelle phase de la matière.\n\n## Ce qui reste incertain\n\n- **Supraconductivité non conventionnelle** : aucune théorie unique ne rend compte de façon satisfaisante les propriétés des cuprates et des matériaux à base de fer. La théorie des fluctuations de spin est l’une des approches les plus prometteuses, mais elle n’a pas encore obtenu de consensus parmi les physiciens.  \n\n- **Mécanisme d’appariement** : dans les matériaux non conventionnels, le processus qui conduit à la formation des paires d’électrons (ou d’entités analogues) n’est pas clairement identifié. Les échanges de fluctuations de spin sont proposés, mais la preuve expérimentale définitive fait encore défaut.  \n\n- **Limite supérieure de la température critique** : bien que les cuprates atteignent 133 K, aucune supraconductivité n’a été observée à des températures proches de celles de la surface terrestre. La recherche d’un matériau supraconducteur à température ambiante reste ouverte.\n\n## Limites et controverses éventuelles\n\n- **Portée des théories existantes** : la théorie BCS explique parfaitement les supraconducteurs conventionnels, mais son domaine d’application ne couvre pas les matériaux à haute température critique. Cette limitation alimente des débats sur la nécessité d’une nouvelle cadre théorique unifiant les deux classes.  \n\n- **Interprétation de l’effet Meissner** : si l’expulsion du champ magnétique est bien établie, les détails quantiques de la transition entre l’état normal et l’état supraconducteur, notamment la dynamique des vortex magnétiques dans les matériaux à champ critique élevé, restent sujets à discussion.  \n\n- **Applications pratiques** : bien que la supraconductivité permette le transport d’électricité sans perte, les exigences de refroidissement à des températures très basses constituent une contrainte technologique majeure. Le débat porte sur la viabilité économique des systèmes basés sur les supraconducteurs conventionnels versus les matériaux à haute température critique, dont les performances restent à optimiser.\n\n## Conclusion\n\nLa supraconductivité représente une phase de la matière où la résistance électrique disparaît et le champ magnétique est expulsé, grâce à la formation de paires d’électrons qui se comportent comme des bosons. Les expériences historiques ont établi des températures critiques précises pour les premiers matériaux étudiés, tandis que les découvertes ultérieures de cuprates ont montré que des températures nettement plus élevées sont possibles, bien que toujours loin des conditions ambiantes.  \n\nLes connaissances actuelles sont solides pour les supraconducteurs conventionnels, mais les matériaux non conventionnels, notamment ceux à haute température critique, posent encore de nombreuses questions ouvertes : mécanisme d’appariement, cadre théorique unificateur et perspectives d’applications à grande échelle. La recherche continue d’explorer ces incertitudes, avec l’espoir de dépasser les limites thermiques actuelles et de rendre la supraconductivité plus accessible aux technologies du futur.\n\n## Sources\n- Wikipédia (fr) — Supraconductivité — https://fr.wikipedia.org/wiki/Supraconductivit%C3%A9\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 4,
+      "nb_mots": 1623,
       "matiere_source": "fine",
       "textes_sources_audit": [
         {
+          "source": "Le Monde Sciences",
+          "titre": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et offre jusqu’à 100 millions de dollars pour des chercheurs prêts à les tester",
+          "resume": "La start-up californienne a présenté, jeudi, 270 « conjectures », et prévoit d’attribuer aux chercheurs qui souhaitent les tester à une bourse de 120 000 dollars en numéraire, assortie de 100 000 dollars en crédits d’utilisation de son intelligence artificielle."
+        },
+        {
           "source": "Nature News",
-          "titre": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-          "resume": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea."
+          "titre": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+          "resume": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04156-y Conjectures are AI-generated insights supported by computational evidence but not yet confirmed experimentally."
         },
         {
           "source": "Wikipédia (fr)",
-          "titre": "Circulation thermohaline",
-          "resume": "La circulation thermohaline, appelée aussi circulation océanique profonde, est la circulation océanique engendrée par les différences de densité (masse volumique) de l'eau de mer, à l'origine de courants marins de profondeur. Ces différences de densité proviennent des écarts de température et de salinité des masses d'eau, d'où le terme de thermo — pour température — et halin — pour salinité.\nÀ l'échelle de la Terre, la circulation océanique de surface et la circulation océanique profonde forment une immense boucle de circulation que l’on nomme boucle thermohaline à l'origine d'un grand cycle qui brasse les eaux et convoie la chaleur à l'échelle du globe.\n\nCaractéristiques\nTempérature, salinité et densité sont reliées par la fonction d'état de l'eau de mer. Les eaux refroidies et salées plongent au niveau des hautes latitudes dans l'Atlantique-Nord (Norvège, Groenland, et mer du Labrador) et descendent vers le sud, à des profondeurs comprises entre 1 et 3 km, formant l'eau profonde Nord-Atlantique. La remontée de ces eaux se fait principalement par mélange vertical dans tout l'océan. Les scientifiques estiment qu'une molécule d'eau fait ce circuit entier en environ 1 000 à 1 500 ans. Il existe également des zones de formation d'eau dense dans l'océan Austral, au niveau des mers de Ross et de Weddell. Dans la réalité, il est difficile de séparer la circulation engendrée par les gradients de densité seuls des autres sources de mouvement des masses d'eau, telles que le vent ou les marées. Pour étudier cette circulation à grande échelle, les scientifiques préfèrent donc utiliser une notion mieux définie : la circulation méridienne de retournement (CMR ou MOC pour Meridional Overturning Circulation).\nLa circulation thermohaline a des conséquences encore mal estimées aujourd'hui sur le climat.\n\nCirculation méridienne de retournement\nLa notion de circulation thermohaline est imprécise et il en existe plusieurs définitions. Si elle est majoritairement vue comme la circulation liée aux forçages thermique et halin qui lui donnent son nom, il est maintenant établi que ces seuls forçages ne sont pas suffisants pour maintenir cette circulation et que le mélange turbulent lié au vent et aux marées joue un rôle primordial, notamment dans la remontée des eaux profondes. Progressivement, la notion de circulation méridienne de retournement, ou MOC, s'est substituée à celle de circulation thermohaline.\n\nDéfinition\nLa MOC correspond à la fonction de courant méridien. Elle s'obtient en intégrant la composante méridienne de la vitesse de courant suivant la longitude et la profondeur :\nΨ(y,z,t)=∫z0dz∫ouestestv(x,y,z,t)dx\noù Ψ désigne la fonction de courant, x la longitude, y la latitude, z la profondeur et t le temps. Son unité est le Sverdrup (i.e. 106 m3/s).\nContrairement à la circulation thermohaline, elle correspond à l'intégration de la vitesse, tous processus physiques confondus, et par conséquent, inclut la circulation liée au vent. L'intégration suivant la longitude peut être globale, ou être restreinte à un bassin, comme c'est le cas pour la circulation méridienne de retournement Atlantique, ou AMOC pour Atlantic Meridional Overturning Circulation. Elle peut également être définie comme la valeur maximale de la fonction de courant, ou la valeur maximale à une latitude donnée. Ces définitions permettent de réduire l'information à une simple série temporelle, mais suppriment toute information sur la structure méridienne et verticale de cette circulation. L'utilisation de l'une ou l'autre définition dépend du problème posé. La MOC est beaucoup utilisée dans la communauté scientifique, car elle est bien définie et facilement calculable par les modèles d'océan.\n\nCirculation méridienne de retournement Atlantique (AMOC)\nLorsque l'intégration zonale de la vitesse se limite au bassin atlantique, on parle d'AMOC pour « Atlantic MOC ».\nC'est dans l'océan Atlantique que la circulation méridienne de retournement est la plus intense et la plus étudiée. Elle est constituée de deux cellules convectives. Dans la cellule supérieure, les eaux chaudes et salées de surface sont transportées vers le nord, où elles se densifient sous l'effet de leur refroidissement. La perte de flottabilité de ce flux d'eau l'amène alors à plonger pour devenir l'eau profonde nord-atlantique. Cette eau profonde est transportée vers le sud à une profondeur comprise entre 1 et 4 km. Une partie finit par remonter en surface dans l'océan Austral, fermant ainsi la cellule. Le transport vers le sud de l'eau profonde nord-atlantique et sa remontée au niveau de la divergence antarctique forment également la branche supérieure de la seconde cellule convective. Cette cellule est alors fermée par la formation d'eau profonde et d'eau de fond au niveau de la mer de Weddell, qui tapissent le fond de l'océan Atlantique.\nÀ 26,5° N, les débits moyens des cellules supérieure et inférieure sont estimés à 18,7 ± 2,1 Sv et 2 ± 0,5 Sv respectivement."
+          "titre": "Supraconductivité",
+          "resume": "La supraconductivité, ou supraconduction, est un phénomène physique caractérisé par l'absence de résistance électrique et l'expulsion du champ magnétique — l'effet Meissner — à l'intérieur de certains matériaux dits supraconducteurs.\nLa supraconductivité découverte historiquement en premier, et que l'on nomme communément supraconductivité conventionnelle, se manifeste à des températures très basses, proches du zéro absolu (−273,15 °C). La supraconductivité permet notamment de transporter de l'électricité sans perte d'énergie. Ses applications potentielles sont stratégiques.\nDans les supraconducteurs conventionnels, des interactions complexes se produisent entre les atomes et les électrons libres et conduisent à l'apparition de paires liées d'électrons, appelées paires de Cooper. L'explication de la supraconductivité est intimement liée aux caractéristiques quantiques de la matière. Alors que les électrons sont des fermions, les paires d'électrons se comportent comme des bosons de spin égal à 0 nommé singulet, et sont « condensées » dans un seul état quantique, sous la forme d'un superfluide de paires de Cooper.\nUn effet similaire de la supraconductivité est la superfluidité, caractérisant un écoulement sans aucune résistance, c'est-à-dire qu'une petite perturbation que l'on soumet à ce type de liquide ne s'arrête jamais, de la même façon que les paires de Cooper se déplacent sans aucune résistance dans un supraconducteur.\nIl existe également d'autres classes de matériaux, collectivement appelés « supraconducteurs non conventionnels » (par opposition à la dénomination de supraconductivité conventionnelle), dont les propriétés ne sont pas expliquées par la théorie BCS. En particulier, la classe des cuprates (ou « supraconducteurs à haute température critique »), découverte en 1986, présente des propriétés supraconductrices à des températures bien plus élevées que les supraconducteurs conventionnels. Toutefois, ce que les physiciens nomment « haute température » reste extrêmement bas comparativement aux températures à la surface de la Terre (le maximum est 133 K, soit −140 °C), mais sont parfois au-dessus de la température de liquéfaction de l'azote en azote liquide à 77 K (−196 °C).\nBien que ce sujet soit, depuis le début des années 1990, l'un des plus étudiés de la physique du solide, en 2010 aucune théorie unique ne décrit de façon satisfaisante le phénomène de la supraconductivité non conventionnelle. La théorie des fluctuations de spin est une des plus prometteuses et permet de reproduire beaucoup des propriétés de l'hélium 3, des fermions lourds ainsi que des cuprates. Dans cette théorie, l'appariement se fait par échange de fluctuations de spin ; toutefois, aucun consensus n'est à ce jour établi. Cette théorie pourrait également permettre d'expliquer la supraconductivité des supraconducteurs à base de fer.\n\nHistorique\n\nLe phénomène est découvert en 1911 par le physicien néerlandais Heike Kamerlingh Onnes et son équipe composée de Gilles Holst, Cornelis Dorsman et Gerit Flim. Kamerlingh Onnes avait réussi à liquéfier pour la première fois de l'hélium en 1908, ce qui lui avait permis de mener des mesures physiques jusqu'à des températures de 1,5 K (−271,6 °C). Il avait alors entrepris un programme de mesures systématiques des propriétés de la matière à très basse température, en particulier la mesure de la résistance électrique des métaux. Le 8 avril 1911, l'équipe mesure que la résistivité électrique (ou résistance électrique) du mercure devient nulle en dessous d’une certaine température appelée température critique Tc, de l'ordre de 4,2 K pour le mercure. C'est la première observation d'un état supraconducteur, bien qu'à cette époque on pût le confondre avec un conducteur idéal. Une rumeur attribue le mérite de la découverte au seul Gilles Holst (un étudiant de K. Onnes), mais le cahier d'expérience découvert ensuite, écrit de la main même de Kamerlingh Onnes, montre que ce dernier était bien aux commandes de l'expérience ce jour-là, Gilles Holst mesurant la résistance électrique avec un pont de Wheatstone, Cornelis Dorsman et Gerit Flim s'occupant des aspects de cryogénie. Pour l'ensemble de son travail sur la liquéfaction de l'hélium et l'utilisation de l'hélium liquide, Kamerlingh Onnes reçoit le prix Nobel de physique en 1913."
         }
       ],
-      "nb_mots_decouverte": 199,
-      "nb_mots_approfondi": 1172,
-      "sujet_id": "circulation-thermohaline",
+      "nb_mots_decouverte": 299,
+      "nb_mots_approfondi": 1317,
+      "sujet_id": "supraconductivite",
       "origine": "encyclopedie"
     },
     "citation": {
-      "texte": "L'homme est né libre, et partout il est dans les fers.",
-      "auteur": "Jean-Jacques Rousseau",
-      "source": "Du contrat social, livre I, chapitre 1",
-      "annee": 1762
+      "texte": "Pour qu'on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir.",
+      "auteur": "Montesquieu",
+      "source": "De l'esprit des lois, livre XI, chapitre 4",
+      "annee": 1748
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 10.8,
+          "temperature_actuelle": 11.5,
           "temperature_max": 15.2,
-          "temperature_min": 9.9,
-          "precipitation_mm": 4.8,
-          "probabilite_pluie_pct": 90,
-          "vent_kmh": 4.0,
-          "vent_max_kmh": 29.0,
-          "rafales_max_kmh": 47.5,
-          "weather_code": 61,
-          "description": "pluie légère",
+          "temperature_min": 10.8,
+          "precipitation_mm": 33.3,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 18.9,
+          "vent_max_kmh": 35.3,
+          "rafales_max_kmh": 62.3,
+          "weather_code": 65,
+          "description": "forte pluie",
           "periodes": [
             {
               "label": "Matin",
               "temperature_min": 10.8,
-              "temperature_max": 14.2,
-              "probabilite_pluie_pct": 40,
-              "precipitation_mm": 0.7,
-              "vent_max_kmh": 14,
-              "weather_code": 3,
-              "description": "couvert"
+              "temperature_max": 12.4,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 19.1,
+              "vent_max_kmh": 19,
+              "weather_code": 65,
+              "description": "forte pluie"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 12.6,
-              "temperature_max": 14.9,
-              "probabilite_pluie_pct": 73,
-              "precipitation_mm": 1.1,
-              "vent_max_kmh": 26,
-              "weather_code": 53,
-              "description": "bruine"
+              "temperature_min": 13.0,
+              "temperature_max": 15.2,
+              "probabilite_pluie_pct": 83,
+              "precipitation_mm": 2.6,
+              "vent_max_kmh": 19,
+              "weather_code": 61,
+              "description": "pluie légère"
             },
             {
               "label": "Soir",
-              "temperature_min": 14.6,
-              "temperature_max": 15.2,
-              "probabilite_pluie_pct": 90,
-              "precipitation_mm": 3.0,
-              "vent_max_kmh": 29,
-              "weather_code": 61,
-              "description": "pluie légère"
+              "temperature_min": 11.3,
+              "temperature_max": 12.8,
+              "probabilite_pluie_pct": 98,
+              "precipitation_mm": 11.6,
+              "vent_max_kmh": 11,
+              "weather_code": 63,
+              "description": "pluie"
             }
           ],
-          "alertes": []
+          "alertes": [
+            "Rafales jusqu'à 62 km/h",
+            "Pluie abondante (33 mm sur la journée)"
+          ]
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 12.5,
-          "temperature_max": 14.7,
-          "temperature_min": 11.4,
-          "precipitation_mm": 9.1,
-          "probabilite_pluie_pct": 88,
-          "vent_kmh": 4.4,
-          "vent_max_kmh": 26.4,
-          "rafales_max_kmh": 48.6,
+          "temperature_actuelle": 11.2,
+          "temperature_max": 15.2,
+          "temperature_min": 10.4,
+          "precipitation_mm": 25.0,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 16.1,
+          "vent_max_kmh": 28.0,
+          "rafales_max_kmh": 51.5,
           "weather_code": 63,
           "description": "pluie",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 12.3,
-              "temperature_max": 13.4,
-              "probabilite_pluie_pct": 8,
-              "precipitation_mm": 1.0,
-              "vent_max_kmh": 15,
-              "weather_code": 3,
-              "description": "couvert"
+              "temperature_min": 10.6,
+              "temperature_max": 12.4,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 9.8,
+              "vent_max_kmh": 20,
+              "weather_code": 63,
+              "description": "pluie"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 12.6,
-              "temperature_max": 14.4,
-              "probabilite_pluie_pct": 63,
-              "precipitation_mm": 1.6,
-              "vent_max_kmh": 20,
-              "weather_code": 53,
-              "description": "bruine"
+              "temperature_min": 12.8,
+              "temperature_max": 15.2,
+              "probabilite_pluie_pct": 78,
+              "precipitation_mm": 4.2,
+              "vent_max_kmh": 26,
+              "weather_code": 63,
+              "description": "pluie"
             },
             {
               "label": "Soir",
-              "temperature_min": 14.0,
-              "temperature_max": 14.6,
-              "probabilite_pluie_pct": 88,
-              "precipitation_mm": 6.5,
-              "vent_max_kmh": 26,
+              "temperature_min": 10.7,
+              "temperature_max": 12.7,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 11.0,
+              "vent_max_kmh": 9,
               "weather_code": 63,
               "description": "pluie"
             }
           ],
-          "alertes": []
+          "alertes": [
+            "Pluie abondante (25 mm sur la journée)"
+          ]
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 9.7,
-          "temperature_max": 12.6,
-          "temperature_min": 8.0,
-          "precipitation_mm": 7.6,
-          "probabilite_pluie_pct": 80,
-          "vent_kmh": 4.8,
-          "vent_max_kmh": 9.9,
-          "rafales_max_kmh": 17.6,
-          "weather_code": 61,
-          "description": "pluie légère",
+          "temperature_actuelle": 10.6,
+          "temperature_max": 11.9,
+          "temperature_min": 7.9,
+          "precipitation_mm": 23.0,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 9.2,
+          "vent_max_kmh": 13.0,
+          "rafales_max_kmh": 22.7,
+          "weather_code": 63,
+          "description": "pluie",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 9.7,
-              "temperature_max": 12.5,
-              "probabilite_pluie_pct": 3,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 3,
-              "description": "couvert"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 11.4,
-              "temperature_max": 12.5,
-              "probabilite_pluie_pct": 60,
-              "precipitation_mm": 1.4,
-              "vent_max_kmh": 9,
-              "weather_code": 61,
-              "description": "pluie légère"
-            },
-            {
-              "label": "Soir",
-              "temperature_min": 11.1,
-              "temperature_max": 11.4,
-              "probabilite_pluie_pct": 80,
-              "precipitation_mm": 6.2,
-              "vent_max_kmh": 10,
-              "weather_code": 61,
-              "description": "pluie légère"
-            }
-          ],
-          "alertes": []
-        },
-        {
-          "ville": "Grasse",
-          "temperature_actuelle": 9.4,
-          "temperature_max": 11.7,
-          "temperature_min": 8.8,
-          "precipitation_mm": 7.2,
-          "probabilite_pluie_pct": 85,
-          "vent_kmh": 5.1,
-          "vent_max_kmh": 10.2,
-          "rafales_max_kmh": 18.7,
-          "weather_code": 61,
-          "description": "pluie légère",
-          "periodes": [
-            {
-              "label": "Matin",
-              "temperature_min": 9.2,
-              "temperature_max": 11.2,
-              "probabilite_pluie_pct": 3,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 10,
-              "weather_code": 3,
-              "description": "couvert"
+              "temperature_min": 10.2,
+              "temperature_max": 10.6,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 10.1,
+              "vent_max_kmh": 13,
+              "weather_code": 63,
+              "description": "pluie"
             },
             {
               "label": "Après-midi",
               "temperature_min": 10.5,
-              "temperature_max": 11.7,
-              "probabilite_pluie_pct": 58,
-              "precipitation_mm": 0.9,
-              "vent_max_kmh": 8,
+              "temperature_max": 11.9,
+              "probabilite_pluie_pct": 75,
+              "precipitation_mm": 0.3,
+              "vent_max_kmh": 5,
               "weather_code": 3,
               "description": "couvert"
             },
             {
               "label": "Soir",
-              "temperature_min": 10.1,
-              "temperature_max": 10.7,
-              "probabilite_pluie_pct": 85,
-              "precipitation_mm": 6.3,
-              "vent_max_kmh": 10,
-              "weather_code": 61,
-              "description": "pluie légère"
+              "temperature_min": 9.0,
+              "temperature_max": 10.1,
+              "probabilite_pluie_pct": 95,
+              "precipitation_mm": 12.6,
+              "vent_max_kmh": 5,
+              "weather_code": 63,
+              "description": "pluie"
             }
           ],
-          "alertes": []
+          "alertes": [
+            "Pluie abondante (23 mm sur la journée)"
+          ]
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 9.8,
+          "temperature_max": 11.2,
+          "temperature_min": 7.0,
+          "precipitation_mm": 22.8,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 8.6,
+          "vent_max_kmh": 15.3,
+          "rafales_max_kmh": 26.3,
+          "weather_code": 63,
+          "description": "pluie",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.3,
+              "temperature_max": 9.8,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 9.3,
+              "vent_max_kmh": 11,
+              "weather_code": 63,
+              "description": "pluie"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 9.6,
+              "temperature_max": 11.2,
+              "probabilite_pluie_pct": 93,
+              "precipitation_mm": 0.2,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.6,
+              "temperature_max": 9.1,
+              "probabilite_pluie_pct": 98,
+              "precipitation_mm": 13.3,
+              "vent_max_kmh": 7,
+              "weather_code": 63,
+              "description": "pluie"
+            }
+          ],
+          "alertes": [
+            "Pluie abondante (23 mm sur la journée)"
+          ]
         }
       ],
       "temperature_max_zone": 15.2,
-      "temperature_min_zone": 8.0,
-      "probabilite_pluie_max_pct": 90,
-      "vent_max_kmh": 29.0,
-      "description_dominante": "pluie",
+      "temperature_min_zone": 7.0,
+      "probabilite_pluie_max_pct": 100,
+      "vent_max_kmh": 35.3,
+      "description_dominante": "forte pluie",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 9.2,
-          "temperature_max": 14.2,
-          "probabilite_pluie_pct": 40,
-          "precipitation_mm": 1.0,
-          "vent_max_kmh": 15,
-          "weather_code": 3,
-          "description": "couvert"
+          "temperature_min": 9.3,
+          "temperature_max": 12.4,
+          "probabilite_pluie_pct": 100,
+          "precipitation_mm": 19.1,
+          "vent_max_kmh": 20,
+          "weather_code": 65,
+          "description": "forte pluie"
         },
         {
           "label": "Après-midi",
-          "temperature_min": 10.5,
-          "temperature_max": 14.9,
-          "probabilite_pluie_pct": 73,
-          "precipitation_mm": 1.6,
+          "temperature_min": 9.6,
+          "temperature_max": 15.2,
+          "probabilite_pluie_pct": 93,
+          "precipitation_mm": 4.2,
           "vent_max_kmh": 26,
-          "weather_code": 61,
-          "description": "pluie légère"
+          "weather_code": 63,
+          "description": "pluie"
         },
         {
           "label": "Soir",
-          "temperature_min": 10.1,
-          "temperature_max": 15.2,
-          "probabilite_pluie_pct": 90,
-          "precipitation_mm": 6.5,
-          "vent_max_kmh": 29,
+          "temperature_min": 7.6,
+          "temperature_max": 12.8,
+          "probabilite_pluie_pct": 100,
+          "precipitation_mm": 13.3,
+          "vent_max_kmh": 11,
           "weather_code": 63,
           "description": "pluie"
         }
       ],
-      "alertes": [],
-      "resume": "Couvert le matin, pluie légère l'après-midi, pluie le soir, de 8° à 15°."
+      "alertes": [
+        "Rafales jusqu'à 62 km/h",
+        "Pluie abondante (33 mm sur la journée)",
+        "Pluie abondante (25 mm sur la journée)",
+        "Pluie abondante (23 mm sur la journée)"
+      ],
+      "resume": "Forte pluie le matin, pluie l'après-midi, pluie le soir, de 7° à 15°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "Jane Eyre",
-      "auteur": "Charlotte Brontë",
-      "annee": 1847,
+      "oeuvre": "The Great Gatsby",
+      "auteur": "F. Scott Fitzgerald",
+      "annee": 1925,
       "segments": [
         {
-          "t": "There was no possibility of taking a walk that day. We had been wandering",
-          "g": "errer"
+          "t": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind",
+          "g": "ruminer"
         },
         {
-          "t": ", indeed, in the leafless",
-          "g": "dépouillé de ses feuilles"
+          "t": " ever since. \"Whenever",
+          "g": "chaque fois que"
         },
         {
-          "t": " shrubbery",
-          "g": "bosquet d'arbustes"
+          "t": " you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages",
+          "g": "privilèges"
         },
         {
-          "t": " an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further out-door exercise was now out of the question",
-          "g": "hors de question"
+          "t": " that you've had.\" He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more",
+          "g": "bien davantage"
         },
         {
-          "t": ". I was glad of it: I never liked long walks, especially on chilly",
-          "g": "frisquets"
+          "t": " than that. In consequence",
+          "g": "par conséquent"
         },
         {
-          "t": " afternoons: dreadful",
-          "g": "pénible, affreux"
+          "t": ", I'm inclined",
+          "g": "enclin"
         },
         {
-          "t": " to me was the coming home in the raw",
-          "g": "humide et glacial"
+          "t": " to reserve all judgments",
+          "g": "suspendre tout jugement"
         },
         {
-          "t": " twilight",
-          "g": "le crépuscule"
+          "t": ", a habit that has opened up many curious natures to me and also made me the victim of not a few",
+          "g": "pas mal de"
         },
         {
-          "t": ", with nipped",
-          "g": "gelés"
+          "t": " veteran bores",
+          "g": "vieux raseurs"
         },
         {
-          "t": " fingers and toes, and a heart saddened by the chidings",
-          "g": "les réprimandes"
-        },
-        {
-          "t": " of Bessie, the nurse, and humbled",
-          "g": "humiliée"
-        },
-        {
-          "t": " by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed.",
+          "t": ".",
           "g": null
         }
       ],
-      "texte_glose": "There was no possibility of taking a walk that day. We had been wandering (= errer), indeed, in the leafless (= dépouillé de ses feuilles) shrubbery (= bosquet d'arbustes) an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further out-door exercise was now out of the question (= hors de question). I was glad of it: I never liked long walks, especially on chilly (= frisquets) afternoons: dreadful (= pénible, affreux) to me was the coming home in the raw (= humide et glacial) twilight (= le crépuscule), with nipped (= gelés) fingers and toes, and a heart saddened by the chidings (= les réprimandes) of Bessie, the nurse, and humbled (= humiliée) by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed."
+      "texte_glose": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind (= ruminer) ever since. \"Whenever (= chaque fois que) you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages (= privilèges) that you've had.\" He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more (= bien davantage) than that. In consequence (= par conséquent), I'm inclined (= enclin) to reserve all judgments (= suspendre tout jugement), a habit that has opened up many curious natures to me and also made me the victim of not a few (= pas mal de) veteran bores (= vieux raseurs)."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Marine Le Pen peut-elle être écartée de la présidentielle 2027 ? Les scénarios qui attendent la candidate après la décision de la Cour de cassation."
+      "resume_1_phrase": "À la une : Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -571,9 +574,9 @@
       },
       "marches": {
         "genere_par_llm": true,
-        "provider": "mistral",
+        "provider": "groq",
         "erreur": null,
-        "essais_echoues": 2
+        "essais_echoues": 1
       },
       "science_a": {
         "genere_par_llm": true,
@@ -616,5 +619,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-17T06:10:39.430510+01:00"
+  "debut_run": "2026-12-18T06:11:04.342630+01:00"
 }
