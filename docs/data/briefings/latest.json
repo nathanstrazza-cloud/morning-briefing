@@ -1,33 +1,12 @@
 {
-  "date": "2026-12-18",
-  "derniere_mise_a_jour": "2026-12-18T06:14:39.712848+01:00",
+  "date": "2026-12-21",
+  "derniere_mise_a_jour": "2026-12-21T06:13:59.119248+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
-          "resume": "En déplacement en Moselle, jeudi 17 décembre, dans un lieu hautement symbolique pour la gauche, le candidat du Parti socialiste et de Place publique a réaffirmé sa volonté de relancer l’industrie française. Avant de tenir, vendredi, une conférence de presse commune avec Bernard Cazeneuve pour acter leur rapprochement.",
-          "pourquoi_important": "Le candidat réaffirme son engagement pour relancer l’industrie française, enjeu économique majeur.",
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde",
-            "Libération"
-          ]
-        },
-        {
-          "titre": "Manifestations du 19 décembre : « Une déclaration de guerre »… Les gilets jaunes dénoncent l’interdiction de défiler",
-          "resume": "Les gilets jaunes ont dénoncé jeudi une « déclaration de guerre » du préfet de police après l’interdiction de leur défilé contre la vie chère prévu samedi à Paris. Ils se sont associés au recours déposé par la CGT",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "20 Minutes"
-          ]
-        },
-        {
-          "titre": "Présidentielle 2027 : les anciens insoumis de l’Après appellent à voter Mélenchon",
-          "resume": "Le mouvement des «purgés» de LFI en 2024 a voté à 67 % en faveur d’un soutien au leader insoumis. Les ex-députés avaient essayé fin novembre de proposer une coalition avec leur ancien parti, sans succès.",
+          "titre": "Mobilisation contre la vie chère, heurts en Israël, projet d’attentat déjoué en France… L’actu de ce week-end des 19 et 20 décembre",
+          "resume": "La rédaction de «Libération» récapitule les principales actualités du week-end.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -36,8 +15,18 @@
           ]
         },
         {
-          "titre": "Course à la présidentielle, pourvoi en cassation, décision du Conseil constitutionnel… Notre journaliste a répondu à vos questions sur les prochaines étapes pour Marine Le Pen",
-          "resume": "Le pourvoi formé par Marine Le Pen contre sa condamnation en appel dans l'affaire des assistants d'eurodéputés du FN sera bien examiné le 4 mars, car la Cour de cassation n'a pas transmis de question prioritaire de constitutionnalité au Conseil constitutionnel. Au lendemain de cette décision, franceinfo a organisé un échange sur le sujet avec ses internautes.",
+          "titre": "Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise",
+          "resume": "Le ministre de l’Intérieur Laurent Nuñez, a confirmé ce dimanche 20 décembre sur France Inter que deux suspects avaient été mis en examen le 21 novembre. Selon «le Monde», ils auraient planifié une action violente avec «plusieurs cibles».",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "La décision sur les dates de l'élection présidentielle \"sera prise dans les jours qui viennent\", selon Laurent Nuñez",
+          "resume": "\"Il y a une majorité\" de partis politiques qui veulent avancer d'une semaine les dates du scrutin, dont le premier tour est fixé au 18 avril et le second au 2 mai, a précisé dimanche le ministre de l'Intérieur.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -46,8 +35,18 @@
           ]
         },
         {
-          "titre": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
-          "resume": "Malgré sa chute dans les sondages, les doutes sur sa campagne, et la dynamique Lisnard, le candidat Horizons conserve sa stratégie. Ses proches croient en une trajectoire à la Chirac en 1995.",
+          "titre": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
+          "resume": "\"Pour l'un d’entre eux, il y a des références à l’ultradroite, voire au nazisme\", a précisé le ministre de l'Intérieur.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "La présidentielle au menu de Noël : «En famille, il faut discuter de tout, tout en recadrant Tonton s’il dépasse les bornes»",
+          "resume": "Auteurs d’une bande dessinée sur le sujet, l’historien Marc Lazar et le dessinateur Mikko expliquent que les discussions politiques des 24 et 25 décembre sont une tradition française et en quoi elles seront particulières cette année à l’approche de la présidentielle.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -58,85 +57,91 @@
       ],
       "monde": [
         {
-          "titre": "Attentat antisémite de Sydney : un raté dans le port d’armes octroyé à l’un des auteurs, selon l’enquête",
-          "resume": "Elle appelle à renforcer la sécurité des institutions juives et alerte sur la menace persistante envers la communauté juive.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde International",
-            "Le Monde"
-          ]
-        },
-        {
-          "titre": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump",
-          "resume": "Cette mesure vise à accroître la transparence sur les activités du prédateur sexuel.",
+          "titre": "Guerre en Ukraine : en Crimée, la circulation toujours suspendue sur le pont de Kertch, visé par des bombardements ukrainiens",
+          "resume": "La circulation sur le pont de Kertch, inauguré en 2018, reste suspendue après des bombardements ukrainiens. Seuls les trains circulaient encore depuis les attaques de novembre.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "France Info",
-            "Libération",
-            "20 Minutes",
             "Le Monde International"
           ]
         },
         {
-          "titre": "Guerre en Ukraine : Kiev s’apprête à franchir une nouvelle étape du processus d’adhésion à l’UE",
-          "resume": "L’Ukraine prépare une avancée significative dans son processus d’adhésion à l’Union européenne, selon des informations rapportées.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "20 Minutes"
-          ]
-        },
-        {
-          "titre": "Guerre en Ukraine : Poutine tente de rassurer les Européens sur ses intentions",
-          "resume": "Le Kremlin a affirmé que la Russie n’avait pas l’intention d’attaquer d’autres pays, tout en soulignant que la Biélorussie appelait à la paix.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "20 Minutes"
-          ]
-        },
-        {
-          "titre": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-          "resume": "L’Iran utilise des milliards de dollars en or pour contourner les sanctions américaines, via sa banque centrale, des financiers militaires et des entreprises liées au guide suprême.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "New York Times World"
-          ]
-        },
-        {
-          "titre": "How the Ebola Response Collapsed in This Congolese Town",
-          "resume": "La réponse à l’épidémie d’Ebola dans la ville congolaise de Bafwasende s’est effondrée après l’assassinat d’une infirmière et l’incendie d’un centre de traitement. Les travailleurs humanitaires et le personnel médical ont quitté la zone, et les patients suspects sont désormais rejetés, risquant une propagation vers Kinshasa.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "New York Times World"
-          ]
-        },
-        {
-          "titre": "Etats-Unis : « Ce serait super »… Trump mise encore sur le duo Vance et Rubio pour la présidentielle 2028",
-          "resume": "Donald Trump a évoqué, jeudi, une candidature commune de J.D. Vance et Marco Rubio à la présidentielle américaine de 2028 sans préciser lequel des deux il souhaiterait voir lui succéder",
+          "titre": "Au Soudan, des attaques de drones font des dizaines de morts, dont des enfants, dans un camp de déplacés du Darfour",
+          "resume": "Des attaques de drones ont tué des dizaines de civils, dont des enfants, dans un camp de déplacés du Darfour. Selon l’ONU, 75 % des civils tués cette année l’ont été par des drones.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "20 Minutes",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "El Niño en Équateur : à San Vicente, des inondations meurtrières emportent le cimetière",
+          "resume": "Des inondations liées à El Niño ont causé 19 morts et un disparu à San Vicente, emportant maisons, véhicules et le cimetière. Le bilan national s’élève à 85 morts depuis août.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "En Israël, le chef de la diplomatie française, Jean-Noël Barrot, et Yaïr Lapid, son homologue, amorcent le rapprochement des deux pays",
+          "resume": "Jean-Noël Barrot a condamné la progression de la colonisation en Cisjordanie lors d’une rencontre avec Yaïr Lapid à Jérusalem.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération",
+            "France 24 International",
+            "Le Monde International",
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
+          "resume": "Attendu, lundi, auprès du contingent français de la Force intérimaire des Nations unies au Liban, qui prépare son retrait, le président de la République s’est beaucoup investi dans le pays. Mais depuis sa visite triomphale d’août 2020, deux jours après l’explosion du port de Beyrouth, le poids de la France au pays du Cèdre a beaucoup décliné.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "Le Monde",
+            "France 24 International",
+            "France Info",
+            "20 Minutes"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, Présidentielle 2027 : nos invités nous livrent leurs pronostics",
+          "resume": "Pour la dernière émission de l'année, on fait le point sur les derniers sondages, on revient sur les temps forts politiques de 2026 et on se risque à quelques pronostics pour 2027 ! Avec Damien Lecomte, docteur en Science politique, et Anthony Berthelier du HuffPost.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
             "France 24 International"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Selon France 24 International, Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs",
-          "resume": "Un an après l'attentat antisémite qui a fait 16 morts à Bondi Beach, près de Sydney, la commission d'enquête australienne a pointé vendredi un raté de la police locale dans l'octroi d'un permis de port d'armes à l'un des tireurs. Tout en dédouanant les services de renseignement, le rapport alerte sur la persistance de la menace pesant sur la communauté juive.",
+          "titre": "Selon New York Times World, How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+          "resume": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "New York Times World"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, Laurent Nuñez confirme un projet d’attentat déjoué visant des politiques et des médias",
+          "resume": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués pour association de malfaiteurs terroriste, a indiqué dimanche le Pnat. Suspectés d'avoir préparé des actions violentes visant notamment des médias et des personnalités politiques, dont La France insoumise, ils appartiendraient à la mouvance du \"nihilisme violent\", selon Laurent Nuñez.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -152,32 +157,27 @@
       "mouvements_notables": [
         {
           "nom": "S&P 500",
-          "variation_pct": 3.19,
+          "variation_pct": 1.46,
           "explication": null
         },
         {
           "nom": "Nasdaq",
-          "variation_pct": 4.14,
+          "variation_pct": 1.92,
           "explication": null
         },
         {
           "nom": "DAX",
-          "variation_pct": 1.42,
+          "variation_pct": 1.15,
           "explication": null
         },
         {
           "nom": "Euro Stoxx 50",
-          "variation_pct": 1.72,
+          "variation_pct": 1.15,
           "explication": null
         },
         {
           "nom": "Pétrole (Brent)",
-          "variation_pct": 1.47,
-          "explication": null
-        },
-        {
-          "nom": "Or",
-          "variation_pct": -1.19,
+          "variation_pct": -1.86,
           "explication": null
         }
       ]
@@ -185,376 +185,353 @@
     "sport": {
       "items": [
         {
-          "sport": "athlétisme",
-          "texte": "Julia Cherot, 5e du 800 m aux Championnats de France 2026, a annoncé être atteinte d’un lymphome B de haut grade, un cancer du système immunitaire, et met sa carrière en pause."
+          "sport": "football",
+          "texte": "Les 32es de finale de Coupe de France ont établi un record de buts inscrits à ce stade de la compétition depuis 1989-1990."
         },
         {
           "sport": "football",
-          "texte": "Monaco a terminé premier de la phase de ligue de la Ligue Conférence après une victoire 6-0 contre Lincoln Red Imps, se qualifiant directement pour les huitièmes de finale."
+          "texte": "Le gardien slovaque de l'OL, Dominik Greif, a détourné le troisième tir au but de Nancy (2-2, 4-1 aux tirs au but) en 32es de finale de Coupe de France et estime que le bilan à mi-saison du club est satisfaisant malgré de nombreuses blessures."
         },
         {
           "sport": "football",
-          "texte": "Alessia Russo a inscrit un triplé alors qu’Arsenal a battu Inter Milan en Italie, mais l’équipe doit encore se contenter d’une place dans les barrages de la Women's Champions League."
-        },
-        {
-          "sport": "football",
-          "texte": "Chelsea a battu OH Leuven 4-0 grâce aux buts de Nelly Las et Lola Brown, se qualifiant pour les quarts de finale de la Women's Champions League."
-        },
-        {
-          "sport": "cyclisme",
-          "texte": "Tim Merlier participera à cinq cyclo‑cross cet hiver, dont le Championnat de Belgique le 10 janvier et Diegem le 30 décembre, aux côtés de Wout Van Aert."
-        },
-        {
-          "sport": "tennis",
-          "texte": "Selon Front Office Sports, la WTA a licencié une vingtaine de personnes après la fin, il y a un an, de son contrat avec l’Arabie saoudite pour les Finales WTA."
-        },
-        {
-          "sport": "autres",
-          "texte": "Netflix a obtenu les droits de diffusion aux États-Unis pour les Coupes du monde masculines 2030 et 2034."
+          "texte": "Estéban Lepaul a inscrit un triplé pour Rennes (6-0) contre Sablé-sur-Sarthe et Amine Gouiri a marqué un doublé pour l'OM (5-0) contre Castanet en 32es de finale de Coupe de France."
         },
         {
           "sport": "basketball",
-          "texte": "Tyrese Haliburton, revenu après une année d’absence, s’est de nouveau blessé à l’ischio‑jambier gauche."
+          "texte": "Les assistants coaches des New York Knicks, champions NBA en juin, ont reçu leur bague deux mois après les joueurs et l'entraîneur Mike Brown."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Zaccharie Risacher a inscrit 15 points à 7/10 aux tirs lors de la victoire de Dallas (128-107) contre Chicago, tandis que Moussa Diabaté et Tidjane Salaün ont perdu en prolongation face aux Trail Blazers (119-108)."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Castres, dernier du Top 14 avant la 12e journée, a battu La Rochelle (12-25) et doublé au classement, tandis que Perpignan a été battu à Bayonne (68-27) et Vannes a perdu contre le Racing (44-34)."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Le sacre européen des handballeuses françaises, des surprises en Coupe de France et Pau devenu nouveau leader du Top 14 sont rappelés dans le récapitulatif sport du week‑end."
+        },
+        {
+          "sport": "rugby",
+          "texte": "La Section paloise a remporté le match contre l'UBB à Bordeaux (7-30) avec un bonus offensif, se plaçant en tête du Top 14."
         }
       ],
       "rien_a_signaler": false,
       "prochains_matchs": [
         {
-          "affiche": "Denver Nuggets – Los Angeles Lakers",
+          "affiche": "Brest – Marseille",
+          "competition": "Ligue 1",
+          "date_iso": "2027-01-02T16:00:00+00:00",
+          "date_texte": "samedi 2 janvier à 17h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Los Angeles Lakers – Denver Nuggets",
           "competition": "NBA",
-          "date_iso": "2026-12-20T02:00:00+00:00",
-          "date_texte": "dimanche 20 décembre à 3h00",
+          "date_iso": "2026-12-24T03:00:00+00:00",
+          "date_texte": "jeudi 24 décembre à 4h00",
           "sport": "basketball"
         }
       ]
     },
     "science": {
-      "mode": "decouverte",
-      "titre": "Une initiative inédite pour accélérer la recherche en biologie moléculaire grâce à l’IA",
-      "contenu_markdown": "La société Anthropic, spécialisée dans l’intelligence artificielle, a annoncé le 17 décembre 2026 la publication de **270 hypothèses** (appelées *« conjectures »*) générées par ses modèles. Ces propositions concernent des pistes potentielles en **biologie moléculaire**, fondées sur des analyses computationnelles mais **non encore validées expérimentalement**.\n\nPour encourager leur vérification, Anthropic propose un financement total de **100 millions de dollars** : chaque chercheur ou équipe dont les travaux confirmeront ou infirmeront une de ces hypothèses recevra **120 000 dollars** en cash, complétés par **100 000 dollars** en crédits pour utiliser les outils d’IA de l’entreprise. Cette démarche vise à combler l’écart entre les prédictions algorithmiques et les preuves expérimentales, un défi récurrent en sciences biologiques.\n\n**Pourquoi cette initiative est-elle importante ?**\nLes conjectures générées par IA pourraient révéler des mécanismes biologiques inédits, comme des interactions entre molécules ou des processus cellulaires mal compris. Cependant, leur validité dépendra des **expériences en laboratoire**, étape indispensable pour distinguer les prédictions fiables des erreurs algorithmiques. Les détails des hypothèses et les critères de sélection des projets financés sont à consulter dans les publications d’Anthropic et les articles sources.\n\n**Ce qui reste incertain**\n- Les **méthodes expérimentales** retenues pour tester ces hypothèses, qui varieront selon les équipes.\n- L’impact réel de cette initiative sur les découvertes concrètes, qui ne pourra être évalué qu’après plusieurs années de recherche.\n\nCette approche hybride, mêlant intelligence artificielle et travail expérimental, illustre une nouvelle façon de collaborer entre informatique et sciences de la vie. Les résultats, une fois publiés, pourraient ouvrir des perspectives en médecine, en biochimie ou en biotechnologie.\n\n## Sources\n- Le Monde Sciences — https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html\n- Nature News — https://www.nature.com/articles/d41586-026-04156-y\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Supraconductivité\n\n## Introduction\nLa supraconductivité est un phénomène physique fascinant où certains matériaux perdent toute résistance électrique et expulsent les champs magnétiques lorsqu’ils sont refroidis à des températures extrêmement basses. Aujourd’hui, deux grandes familles de supraconducteurs coexistent : les *supraconducteurs conventionnels*, expliqués par la théorie BCS, et les *supraconducteurs non conventionnels*, dont les mécanismes restent partiellement mystérieux.\n\n## Pourquoi le sujet est important\nLa supraconductivité représente un enjeu scientifique et industriel majeur. En éliminant les pertes d’énergie liées à la résistance électrique, elle permettrait de révolutionner les réseaux de distribution d’électricité, les systèmes de stockage d’énergie, ou encore les aimants ultra-puissants utilisés en médecine (comme ceux des IRM). Par ailleurs, la compréhension de ce phénomène interroge les lois fondamentales de la physique quantique, notamment la façon dont les électrons, normalement répulsifs, forment des paires cohérentes à basse température. Enfin, les *supraconducteurs à haute température critique* (comme les cuprates, découverts en 1986), bien que fonctionnant toujours à des températures cryogéniques, offrent des perspectives pour des technologies plus accessibles que les supraconducteurs classiques.\n\n## Explication du phénomène\nLa supraconductivité repose sur deux propriétés distinctes mais liées :\n1. **L’absence de résistance électrique** : Dans un matériau supraconducteur, les électrons libres ne subissent plus de collisions avec le réseau cristallin, permettant un courant électrique permanent sans dissipation d’énergie.\n2. **L’effet Meissner** : Le matériau expulse les champs magnétiques appliqués, créant une sorte de bouclier magnétique parfait. Ces deux effets disparaissent au-dessus d’une *température critique* (Tc), caractéristique de chaque matériau.\n\nAu niveau microscopique, ces propriétés s’expliquent par la formation de *paires de Cooper* : sous l’effet des basses températures, des électrons, normalement isolés, s’associent par paires grâce à des interactions médiées par les vibrations du réseau atomique (dans les supraconducteurs conventionnels). Ces paires, bien que chargées négativement, se comportent comme des particules sans charge nette (bosons), ce qui leur permet de se condenser dans un même état quantique, formant un *superfluide électronique*.\n\n## Fonctionnement / mécanismes\nLe mécanisme de la supraconductivité conventionnelle repose sur trois étapes clés :\n1. **L’appariement des électrons** : À basse température, les électrons attirent indirectement des ions du réseau cristallin, déformant localement la structure atomique. Cette déformation attire à son tour d’autres électrons, formant des paires liées (les paires de Cooper). Ce processus, bien que faible, domine à très basse température.\n2. **La condensation de Bose-Einstein** : Les paires de Cooper, qui se comportent comme des bosons, occupent le même état quantique, créant un état cohérent à l’échelle macroscopique. Cet état est extrêmement stable et permet un transport d’électricité sans perte.\n3. **L’expulsion du magnétisme** : Tout champ magnétique appliqué est repoussé du supraconducteur, car les courants de surface génèrent un champ opposé. Ce phénomène, appelé effet Meissner, est une conséquence directe de la cohérence quantique des paires de Cooper.\n\nPour les *supraconducteurs non conventionnels* (comme les cuprates), le mécanisme diffère : les paires d’électrons ne s’associent pas par échange de phonons (vibrations du réseau), mais possiblement via d’autres interactions, telles que des fluctuations de spin ou des effets électroniques complexes. Ces matériaux, bien que fonctionnant à des températures légèrement plus élevées (jusqu’à −140 °C pour les cuprates), défient encore une explication théorique unifiée. Leur étude reste un domaine actif de recherche, avec des pistes comme la théorie des fluctuations de spin, qui pourrait aussi expliquer la supraconductivité dans d’autres classes de matériaux, comme certains supraconducteurs à base de fer.\n\n## Données et résultats scientifiques\n\nCette observation, réalisée le 8 avril 1911, constitue le premier résultat quantitatif de la supraconductivité.  \n\nDans les matériaux dits « conventionnels », les températures critiques restent très proches du zéro absolu, typiquement de l’ordre de quelques kelvins.  \n\nLes cuprates, découverts en 1986, affichent des températures critiques nettement supérieures, atteignant un maximum de **133 K** (‑140 °C). Certaines de ces phases restent supraconductrices au-dessus de la température de liquéfaction de l’azote (77 K, soit ‑196 °C).  \n\nCes valeurs numériques sont tirées directement des descriptions historiques et descriptives de la supraconductivité. Les détails chiffrés plus fins (largeurs de transition, champs critiques, etc.) sont à consulter dans les publications scientifiques spécialisées.\n\n## Ce que les scientifiques savent\n\n- **Mécanisme des supraconducteurs conventionnels** : les électrons libres forment des paires liées, appelées paires de Cooper. Bien que les électrons soient des fermions, les paires se comportent comme des bosons de spin nul, se condensant dans un même état quantique et créant un « superfluide » de paires qui circule sans résistance.  \n\n- **Effet Meissner** : dans l’état supraconducteur, le champ magnétique est expulsé du volume du matériau, ce qui distingue la supraconductivité d’un simple conducteur idéal.  \n\n- **Superfluidité** : le phénomène d’écoulement sans friction observé dans certains liquides quantiques (par exemple l’hélium‑3) est analogue à la circulation sans résistance des paires de Cooper dans un solide.  \n\n- **Classification** : on distingue les supraconducteurs conventionnels, dont le comportement est expliqué par la théorie BCS (Bardeen‑Cooper‑Schrieffer), et les supraconducteurs non conventionnels, dont les cuprates et certains composés à base de fer ne sont pas entièrement décrits par cette théorie.  \n\n- **Historique** : la découverte initiale par Heike Kamerlingh Onnes en 1911 a ouvert le champ d’étude de la matière à très basse température, conduisant à la reconnaissance du phénomène comme une nouvelle phase de la matière.\n\n## Ce qui reste incertain\n\n- **Supraconductivité non conventionnelle** : aucune théorie unique ne rend compte de façon satisfaisante les propriétés des cuprates et des matériaux à base de fer. La théorie des fluctuations de spin est l’une des approches les plus prometteuses, mais elle n’a pas encore obtenu de consensus parmi les physiciens.  \n\n- **Mécanisme d’appariement** : dans les matériaux non conventionnels, le processus qui conduit à la formation des paires d’électrons (ou d’entités analogues) n’est pas clairement identifié. Les échanges de fluctuations de spin sont proposés, mais la preuve expérimentale définitive fait encore défaut.  \n\n- **Limite supérieure de la température critique** : bien que les cuprates atteignent 133 K, aucune supraconductivité n’a été observée à des températures proches de celles de la surface terrestre. La recherche d’un matériau supraconducteur à température ambiante reste ouverte.\n\n## Limites et controverses éventuelles\n\n- **Portée des théories existantes** : la théorie BCS explique parfaitement les supraconducteurs conventionnels, mais son domaine d’application ne couvre pas les matériaux à haute température critique. Cette limitation alimente des débats sur la nécessité d’une nouvelle cadre théorique unifiant les deux classes.  \n\n- **Interprétation de l’effet Meissner** : si l’expulsion du champ magnétique est bien établie, les détails quantiques de la transition entre l’état normal et l’état supraconducteur, notamment la dynamique des vortex magnétiques dans les matériaux à champ critique élevé, restent sujets à discussion.  \n\n- **Applications pratiques** : bien que la supraconductivité permette le transport d’électricité sans perte, les exigences de refroidissement à des températures très basses constituent une contrainte technologique majeure. Le débat porte sur la viabilité économique des systèmes basés sur les supraconducteurs conventionnels versus les matériaux à haute température critique, dont les performances restent à optimiser.\n\n## Conclusion\n\nLa supraconductivité représente une phase de la matière où la résistance électrique disparaît et le champ magnétique est expulsé, grâce à la formation de paires d’électrons qui se comportent comme des bosons. Les expériences historiques ont établi des températures critiques précises pour les premiers matériaux étudiés, tandis que les découvertes ultérieures de cuprates ont montré que des températures nettement plus élevées sont possibles, bien que toujours loin des conditions ambiantes.  \n\nLes connaissances actuelles sont solides pour les supraconducteurs conventionnels, mais les matériaux non conventionnels, notamment ceux à haute température critique, posent encore de nombreuses questions ouvertes : mécanisme d’appariement, cadre théorique unificateur et perspectives d’applications à grande échelle. La recherche continue d’explorer ces incertitudes, avec l’espoir de dépasser les limites thermiques actuelles et de rendre la supraconductivité plus accessible aux technologies du futur.\n\n## Sources\n- Wikipédia (fr) — Supraconductivité — https://fr.wikipedia.org/wiki/Supraconductivit%C3%A9\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 4,
-      "nb_mots": 1623,
-      "matiere_source": "fine",
+      "mode": "approfondi",
+      "titre": "Volcans : formation, mécanismes et diversité des éruptions",
+      "contenu_markdown": "Un volcan est une structure géologique spectaculaire où le magma, un mélange de roches fondues, de gaz et de cristaux, remonte depuis les profondeurs de la Terre (ou d’un autre astre) pour atteindre la surface. Cette remontée donne lieu à des éruptions, qui peuvent libérer des coulées de lave, des projections de matériaux solides (comme les téphras) ou des panaches de gaz. Bien que les volcans soient souvent associés à des montagnes coniques, leur forme et leur activité varient considérablement selon leur histoire, leur localisation et la nature du magma qu’ils contiennent.\n\n## Pourquoi le sujet est important\n\nLes volcans jouent un rôle clé dans la dynamique de la Terre, mais ils représentent aussi un risque majeur pour les populations et les écosystèmes. Selon les données de la Smithsonian Institution, **1 432 volcans actifs** sont recensés sur Terre, dont environ **soixante par an** sont en éruption. Pourtant, cette estimation ne couvre pas l’ensemble des volcans sous-marins, bien plus nombreux et difficiles à surveiller. Entre **500 et 600 millions de personnes** vivent dans des zones exposées à ces phénomènes, soit **environ 10 % de l’humanité**. Comprendre leur fonctionnement permet non seulement d’anticiper les éruptions, mais aussi d’étudier leur impact sur le climat (comme les panaches de soufre qui influencent la température globale) ou leur rôle dans la formation des continents.\n\nLa **volcanologie** (ou vulcanologie) est la science qui étudie ces processus. Elle cherche à décrypter les mécanismes internes des volcans pour mieux prévenir les catastrophes, mais aussi pour exploiter les ressources géothermiques ou minérales qu’ils recèlent.\n\n---\n\n## Explication du phénomène : qu’est-ce qu’un volcan ?\n\nUn volcan se forme lorsque le magma, généré par la fusion partielle du **manteau terrestre** (et exceptionnellement de la croûte), trouve une faille ou une zone de faiblesse dans la croûte pour remonter vers la surface. Ce magma provient généralement de zones où la pression ou la température est suffisamment élevée pour faire fondre les roches, comme aux limites des plaques tectoniques ou au-dessus des points chauds (comme à Hawaï).\n\nÀ la surface, l’éruption peut prendre deux formes principales :\n- **Les éruptions effusives** : le magma, peu visqueux, s’écoule sous forme de lave fluide, formant des coulées qui peuvent s’étendre sur de longues distances. Ces éruptions sont souvent moins dangereuses pour les populations, mais destructrices pour les infrastructures.\n- **Les éruptions explosives** : le magma, riche en gaz et très visqueux, se fragmente en projections de téphras (cendres, lapilli, bombes volcaniques) et en panaches de gaz. J.-C., sont parmi les plus meurtrières en raison des nuées ardentes, des lahars (coulées de boue) et des retombées de cendres.\n\nLes matériaux émis lors d’une éruption s’accumulent avec le temps, construisant des édifices volcaniques de formes variées : cônes de scories, stratovolcans (comme le Fuji au Japon), ou encore caldeiras (dépressions formées après l’effondrement d’une chambre magmatique vidée).\n\n---\n\n## Fonctionnement : les mécanismes internes d’un volcan\n\nUn volcan est un système complexe composé de plusieurs éléments clés, dont le fonctionnement explique la diversité des éruptions.\n\n## La chambre magmatique\nSituée entre **10 et 50 kilomètres de profondeur** dans la lithosphère, cette cavité agit comme un réservoir où le magma se stocke et se différencie (les minéraux les plus denses se déposent, tandis que les gaz et les composants plus légers remontent). Lorsque la pression devient trop forte, le magma est propulsé vers la surface via une **cheminée volcanique principale**.\n\n## Les cheminées et fissures\n- La **cheminée principale** est le conduit central par lequel le magma atteint le cratère sommital (ou la caldeira).\n- Des **cheminées secondaires** peuvent se former sur les flancs du volcan, donnant naissance à des cônes parasites ou à des éruptions latérales.\n- Des **fissures** se créent parfois dans les flancs du volcan sous l’effet de son gonflement ou de son affaissement, permettant à la lave de s’échapper sur de grandes distances (éruptions fissurales, comme à Islande).\n\n## Le dégazage : un déclencheur majeur\nLe magma contient des gaz dissous (principalement de la **vapeur d’eau (50 à 90 %)**, du **dioxyde de carbone (5 à 25 %)** et du **dioxyde de soufre (3 à 25 %)**), ainsi que des composés comme le sulfure d’hydrogène ou le chlorure d’hydrogène. Lorsque le magma remonte, la pression diminue et ces gaz se libèrent brutalement, ce qui :\n- **Favorise la fragmentation** du magma en téphras (d’où l’explosivité).\n- **Augmente la pression** dans la cheminée, pouvant déclencher une éruption.\n- **Modifie la viscosité** du magma : plus il est riche en silice (comme les magmas andésitiques), plus il est épais et explosif.\n\n## Les types d’éruptions et leur lien avec la structure\nLa nature de l’éruption dépend de :\n- **La composition du magma** : les magmas basaltiques (pauvres en silice) donnent des laves fluides, tandis que les magmas rhyolitiques (riches en silice) sont très visqueux.\n- **La teneur en gaz** : un magma très gazeux explose plus facilement.\n- **La pression** : une obstruction dans la cheminée peut accumuler les gaz jusqu’à une rupture violente.\n\n## Données et résultats scientifiques\n\n- La Smithsonian Institution recense **1 432 volcans actifs** dans le monde.  \n- Environ **soixante volcans** sont en éruption chaque année.  \n- Entre **500 et 600 millions de personnes** vivent sous la menace d’une éruption volcanique.  \n- Cela représente **environ 10 % de la population humaine** exposée aux activités volcaniques.  \n\nCes chiffres proviennent des inventaires géologiques internationaux et sont régulièrement mis à jour à partir d’observations satellites, de relevés de terrain et de réseaux de surveillance sismique.  \n\n## Ce que les scientifiques savent\n\n- **Répartition et activité** : Les volcans actifs sont répartis le long des marges de plaques tectoniques et dans les zones de point chaud. La plupart des éruptions observées chaque année se produisent sur ces structures.  \n- **Mécanismes d’éruption** : Le dégazage du magma (vapeur d’eau, dioxyde de carbone, dioxyde de soufre) joue un rôle déterminant dans le déclenchement d’une éruption. Une forte pression de gaz dans un magma visqueux favorise les éruptions explosives, tandis qu’un magma plus fluide conduit à des éruptions effusives.  \n- **Structures internes** : Les volcans possèdent typiquement une chambre magmatique située entre **10 et 50 km** de profondeur, une cheminée volcanique, un cratère ou une caldeira en sommet, ainsi que des éventuelles cheminées secondaires et fissures latérales.  \n- **Classification** : Les volcans sont classés selon leur morphologie (conique, caldeira, etc.) et selon le type d’éruption (effusive ou explosive). Cette classification repose sur l’observation des dépôts de lave, de téphra et des structures volcaniques.  \n\n## Ce qui reste incertain\n\n- **Nombre exact de volcans sous‑marins** : Les recensements actuels ne tiennent pas compte de la majorité des volcans sous‑marins, qui sont difficiles d’accès. Leur nombre réel reste donc largement inconnu.  \n- **Prévision précise des éruptions** : Bien que le dégazage du magma soit identifié comme un facteur clé, la capacité à prévoir le moment exact d’une éruption, surtout pour les volcans à activité intermittente, demeure limitée.  \n- **Impact démographique futur** : Les estimations du nombre de personnes menacées (500‑600 millions) sont basées sur la répartition actuelle de la population. L’évolution démographique et l’urbanisation des zones volcaniques pourraient modifier ces chiffres, mais les projections précises sont incertaines.  \n\n## Limites et controverses éventuelles\n\n- **Classification des éruptions** : La distinction entre éruptions effusives et explosives est parfois floue, car un même volcan peut alterner entre les deux modes au cours de son histoire. Certains auteurs proposent des classifications plus nuancées, mais il n’existe pas de consensus universel.  \n- **Définition du « volcan actif »** : La notion d’activité varie selon les critères (éruptions récentes, activité sismique, dégazage). Cette variation peut entraîner des différences dans les comptes globaux des volcans actifs.  \n- **Évaluation du risque** : Les évaluations du danger volcanique reposent sur des modèles qui intègrent des incertitudes liées à la géométrie souterraine, à la composition du magma et aux interactions avec l’eau. Les limites de ces modèles sont reconnues, et les prévisions de zones à risque restent sujettes à révision.  \n\n## Conclusion\n\nLes connaissances actuelles permettent de dresser un tableau global des volcans actifs, de leurs structures internes et des processus qui déclenchent leurs éruptions. Les données chiffrées disponibles – nombre de volcans actifs, fréquence annuelle des éruptions, proportion de la population exposée – offrent une base solide pour la surveillance et la gestion du risque volcanique. Néanmoins, d’importantes incertitudes subsistent, notamment concernant les volcans sous‑marins, la prévision précise des éruptions et la classification détaillée des phénomènes volcaniques. La recherche continue d’affiner les modèles de dégazage, d’améliorer les réseaux de détection et d’élargir la cartographie des volcans invisibles, afin de réduire ces incertitudes et d’accroître la résilience des populations vivant à proximité des volcans.\n\n## Sources\n- Wikipédia (fr) — Volcan — https://fr.wikipedia.org/wiki/Volcan\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 2,
+      "nb_mots": 1470,
+      "sujet_id": "volcan",
+      "origine": "encyclopedie",
+      "matiere_source": "suffisante",
       "textes_sources_audit": [
         {
-          "source": "Le Monde Sciences",
-          "titre": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et offre jusqu’à 100 millions de dollars pour des chercheurs prêts à les tester",
-          "resume": "La start-up californienne a présenté, jeudi, 270 « conjectures », et prévoit d’attribuer aux chercheurs qui souhaitent les tester à une bourse de 120 000 dollars en numéraire, assortie de 100 000 dollars en crédits d’utilisation de son intelligence artificielle."
-        },
-        {
-          "source": "Nature News",
-          "titre": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
-          "resume": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04156-y Conjectures are AI-generated insights supported by computational evidence but not yet confirmed experimentally."
-        },
-        {
           "source": "Wikipédia (fr)",
-          "titre": "Supraconductivité",
-          "resume": "La supraconductivité, ou supraconduction, est un phénomène physique caractérisé par l'absence de résistance électrique et l'expulsion du champ magnétique — l'effet Meissner — à l'intérieur de certains matériaux dits supraconducteurs.\nLa supraconductivité découverte historiquement en premier, et que l'on nomme communément supraconductivité conventionnelle, se manifeste à des températures très basses, proches du zéro absolu (−273,15 °C). La supraconductivité permet notamment de transporter de l'électricité sans perte d'énergie. Ses applications potentielles sont stratégiques.\nDans les supraconducteurs conventionnels, des interactions complexes se produisent entre les atomes et les électrons libres et conduisent à l'apparition de paires liées d'électrons, appelées paires de Cooper. L'explication de la supraconductivité est intimement liée aux caractéristiques quantiques de la matière. Alors que les électrons sont des fermions, les paires d'électrons se comportent comme des bosons de spin égal à 0 nommé singulet, et sont « condensées » dans un seul état quantique, sous la forme d'un superfluide de paires de Cooper.\nUn effet similaire de la supraconductivité est la superfluidité, caractérisant un écoulement sans aucune résistance, c'est-à-dire qu'une petite perturbation que l'on soumet à ce type de liquide ne s'arrête jamais, de la même façon que les paires de Cooper se déplacent sans aucune résistance dans un supraconducteur.\nIl existe également d'autres classes de matériaux, collectivement appelés « supraconducteurs non conventionnels » (par opposition à la dénomination de supraconductivité conventionnelle), dont les propriétés ne sont pas expliquées par la théorie BCS. En particulier, la classe des cuprates (ou « supraconducteurs à haute température critique »), découverte en 1986, présente des propriétés supraconductrices à des températures bien plus élevées que les supraconducteurs conventionnels. Toutefois, ce que les physiciens nomment « haute température » reste extrêmement bas comparativement aux températures à la surface de la Terre (le maximum est 133 K, soit −140 °C), mais sont parfois au-dessus de la température de liquéfaction de l'azote en azote liquide à 77 K (−196 °C).\nBien que ce sujet soit, depuis le début des années 1990, l'un des plus étudiés de la physique du solide, en 2010 aucune théorie unique ne décrit de façon satisfaisante le phénomène de la supraconductivité non conventionnelle. La théorie des fluctuations de spin est une des plus prometteuses et permet de reproduire beaucoup des propriétés de l'hélium 3, des fermions lourds ainsi que des cuprates. Dans cette théorie, l'appariement se fait par échange de fluctuations de spin ; toutefois, aucun consensus n'est à ce jour établi. Cette théorie pourrait également permettre d'expliquer la supraconductivité des supraconducteurs à base de fer.\n\nHistorique\n\nLe phénomène est découvert en 1911 par le physicien néerlandais Heike Kamerlingh Onnes et son équipe composée de Gilles Holst, Cornelis Dorsman et Gerit Flim. Kamerlingh Onnes avait réussi à liquéfier pour la première fois de l'hélium en 1908, ce qui lui avait permis de mener des mesures physiques jusqu'à des températures de 1,5 K (−271,6 °C). Il avait alors entrepris un programme de mesures systématiques des propriétés de la matière à très basse température, en particulier la mesure de la résistance électrique des métaux. Le 8 avril 1911, l'équipe mesure que la résistivité électrique (ou résistance électrique) du mercure devient nulle en dessous d’une certaine température appelée température critique Tc, de l'ordre de 4,2 K pour le mercure. C'est la première observation d'un état supraconducteur, bien qu'à cette époque on pût le confondre avec un conducteur idéal. Une rumeur attribue le mérite de la découverte au seul Gilles Holst (un étudiant de K. Onnes), mais le cahier d'expérience découvert ensuite, écrit de la main même de Kamerlingh Onnes, montre que ce dernier était bien aux commandes de l'expérience ce jour-là, Gilles Holst mesurant la résistance électrique avec un pont de Wheatstone, Cornelis Dorsman et Gerit Flim s'occupant des aspects de cryogénie. Pour l'ensemble de son travail sur la liquéfaction de l'hélium et l'utilisation de l'hélium liquide, Kamerlingh Onnes reçoit le prix Nobel de physique en 1913."
+          "titre": "Volcan",
+          "resume": "Un volcan est une structure géologique qui résulte de la montée d'un magma puis de l'éruption de matériaux (gaz et lave) issus de ce magma, à la surface de la croûte terrestre ou d'un autre astre. Il peut être aérien ou sous-marin.\nLa Smithsonian Institution recense 1 432 volcans actifs dans le monde, dont une soixantaine en éruption chaque année. Mais cela ne tient pas compte de la plupart des volcans sous-marins qui ne sont pas accessibles à l'observation, qui sont plus nombreux. Un grand nombre a été mis en évidence ailleurs dans le système solaire.\nEntre 500 et 600 millions de personnes vivent sous la menace d'une éruption. Environ 10 % des humains sont menacés par les activités volcaniques. Pour prévenir ce risque naturel, il faut comprendre la formation des volcans et le mécanisme des éruptions. C'est le sujet de la volcanologie, également appelée « vulcanologie ».\nLe magma provient de la fusion partielle du manteau et exceptionnellement de la croûte terrestre. L'éruption peut se manifester, de manière plus ou moins combinée, par des émissions de lave, par des émanations ou des explosions de gaz, par des projections de téphras, par des phénomènes hydromagmatiques, etc. Les laves refroidies et les retombées de téphras constituent des roches éruptives qui peuvent s'accumuler et atteindre des milliers de mètres d'épaisseur, formant ainsi des montagnes ou des îles. Selon la nature des matériaux, le type d'éruption, la fréquence d'éruption et l'orogenèse, les volcans prennent des formes variées, la plus typique étant celle d'une montagne conique couronnée par un cratère ou une caldeira. La définition de ce qu'est un volcan a évolué au cours des derniers siècles en fonction de la connaissance que les géologues en avaient et de la représentation qu'ils pouvaient en donner.\nLes volcans sont souvent des édifices complexes qui ont été construits par une succession d'éruptions et qui, dans la même période, ont été partiellement démolis par des phénomènes d'explosion, d'érosion ou d'effondrement. Il est ainsi fréquent d'observer diverses structures superposées ou emboîtées.\nAu cours de l'histoire d'un volcan, les types d'éruptions peuvent varier, entre deux types opposés : \n\nles éruptions effusives, avec des coulées de laves fluides, qui sont en général les moins dangereuses ;\nles éruptions explosives, plus meurtrières.\nLes bases de données scientifiques classifient le plus souvent les volcans par leur morphologie et/ou leur structure. La classification par type d'éruption reste difficile même si elle peut apparaître chez quelques auteurs français.\n\nÉtymologie\nLe substantif masculin « volcan » est un emprunt à l'espagnol volcán, substantif masculin de même sens, issu, par l'intermédiaire de l'arabe burkān, du latin Vulcanus, nom de Vulcain, le dieu romain du feu, et de Vulcano, une des îles Éoliennes, archipel volcanique au large de la Sicile.\n\nCaractéristiques\n\nStructures et reliefs\n\nUn volcan est formé de différentes structures que l'on retrouve en général chez chacun d'eux :\n\nune chambre magmatique alimentée par du magma venant du manteau et jouant le rôle de réservoir et de lieu de différenciation du magma. Lorsque celle-ci se vide à la suite d'une éruption, le volcan peut s'affaisser et donner naissance à une caldeira. Les chambres magmatiques se trouvent entre dix et cinquante kilomètres de profondeur dans la lithosphère ;\nune cheminée volcanique qui est le lieu de transit privilégié du magma de la chambre magmatique vers la surface ;\nun cratère ou une caldeira sommitale où débouche la cheminée volcanique ;\nune ou plusieurs cheminées volcaniques secondaires partant de la chambre magmatique ou de la cheminée volcanique principale et débouchant en général sur les flancs du volcan, parfois à sa base ; elles peuvent donner naissance à de petits cônes volcaniques secondaires ;\ndes fissures latérales qui sont des fractures longitudinales dans le flanc du volcan provoquées par son gonflement ou son dégonflement ; elles peuvent permettre l'émission de lave sous la forme d'une éruption fissurale.\n\nMatériaux émis\nTous les volcans en activité émettent des gaz, mais pas toujours des matériaux solides (laves, tephra). C'est le cas du Dallol qui n'émet que des gaz chauds.\n\nGaz volcaniques\n\nLes gaz volcaniques sont principalement composés de :\n\nvapeur d'eau à teneur de 50 à 90 % ;\ndioxyde de carbone à teneur de 5 à 25 % ;\ndioxyde de soufre à teneur de 3 à 25 %.\nPuis viennent d'autres éléments volatils comme le monoxyde de carbone, le chlorure d'hydrogène, le dihydrogène, le sulfure d'hydrogène, etc. Le dégazage du magma en profondeur peut se traduire à la surface par la présence de fumerolles autour desquelles des cristaux, le plus souvent de soufre, peuvent se former.\nCes émissions proviennent d'un magma qui contient ces gaz dissous. Le dégazage des magmas qui progresse sous la surface du sol est un phénomène déterminant dans le déclenchement d'une éruption et dans le type éruptif. Le dégazage fait monter le magma le long de la cheminée volcanique, ce qui peut donner le caractère explosif et violent d'une éruption en présence d'un magma visqueux.\n\nTephras et laves"
         }
-      ],
-      "nb_mots_decouverte": 299,
-      "nb_mots_approfondi": 1317,
-      "sujet_id": "supraconductivite",
-      "origine": "encyclopedie"
+      ]
     },
     "citation": {
-      "texte": "Pour qu'on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir.",
-      "auteur": "Montesquieu",
-      "source": "De l'esprit des lois, livre XI, chapitre 4",
-      "annee": 1748
+      "texte": "Rien n'est donné. Tout est construit.",
+      "auteur": "Gaston Bachelard",
+      "source": "La Formation de l'esprit scientifique",
+      "annee": 1938
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 11.5,
-          "temperature_max": 15.2,
-          "temperature_min": 10.8,
-          "precipitation_mm": 33.3,
-          "probabilite_pluie_pct": 100,
-          "vent_kmh": 18.9,
-          "vent_max_kmh": 35.3,
-          "rafales_max_kmh": 62.3,
-          "weather_code": 65,
-          "description": "forte pluie",
+          "temperature_actuelle": 8.3,
+          "temperature_max": 14.4,
+          "temperature_min": 7.5,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 1.8,
+          "vent_max_kmh": 19.9,
+          "rafales_max_kmh": 46.1,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 10.8,
-              "temperature_max": 12.4,
-              "probabilite_pluie_pct": 100,
-              "precipitation_mm": 19.1,
-              "vent_max_kmh": 19,
-              "weather_code": 65,
-              "description": "forte pluie"
+              "temperature_min": 8.3,
+              "temperature_max": 13.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.0,
-              "temperature_max": 15.2,
-              "probabilite_pluie_pct": 83,
-              "precipitation_mm": 2.6,
-              "vent_max_kmh": 19,
-              "weather_code": 61,
-              "description": "pluie légère"
+              "temperature_min": 13.6,
+              "temperature_max": 14.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 11.3,
-              "temperature_max": 12.8,
-              "probabilite_pluie_pct": 98,
-              "precipitation_mm": 11.6,
-              "vent_max_kmh": 11,
-              "weather_code": 63,
-              "description": "pluie"
+              "temperature_min": 9.4,
+              "temperature_max": 13.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
-          "alertes": [
-            "Rafales jusqu'à 62 km/h",
-            "Pluie abondante (33 mm sur la journée)"
-          ]
+          "alertes": []
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 11.2,
-          "temperature_max": 15.2,
-          "temperature_min": 10.4,
-          "precipitation_mm": 25.0,
-          "probabilite_pluie_pct": 100,
-          "vent_kmh": 16.1,
-          "vent_max_kmh": 28.0,
-          "rafales_max_kmh": 51.5,
-          "weather_code": 63,
-          "description": "pluie",
+          "temperature_actuelle": 9.1,
+          "temperature_max": 14.2,
+          "temperature_min": 9.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 3.2,
+          "vent_max_kmh": 30.8,
+          "rafales_max_kmh": 48.6,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 10.6,
-              "temperature_max": 12.4,
-              "probabilite_pluie_pct": 100,
-              "precipitation_mm": 9.8,
-              "vent_max_kmh": 20,
-              "weather_code": 63,
-              "description": "pluie"
+              "temperature_min": 9.1,
+              "temperature_max": 13.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 12.8,
-              "temperature_max": 15.2,
-              "probabilite_pluie_pct": 78,
-              "precipitation_mm": 4.2,
-              "vent_max_kmh": 26,
-              "weather_code": 63,
-              "description": "pluie"
+              "temperature_min": 13.4,
+              "temperature_max": 14.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 10.7,
-              "temperature_max": 12.7,
-              "probabilite_pluie_pct": 100,
-              "precipitation_mm": 11.0,
-              "vent_max_kmh": 9,
-              "weather_code": 63,
-              "description": "pluie"
+              "temperature_min": 9.6,
+              "temperature_max": 12.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
-          "alertes": [
-            "Pluie abondante (25 mm sur la journée)"
-          ]
+          "alertes": []
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 10.6,
-          "temperature_max": 11.9,
-          "temperature_min": 7.9,
-          "precipitation_mm": 23.0,
-          "probabilite_pluie_pct": 100,
-          "vent_kmh": 9.2,
-          "vent_max_kmh": 13.0,
-          "rafales_max_kmh": 22.7,
-          "weather_code": 63,
-          "description": "pluie",
+          "temperature_actuelle": 5.2,
+          "temperature_max": 12.3,
+          "temperature_min": 4.9,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 7.2,
+          "vent_max_kmh": 7.3,
+          "rafales_max_kmh": 13.7,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 10.2,
-              "temperature_max": 10.6,
-              "probabilite_pluie_pct": 100,
-              "precipitation_mm": 10.1,
-              "vent_max_kmh": 13,
-              "weather_code": 63,
-              "description": "pluie"
+              "temperature_min": 4.9,
+              "temperature_max": 10.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 10.5,
-              "temperature_max": 11.9,
-              "probabilite_pluie_pct": 75,
-              "precipitation_mm": 0.3,
-              "vent_max_kmh": 5,
-              "weather_code": 3,
-              "description": "couvert"
+              "temperature_min": 10.2,
+              "temperature_max": 12.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 9.0,
-              "temperature_max": 10.1,
-              "probabilite_pluie_pct": 95,
-              "precipitation_mm": 12.6,
-              "vent_max_kmh": 5,
-              "weather_code": 63,
-              "description": "pluie"
+              "temperature_min": 5.5,
+              "temperature_max": 8.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
             }
           ],
-          "alertes": [
-            "Pluie abondante (23 mm sur la journée)"
-          ]
+          "alertes": []
         },
         {
           "ville": "Grasse",
-          "temperature_actuelle": 9.8,
-          "temperature_max": 11.2,
-          "temperature_min": 7.0,
-          "precipitation_mm": 22.8,
-          "probabilite_pluie_pct": 100,
-          "vent_kmh": 8.6,
-          "vent_max_kmh": 15.3,
-          "rafales_max_kmh": 26.3,
-          "weather_code": 63,
-          "description": "pluie",
+          "temperature_actuelle": 4.8,
+          "temperature_max": 11.3,
+          "temperature_min": 4.5,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 7.3,
+          "vent_max_kmh": 9.9,
+          "rafales_max_kmh": 14.8,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 9.3,
-              "temperature_max": 9.8,
-              "probabilite_pluie_pct": 100,
-              "precipitation_mm": 9.3,
-              "vent_max_kmh": 11,
-              "weather_code": 63,
-              "description": "pluie"
+              "temperature_min": 4.6,
+              "temperature_max": 9.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 9.6,
-              "temperature_max": 11.2,
-              "probabilite_pluie_pct": 93,
-              "precipitation_mm": 0.2,
-              "vent_max_kmh": 5,
-              "weather_code": 3,
-              "description": "couvert"
+              "temperature_min": 9.5,
+              "temperature_max": 11.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 7.6,
-              "temperature_max": 9.1,
-              "probabilite_pluie_pct": 98,
-              "precipitation_mm": 13.3,
-              "vent_max_kmh": 7,
-              "weather_code": 63,
-              "description": "pluie"
+              "temperature_min": 5.7,
+              "temperature_max": 7.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
-          "alertes": [
-            "Pluie abondante (23 mm sur la journée)"
-          ]
+          "alertes": []
         }
       ],
-      "temperature_max_zone": 15.2,
-      "temperature_min_zone": 7.0,
-      "probabilite_pluie_max_pct": 100,
-      "vent_max_kmh": 35.3,
-      "description_dominante": "forte pluie",
+      "temperature_max_zone": 14.4,
+      "temperature_min_zone": 4.5,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 30.8,
+      "description_dominante": "ciel dégagé",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 9.3,
-          "temperature_max": 12.4,
-          "probabilite_pluie_pct": 100,
-          "precipitation_mm": 19.1,
-          "vent_max_kmh": 20,
-          "weather_code": 65,
-          "description": "forte pluie"
+          "temperature_min": 4.6,
+          "temperature_max": 13.6,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 3,
+          "description": "couvert"
         },
         {
           "label": "Après-midi",
-          "temperature_min": 9.6,
-          "temperature_max": 15.2,
-          "probabilite_pluie_pct": 93,
-          "precipitation_mm": 4.2,
-          "vent_max_kmh": 26,
-          "weather_code": 63,
-          "description": "pluie"
+          "temperature_min": 9.5,
+          "temperature_max": 14.4,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 7,
+          "weather_code": 0,
+          "description": "ciel dégagé"
         },
         {
           "label": "Soir",
-          "temperature_min": 7.6,
-          "temperature_max": 12.8,
-          "probabilite_pluie_pct": 100,
-          "precipitation_mm": 13.3,
-          "vent_max_kmh": 11,
-          "weather_code": 63,
-          "description": "pluie"
+          "temperature_min": 5.5,
+          "temperature_max": 13.3,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 10,
+          "weather_code": 0,
+          "description": "ciel dégagé"
         }
       ],
-      "alertes": [
-        "Rafales jusqu'à 62 km/h",
-        "Pluie abondante (33 mm sur la journée)",
-        "Pluie abondante (25 mm sur la journée)",
-        "Pluie abondante (23 mm sur la journée)"
-      ],
-      "resume": "Forte pluie le matin, pluie l'après-midi, pluie le soir, de 7° à 15°."
+      "alertes": [],
+      "resume": "Couvert le matin, ciel dégagé l'après-midi, ciel dégagé le soir, de 4° à 14°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "The Great Gatsby",
-      "auteur": "F. Scott Fitzgerald",
-      "annee": 1925,
+      "oeuvre": "A Tale of Two Cities",
+      "auteur": "Charles Dickens",
+      "annee": 1859,
       "segments": [
         {
-          "t": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind",
-          "g": "ruminer"
+          "t": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness",
+          "g": "la sottise"
         },
         {
-          "t": " ever since. \"Whenever",
-          "g": "chaque fois que"
+          "t": ", it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct",
+          "g": "tout droit"
         },
         {
-          "t": " you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages",
-          "g": "privilèges"
+          "t": " to Heaven, we were all going direct the other way – in short",
+          "g": "bref"
         },
         {
-          "t": " that you've had.\" He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more",
-          "g": "bien davantage"
+          "t": ", the period was so far like",
+          "g": "si semblable à"
         },
         {
-          "t": " than that. In consequence",
-          "g": "par conséquent"
+          "t": " the present period, that some of its noisiest",
+          "g": "les plus bruyants"
         },
         {
-          "t": ", I'm inclined",
-          "g": "enclin"
+          "t": " authorities insisted on",
+          "g": "exigeaient que"
         },
         {
-          "t": " to reserve all judgments",
-          "g": "suspendre tout jugement"
+          "t": " its being received",
+          "g": "accueillie, admise"
         },
         {
-          "t": ", a habit that has opened up many curious natures to me and also made me the victim of not a few",
-          "g": "pas mal de"
+          "t": ", for good or for evil",
+          "g": "pour le meilleur ou pour le pire"
         },
         {
-          "t": " veteran bores",
-          "g": "vieux raseurs"
-        },
-        {
-          "t": ".",
+          "t": ", in the superlative degree of comparison only.",
           "g": null
         }
       ],
-      "texte_glose": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind (= ruminer) ever since. \"Whenever (= chaque fois que) you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages (= privilèges) that you've had.\" He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more (= bien davantage) than that. In consequence (= par conséquent), I'm inclined (= enclin) to reserve all judgments (= suspendre tout jugement), a habit that has opened up many curious natures to me and also made me the victim of not a few (= pas mal de) veteran bores (= vieux raseurs)."
+      "texte_glose": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness (= la sottise), it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct (= tout droit) to Heaven, we were all going direct the other way – in short (= bref), the period was so far like (= si semblable à) the present period, that some of its noisiest (= les plus bruyants) authorities insisted on (= exigeaient que) its being received (= accueillie, admise), for good or for evil (= pour le meilleur ou pour le pire), in the superlative degree of comparison only."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve."
+      "resume_1_phrase": "À la une : Mobilisation contre la vie chère, heurts en Israël, projet d’attentat déjoué en France… L’actu de ce week-end des 19 et 20 décembre."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -595,12 +572,6 @@
         "provider": "groq",
         "erreur": null,
         "essais_echoues": 1
-      },
-      "science_d": {
-        "genere_par_llm": true,
-        "provider": "mistral",
-        "erreur": null,
-        "essais_echoues": 1
       }
     },
     "_bloc": {
@@ -619,5 +590,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-18T06:11:04.342630+01:00"
+  "debut_run": "2026-12-21T06:10:42.184759+01:00"
 }

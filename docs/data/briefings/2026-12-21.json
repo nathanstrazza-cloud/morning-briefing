@@ -1,0 +1,594 @@
+{
+  "date": "2026-12-21",
+  "derniere_mise_a_jour": "2026-12-21T06:13:59.119248+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Mobilisation contre la vie chère, heurts en Israël, projet d’attentat déjoué en France… L’actu de ce week-end des 19 et 20 décembre",
+          "resume": "La rédaction de «Libération» récapitule les principales actualités du week-end.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise",
+          "resume": "Le ministre de l’Intérieur Laurent Nuñez, a confirmé ce dimanche 20 décembre sur France Inter que deux suspects avaient été mis en examen le 21 novembre. Selon «le Monde», ils auraient planifié une action violente avec «plusieurs cibles».",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "La décision sur les dates de l'élection présidentielle \"sera prise dans les jours qui viennent\", selon Laurent Nuñez",
+          "resume": "\"Il y a une majorité\" de partis politiques qui veulent avancer d'une semaine les dates du scrutin, dont le premier tour est fixé au 18 avril et le second au 2 mai, a précisé dimanche le ministre de l'Intérieur.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
+          "resume": "\"Pour l'un d’entre eux, il y a des références à l’ultradroite, voire au nazisme\", a précisé le ministre de l'Intérieur.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "La présidentielle au menu de Noël : «En famille, il faut discuter de tout, tout en recadrant Tonton s’il dépasse les bornes»",
+          "resume": "Auteurs d’une bande dessinée sur le sujet, l’historien Marc Lazar et le dessinateur Mikko expliquent que les discussions politiques des 24 et 25 décembre sont une tradition française et en quoi elles seront particulières cette année à l’approche de la présidentielle.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Guerre en Ukraine : en Crimée, la circulation toujours suspendue sur le pont de Kertch, visé par des bombardements ukrainiens",
+          "resume": "La circulation sur le pont de Kertch, inauguré en 2018, reste suspendue après des bombardements ukrainiens. Seuls les trains circulaient encore depuis les attaques de novembre.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Au Soudan, des attaques de drones font des dizaines de morts, dont des enfants, dans un camp de déplacés du Darfour",
+          "resume": "Des attaques de drones ont tué des dizaines de civils, dont des enfants, dans un camp de déplacés du Darfour. Selon l’ONU, 75 % des civils tués cette année l’ont été par des drones.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "El Niño en Équateur : à San Vicente, des inondations meurtrières emportent le cimetière",
+          "resume": "Des inondations liées à El Niño ont causé 19 morts et un disparu à San Vicente, emportant maisons, véhicules et le cimetière. Le bilan national s’élève à 85 morts depuis août.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "En Israël, le chef de la diplomatie française, Jean-Noël Barrot, et Yaïr Lapid, son homologue, amorcent le rapprochement des deux pays",
+          "resume": "Jean-Noël Barrot a condamné la progression de la colonisation en Cisjordanie lors d’une rencontre avec Yaïr Lapid à Jérusalem.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération",
+            "France 24 International",
+            "Le Monde International",
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
+          "resume": "Attendu, lundi, auprès du contingent français de la Force intérimaire des Nations unies au Liban, qui prépare son retrait, le président de la République s’est beaucoup investi dans le pays. Mais depuis sa visite triomphale d’août 2020, deux jours après l’explosion du port de Beyrouth, le poids de la France au pays du Cèdre a beaucoup décliné.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "Le Monde",
+            "France 24 International",
+            "France Info",
+            "20 Minutes"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, Présidentielle 2027 : nos invités nous livrent leurs pronostics",
+          "resume": "Pour la dernière émission de l'année, on fait le point sur les derniers sondages, on revient sur les temps forts politiques de 2026 et on se risque à quelques pronostics pour 2027 ! Avec Damien Lecomte, docteur en Science politique, et Anthony Berthelier du HuffPost.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon New York Times World, How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+          "resume": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "New York Times World"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, Laurent Nuñez confirme un projet d’attentat déjoué visant des politiques et des médias",
+          "resume": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués pour association de malfaiteurs terroriste, a indiqué dimanche le Pnat. Suspectés d'avoir préparé des actions violentes visant notamment des médias et des personnalités politiques, dont La France insoumise, ils appartiendraient à la mouvance du \"nihilisme violent\", selon Laurent Nuñez.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "S&P 500",
+          "variation_pct": 1.46,
+          "explication": null
+        },
+        {
+          "nom": "Nasdaq",
+          "variation_pct": 1.92,
+          "explication": null
+        },
+        {
+          "nom": "DAX",
+          "variation_pct": 1.15,
+          "explication": null
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "variation_pct": 1.15,
+          "explication": null
+        },
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -1.86,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "football",
+          "texte": "Les 32es de finale de Coupe de France ont établi un record de buts inscrits à ce stade de la compétition depuis 1989-1990."
+        },
+        {
+          "sport": "football",
+          "texte": "Le gardien slovaque de l'OL, Dominik Greif, a détourné le troisième tir au but de Nancy (2-2, 4-1 aux tirs au but) en 32es de finale de Coupe de France et estime que le bilan à mi-saison du club est satisfaisant malgré de nombreuses blessures."
+        },
+        {
+          "sport": "football",
+          "texte": "Estéban Lepaul a inscrit un triplé pour Rennes (6-0) contre Sablé-sur-Sarthe et Amine Gouiri a marqué un doublé pour l'OM (5-0) contre Castanet en 32es de finale de Coupe de France."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Les assistants coaches des New York Knicks, champions NBA en juin, ont reçu leur bague deux mois après les joueurs et l'entraîneur Mike Brown."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Zaccharie Risacher a inscrit 15 points à 7/10 aux tirs lors de la victoire de Dallas (128-107) contre Chicago, tandis que Moussa Diabaté et Tidjane Salaün ont perdu en prolongation face aux Trail Blazers (119-108)."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Castres, dernier du Top 14 avant la 12e journée, a battu La Rochelle (12-25) et doublé au classement, tandis que Perpignan a été battu à Bayonne (68-27) et Vannes a perdu contre le Racing (44-34)."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Le sacre européen des handballeuses françaises, des surprises en Coupe de France et Pau devenu nouveau leader du Top 14 sont rappelés dans le récapitulatif sport du week‑end."
+        },
+        {
+          "sport": "rugby",
+          "texte": "La Section paloise a remporté le match contre l'UBB à Bordeaux (7-30) avec un bonus offensif, se plaçant en tête du Top 14."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Brest – Marseille",
+          "competition": "Ligue 1",
+          "date_iso": "2027-01-02T16:00:00+00:00",
+          "date_texte": "samedi 2 janvier à 17h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Los Angeles Lakers – Denver Nuggets",
+          "competition": "NBA",
+          "date_iso": "2026-12-24T03:00:00+00:00",
+          "date_texte": "jeudi 24 décembre à 4h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "approfondi",
+      "titre": "Volcans : formation, mécanismes et diversité des éruptions",
+      "contenu_markdown": "Un volcan est une structure géologique spectaculaire où le magma, un mélange de roches fondues, de gaz et de cristaux, remonte depuis les profondeurs de la Terre (ou d’un autre astre) pour atteindre la surface. Cette remontée donne lieu à des éruptions, qui peuvent libérer des coulées de lave, des projections de matériaux solides (comme les téphras) ou des panaches de gaz. Bien que les volcans soient souvent associés à des montagnes coniques, leur forme et leur activité varient considérablement selon leur histoire, leur localisation et la nature du magma qu’ils contiennent.\n\n## Pourquoi le sujet est important\n\nLes volcans jouent un rôle clé dans la dynamique de la Terre, mais ils représentent aussi un risque majeur pour les populations et les écosystèmes. Selon les données de la Smithsonian Institution, **1 432 volcans actifs** sont recensés sur Terre, dont environ **soixante par an** sont en éruption. Pourtant, cette estimation ne couvre pas l’ensemble des volcans sous-marins, bien plus nombreux et difficiles à surveiller. Entre **500 et 600 millions de personnes** vivent dans des zones exposées à ces phénomènes, soit **environ 10 % de l’humanité**. Comprendre leur fonctionnement permet non seulement d’anticiper les éruptions, mais aussi d’étudier leur impact sur le climat (comme les panaches de soufre qui influencent la température globale) ou leur rôle dans la formation des continents.\n\nLa **volcanologie** (ou vulcanologie) est la science qui étudie ces processus. Elle cherche à décrypter les mécanismes internes des volcans pour mieux prévenir les catastrophes, mais aussi pour exploiter les ressources géothermiques ou minérales qu’ils recèlent.\n\n---\n\n## Explication du phénomène : qu’est-ce qu’un volcan ?\n\nUn volcan se forme lorsque le magma, généré par la fusion partielle du **manteau terrestre** (et exceptionnellement de la croûte), trouve une faille ou une zone de faiblesse dans la croûte pour remonter vers la surface. Ce magma provient généralement de zones où la pression ou la température est suffisamment élevée pour faire fondre les roches, comme aux limites des plaques tectoniques ou au-dessus des points chauds (comme à Hawaï).\n\nÀ la surface, l’éruption peut prendre deux formes principales :\n- **Les éruptions effusives** : le magma, peu visqueux, s’écoule sous forme de lave fluide, formant des coulées qui peuvent s’étendre sur de longues distances. Ces éruptions sont souvent moins dangereuses pour les populations, mais destructrices pour les infrastructures.\n- **Les éruptions explosives** : le magma, riche en gaz et très visqueux, se fragmente en projections de téphras (cendres, lapilli, bombes volcaniques) et en panaches de gaz. J.-C., sont parmi les plus meurtrières en raison des nuées ardentes, des lahars (coulées de boue) et des retombées de cendres.\n\nLes matériaux émis lors d’une éruption s’accumulent avec le temps, construisant des édifices volcaniques de formes variées : cônes de scories, stratovolcans (comme le Fuji au Japon), ou encore caldeiras (dépressions formées après l’effondrement d’une chambre magmatique vidée).\n\n---\n\n## Fonctionnement : les mécanismes internes d’un volcan\n\nUn volcan est un système complexe composé de plusieurs éléments clés, dont le fonctionnement explique la diversité des éruptions.\n\n## La chambre magmatique\nSituée entre **10 et 50 kilomètres de profondeur** dans la lithosphère, cette cavité agit comme un réservoir où le magma se stocke et se différencie (les minéraux les plus denses se déposent, tandis que les gaz et les composants plus légers remontent). Lorsque la pression devient trop forte, le magma est propulsé vers la surface via une **cheminée volcanique principale**.\n\n## Les cheminées et fissures\n- La **cheminée principale** est le conduit central par lequel le magma atteint le cratère sommital (ou la caldeira).\n- Des **cheminées secondaires** peuvent se former sur les flancs du volcan, donnant naissance à des cônes parasites ou à des éruptions latérales.\n- Des **fissures** se créent parfois dans les flancs du volcan sous l’effet de son gonflement ou de son affaissement, permettant à la lave de s’échapper sur de grandes distances (éruptions fissurales, comme à Islande).\n\n## Le dégazage : un déclencheur majeur\nLe magma contient des gaz dissous (principalement de la **vapeur d’eau (50 à 90 %)**, du **dioxyde de carbone (5 à 25 %)** et du **dioxyde de soufre (3 à 25 %)**), ainsi que des composés comme le sulfure d’hydrogène ou le chlorure d’hydrogène. Lorsque le magma remonte, la pression diminue et ces gaz se libèrent brutalement, ce qui :\n- **Favorise la fragmentation** du magma en téphras (d’où l’explosivité).\n- **Augmente la pression** dans la cheminée, pouvant déclencher une éruption.\n- **Modifie la viscosité** du magma : plus il est riche en silice (comme les magmas andésitiques), plus il est épais et explosif.\n\n## Les types d’éruptions et leur lien avec la structure\nLa nature de l’éruption dépend de :\n- **La composition du magma** : les magmas basaltiques (pauvres en silice) donnent des laves fluides, tandis que les magmas rhyolitiques (riches en silice) sont très visqueux.\n- **La teneur en gaz** : un magma très gazeux explose plus facilement.\n- **La pression** : une obstruction dans la cheminée peut accumuler les gaz jusqu’à une rupture violente.\n\n## Données et résultats scientifiques\n\n- La Smithsonian Institution recense **1 432 volcans actifs** dans le monde.  \n- Environ **soixante volcans** sont en éruption chaque année.  \n- Entre **500 et 600 millions de personnes** vivent sous la menace d’une éruption volcanique.  \n- Cela représente **environ 10 % de la population humaine** exposée aux activités volcaniques.  \n\nCes chiffres proviennent des inventaires géologiques internationaux et sont régulièrement mis à jour à partir d’observations satellites, de relevés de terrain et de réseaux de surveillance sismique.  \n\n## Ce que les scientifiques savent\n\n- **Répartition et activité** : Les volcans actifs sont répartis le long des marges de plaques tectoniques et dans les zones de point chaud. La plupart des éruptions observées chaque année se produisent sur ces structures.  \n- **Mécanismes d’éruption** : Le dégazage du magma (vapeur d’eau, dioxyde de carbone, dioxyde de soufre) joue un rôle déterminant dans le déclenchement d’une éruption. Une forte pression de gaz dans un magma visqueux favorise les éruptions explosives, tandis qu’un magma plus fluide conduit à des éruptions effusives.  \n- **Structures internes** : Les volcans possèdent typiquement une chambre magmatique située entre **10 et 50 km** de profondeur, une cheminée volcanique, un cratère ou une caldeira en sommet, ainsi que des éventuelles cheminées secondaires et fissures latérales.  \n- **Classification** : Les volcans sont classés selon leur morphologie (conique, caldeira, etc.) et selon le type d’éruption (effusive ou explosive). Cette classification repose sur l’observation des dépôts de lave, de téphra et des structures volcaniques.  \n\n## Ce qui reste incertain\n\n- **Nombre exact de volcans sous‑marins** : Les recensements actuels ne tiennent pas compte de la majorité des volcans sous‑marins, qui sont difficiles d’accès. Leur nombre réel reste donc largement inconnu.  \n- **Prévision précise des éruptions** : Bien que le dégazage du magma soit identifié comme un facteur clé, la capacité à prévoir le moment exact d’une éruption, surtout pour les volcans à activité intermittente, demeure limitée.  \n- **Impact démographique futur** : Les estimations du nombre de personnes menacées (500‑600 millions) sont basées sur la répartition actuelle de la population. L’évolution démographique et l’urbanisation des zones volcaniques pourraient modifier ces chiffres, mais les projections précises sont incertaines.  \n\n## Limites et controverses éventuelles\n\n- **Classification des éruptions** : La distinction entre éruptions effusives et explosives est parfois floue, car un même volcan peut alterner entre les deux modes au cours de son histoire. Certains auteurs proposent des classifications plus nuancées, mais il n’existe pas de consensus universel.  \n- **Définition du « volcan actif »** : La notion d’activité varie selon les critères (éruptions récentes, activité sismique, dégazage). Cette variation peut entraîner des différences dans les comptes globaux des volcans actifs.  \n- **Évaluation du risque** : Les évaluations du danger volcanique reposent sur des modèles qui intègrent des incertitudes liées à la géométrie souterraine, à la composition du magma et aux interactions avec l’eau. Les limites de ces modèles sont reconnues, et les prévisions de zones à risque restent sujettes à révision.  \n\n## Conclusion\n\nLes connaissances actuelles permettent de dresser un tableau global des volcans actifs, de leurs structures internes et des processus qui déclenchent leurs éruptions. Les données chiffrées disponibles – nombre de volcans actifs, fréquence annuelle des éruptions, proportion de la population exposée – offrent une base solide pour la surveillance et la gestion du risque volcanique. Néanmoins, d’importantes incertitudes subsistent, notamment concernant les volcans sous‑marins, la prévision précise des éruptions et la classification détaillée des phénomènes volcaniques. La recherche continue d’affiner les modèles de dégazage, d’améliorer les réseaux de détection et d’élargir la cartographie des volcans invisibles, afin de réduire ces incertitudes et d’accroître la résilience des populations vivant à proximité des volcans.\n\n## Sources\n- Wikipédia (fr) — Volcan — https://fr.wikipedia.org/wiki/Volcan\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 2,
+      "nb_mots": 1470,
+      "sujet_id": "volcan",
+      "origine": "encyclopedie",
+      "matiere_source": "suffisante",
+      "textes_sources_audit": [
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Volcan",
+          "resume": "Un volcan est une structure géologique qui résulte de la montée d'un magma puis de l'éruption de matériaux (gaz et lave) issus de ce magma, à la surface de la croûte terrestre ou d'un autre astre. Il peut être aérien ou sous-marin.\nLa Smithsonian Institution recense 1 432 volcans actifs dans le monde, dont une soixantaine en éruption chaque année. Mais cela ne tient pas compte de la plupart des volcans sous-marins qui ne sont pas accessibles à l'observation, qui sont plus nombreux. Un grand nombre a été mis en évidence ailleurs dans le système solaire.\nEntre 500 et 600 millions de personnes vivent sous la menace d'une éruption. Environ 10 % des humains sont menacés par les activités volcaniques. Pour prévenir ce risque naturel, il faut comprendre la formation des volcans et le mécanisme des éruptions. C'est le sujet de la volcanologie, également appelée « vulcanologie ».\nLe magma provient de la fusion partielle du manteau et exceptionnellement de la croûte terrestre. L'éruption peut se manifester, de manière plus ou moins combinée, par des émissions de lave, par des émanations ou des explosions de gaz, par des projections de téphras, par des phénomènes hydromagmatiques, etc. Les laves refroidies et les retombées de téphras constituent des roches éruptives qui peuvent s'accumuler et atteindre des milliers de mètres d'épaisseur, formant ainsi des montagnes ou des îles. Selon la nature des matériaux, le type d'éruption, la fréquence d'éruption et l'orogenèse, les volcans prennent des formes variées, la plus typique étant celle d'une montagne conique couronnée par un cratère ou une caldeira. La définition de ce qu'est un volcan a évolué au cours des derniers siècles en fonction de la connaissance que les géologues en avaient et de la représentation qu'ils pouvaient en donner.\nLes volcans sont souvent des édifices complexes qui ont été construits par une succession d'éruptions et qui, dans la même période, ont été partiellement démolis par des phénomènes d'explosion, d'érosion ou d'effondrement. Il est ainsi fréquent d'observer diverses structures superposées ou emboîtées.\nAu cours de l'histoire d'un volcan, les types d'éruptions peuvent varier, entre deux types opposés : \n\nles éruptions effusives, avec des coulées de laves fluides, qui sont en général les moins dangereuses ;\nles éruptions explosives, plus meurtrières.\nLes bases de données scientifiques classifient le plus souvent les volcans par leur morphologie et/ou leur structure. La classification par type d'éruption reste difficile même si elle peut apparaître chez quelques auteurs français.\n\nÉtymologie\nLe substantif masculin « volcan » est un emprunt à l'espagnol volcán, substantif masculin de même sens, issu, par l'intermédiaire de l'arabe burkān, du latin Vulcanus, nom de Vulcain, le dieu romain du feu, et de Vulcano, une des îles Éoliennes, archipel volcanique au large de la Sicile.\n\nCaractéristiques\n\nStructures et reliefs\n\nUn volcan est formé de différentes structures que l'on retrouve en général chez chacun d'eux :\n\nune chambre magmatique alimentée par du magma venant du manteau et jouant le rôle de réservoir et de lieu de différenciation du magma. Lorsque celle-ci se vide à la suite d'une éruption, le volcan peut s'affaisser et donner naissance à une caldeira. Les chambres magmatiques se trouvent entre dix et cinquante kilomètres de profondeur dans la lithosphère ;\nune cheminée volcanique qui est le lieu de transit privilégié du magma de la chambre magmatique vers la surface ;\nun cratère ou une caldeira sommitale où débouche la cheminée volcanique ;\nune ou plusieurs cheminées volcaniques secondaires partant de la chambre magmatique ou de la cheminée volcanique principale et débouchant en général sur les flancs du volcan, parfois à sa base ; elles peuvent donner naissance à de petits cônes volcaniques secondaires ;\ndes fissures latérales qui sont des fractures longitudinales dans le flanc du volcan provoquées par son gonflement ou son dégonflement ; elles peuvent permettre l'émission de lave sous la forme d'une éruption fissurale.\n\nMatériaux émis\nTous les volcans en activité émettent des gaz, mais pas toujours des matériaux solides (laves, tephra). C'est le cas du Dallol qui n'émet que des gaz chauds.\n\nGaz volcaniques\n\nLes gaz volcaniques sont principalement composés de :\n\nvapeur d'eau à teneur de 50 à 90 % ;\ndioxyde de carbone à teneur de 5 à 25 % ;\ndioxyde de soufre à teneur de 3 à 25 %.\nPuis viennent d'autres éléments volatils comme le monoxyde de carbone, le chlorure d'hydrogène, le dihydrogène, le sulfure d'hydrogène, etc. Le dégazage du magma en profondeur peut se traduire à la surface par la présence de fumerolles autour desquelles des cristaux, le plus souvent de soufre, peuvent se former.\nCes émissions proviennent d'un magma qui contient ces gaz dissous. Le dégazage des magmas qui progresse sous la surface du sol est un phénomène déterminant dans le déclenchement d'une éruption et dans le type éruptif. Le dégazage fait monter le magma le long de la cheminée volcanique, ce qui peut donner le caractère explosif et violent d'une éruption en présence d'un magma visqueux.\n\nTephras et laves"
+        }
+      ]
+    },
+    "citation": {
+      "texte": "Rien n'est donné. Tout est construit.",
+      "auteur": "Gaston Bachelard",
+      "source": "La Formation de l'esprit scientifique",
+      "annee": 1938
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 8.3,
+          "temperature_max": 14.4,
+          "temperature_min": 7.5,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 1.8,
+          "vent_max_kmh": 19.9,
+          "rafales_max_kmh": 46.1,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 8.3,
+              "temperature_max": 13.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.6,
+              "temperature_max": 14.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.4,
+              "temperature_max": 13.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 9.1,
+          "temperature_max": 14.2,
+          "temperature_min": 9.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 3.2,
+          "vent_max_kmh": 30.8,
+          "rafales_max_kmh": 48.6,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.1,
+              "temperature_max": 13.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.4,
+              "temperature_max": 14.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 9.6,
+              "temperature_max": 12.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 5.2,
+          "temperature_max": 12.3,
+          "temperature_min": 4.9,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 7.2,
+          "vent_max_kmh": 7.3,
+          "rafales_max_kmh": 13.7,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 4.9,
+              "temperature_max": 10.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.2,
+              "temperature_max": 12.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 5.5,
+              "temperature_max": 8.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 4.8,
+          "temperature_max": 11.3,
+          "temperature_min": 4.5,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 7.3,
+          "vent_max_kmh": 9.9,
+          "rafales_max_kmh": 14.8,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 4.6,
+              "temperature_max": 9.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 9.5,
+              "temperature_max": 11.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 5.7,
+              "temperature_max": 7.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 14.4,
+      "temperature_min_zone": 4.5,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 30.8,
+      "description_dominante": "ciel dégagé",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 4.6,
+          "temperature_max": 13.6,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 3,
+          "description": "couvert"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 9.5,
+          "temperature_max": 14.4,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 7,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 5.5,
+          "temperature_max": 13.3,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 10,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        }
+      ],
+      "alertes": [],
+      "resume": "Couvert le matin, ciel dégagé l'après-midi, ciel dégagé le soir, de 4° à 14°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "A Tale of Two Cities",
+      "auteur": "Charles Dickens",
+      "annee": 1859,
+      "segments": [
+        {
+          "t": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness",
+          "g": "la sottise"
+        },
+        {
+          "t": ", it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct",
+          "g": "tout droit"
+        },
+        {
+          "t": " to Heaven, we were all going direct the other way – in short",
+          "g": "bref"
+        },
+        {
+          "t": ", the period was so far like",
+          "g": "si semblable à"
+        },
+        {
+          "t": " the present period, that some of its noisiest",
+          "g": "les plus bruyants"
+        },
+        {
+          "t": " authorities insisted on",
+          "g": "exigeaient que"
+        },
+        {
+          "t": " its being received",
+          "g": "accueillie, admise"
+        },
+        {
+          "t": ", for good or for evil",
+          "g": "pour le meilleur ou pour le pire"
+        },
+        {
+          "t": ", in the superlative degree of comparison only.",
+          "g": null
+        }
+      ],
+      "texte_glose": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness (= la sottise), it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct (= tout droit) to Heaven, we were all going direct the other way – in short (= bref), the period was so far like (= si semblable à) the present period, that some of its noisiest (= les plus bruyants) authorities insisted on (= exigeaient que) its being received (= accueillie, admise), for good or for evil (= pour le meilleur ou pour le pire), in the superlative degree of comparison only."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Mobilisation contre la vie chère, heurts en Israël, projet d’attentat déjoué en France… L’actu de ce week-end des 19 et 20 décembre."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-21T06:10:42.184759+01:00"
+}
