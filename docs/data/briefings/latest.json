@@ -1,22 +1,23 @@
 {
-  "date": "2026-12-21",
-  "derniere_mise_a_jour": "2026-12-21T06:13:59.119248+01:00",
+  "date": "2026-12-22",
+  "derniere_mise_a_jour": "2026-12-22T06:14:14.486280+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Mobilisation contre la vie chère, heurts en Israël, projet d’attentat déjoué en France… L’actu de ce week-end des 19 et 20 décembre",
-          "resume": "La rédaction de «Libération» récapitule les principales actualités du week-end.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "Libération"
-          ]
-        },
-        {
           "titre": "Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise",
-          "resume": "Le ministre de l’Intérieur Laurent Nuñez, a confirmé ce dimanche 20 décembre sur France Inter que deux suspects avaient été mis en examen le 21 novembre. Selon «le Monde», ils auraient planifié une action violente avec «plusieurs cibles».",
+          "resume": "Le ministre de l’Intérieur Laurent Nuñez, a confirmé dimanche 20 décembre sur France Inter que deux suspects avaient été mis en examen le 21 novembre. Selon «le Monde», ils auraient planifié une action violente avec «plusieurs cibles».",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Menace d’attentat contre le siège de LFI : le mouvement se constitue partie civile",
+          "resume": "Au lendemain des révélations de projet d’attentat visant son siège, l’avocat du mouvement insoumis, a annoncé que le parti faisait les démarches pour avoir accès au dossier.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -25,29 +26,29 @@
           ]
         },
         {
-          "titre": "La décision sur les dates de l'élection présidentielle \"sera prise dans les jours qui viennent\", selon Laurent Nuñez",
-          "resume": "\"Il y a une majorité\" de partis politiques qui veulent avancer d'une semaine les dates du scrutin, dont le premier tour est fixé au 18 avril et le second au 2 mai, a précisé dimanche le ministre de l'Intérieur.",
+          "titre": "Projet d'attentat : LFI déplore un manque de communication, le parquet antiterroriste temporise",
+          "resume": "Le parti de Jean-Luc Mélenchon a déploré lundi ne pas avoir été prévenu d'un projet d'attentat contre son siège et accusé le ministre de l'Intérieur Laurent Nuñez de \"minimiser\" les menaces qui la concernent, et ont aussi visé des personnalités du Rassemblement national.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France Info"
+            "France 24 International"
           ]
         },
         {
-          "titre": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
-          "resume": "\"Pour l'un d’entre eux, il y a des références à l’ultradroite, voire au nazisme\", a précisé le ministre de l'Intérieur.",
+          "titre": "Présidentielle 2027 : L’écart entre Lisnard et Mélenchon pour la deuxième place qualificative toujours très serré",
+          "resume": "Selon un sondage Toluna Harris Interactive pour M6, RTL et L’Express publié ce lundi, Jean-Luc Mélenchon enregistre entre 18 et 19 % des intentions de vote au premier tour et David Lisnard entre 17 et 18 %",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France Info"
+            "20 Minutes"
           ]
         },
         {
-          "titre": "La présidentielle au menu de Noël : «En famille, il faut discuter de tout, tout en recadrant Tonton s’il dépasse les bornes»",
-          "resume": "Auteurs d’une bande dessinée sur le sujet, l’historien Marc Lazar et le dessinateur Mikko expliquent que les discussions politiques des 24 et 25 décembre sont une tradition française et en quoi elles seront particulières cette année à l’approche de la présidentielle.",
-          "pourquoi_important": null,
+          "titre": "INFOGRAPHIE – Présidentielle 2027 : suivez la grande course des candidats",
+          "resume": "Certains sont dans un marathon, d’autres se réservent pour le sprint final. D’autres encore sont simplement là pour un tour de piste. Libération donne le top départ en infographie animée. Cap sur les 500 signatures pour les prétendants à l’Elysée.",
+          "pourquoi_important": "Selon Libération, l’infographie présente les étapes clés de la campagne présidentielle.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
@@ -57,96 +58,95 @@
       ],
       "monde": [
         {
-          "titre": "Guerre en Ukraine : en Crimée, la circulation toujours suspendue sur le pont de Kertch, visé par des bombardements ukrainiens",
-          "resume": "La circulation sur le pont de Kertch, inauguré en 2018, reste suspendue après des bombardements ukrainiens. Seuls les trains circulaient encore depuis les attaques de novembre.",
+          "titre": "Guerre en Ukraine : A Zaporijjia, bombardée jour et nuit, la situation est « extrêmement difficile », affirme Volodymyr Zelensky",
+          "resume": "Le président ukrainien a appelé la population à respecter les alertes aériennes et demandé une accélération des livraisons de systèmes de défense antiaérienne.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "Le Monde International"
-          ]
-        },
-        {
-          "titre": "Au Soudan, des attaques de drones font des dizaines de morts, dont des enfants, dans un camp de déplacés du Darfour",
-          "resume": "Des attaques de drones ont tué des dizaines de civils, dont des enfants, dans un camp de déplacés du Darfour. Selon l’ONU, 75 % des civils tués cette année l’ont été par des drones.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
             "Le Monde International",
-            "France 24 International"
+            "20 Minutes"
           ]
         },
         {
-          "titre": "El Niño en Équateur : à San Vicente, des inondations meurtrières emportent le cimetière",
-          "resume": "Des inondations liées à El Niño ont causé 19 morts et un disparu à San Vicente, emportant maisons, véhicules et le cimetière. Le bilan national s’élève à 85 morts depuis août.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "En Israël, le chef de la diplomatie française, Jean-Noël Barrot, et Yaïr Lapid, son homologue, amorcent le rapprochement des deux pays",
-          "resume": "Jean-Noël Barrot a condamné la progression de la colonisation en Cisjordanie lors d’une rencontre avec Yaïr Lapid à Jérusalem.",
+          "titre": "Emmanuel Macron appelle \"au retrait de l'armée israélienne du territoire libanais\", lors d'un discours devant les Casques bleus français déployés au Liban",
+          "resume": "La France a obtenu le prolongement de certaines missions des Casques bleus jusqu'à fin 2027, malgré les pressions américaines et israéliennes.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "France Info",
-            "Libération",
+            "Le Monde International",
             "France 24 International",
+            "Le Monde",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
+          "resume": "Les autorités ont retrouvé les deux derniers corps des disparus, attribuant la catastrophe à de fortes pluies.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
             "Le Monde International",
             "Le Monde"
           ]
         },
         {
-          "titre": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
-          "resume": "Attendu, lundi, auprès du contingent français de la Force intérimaire des Nations unies au Liban, qui prépare son retrait, le président de la République s’est beaucoup investi dans le pays. Mais depuis sa visite triomphale d’août 2020, deux jours après l’explosion du port de Beyrouth, le poids de la France au pays du Cèdre a beaucoup décliné.",
+          "titre": "Explosion en Serbie : une enquête internationale pour redonner confiance dans la justice et l'UE",
+          "resume": "Selon les renseignements américains, la Russie serait impliquée dans le sabotage d'une usine d'explosifs à Baric, ravivant les tensions post-élection présidentielle.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Cyberattaques : la BCE recommande de garder une réserve d'argent liquide chez soi",
+          "resume": "Un responsable de la BCE conseille aux citoyens européens de conserver de l'argent liquide pour parer aux perturbations liées à une hausse des cyberattaques.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "Le Monde International",
-            "Le Monde",
             "France 24 International",
-            "France Info",
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
+          "resume": "Lors de son premier déplacement en Israël depuis la chute de Benyamin Nétanyahou, le ministre des affaires étrangères français a été autorisé à effectuer quelques pas dans l’enclave palestinienne. La France veut croire à un changement d’attitude du nouveau gouvernement israélien vis-à-vis de Gaza, où persistent la misère et les bombardements.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Libération",
+            "Le Monde International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon 20 Minutes, Guerre en Ukraine : La Russie intensifie les transferts vers Kaliningrad et son ombre plane sur l’explosion à Belgrade",
+          "resume": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce lundi, les transferts de troupes russes vers l’exclave de Kaliningrad semblent s’être intensifiés",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
             "20 Minutes"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Selon France 24 International, Présidentielle 2027 : nos invités nous livrent leurs pronostics",
-          "resume": "Pour la dernière émission de l'année, on fait le point sur les derniers sondages, on revient sur les temps forts politiques de 2026 et on se risque à quelques pronostics pour 2027 ! Avec Damien Lecomte, docteur en Science politique, et Anthony Berthelier du HuffPost.",
+          "titre": "Selon Libération, Projet d’attentat contre LFI, explosion au port de Beyrouth, la Russie veut enquêter sur les explosions en Serbie… L’actu de ce lundi 21 décembre",
+          "resume": "La rédaction de «Libération» récapitule les principales actualités de la journée du lundi 21 décembre.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France 24 International"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Selon New York Times World, How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-          "resume": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "New York Times World"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Selon France 24 International, Laurent Nuñez confirme un projet d’attentat déjoué visant des politiques et des médias",
-          "resume": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués pour association de malfaiteurs terroriste, a indiqué dimanche le Pnat. Suspectés d'avoir préparé des actions violentes visant notamment des médias et des personnalités politiques, dont La France insoumise, ils appartiendraient à la mouvance du \"nihilisme violent\", selon Laurent Nuñez.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "France 24 International"
+            "Libération"
           ],
           "complete_par_code": true
         }
@@ -156,28 +156,13 @@
       "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
       "mouvements_notables": [
         {
-          "nom": "S&P 500",
-          "variation_pct": 1.46,
-          "explication": null
-        },
-        {
-          "nom": "Nasdaq",
-          "variation_pct": 1.92,
-          "explication": null
-        },
-        {
           "nom": "DAX",
-          "variation_pct": 1.15,
-          "explication": null
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "variation_pct": 1.15,
+          "variation_pct": 1.26,
           "explication": null
         },
         {
           "nom": "Pétrole (Brent)",
-          "variation_pct": -1.86,
+          "variation_pct": -1.8,
           "explication": null
         }
       ]
@@ -186,35 +171,35 @@
       "items": [
         {
           "sport": "football",
-          "texte": "Les 32es de finale de Coupe de France ont établi un record de buts inscrits à ce stade de la compétition depuis 1989-1990."
+          "texte": "Estéban Lepaul a inscrit un triplé lors de la victoire 6-0 du Rennes contre Sablé-sur-Sarthe en 32es de finale de la Coupe de France, tandis qu'Amine Gouiri a marqué deux buts lors du succès 5-0 de l'OM contre Castanet."
         },
         {
           "sport": "football",
-          "texte": "Le gardien slovaque de l'OL, Dominik Greif, a détourné le troisième tir au but de Nancy (2-2, 4-1 aux tirs au but) en 32es de finale de Coupe de France et estime que le bilan à mi-saison du club est satisfaisant malgré de nombreuses blessures."
+          "texte": "Le club amateur de Reipertswiller a perdu 2-0 contre Lens en 32es de finale de la Coupe de France."
         },
         {
           "sport": "football",
-          "texte": "Estéban Lepaul a inscrit un triplé pour Rennes (6-0) contre Sablé-sur-Sarthe et Amine Gouiri a marqué un doublé pour l'OM (5-0) contre Castanet en 32es de finale de Coupe de France."
+          "texte": "Alysson a marqué deux buts, permettant à Aston Villa, réduit à dix joueurs, de battre Chelsea et d’allonger sa série d’invincibilité à douze matchs de Premier League."
+        },
+        {
+          "sport": "autres",
+          "texte": "La Nouvelle-Zélande a remporté une victoire de dernière minute contre l'Australie, obtenant ainsi sa première victoire en test face aux Wallabies depuis quinze ans."
+        },
+        {
+          "sport": "autres",
+          "texte": "Jersey a obtenu le statut d'équipe internationale en One‑Day International et s'est rapproché de la qualification pour la Coupe du monde de cricket 2027."
+        },
+        {
+          "sport": "tennis",
+          "texte": "La Fédération internationale de tennis a annoncé que le Final 8 de la Billie Jean King Cup se tiendra aux États-Unis à partir de 2027, la Chine n’étant plus hôte."
         },
         {
           "sport": "basketball",
-          "texte": "Les assistants coaches des New York Knicks, champions NBA en juin, ont reçu leur bague deux mois après les joueurs et l'entraîneur Mike Brown."
-        },
-        {
-          "sport": "basketball",
-          "texte": "Zaccharie Risacher a inscrit 15 points à 7/10 aux tirs lors de la victoire de Dallas (128-107) contre Chicago, tandis que Moussa Diabaté et Tidjane Salaün ont perdu en prolongation face aux Trail Blazers (119-108)."
+          "texte": "Cooper Flagg a inscrit 48 points contre Chicago, contribuant à la victoire de Dallas 128-107 lors de son dernier match avant ses 20 ans."
         },
         {
           "sport": "rugby",
-          "texte": "Castres, dernier du Top 14 avant la 12e journée, a battu La Rochelle (12-25) et doublé au classement, tandis que Perpignan a été battu à Bayonne (68-27) et Vannes a perdu contre le Racing (44-34)."
-        },
-        {
-          "sport": "rugby",
-          "texte": "Le sacre européen des handballeuses françaises, des surprises en Coupe de France et Pau devenu nouveau leader du Top 14 sont rappelés dans le récapitulatif sport du week‑end."
-        },
-        {
-          "sport": "rugby",
-          "texte": "La Section paloise a remporté le match contre l'UBB à Bordeaux (7-30) avec un bonus offensif, se plaçant en tête du Top 14."
+          "texte": "La Section paloise a battu l'UBB 30-7 à Bordeaux, obtenant le bonus offensif et se plaçant en tête du Top 14."
         }
       ],
       "rien_a_signaler": false,
@@ -236,302 +221,313 @@
       ]
     },
     "science": {
-      "mode": "approfondi",
-      "titre": "Volcans : formation, mécanismes et diversité des éruptions",
-      "contenu_markdown": "Un volcan est une structure géologique spectaculaire où le magma, un mélange de roches fondues, de gaz et de cristaux, remonte depuis les profondeurs de la Terre (ou d’un autre astre) pour atteindre la surface. Cette remontée donne lieu à des éruptions, qui peuvent libérer des coulées de lave, des projections de matériaux solides (comme les téphras) ou des panaches de gaz. Bien que les volcans soient souvent associés à des montagnes coniques, leur forme et leur activité varient considérablement selon leur histoire, leur localisation et la nature du magma qu’ils contiennent.\n\n## Pourquoi le sujet est important\n\nLes volcans jouent un rôle clé dans la dynamique de la Terre, mais ils représentent aussi un risque majeur pour les populations et les écosystèmes. Selon les données de la Smithsonian Institution, **1 432 volcans actifs** sont recensés sur Terre, dont environ **soixante par an** sont en éruption. Pourtant, cette estimation ne couvre pas l’ensemble des volcans sous-marins, bien plus nombreux et difficiles à surveiller. Entre **500 et 600 millions de personnes** vivent dans des zones exposées à ces phénomènes, soit **environ 10 % de l’humanité**. Comprendre leur fonctionnement permet non seulement d’anticiper les éruptions, mais aussi d’étudier leur impact sur le climat (comme les panaches de soufre qui influencent la température globale) ou leur rôle dans la formation des continents.\n\nLa **volcanologie** (ou vulcanologie) est la science qui étudie ces processus. Elle cherche à décrypter les mécanismes internes des volcans pour mieux prévenir les catastrophes, mais aussi pour exploiter les ressources géothermiques ou minérales qu’ils recèlent.\n\n---\n\n## Explication du phénomène : qu’est-ce qu’un volcan ?\n\nUn volcan se forme lorsque le magma, généré par la fusion partielle du **manteau terrestre** (et exceptionnellement de la croûte), trouve une faille ou une zone de faiblesse dans la croûte pour remonter vers la surface. Ce magma provient généralement de zones où la pression ou la température est suffisamment élevée pour faire fondre les roches, comme aux limites des plaques tectoniques ou au-dessus des points chauds (comme à Hawaï).\n\nÀ la surface, l’éruption peut prendre deux formes principales :\n- **Les éruptions effusives** : le magma, peu visqueux, s’écoule sous forme de lave fluide, formant des coulées qui peuvent s’étendre sur de longues distances. Ces éruptions sont souvent moins dangereuses pour les populations, mais destructrices pour les infrastructures.\n- **Les éruptions explosives** : le magma, riche en gaz et très visqueux, se fragmente en projections de téphras (cendres, lapilli, bombes volcaniques) et en panaches de gaz. J.-C., sont parmi les plus meurtrières en raison des nuées ardentes, des lahars (coulées de boue) et des retombées de cendres.\n\nLes matériaux émis lors d’une éruption s’accumulent avec le temps, construisant des édifices volcaniques de formes variées : cônes de scories, stratovolcans (comme le Fuji au Japon), ou encore caldeiras (dépressions formées après l’effondrement d’une chambre magmatique vidée).\n\n---\n\n## Fonctionnement : les mécanismes internes d’un volcan\n\nUn volcan est un système complexe composé de plusieurs éléments clés, dont le fonctionnement explique la diversité des éruptions.\n\n## La chambre magmatique\nSituée entre **10 et 50 kilomètres de profondeur** dans la lithosphère, cette cavité agit comme un réservoir où le magma se stocke et se différencie (les minéraux les plus denses se déposent, tandis que les gaz et les composants plus légers remontent). Lorsque la pression devient trop forte, le magma est propulsé vers la surface via une **cheminée volcanique principale**.\n\n## Les cheminées et fissures\n- La **cheminée principale** est le conduit central par lequel le magma atteint le cratère sommital (ou la caldeira).\n- Des **cheminées secondaires** peuvent se former sur les flancs du volcan, donnant naissance à des cônes parasites ou à des éruptions latérales.\n- Des **fissures** se créent parfois dans les flancs du volcan sous l’effet de son gonflement ou de son affaissement, permettant à la lave de s’échapper sur de grandes distances (éruptions fissurales, comme à Islande).\n\n## Le dégazage : un déclencheur majeur\nLe magma contient des gaz dissous (principalement de la **vapeur d’eau (50 à 90 %)**, du **dioxyde de carbone (5 à 25 %)** et du **dioxyde de soufre (3 à 25 %)**), ainsi que des composés comme le sulfure d’hydrogène ou le chlorure d’hydrogène. Lorsque le magma remonte, la pression diminue et ces gaz se libèrent brutalement, ce qui :\n- **Favorise la fragmentation** du magma en téphras (d’où l’explosivité).\n- **Augmente la pression** dans la cheminée, pouvant déclencher une éruption.\n- **Modifie la viscosité** du magma : plus il est riche en silice (comme les magmas andésitiques), plus il est épais et explosif.\n\n## Les types d’éruptions et leur lien avec la structure\nLa nature de l’éruption dépend de :\n- **La composition du magma** : les magmas basaltiques (pauvres en silice) donnent des laves fluides, tandis que les magmas rhyolitiques (riches en silice) sont très visqueux.\n- **La teneur en gaz** : un magma très gazeux explose plus facilement.\n- **La pression** : une obstruction dans la cheminée peut accumuler les gaz jusqu’à une rupture violente.\n\n## Données et résultats scientifiques\n\n- La Smithsonian Institution recense **1 432 volcans actifs** dans le monde.  \n- Environ **soixante volcans** sont en éruption chaque année.  \n- Entre **500 et 600 millions de personnes** vivent sous la menace d’une éruption volcanique.  \n- Cela représente **environ 10 % de la population humaine** exposée aux activités volcaniques.  \n\nCes chiffres proviennent des inventaires géologiques internationaux et sont régulièrement mis à jour à partir d’observations satellites, de relevés de terrain et de réseaux de surveillance sismique.  \n\n## Ce que les scientifiques savent\n\n- **Répartition et activité** : Les volcans actifs sont répartis le long des marges de plaques tectoniques et dans les zones de point chaud. La plupart des éruptions observées chaque année se produisent sur ces structures.  \n- **Mécanismes d’éruption** : Le dégazage du magma (vapeur d’eau, dioxyde de carbone, dioxyde de soufre) joue un rôle déterminant dans le déclenchement d’une éruption. Une forte pression de gaz dans un magma visqueux favorise les éruptions explosives, tandis qu’un magma plus fluide conduit à des éruptions effusives.  \n- **Structures internes** : Les volcans possèdent typiquement une chambre magmatique située entre **10 et 50 km** de profondeur, une cheminée volcanique, un cratère ou une caldeira en sommet, ainsi que des éventuelles cheminées secondaires et fissures latérales.  \n- **Classification** : Les volcans sont classés selon leur morphologie (conique, caldeira, etc.) et selon le type d’éruption (effusive ou explosive). Cette classification repose sur l’observation des dépôts de lave, de téphra et des structures volcaniques.  \n\n## Ce qui reste incertain\n\n- **Nombre exact de volcans sous‑marins** : Les recensements actuels ne tiennent pas compte de la majorité des volcans sous‑marins, qui sont difficiles d’accès. Leur nombre réel reste donc largement inconnu.  \n- **Prévision précise des éruptions** : Bien que le dégazage du magma soit identifié comme un facteur clé, la capacité à prévoir le moment exact d’une éruption, surtout pour les volcans à activité intermittente, demeure limitée.  \n- **Impact démographique futur** : Les estimations du nombre de personnes menacées (500‑600 millions) sont basées sur la répartition actuelle de la population. L’évolution démographique et l’urbanisation des zones volcaniques pourraient modifier ces chiffres, mais les projections précises sont incertaines.  \n\n## Limites et controverses éventuelles\n\n- **Classification des éruptions** : La distinction entre éruptions effusives et explosives est parfois floue, car un même volcan peut alterner entre les deux modes au cours de son histoire. Certains auteurs proposent des classifications plus nuancées, mais il n’existe pas de consensus universel.  \n- **Définition du « volcan actif »** : La notion d’activité varie selon les critères (éruptions récentes, activité sismique, dégazage). Cette variation peut entraîner des différences dans les comptes globaux des volcans actifs.  \n- **Évaluation du risque** : Les évaluations du danger volcanique reposent sur des modèles qui intègrent des incertitudes liées à la géométrie souterraine, à la composition du magma et aux interactions avec l’eau. Les limites de ces modèles sont reconnues, et les prévisions de zones à risque restent sujettes à révision.  \n\n## Conclusion\n\nLes connaissances actuelles permettent de dresser un tableau global des volcans actifs, de leurs structures internes et des processus qui déclenchent leurs éruptions. Les données chiffrées disponibles – nombre de volcans actifs, fréquence annuelle des éruptions, proportion de la population exposée – offrent une base solide pour la surveillance et la gestion du risque volcanique. Néanmoins, d’importantes incertitudes subsistent, notamment concernant les volcans sous‑marins, la prévision précise des éruptions et la classification détaillée des phénomènes volcaniques. La recherche continue d’affiner les modèles de dégazage, d’améliorer les réseaux de détection et d’élargir la cartographie des volcans invisibles, afin de réduire ces incertitudes et d’accroître la résilience des populations vivant à proximité des volcans.\n\n## Sources\n- Wikipédia (fr) — Volcan — https://fr.wikipedia.org/wiki/Volcan\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 2,
-      "nb_mots": 1470,
-      "sujet_id": "volcan",
-      "origine": "encyclopedie",
-      "matiere_source": "suffisante",
+      "mode": "decouverte",
+      "titre": "2026 en science : une année marquée par des avancées majeures et des défis persistants",
+      "contenu_markdown": "L’année 2026 a été riche en découvertes scientifiques, comme le rappelle *Nature* dans un bilan humoristique et poétique intitulé *« Rest Ye Merry, Scientists »*. Cette publication, parue le **21 décembre 2026**, propose une revue des grandes avancées de l’année sous forme de chanson, mêlant rigueur et légèreté pour célébrer les progrès accomplis.\n\nParmi les thèmes abordés, on retrouve des percées dans des domaines variés, comme les sciences du climat, la biologie ou encore l’astronomie. Si le texte ne détaille pas les découvertes spécifiques, il souligne l’importance de ces travaux pour répondre à des enjeux mondiaux, tout en rappelant que de nombreuses questions restent ouvertes.\n\nPour approfondir les résultats précis de chaque domaine, les articles originaux cités dans cette revue sont disponibles sur la plateforme *Nature*.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-04166-w\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Sommeil\n\nLe sommeil est un phénomène biologique complexe et universel, présent chez tous les animaux à rythme circadien. Chez l’humain, il occupe en moyenne un tiers de la vie et constitue, après la respiration et l’hydratation, l’un des trois besoins fondamentaux pour la survie. Pourtant, malgré son importance, ses mécanismes et ses fonctions restent partiellement mystérieux, même si les avancées scientifiques des XXe et XXIe siècles ont permis d’en éclairer les bases.\n\n## Pourquoi le sommeil est-il un besoin vital ?\n\nLe sommeil n’est pas une simple période de repos passif, mais un état actif et structuré, indispensable à la restauration physique et cognitive. Son absence ou sa perturbation prolongée entraîne des conséquences graves : troubles de la mémoire, affaiblissement du système immunitaire, prise de poids, et même des risques accrus de maladies cardiovasculaires ou de diabète. Des études historiques, comme celles du philosophe grec Théophraste au IIIᵉ siècle av. J.-C., soulignent déjà son rôle central dans la perception de la vie, bien que les mécanismes précis n’aient été identifiés que bien plus tard.\n\nChez l’adulte, les besoins en sommeil varient selon l’âge, le sexe et les conditions physiologiques. Par exemple, les femmes sont deux fois plus sujettes aux insomnies que les hommes, notamment pendant les règles ou la ménopause. Les personnes âgées dorment généralement moins profondément et moins longtemps que les jeunes, tandis que les hommes sont deux à trois fois plus exposés à l’apnée du sommeil, un trouble caractérisé par des pauses respiratoires nocturnes.\n\n## Explication du phénomène : un état modifié de conscience\n\nContrairement à l’inconscience (comme le coma), le sommeil préserve les réflexes de base : une personne endormie peut ouvrir les yeux ou réagir à une stimulation verbale ou tactile. Il se manifeste par une **diminution progressive du tonus musculaire** et une **modification de la conscience du monde extérieur**, sans pour autant supprimer la réception des stimuli sensoriels. Cette organisation repose sur deux rythmes principaux :\n- Le **rythme ultradien**, qui structure les cycles entre sommeil lent et sommeil paradoxal au sein d’une même nuit.\n\n## Fonctionnement et mécanismes : l’équilibre entre deux processus clés\n\nDeux systèmes majeurs orchestrent l’entrée et le maintien du sommeil :\n\n1. **Le processus homéostatique**.\n   Il dépend de l’accumulation d’une substance, l’**adénosine**, dont les niveaux augmentent au fil de la journée d’éveil. Plus cette molécule s’accumule, plus la pression vers le sommeil devient forte. Ce mécanisme explique pourquoi, après une nuit blanche, le besoin de sommeil est intense.\n\n2. **Le processus circadien**.\n   Il est contrôlé par l’**horloge centrale** située dans le **noyau suprachiasmatique** de l’hypothalamus, une région du cerveau sensible à la lumière. Cette horloge régule la production de mélatonine, une hormone favorisant l’endormissement le soir et son déclin au réveil. La lumière du jour, notamment celle du soleil, joue un rôle clé dans la synchronisation de ce rythme.\n\nCes deux processus sont intégrés par les **astrocytes du noyau ventrolatéral préoptique (VLPO)**, des cellules gliales (un type de cellule du système nerveux) qui :\n- **Évaluent les niveaux d’adénosine** et les signaux circadiens.\n- **Activent les neurones promoteurs du sommeil lent** dans le VLPO, qui à leur tour **inhiberont les centres de l’éveil** (comme ceux produisant de l’histamine ou d’autres substances stimulantes).\n- **Réduisent ainsi l’activité des réseaux cérébraux associés à la vigilance**, permettant le passage à l’état de sommeil.\n\nDurant le sommeil, le cerveau ne reste pas inactif : il entre dans des phases distinctes, chacune associée à des fonctions spécifiques. Le **sommeil lent** (profond ou léger) est essentiel à la récupération physique et au renforcement de la mémoire, tandis que le **sommeil paradoxal** (caractérisé par des mouvements oculaires rapides et une activité cérébrale intense) est lié à la consolidation des apprentissages et à la vie onirique. Ces phases alternent selon un schéma précis, régulé par les mécanismes décrits ci-dessus.\n\n## Données et résultats scientifiques\n\nLes recherches décrites dans les sources indiquent que le sommeil représente en moyenne près d’un tiers de la durée de vie humaine. Cette proportion a été établie à partir d’observations longitudinales sur de larges populations, sans précision chiffrée supplémentaire dans le texte source.  \n\nDes études épidémiologiques ont mis en évidence des différences de prévalence de troubles du sommeil selon le sexe et l’âge : les femmes sont deux fois plus susceptibles de présenter des insomnies pendant leurs cycles menstruels que les hommes, et la fréquence des insomnies augmente pendant la ménopause. Chez les personnes âgées, la qualité et la durée du sommeil tendent à diminuer par rapport aux jeunes adultes. En outre, les hommes présentent un risque d’apnée du sommeil deux à trois fois supérieur à celui des femmes.  \n\nCes observations sont corroborées par des enregistrements électroencéphalographiques (EEG) qui ont permis de caractériser les différentes phases du sommeil. Depuis les travaux pionniers d’Alfred Lee Loomis et de Nathaniel Kleitman, le sommeil a été segmenté en plusieurs stades, aujourd’hui généralement réduits à trois : deux stades de sommeil léger (stades 1 et 2) et un stade de sommeil lent profond (stade 3). Le sommeil paradoxal, identifié par les mouvements oculaires rapides (MOR), constitue une phase distincte associée aux rêves.  \n\n## Ce que les scientifiques savent\n\n- **Organisation du sommeil** : Le sommeil alterne entre des phases de sommeil lent (non‑REM) et de sommeil paradoxal (REM). Cette alternance suit un rythme ultradien, tandis que l’alternance veille‑sommeil suit le rythme circadien.  \n- **Régulation** : Deux mécanismes principaux contrôlent le sommeil :  \n  1. Le processus homéostatique, dépendant de l’accumulation d’adénosine pendant l’éveil.  \n  2. Le processus circadien, orchestré par l’horloge centrale du noyau suprachiasmatique et synchronisé principalement par la lumière.  \n- **Rôle du noyau ventrolatéral préoptique (VLPO)** : L’activation du VLPO, notamment via les astrocytes qui intègrent les signaux homéostatiques et circadiens, favorise le sommeil lent en inhibant les centres d’éveil et en réduisant la production d’histamine et d’autres substances aroussantes.  \n- **Fonctions physiologiques** : Pendant le sommeil, certaines synapses sont remodelées, un processus qui pourrait avoir des implications métaboliques, énergétiques, informationnelles et mémorielles.  \n- **Facteurs de vulnérabilité** : Les variations hormonales (règles, ménopause), le vieillissement et le sexe influencent la qualité du sommeil et la prévalence de troubles tels que l’insomnie ou l’apnée du sommeil.  \n\n## Ce qui reste incertain\n\n- **Mécanismes exacts du remodelage synaptique** : Bien que le remodelage synaptique pendant le sommeil soit observé, les détails de son impact sur la consolidation de la mémoire et le métabolisme cérébral restent à préciser.  \n- **Interactions entre astrocytes et neurones du VLPO** : Le rôle précis des astrocytes dans la modulation des niveaux d’adénosine et l’activation des neurones promoteurs du sommeil lent nécessite davantage d’études expérimentales.  \n- **Influence des facteurs environnementaux** : La façon dont la lumière, le bruit ou d’autres stimuli externes modulent le processus circadien chez différentes populations (par exemple, les travailleurs de nuit) n’est pas complètement élucidée.  \n- **Variabilité individuelle** : Les raisons pour lesquelles certaines personnes développent des troubles du sommeil plus sévères que d’autres, malgré des facteurs de risque similaires, restent partiellement inexpliquées.  \n\n## Limites et controverses éventuelles\n\n- **Définition des stades de sommeil** : La classification des stades a évolué depuis les premières descriptions à cinq phases (A‑E) jusqu’à la réduction actuelle à trois stades. Cette évolution reflète des débats méthodologiques sur la pertinence des critères EEG et la continuité des transitions entre les phases.  \n- **Mesure de la durée du sommeil** : Les estimations de la proportion du temps de vie consacré au sommeil reposent sur des auto‑déclarations et des mesures polysomnographiques qui peuvent varier selon les protocoles et les populations étudiées.  \n- **Impact des hormones sur le sommeil** : Bien que les différences de prévalence d’insomnie entre les sexes soient documentées, les mécanismes hormonaux exacts (par exemple, rôle des œstrogènes) font encore l’objet de discussions.  \n- **Apnée du sommeil et sexe** : Le constat que les hommes sont deux à trois fois plus susceptibles de souffrir d’apnée du sommeil que les femmes est établi, mais les facteurs contributifs (anatomiques, hormonaux, comportementaux) restent débattus.  \n\n## Conclusion\n\nLe sommeil, en tant que troisième besoin vital, occupe une part considérable de notre existence et repose sur une interaction complexe entre processus homéostatique et circadien, médiée par des structures cérébrales telles que le VLPO. Les avancées historiques, depuis les premiers enregistrements EEG jusqu’à la classification moderne en trois stades, ont permis de dégager des principes fondamentaux du fonctionnement du sommeil. Néanmoins, plusieurs aspects restent à élucider, notamment les mécanismes cellulaires du remodelage synaptique, les interactions gliales‑neurales et les influences individuelles et environnementales. Une meilleure compréhension de ces points pourrait ouvrir la voie à des interventions plus ciblées pour améliorer la santé du sommeil et, par extension, la santé globale.\n\n## Sources\n- Wikipédia (fr) — Sommeil — https://fr.wikipedia.org/wiki/Sommeil\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 3,
+      "nb_mots": 1627,
+      "matiere_source": "fine",
       "textes_sources_audit": [
         {
+          "source": "Nature News",
+          "titre": "Rest Ye Merry, Scientists: a song for this year's science news",
+          "resume": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style."
+        },
+        {
           "source": "Wikipédia (fr)",
-          "titre": "Volcan",
-          "resume": "Un volcan est une structure géologique qui résulte de la montée d'un magma puis de l'éruption de matériaux (gaz et lave) issus de ce magma, à la surface de la croûte terrestre ou d'un autre astre. Il peut être aérien ou sous-marin.\nLa Smithsonian Institution recense 1 432 volcans actifs dans le monde, dont une soixantaine en éruption chaque année. Mais cela ne tient pas compte de la plupart des volcans sous-marins qui ne sont pas accessibles à l'observation, qui sont plus nombreux. Un grand nombre a été mis en évidence ailleurs dans le système solaire.\nEntre 500 et 600 millions de personnes vivent sous la menace d'une éruption. Environ 10 % des humains sont menacés par les activités volcaniques. Pour prévenir ce risque naturel, il faut comprendre la formation des volcans et le mécanisme des éruptions. C'est le sujet de la volcanologie, également appelée « vulcanologie ».\nLe magma provient de la fusion partielle du manteau et exceptionnellement de la croûte terrestre. L'éruption peut se manifester, de manière plus ou moins combinée, par des émissions de lave, par des émanations ou des explosions de gaz, par des projections de téphras, par des phénomènes hydromagmatiques, etc. Les laves refroidies et les retombées de téphras constituent des roches éruptives qui peuvent s'accumuler et atteindre des milliers de mètres d'épaisseur, formant ainsi des montagnes ou des îles. Selon la nature des matériaux, le type d'éruption, la fréquence d'éruption et l'orogenèse, les volcans prennent des formes variées, la plus typique étant celle d'une montagne conique couronnée par un cratère ou une caldeira. La définition de ce qu'est un volcan a évolué au cours des derniers siècles en fonction de la connaissance que les géologues en avaient et de la représentation qu'ils pouvaient en donner.\nLes volcans sont souvent des édifices complexes qui ont été construits par une succession d'éruptions et qui, dans la même période, ont été partiellement démolis par des phénomènes d'explosion, d'érosion ou d'effondrement. Il est ainsi fréquent d'observer diverses structures superposées ou emboîtées.\nAu cours de l'histoire d'un volcan, les types d'éruptions peuvent varier, entre deux types opposés : \n\nles éruptions effusives, avec des coulées de laves fluides, qui sont en général les moins dangereuses ;\nles éruptions explosives, plus meurtrières.\nLes bases de données scientifiques classifient le plus souvent les volcans par leur morphologie et/ou leur structure. La classification par type d'éruption reste difficile même si elle peut apparaître chez quelques auteurs français.\n\nÉtymologie\nLe substantif masculin « volcan » est un emprunt à l'espagnol volcán, substantif masculin de même sens, issu, par l'intermédiaire de l'arabe burkān, du latin Vulcanus, nom de Vulcain, le dieu romain du feu, et de Vulcano, une des îles Éoliennes, archipel volcanique au large de la Sicile.\n\nCaractéristiques\n\nStructures et reliefs\n\nUn volcan est formé de différentes structures que l'on retrouve en général chez chacun d'eux :\n\nune chambre magmatique alimentée par du magma venant du manteau et jouant le rôle de réservoir et de lieu de différenciation du magma. Lorsque celle-ci se vide à la suite d'une éruption, le volcan peut s'affaisser et donner naissance à une caldeira. Les chambres magmatiques se trouvent entre dix et cinquante kilomètres de profondeur dans la lithosphère ;\nune cheminée volcanique qui est le lieu de transit privilégié du magma de la chambre magmatique vers la surface ;\nun cratère ou une caldeira sommitale où débouche la cheminée volcanique ;\nune ou plusieurs cheminées volcaniques secondaires partant de la chambre magmatique ou de la cheminée volcanique principale et débouchant en général sur les flancs du volcan, parfois à sa base ; elles peuvent donner naissance à de petits cônes volcaniques secondaires ;\ndes fissures latérales qui sont des fractures longitudinales dans le flanc du volcan provoquées par son gonflement ou son dégonflement ; elles peuvent permettre l'émission de lave sous la forme d'une éruption fissurale.\n\nMatériaux émis\nTous les volcans en activité émettent des gaz, mais pas toujours des matériaux solides (laves, tephra). C'est le cas du Dallol qui n'émet que des gaz chauds.\n\nGaz volcaniques\n\nLes gaz volcaniques sont principalement composés de :\n\nvapeur d'eau à teneur de 50 à 90 % ;\ndioxyde de carbone à teneur de 5 à 25 % ;\ndioxyde de soufre à teneur de 3 à 25 %.\nPuis viennent d'autres éléments volatils comme le monoxyde de carbone, le chlorure d'hydrogène, le dihydrogène, le sulfure d'hydrogène, etc. Le dégazage du magma en profondeur peut se traduire à la surface par la présence de fumerolles autour desquelles des cristaux, le plus souvent de soufre, peuvent se former.\nCes émissions proviennent d'un magma qui contient ces gaz dissous. Le dégazage des magmas qui progresse sous la surface du sol est un phénomène déterminant dans le déclenchement d'une éruption et dans le type éruptif. Le dégazage fait monter le magma le long de la cheminée volcanique, ce qui peut donner le caractère explosif et violent d'une éruption en présence d'un magma visqueux.\n\nTephras et laves"
+          "titre": "Sommeil",
+          "resume": "Le sommeil est un état modifié de la conscience du monde extérieur (sans perte de la réception sensitive), accompagné d'une diminution progressive du tonus musculaire, survenant à intervalles réguliers. L'alternance veille-sommeil correspond à l'un des cycles fondamentaux chez les animaux appartenant au rythme circadien. Chez l'être humain, le sommeil occupe près d'un tiers de la vie en moyenne.\nC'est le troisième besoin de survie du corps, après la respiration et la soif.\nLe terme de narcose est utilisé pour désigner le sommeil artificiel ou provoqué, induit par des moyens médicamenteux ou autres.\nLe sommeil se distingue de l'inconscience (ou coma) par la préservation des réflexes et par la capacité de la personne endormie à ouvrir les yeux et à réagir à la parole et au toucher. Il existe une organisation du sommeil et de ses trois états. Il est question de rythme circadien pour l'alternance entre la veille et le sommeil. Il est question de rythme ultradien pour l'alternance entre le sommeil lent et le sommeil paradoxal.\nLe sommeil dépend en grande partie de l’activation du noyau ventrolatéral préoptique (VLPO). Deux grands mécanismes participent à la régulation du sommeil, le processus homéostatique, qui dépend de l'accumulation d'adénosine et le processus circadien, orchestré par l’horloge centrale du noyau suprachiasmatique et régulé par la lumière principalement. Les astrocytes du VLPO, des cellules gliales, intègrent les informations de ces deux processus pour adapter les niveaux d’adénosine et activer les neurones promoteurs du sommeil lent du VLPO. Ils inhiberont alors les centres associés à l'éveil, réduisant la production d'histamine et autres substances qui nous tiennent éveillés. Durant le sommeil, une partie des synapses sont remodelées et ce mécanisme pourrait avoir des explications et implications énergétiques, métaboliques, informationnelles et mémorielles.\nCertaines femmes dorment mal pendant leurs règles (elles sont deux fois plus sujettes aux insomnies que les hommes) et beaucoup d'entre elles durant la ménopause. Les personnes âgées dorment en général moins bien que les jeunes. Les hommes sont deux à trois fois plus susceptibles de souffrir d'apnée du sommeil que les femmes.\n\nHistoire\nPlaton a défini le sommeil comme un « percepteur de vie ». Le philosophe doxographe grec Théophraste avait écrit un ouvrage intitulé Du Sommeil et des Rêves (en grec ancien Περὶ ὕπνου καὶ ἐνυπνίων / perì húpnou kaì enupníōn) au IIIe siècle av. J.-C. ; le poète latin Virgile dans l’Énéide fait référence à un « premier sommeil » : la reconnaissance des différentes phases du sommeil est donc ancienne.\nLe sommeil, tant sa régulation que son rôle, reste un mystère pendant des siècles. Le développement de l'électroencéphalogramme (EEG) au XXe siècle permet son étude.\nDès 1937, le neurophysiologiste américain Alfred Lee Loomis met en évidence cinq phases dans une nuit de sommeil grâce à l'EEG ; il les énonce de A à E :\n\nA et B correspondaient à la phase d'endormissement ;\nC au sommeil léger ;\nD et E au sommeil profond.\nNathaniel Kleitman, directeur d'une unité de sommeil à l'université de Chicago, réduit le nombre de phases de sommeil à quatre :\n\nA et B constituaient un premier stade, I ;\nC un second stade ;\nD un troisième ;\nE un quatrième,\nl'ensemble constituant le sommeil lent (SL).\nUn de ses assistants, Eugene Aserinsky, remarque sur l'électroencéphalogramme des oscillations de grande amplitude, correspondant à des mouvements oculaires, un relâchement du tonus musculaire de la nuque (chez l'être humain qui peut relâcher volontairement ces muscles et ceux du menton), suivi d'une intense activité du cortex cérébral lorsque les sujets amorçaient le quatrième stade. La présence de mouvements oculaires rapides ou MOR (REM, Rapid eye movements en anglais) permet d'assimiler cette phase aux rêves : elle fut alors baptisée « sommeil rapide » ou « paradoxal » en 1961 par le Français Michel Jouvet, alors chercheur au CNRS à Lyon.\nDepuis 2011, le nombre de stades du sommeil a été réduit à 3. Les stades 1 et 2 correspondent au sommeil léger et le stade 3 correspond au sommeil lent profond."
         }
-      ]
+      ],
+      "nb_mots_decouverte": 160,
+      "nb_mots_approfondi": 1460,
+      "sujet_id": "sommeil",
+      "origine": "encyclopedie"
     },
     "citation": {
-      "texte": "Rien n'est donné. Tout est construit.",
-      "auteur": "Gaston Bachelard",
-      "source": "La Formation de l'esprit scientifique",
-      "annee": 1938
+      "texte": "Le vent se lève !... Il faut tenter de vivre !",
+      "auteur": "Paul Valéry",
+      "source": "Le Cimetière marin",
+      "annee": 1920
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 8.3,
-          "temperature_max": 14.4,
-          "temperature_min": 7.5,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 1.8,
-          "vent_max_kmh": 19.9,
-          "rafales_max_kmh": 46.1,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "temperature_actuelle": 7.6,
+          "temperature_max": 13.9,
+          "temperature_min": 6.5,
+          "precipitation_mm": 4.4,
+          "probabilite_pluie_pct": 80,
+          "vent_kmh": 1.0,
+          "vent_max_kmh": 33.3,
+          "rafales_max_kmh": 54.7,
+          "weather_code": 61,
+          "description": "pluie légère",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 8.3,
-              "temperature_max": 13.6,
-              "probabilite_pluie_pct": 0,
+              "temperature_min": 7.6,
+              "temperature_max": 12.0,
+              "probabilite_pluie_pct": 24,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 5,
+              "vent_max_kmh": 7,
               "weather_code": 3,
               "description": "couvert"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.6,
-              "temperature_max": 14.4,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "temperature_min": 12.0,
+              "temperature_max": 13.5,
+              "probabilite_pluie_pct": 80,
+              "precipitation_mm": 4.4,
+              "vent_max_kmh": 27,
+              "weather_code": 61,
+              "description": "pluie légère"
             },
             {
               "label": "Soir",
-              "temperature_min": 9.4,
-              "temperature_max": 13.3,
-              "probabilite_pluie_pct": 0,
+              "temperature_min": 12.2,
+              "temperature_max": 13.9,
+              "probabilite_pluie_pct": 16,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 33,
+              "weather_code": 3,
+              "description": "couvert"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 9.1,
-          "temperature_max": 14.2,
-          "temperature_min": 9.1,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 3.2,
-          "vent_max_kmh": 30.8,
-          "rafales_max_kmh": 48.6,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "temperature_actuelle": 8.6,
+          "temperature_max": 13.6,
+          "temperature_min": 8.2,
+          "precipitation_mm": 1.8,
+          "probabilite_pluie_pct": 78,
+          "vent_kmh": 9.0,
+          "vent_max_kmh": 25.7,
+          "rafales_max_kmh": 49.7,
+          "weather_code": 61,
+          "description": "pluie légère",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 9.1,
-              "temperature_max": 13.2,
-              "probabilite_pluie_pct": 0,
+              "temperature_min": 8.3,
+              "temperature_max": 12.2,
+              "probabilite_pluie_pct": 29,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 5,
+              "vent_max_kmh": 10,
               "weather_code": 3,
               "description": "couvert"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.4,
-              "temperature_max": 14.2,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "temperature_min": 12.3,
+              "temperature_max": 13.1,
+              "probabilite_pluie_pct": 65,
+              "precipitation_mm": 1.8,
+              "vent_max_kmh": 20,
+              "weather_code": 61,
+              "description": "pluie légère"
             },
             {
               "label": "Soir",
-              "temperature_min": 9.6,
-              "temperature_max": 12.2,
-              "probabilite_pluie_pct": 0,
+              "temperature_min": 12.7,
+              "temperature_max": 13.6,
+              "probabilite_pluie_pct": 18,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 10,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 26,
+              "weather_code": 3,
+              "description": "couvert"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 5.2,
-          "temperature_max": 12.3,
-          "temperature_min": 4.9,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
+          "temperature_actuelle": 5.1,
+          "temperature_max": 10.1,
+          "temperature_min": 5.1,
+          "precipitation_mm": 1.3,
+          "probabilite_pluie_pct": 75,
           "vent_kmh": 7.2,
-          "vent_max_kmh": 7.3,
-          "rafales_max_kmh": 13.7,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "vent_max_kmh": 7.6,
+          "rafales_max_kmh": 12.2,
+          "weather_code": 61,
+          "description": "pluie légère",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 4.9,
-              "temperature_max": 10.2,
-              "probabilite_pluie_pct": 0,
+              "temperature_min": 5.1,
+              "temperature_max": 9.0,
+              "probabilite_pluie_pct": 23,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 7,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 10.2,
-              "temperature_max": 12.3,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
+              "temperature_min": 8.8,
+              "temperature_max": 10.0,
+              "probabilite_pluie_pct": 63,
+              "precipitation_mm": 1.1,
               "vent_max_kmh": 7,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "weather_code": 61,
+              "description": "pluie légère"
             },
             {
               "label": "Soir",
-              "temperature_min": 5.5,
-              "temperature_max": 8.8,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "temperature_min": 7.1,
+              "temperature_max": 8.5,
+              "probabilite_pluie_pct": 20,
+              "precipitation_mm": 0.2,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Grasse",
-          "temperature_actuelle": 4.8,
-          "temperature_max": 11.3,
-          "temperature_min": 4.5,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 7.3,
-          "vent_max_kmh": 9.9,
-          "rafales_max_kmh": 14.8,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "temperature_actuelle": 4.9,
+          "temperature_max": 9.2,
+          "temperature_min": 4.8,
+          "precipitation_mm": 1.2,
+          "probabilite_pluie_pct": 80,
+          "vent_kmh": 9.6,
+          "vent_max_kmh": 9.7,
+          "rafales_max_kmh": 14.0,
+          "weather_code": 61,
+          "description": "pluie légère",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 4.6,
-              "temperature_max": 9.6,
-              "probabilite_pluie_pct": 0,
+              "temperature_min": 4.9,
+              "temperature_max": 8.3,
+              "probabilite_pluie_pct": 39,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 10,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 9.5,
-              "temperature_max": 11.3,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "temperature_min": 8.0,
+              "temperature_max": 9.1,
+              "probabilite_pluie_pct": 63,
+              "precipitation_mm": 0.8,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Soir",
-              "temperature_min": 5.7,
-              "temperature_max": 7.3,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 10,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "temperature_min": 7.0,
+              "temperature_max": 7.9,
+              "probabilite_pluie_pct": 25,
+              "precipitation_mm": 0.4,
+              "vent_max_kmh": 7,
+              "weather_code": 3,
+              "description": "couvert"
             }
           ],
           "alertes": []
         }
       ],
-      "temperature_max_zone": 14.4,
-      "temperature_min_zone": 4.5,
-      "probabilite_pluie_max_pct": 0,
-      "vent_max_kmh": 30.8,
-      "description_dominante": "ciel dégagé",
+      "temperature_max_zone": 13.9,
+      "temperature_min_zone": 4.8,
+      "probabilite_pluie_max_pct": 80,
+      "vent_max_kmh": 33.3,
+      "description_dominante": "pluie légère",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 4.6,
-          "temperature_max": 13.6,
-          "probabilite_pluie_pct": 0,
+          "temperature_min": 4.9,
+          "temperature_max": 12.2,
+          "probabilite_pluie_pct": 39,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 8,
+          "vent_max_kmh": 10,
           "weather_code": 3,
           "description": "couvert"
         },
         {
           "label": "Après-midi",
-          "temperature_min": 9.5,
-          "temperature_max": 14.4,
-          "probabilite_pluie_pct": 0,
-          "precipitation_mm": 0.0,
-          "vent_max_kmh": 7,
-          "weather_code": 0,
-          "description": "ciel dégagé"
+          "temperature_min": 8.0,
+          "temperature_max": 13.5,
+          "probabilite_pluie_pct": 80,
+          "precipitation_mm": 4.4,
+          "vent_max_kmh": 27,
+          "weather_code": 61,
+          "description": "pluie légère"
         },
         {
           "label": "Soir",
-          "temperature_min": 5.5,
-          "temperature_max": 13.3,
-          "probabilite_pluie_pct": 0,
-          "precipitation_mm": 0.0,
-          "vent_max_kmh": 10,
-          "weather_code": 0,
-          "description": "ciel dégagé"
+          "temperature_min": 7.0,
+          "temperature_max": 13.9,
+          "probabilite_pluie_pct": 25,
+          "precipitation_mm": 0.4,
+          "vent_max_kmh": 33,
+          "weather_code": 3,
+          "description": "couvert"
         }
       ],
       "alertes": [],
-      "resume": "Couvert le matin, ciel dégagé l'après-midi, ciel dégagé le soir, de 4° à 14°."
+      "resume": "Couvert le matin, pluie légère l'après-midi, couvert le soir, de 5° à 14°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "A Tale of Two Cities",
-      "auteur": "Charles Dickens",
-      "annee": 1859,
+      "oeuvre": "Pride and Prejudice",
+      "auteur": "Jane Austen",
+      "annee": 1813,
       "segments": [
         {
-          "t": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness",
-          "g": "la sottise"
+          "t": "It is a truth universally acknowledged",
+          "g": "reconnue de tous"
         },
         {
-          "t": ", it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct",
-          "g": "tout droit"
+          "t": ", that a single man in possession of a good fortune, must be in want of",
+          "g": "qui a besoin de"
         },
         {
-          "t": " to Heaven, we were all going direct the other way – in short",
-          "g": "bref"
+          "t": " a wife. However little known",
+          "g": "Si peu connus soient"
         },
         {
-          "t": ", the period was so far like",
-          "g": "si semblable à"
+          "t": " the feelings or views of such a man may be on his first entering a neighbourhood",
+          "g": "le voisinage"
         },
         {
-          "t": " the present period, that some of its noisiest",
-          "g": "les plus bruyants"
+          "t": ", this truth is so well fixed",
+          "g": "solidement ancrée"
         },
         {
-          "t": " authorities insisted on",
-          "g": "exigeaient que"
+          "t": " in the minds of the surrounding families, that he is considered the rightful property",
+          "g": "propriété légitime"
         },
         {
-          "t": " its being received",
-          "g": "accueillie, admise"
+          "t": " of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last",
+          "g": "enfin louée"
         },
         {
-          "t": ", for good or for evil",
-          "g": "pour le meilleur ou pour le pire"
+          "t": "?\" Mr. Bennet replied that he had not. \"But it is,\" returned she",
+          "g": "répliqua-t-elle"
         },
         {
-          "t": ", in the superlative degree of comparison only.",
+          "t": "; \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer",
+          "g": "ne répondit rien"
+        },
+        {
+          "t": ".",
           "g": null
         }
       ],
-      "texte_glose": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness (= la sottise), it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct (= tout droit) to Heaven, we were all going direct the other way – in short (= bref), the period was so far like (= si semblable à) the present period, that some of its noisiest (= les plus bruyants) authorities insisted on (= exigeaient que) its being received (= accueillie, admise), for good or for evil (= pour le meilleur ou pour le pire), in the superlative degree of comparison only."
+      "texte_glose": "It is a truth universally acknowledged (= reconnue de tous), that a single man in possession of a good fortune, must be in want of (= qui a besoin de) a wife. However little known (= Si peu connus soient) the feelings or views of such a man may be on his first entering a neighbourhood (= le voisinage), this truth is so well fixed (= solidement ancrée) in the minds of the surrounding families, that he is considered the rightful property (= propriété légitime) of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last (= enfin louée)?\" Mr. Bennet replied that he had not. \"But it is,\" returned she (= répliqua-t-elle); \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer (= ne répondit rien)."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Mobilisation contre la vie chère, heurts en Israël, projet d’attentat déjoué en France… L’actu de ce week-end des 19 et 20 décembre."
+      "resume_1_phrase": "À la une : Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -572,6 +568,12 @@
         "provider": "groq",
         "erreur": null,
         "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
       }
     },
     "_bloc": {
@@ -590,5 +592,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-21T06:10:42.184759+01:00"
+  "debut_run": "2026-12-22T06:10:50.874761+01:00"
 }

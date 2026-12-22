@@ -1,0 +1,596 @@
+{
+  "date": "2026-12-22",
+  "derniere_mise_a_jour": "2026-12-22T06:14:14.486280+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise",
+          "resume": "Le ministre de l’Intérieur Laurent Nuñez, a confirmé dimanche 20 décembre sur France Inter que deux suspects avaient été mis en examen le 21 novembre. Selon «le Monde», ils auraient planifié une action violente avec «plusieurs cibles».",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Menace d’attentat contre le siège de LFI : le mouvement se constitue partie civile",
+          "resume": "Au lendemain des révélations de projet d’attentat visant son siège, l’avocat du mouvement insoumis, a annoncé que le parti faisait les démarches pour avoir accès au dossier.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Projet d'attentat : LFI déplore un manque de communication, le parquet antiterroriste temporise",
+          "resume": "Le parti de Jean-Luc Mélenchon a déploré lundi ne pas avoir été prévenu d'un projet d'attentat contre son siège et accusé le ministre de l'Intérieur Laurent Nuñez de \"minimiser\" les menaces qui la concernent, et ont aussi visé des personnalités du Rassemblement national.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : L’écart entre Lisnard et Mélenchon pour la deuxième place qualificative toujours très serré",
+          "resume": "Selon un sondage Toluna Harris Interactive pour M6, RTL et L’Express publié ce lundi, Jean-Luc Mélenchon enregistre entre 18 et 19 % des intentions de vote au premier tour et David Lisnard entre 17 et 18 %",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "INFOGRAPHIE – Présidentielle 2027 : suivez la grande course des candidats",
+          "resume": "Certains sont dans un marathon, d’autres se réservent pour le sprint final. D’autres encore sont simplement là pour un tour de piste. Libération donne le top départ en infographie animée. Cap sur les 500 signatures pour les prétendants à l’Elysée.",
+          "pourquoi_important": "Selon Libération, l’infographie présente les étapes clés de la campagne présidentielle.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Guerre en Ukraine : A Zaporijjia, bombardée jour et nuit, la situation est « extrêmement difficile », affirme Volodymyr Zelensky",
+          "resume": "Le président ukrainien a appelé la population à respecter les alertes aériennes et demandé une accélération des livraisons de systèmes de défense antiaérienne.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Emmanuel Macron appelle \"au retrait de l'armée israélienne du territoire libanais\", lors d'un discours devant les Casques bleus français déployés au Liban",
+          "resume": "La France a obtenu le prolongement de certaines missions des Casques bleus jusqu'à fin 2027, malgré les pressions américaines et israéliennes.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Le Monde International",
+            "France 24 International",
+            "Le Monde",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
+          "resume": "Les autorités ont retrouvé les deux derniers corps des disparus, attribuant la catastrophe à de fortes pluies.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Explosion en Serbie : une enquête internationale pour redonner confiance dans la justice et l'UE",
+          "resume": "Selon les renseignements américains, la Russie serait impliquée dans le sabotage d'une usine d'explosifs à Baric, ravivant les tensions post-élection présidentielle.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Cyberattaques : la BCE recommande de garder une réserve d'argent liquide chez soi",
+          "resume": "Un responsable de la BCE conseille aux citoyens européens de conserver de l'argent liquide pour parer aux perturbations liées à une hausse des cyberattaques.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France 24 International",
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
+          "resume": "Lors de son premier déplacement en Israël depuis la chute de Benyamin Nétanyahou, le ministre des affaires étrangères français a été autorisé à effectuer quelques pas dans l’enclave palestinienne. La France veut croire à un changement d’attitude du nouveau gouvernement israélien vis-à-vis de Gaza, où persistent la misère et les bombardements.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Libération",
+            "Le Monde International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon 20 Minutes, Guerre en Ukraine : La Russie intensifie les transferts vers Kaliningrad et son ombre plane sur l’explosion à Belgrade",
+          "resume": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce lundi, les transferts de troupes russes vers l’exclave de Kaliningrad semblent s’être intensifiés",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon Libération, Projet d’attentat contre LFI, explosion au port de Beyrouth, la Russie veut enquêter sur les explosions en Serbie… L’actu de ce lundi 21 décembre",
+          "resume": "La rédaction de «Libération» récapitule les principales actualités de la journée du lundi 21 décembre.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "DAX",
+          "variation_pct": 1.26,
+          "explication": null
+        },
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -1.8,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "football",
+          "texte": "Estéban Lepaul a inscrit un triplé lors de la victoire 6-0 du Rennes contre Sablé-sur-Sarthe en 32es de finale de la Coupe de France, tandis qu'Amine Gouiri a marqué deux buts lors du succès 5-0 de l'OM contre Castanet."
+        },
+        {
+          "sport": "football",
+          "texte": "Le club amateur de Reipertswiller a perdu 2-0 contre Lens en 32es de finale de la Coupe de France."
+        },
+        {
+          "sport": "football",
+          "texte": "Alysson a marqué deux buts, permettant à Aston Villa, réduit à dix joueurs, de battre Chelsea et d’allonger sa série d’invincibilité à douze matchs de Premier League."
+        },
+        {
+          "sport": "autres",
+          "texte": "La Nouvelle-Zélande a remporté une victoire de dernière minute contre l'Australie, obtenant ainsi sa première victoire en test face aux Wallabies depuis quinze ans."
+        },
+        {
+          "sport": "autres",
+          "texte": "Jersey a obtenu le statut d'équipe internationale en One‑Day International et s'est rapproché de la qualification pour la Coupe du monde de cricket 2027."
+        },
+        {
+          "sport": "tennis",
+          "texte": "La Fédération internationale de tennis a annoncé que le Final 8 de la Billie Jean King Cup se tiendra aux États-Unis à partir de 2027, la Chine n’étant plus hôte."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Cooper Flagg a inscrit 48 points contre Chicago, contribuant à la victoire de Dallas 128-107 lors de son dernier match avant ses 20 ans."
+        },
+        {
+          "sport": "rugby",
+          "texte": "La Section paloise a battu l'UBB 30-7 à Bordeaux, obtenant le bonus offensif et se plaçant en tête du Top 14."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Brest – Marseille",
+          "competition": "Ligue 1",
+          "date_iso": "2027-01-02T16:00:00+00:00",
+          "date_texte": "samedi 2 janvier à 17h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Los Angeles Lakers – Denver Nuggets",
+          "competition": "NBA",
+          "date_iso": "2026-12-24T03:00:00+00:00",
+          "date_texte": "jeudi 24 décembre à 4h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "decouverte",
+      "titre": "2026 en science : une année marquée par des avancées majeures et des défis persistants",
+      "contenu_markdown": "L’année 2026 a été riche en découvertes scientifiques, comme le rappelle *Nature* dans un bilan humoristique et poétique intitulé *« Rest Ye Merry, Scientists »*. Cette publication, parue le **21 décembre 2026**, propose une revue des grandes avancées de l’année sous forme de chanson, mêlant rigueur et légèreté pour célébrer les progrès accomplis.\n\nParmi les thèmes abordés, on retrouve des percées dans des domaines variés, comme les sciences du climat, la biologie ou encore l’astronomie. Si le texte ne détaille pas les découvertes spécifiques, il souligne l’importance de ces travaux pour répondre à des enjeux mondiaux, tout en rappelant que de nombreuses questions restent ouvertes.\n\nPour approfondir les résultats précis de chaque domaine, les articles originaux cités dans cette revue sont disponibles sur la plateforme *Nature*.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-04166-w\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Sommeil\n\nLe sommeil est un phénomène biologique complexe et universel, présent chez tous les animaux à rythme circadien. Chez l’humain, il occupe en moyenne un tiers de la vie et constitue, après la respiration et l’hydratation, l’un des trois besoins fondamentaux pour la survie. Pourtant, malgré son importance, ses mécanismes et ses fonctions restent partiellement mystérieux, même si les avancées scientifiques des XXe et XXIe siècles ont permis d’en éclairer les bases.\n\n## Pourquoi le sommeil est-il un besoin vital ?\n\nLe sommeil n’est pas une simple période de repos passif, mais un état actif et structuré, indispensable à la restauration physique et cognitive. Son absence ou sa perturbation prolongée entraîne des conséquences graves : troubles de la mémoire, affaiblissement du système immunitaire, prise de poids, et même des risques accrus de maladies cardiovasculaires ou de diabète. Des études historiques, comme celles du philosophe grec Théophraste au IIIᵉ siècle av. J.-C., soulignent déjà son rôle central dans la perception de la vie, bien que les mécanismes précis n’aient été identifiés que bien plus tard.\n\nChez l’adulte, les besoins en sommeil varient selon l’âge, le sexe et les conditions physiologiques. Par exemple, les femmes sont deux fois plus sujettes aux insomnies que les hommes, notamment pendant les règles ou la ménopause. Les personnes âgées dorment généralement moins profondément et moins longtemps que les jeunes, tandis que les hommes sont deux à trois fois plus exposés à l’apnée du sommeil, un trouble caractérisé par des pauses respiratoires nocturnes.\n\n## Explication du phénomène : un état modifié de conscience\n\nContrairement à l’inconscience (comme le coma), le sommeil préserve les réflexes de base : une personne endormie peut ouvrir les yeux ou réagir à une stimulation verbale ou tactile. Il se manifeste par une **diminution progressive du tonus musculaire** et une **modification de la conscience du monde extérieur**, sans pour autant supprimer la réception des stimuli sensoriels. Cette organisation repose sur deux rythmes principaux :\n- Le **rythme ultradien**, qui structure les cycles entre sommeil lent et sommeil paradoxal au sein d’une même nuit.\n\n## Fonctionnement et mécanismes : l’équilibre entre deux processus clés\n\nDeux systèmes majeurs orchestrent l’entrée et le maintien du sommeil :\n\n1. **Le processus homéostatique**.\n   Il dépend de l’accumulation d’une substance, l’**adénosine**, dont les niveaux augmentent au fil de la journée d’éveil. Plus cette molécule s’accumule, plus la pression vers le sommeil devient forte. Ce mécanisme explique pourquoi, après une nuit blanche, le besoin de sommeil est intense.\n\n2. **Le processus circadien**.\n   Il est contrôlé par l’**horloge centrale** située dans le **noyau suprachiasmatique** de l’hypothalamus, une région du cerveau sensible à la lumière. Cette horloge régule la production de mélatonine, une hormone favorisant l’endormissement le soir et son déclin au réveil. La lumière du jour, notamment celle du soleil, joue un rôle clé dans la synchronisation de ce rythme.\n\nCes deux processus sont intégrés par les **astrocytes du noyau ventrolatéral préoptique (VLPO)**, des cellules gliales (un type de cellule du système nerveux) qui :\n- **Évaluent les niveaux d’adénosine** et les signaux circadiens.\n- **Activent les neurones promoteurs du sommeil lent** dans le VLPO, qui à leur tour **inhiberont les centres de l’éveil** (comme ceux produisant de l’histamine ou d’autres substances stimulantes).\n- **Réduisent ainsi l’activité des réseaux cérébraux associés à la vigilance**, permettant le passage à l’état de sommeil.\n\nDurant le sommeil, le cerveau ne reste pas inactif : il entre dans des phases distinctes, chacune associée à des fonctions spécifiques. Le **sommeil lent** (profond ou léger) est essentiel à la récupération physique et au renforcement de la mémoire, tandis que le **sommeil paradoxal** (caractérisé par des mouvements oculaires rapides et une activité cérébrale intense) est lié à la consolidation des apprentissages et à la vie onirique. Ces phases alternent selon un schéma précis, régulé par les mécanismes décrits ci-dessus.\n\n## Données et résultats scientifiques\n\nLes recherches décrites dans les sources indiquent que le sommeil représente en moyenne près d’un tiers de la durée de vie humaine. Cette proportion a été établie à partir d’observations longitudinales sur de larges populations, sans précision chiffrée supplémentaire dans le texte source.  \n\nDes études épidémiologiques ont mis en évidence des différences de prévalence de troubles du sommeil selon le sexe et l’âge : les femmes sont deux fois plus susceptibles de présenter des insomnies pendant leurs cycles menstruels que les hommes, et la fréquence des insomnies augmente pendant la ménopause. Chez les personnes âgées, la qualité et la durée du sommeil tendent à diminuer par rapport aux jeunes adultes. En outre, les hommes présentent un risque d’apnée du sommeil deux à trois fois supérieur à celui des femmes.  \n\nCes observations sont corroborées par des enregistrements électroencéphalographiques (EEG) qui ont permis de caractériser les différentes phases du sommeil. Depuis les travaux pionniers d’Alfred Lee Loomis et de Nathaniel Kleitman, le sommeil a été segmenté en plusieurs stades, aujourd’hui généralement réduits à trois : deux stades de sommeil léger (stades 1 et 2) et un stade de sommeil lent profond (stade 3). Le sommeil paradoxal, identifié par les mouvements oculaires rapides (MOR), constitue une phase distincte associée aux rêves.  \n\n## Ce que les scientifiques savent\n\n- **Organisation du sommeil** : Le sommeil alterne entre des phases de sommeil lent (non‑REM) et de sommeil paradoxal (REM). Cette alternance suit un rythme ultradien, tandis que l’alternance veille‑sommeil suit le rythme circadien.  \n- **Régulation** : Deux mécanismes principaux contrôlent le sommeil :  \n  1. Le processus homéostatique, dépendant de l’accumulation d’adénosine pendant l’éveil.  \n  2. Le processus circadien, orchestré par l’horloge centrale du noyau suprachiasmatique et synchronisé principalement par la lumière.  \n- **Rôle du noyau ventrolatéral préoptique (VLPO)** : L’activation du VLPO, notamment via les astrocytes qui intègrent les signaux homéostatiques et circadiens, favorise le sommeil lent en inhibant les centres d’éveil et en réduisant la production d’histamine et d’autres substances aroussantes.  \n- **Fonctions physiologiques** : Pendant le sommeil, certaines synapses sont remodelées, un processus qui pourrait avoir des implications métaboliques, énergétiques, informationnelles et mémorielles.  \n- **Facteurs de vulnérabilité** : Les variations hormonales (règles, ménopause), le vieillissement et le sexe influencent la qualité du sommeil et la prévalence de troubles tels que l’insomnie ou l’apnée du sommeil.  \n\n## Ce qui reste incertain\n\n- **Mécanismes exacts du remodelage synaptique** : Bien que le remodelage synaptique pendant le sommeil soit observé, les détails de son impact sur la consolidation de la mémoire et le métabolisme cérébral restent à préciser.  \n- **Interactions entre astrocytes et neurones du VLPO** : Le rôle précis des astrocytes dans la modulation des niveaux d’adénosine et l’activation des neurones promoteurs du sommeil lent nécessite davantage d’études expérimentales.  \n- **Influence des facteurs environnementaux** : La façon dont la lumière, le bruit ou d’autres stimuli externes modulent le processus circadien chez différentes populations (par exemple, les travailleurs de nuit) n’est pas complètement élucidée.  \n- **Variabilité individuelle** : Les raisons pour lesquelles certaines personnes développent des troubles du sommeil plus sévères que d’autres, malgré des facteurs de risque similaires, restent partiellement inexpliquées.  \n\n## Limites et controverses éventuelles\n\n- **Définition des stades de sommeil** : La classification des stades a évolué depuis les premières descriptions à cinq phases (A‑E) jusqu’à la réduction actuelle à trois stades. Cette évolution reflète des débats méthodologiques sur la pertinence des critères EEG et la continuité des transitions entre les phases.  \n- **Mesure de la durée du sommeil** : Les estimations de la proportion du temps de vie consacré au sommeil reposent sur des auto‑déclarations et des mesures polysomnographiques qui peuvent varier selon les protocoles et les populations étudiées.  \n- **Impact des hormones sur le sommeil** : Bien que les différences de prévalence d’insomnie entre les sexes soient documentées, les mécanismes hormonaux exacts (par exemple, rôle des œstrogènes) font encore l’objet de discussions.  \n- **Apnée du sommeil et sexe** : Le constat que les hommes sont deux à trois fois plus susceptibles de souffrir d’apnée du sommeil que les femmes est établi, mais les facteurs contributifs (anatomiques, hormonaux, comportementaux) restent débattus.  \n\n## Conclusion\n\nLe sommeil, en tant que troisième besoin vital, occupe une part considérable de notre existence et repose sur une interaction complexe entre processus homéostatique et circadien, médiée par des structures cérébrales telles que le VLPO. Les avancées historiques, depuis les premiers enregistrements EEG jusqu’à la classification moderne en trois stades, ont permis de dégager des principes fondamentaux du fonctionnement du sommeil. Néanmoins, plusieurs aspects restent à élucider, notamment les mécanismes cellulaires du remodelage synaptique, les interactions gliales‑neurales et les influences individuelles et environnementales. Une meilleure compréhension de ces points pourrait ouvrir la voie à des interventions plus ciblées pour améliorer la santé du sommeil et, par extension, la santé globale.\n\n## Sources\n- Wikipédia (fr) — Sommeil — https://fr.wikipedia.org/wiki/Sommeil\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 3,
+      "nb_mots": 1627,
+      "matiere_source": "fine",
+      "textes_sources_audit": [
+        {
+          "source": "Nature News",
+          "titre": "Rest Ye Merry, Scientists: a song for this year's science news",
+          "resume": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style."
+        },
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Sommeil",
+          "resume": "Le sommeil est un état modifié de la conscience du monde extérieur (sans perte de la réception sensitive), accompagné d'une diminution progressive du tonus musculaire, survenant à intervalles réguliers. L'alternance veille-sommeil correspond à l'un des cycles fondamentaux chez les animaux appartenant au rythme circadien. Chez l'être humain, le sommeil occupe près d'un tiers de la vie en moyenne.\nC'est le troisième besoin de survie du corps, après la respiration et la soif.\nLe terme de narcose est utilisé pour désigner le sommeil artificiel ou provoqué, induit par des moyens médicamenteux ou autres.\nLe sommeil se distingue de l'inconscience (ou coma) par la préservation des réflexes et par la capacité de la personne endormie à ouvrir les yeux et à réagir à la parole et au toucher. Il existe une organisation du sommeil et de ses trois états. Il est question de rythme circadien pour l'alternance entre la veille et le sommeil. Il est question de rythme ultradien pour l'alternance entre le sommeil lent et le sommeil paradoxal.\nLe sommeil dépend en grande partie de l’activation du noyau ventrolatéral préoptique (VLPO). Deux grands mécanismes participent à la régulation du sommeil, le processus homéostatique, qui dépend de l'accumulation d'adénosine et le processus circadien, orchestré par l’horloge centrale du noyau suprachiasmatique et régulé par la lumière principalement. Les astrocytes du VLPO, des cellules gliales, intègrent les informations de ces deux processus pour adapter les niveaux d’adénosine et activer les neurones promoteurs du sommeil lent du VLPO. Ils inhiberont alors les centres associés à l'éveil, réduisant la production d'histamine et autres substances qui nous tiennent éveillés. Durant le sommeil, une partie des synapses sont remodelées et ce mécanisme pourrait avoir des explications et implications énergétiques, métaboliques, informationnelles et mémorielles.\nCertaines femmes dorment mal pendant leurs règles (elles sont deux fois plus sujettes aux insomnies que les hommes) et beaucoup d'entre elles durant la ménopause. Les personnes âgées dorment en général moins bien que les jeunes. Les hommes sont deux à trois fois plus susceptibles de souffrir d'apnée du sommeil que les femmes.\n\nHistoire\nPlaton a défini le sommeil comme un « percepteur de vie ». Le philosophe doxographe grec Théophraste avait écrit un ouvrage intitulé Du Sommeil et des Rêves (en grec ancien Περὶ ὕπνου καὶ ἐνυπνίων / perì húpnou kaì enupníōn) au IIIe siècle av. J.-C. ; le poète latin Virgile dans l’Énéide fait référence à un « premier sommeil » : la reconnaissance des différentes phases du sommeil est donc ancienne.\nLe sommeil, tant sa régulation que son rôle, reste un mystère pendant des siècles. Le développement de l'électroencéphalogramme (EEG) au XXe siècle permet son étude.\nDès 1937, le neurophysiologiste américain Alfred Lee Loomis met en évidence cinq phases dans une nuit de sommeil grâce à l'EEG ; il les énonce de A à E :\n\nA et B correspondaient à la phase d'endormissement ;\nC au sommeil léger ;\nD et E au sommeil profond.\nNathaniel Kleitman, directeur d'une unité de sommeil à l'université de Chicago, réduit le nombre de phases de sommeil à quatre :\n\nA et B constituaient un premier stade, I ;\nC un second stade ;\nD un troisième ;\nE un quatrième,\nl'ensemble constituant le sommeil lent (SL).\nUn de ses assistants, Eugene Aserinsky, remarque sur l'électroencéphalogramme des oscillations de grande amplitude, correspondant à des mouvements oculaires, un relâchement du tonus musculaire de la nuque (chez l'être humain qui peut relâcher volontairement ces muscles et ceux du menton), suivi d'une intense activité du cortex cérébral lorsque les sujets amorçaient le quatrième stade. La présence de mouvements oculaires rapides ou MOR (REM, Rapid eye movements en anglais) permet d'assimiler cette phase aux rêves : elle fut alors baptisée « sommeil rapide » ou « paradoxal » en 1961 par le Français Michel Jouvet, alors chercheur au CNRS à Lyon.\nDepuis 2011, le nombre de stades du sommeil a été réduit à 3. Les stades 1 et 2 correspondent au sommeil léger et le stade 3 correspond au sommeil lent profond."
+        }
+      ],
+      "nb_mots_decouverte": 160,
+      "nb_mots_approfondi": 1460,
+      "sujet_id": "sommeil",
+      "origine": "encyclopedie"
+    },
+    "citation": {
+      "texte": "Le vent se lève !... Il faut tenter de vivre !",
+      "auteur": "Paul Valéry",
+      "source": "Le Cimetière marin",
+      "annee": 1920
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 7.6,
+          "temperature_max": 13.9,
+          "temperature_min": 6.5,
+          "precipitation_mm": 4.4,
+          "probabilite_pluie_pct": 80,
+          "vent_kmh": 1.0,
+          "vent_max_kmh": 33.3,
+          "rafales_max_kmh": 54.7,
+          "weather_code": 61,
+          "description": "pluie légère",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.6,
+              "temperature_max": 12.0,
+              "probabilite_pluie_pct": 24,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 12.0,
+              "temperature_max": 13.5,
+              "probabilite_pluie_pct": 80,
+              "precipitation_mm": 4.4,
+              "vent_max_kmh": 27,
+              "weather_code": 61,
+              "description": "pluie légère"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 12.2,
+              "temperature_max": 13.9,
+              "probabilite_pluie_pct": 16,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 33,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 8.6,
+          "temperature_max": 13.6,
+          "temperature_min": 8.2,
+          "precipitation_mm": 1.8,
+          "probabilite_pluie_pct": 78,
+          "vent_kmh": 9.0,
+          "vent_max_kmh": 25.7,
+          "rafales_max_kmh": 49.7,
+          "weather_code": 61,
+          "description": "pluie légère",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 8.3,
+              "temperature_max": 12.2,
+              "probabilite_pluie_pct": 29,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 12.3,
+              "temperature_max": 13.1,
+              "probabilite_pluie_pct": 65,
+              "precipitation_mm": 1.8,
+              "vent_max_kmh": 20,
+              "weather_code": 61,
+              "description": "pluie légère"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 12.7,
+              "temperature_max": 13.6,
+              "probabilite_pluie_pct": 18,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 26,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 5.1,
+          "temperature_max": 10.1,
+          "temperature_min": 5.1,
+          "precipitation_mm": 1.3,
+          "probabilite_pluie_pct": 75,
+          "vent_kmh": 7.2,
+          "vent_max_kmh": 7.6,
+          "rafales_max_kmh": 12.2,
+          "weather_code": 61,
+          "description": "pluie légère",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 5.1,
+              "temperature_max": 9.0,
+              "probabilite_pluie_pct": 23,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 8.8,
+              "temperature_max": 10.0,
+              "probabilite_pluie_pct": 63,
+              "precipitation_mm": 1.1,
+              "vent_max_kmh": 7,
+              "weather_code": 61,
+              "description": "pluie légère"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.1,
+              "temperature_max": 8.5,
+              "probabilite_pluie_pct": 20,
+              "precipitation_mm": 0.2,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 4.9,
+          "temperature_max": 9.2,
+          "temperature_min": 4.8,
+          "precipitation_mm": 1.2,
+          "probabilite_pluie_pct": 80,
+          "vent_kmh": 9.6,
+          "vent_max_kmh": 9.7,
+          "rafales_max_kmh": 14.0,
+          "weather_code": 61,
+          "description": "pluie légère",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 4.9,
+              "temperature_max": 8.3,
+              "probabilite_pluie_pct": 39,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 8.0,
+              "temperature_max": 9.1,
+              "probabilite_pluie_pct": 63,
+              "precipitation_mm": 0.8,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.0,
+              "temperature_max": 7.9,
+              "probabilite_pluie_pct": 25,
+              "precipitation_mm": 0.4,
+              "vent_max_kmh": 7,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 13.9,
+      "temperature_min_zone": 4.8,
+      "probabilite_pluie_max_pct": 80,
+      "vent_max_kmh": 33.3,
+      "description_dominante": "pluie légère",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 4.9,
+          "temperature_max": 12.2,
+          "probabilite_pluie_pct": 39,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 10,
+          "weather_code": 3,
+          "description": "couvert"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 8.0,
+          "temperature_max": 13.5,
+          "probabilite_pluie_pct": 80,
+          "precipitation_mm": 4.4,
+          "vent_max_kmh": 27,
+          "weather_code": 61,
+          "description": "pluie légère"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 7.0,
+          "temperature_max": 13.9,
+          "probabilite_pluie_pct": 25,
+          "precipitation_mm": 0.4,
+          "vent_max_kmh": 33,
+          "weather_code": 3,
+          "description": "couvert"
+        }
+      ],
+      "alertes": [],
+      "resume": "Couvert le matin, pluie légère l'après-midi, couvert le soir, de 5° à 14°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "Pride and Prejudice",
+      "auteur": "Jane Austen",
+      "annee": 1813,
+      "segments": [
+        {
+          "t": "It is a truth universally acknowledged",
+          "g": "reconnue de tous"
+        },
+        {
+          "t": ", that a single man in possession of a good fortune, must be in want of",
+          "g": "qui a besoin de"
+        },
+        {
+          "t": " a wife. However little known",
+          "g": "Si peu connus soient"
+        },
+        {
+          "t": " the feelings or views of such a man may be on his first entering a neighbourhood",
+          "g": "le voisinage"
+        },
+        {
+          "t": ", this truth is so well fixed",
+          "g": "solidement ancrée"
+        },
+        {
+          "t": " in the minds of the surrounding families, that he is considered the rightful property",
+          "g": "propriété légitime"
+        },
+        {
+          "t": " of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last",
+          "g": "enfin louée"
+        },
+        {
+          "t": "?\" Mr. Bennet replied that he had not. \"But it is,\" returned she",
+          "g": "répliqua-t-elle"
+        },
+        {
+          "t": "; \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer",
+          "g": "ne répondit rien"
+        },
+        {
+          "t": ".",
+          "g": null
+        }
+      ],
+      "texte_glose": "It is a truth universally acknowledged (= reconnue de tous), that a single man in possession of a good fortune, must be in want of (= qui a besoin de) a wife. However little known (= Si peu connus soient) the feelings or views of such a man may be on his first entering a neighbourhood (= le voisinage), this truth is so well fixed (= solidement ancrée) in the minds of the surrounding families, that he is considered the rightful property (= propriété légitime) of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last (= enfin louée)?\" Mr. Bennet replied that he had not. \"But it is,\" returned she (= répliqua-t-elle); \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer (= ne répondit rien)."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-22T06:10:50.874761+01:00"
+}
