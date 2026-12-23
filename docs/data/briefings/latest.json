@@ -1,24 +1,25 @@
 {
-  "date": "2026-12-22",
-  "derniere_mise_a_jour": "2026-12-22T06:14:14.486280+01:00",
+  "date": "2026-12-23",
+  "derniere_mise_a_jour": "2026-12-23T06:14:47.781526+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise",
-          "resume": "Le ministre de l’Intérieur Laurent Nuñez, a confirmé dimanche 20 décembre sur France Inter que deux suspects avaient été mis en examen le 21 novembre. Selon «le Monde», ils auraient planifié une action violente avec «plusieurs cibles».",
-          "pourquoi_important": null,
+          "titre": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
+          "resume": "Le dirigeant de l'ONG de défense de la liberté de la presse s'alarme mardi des nombreux messages hostiles aux journalistes publiés par le candidat à la présidentielle de La France insoumise.",
+          "pourquoi_important": "Cela concerne la liberté de la presse.",
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
+            "France Info",
             "Libération",
-            "France 24 International"
+            "20 Minutes"
           ]
         },
         {
-          "titre": "Menace d’attentat contre le siège de LFI : le mouvement se constitue partie civile",
-          "resume": "Au lendemain des révélations de projet d’attentat visant son siège, l’avocat du mouvement insoumis, a annoncé que le parti faisait les démarches pour avoir accès au dossier.",
-          "pourquoi_important": null,
+          "titre": "Grippe, Covid, bronchiolite... A l’approche du pic épidémique, Samu et hôpitaux tentent d’encaisser le choc : «C’est juste un hiver de plus à saturation»",
+          "resume": "Si la situation est comparable à celle de l’an dernier, cette fin d’année est rude pour les urgences face aux épidémies hivernales, notamment en Ile-de-France et dans les Hauts-de-France. Partout, les soignants appellent au respect des gestes barrières.",
+          "pourquoi_important": "Les urgences sont sous pression face aux épidémies hivernales.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
@@ -26,19 +27,19 @@
           ]
         },
         {
-          "titre": "Projet d'attentat : LFI déplore un manque de communication, le parquet antiterroriste temporise",
-          "resume": "Le parti de Jean-Luc Mélenchon a déploré lundi ne pas avoir été prévenu d'un projet d'attentat contre son siège et accusé le ministre de l'Intérieur Laurent Nuñez de \"minimiser\" les menaces qui la concernent, et ont aussi visé des personnalités du Rassemblement national.",
+          "titre": "Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
+          "resume": "Le ministre de l'Intérieur leur demande également de porter \"une attention toute particulière aux permanences électorales et aux sièges de campagne, en y assurant une vigilance accrue\".",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France 24 International"
+            "France Info"
           ]
         },
         {
-          "titre": "Présidentielle 2027 : L’écart entre Lisnard et Mélenchon pour la deuxième place qualificative toujours très serré",
-          "resume": "Selon un sondage Toluna Harris Interactive pour M6, RTL et L’Express publié ce lundi, Jean-Luc Mélenchon enregistre entre 18 et 19 % des intentions de vote au premier tour et David Lisnard entre 17 et 18 %",
-          "pourquoi_important": null,
+          "titre": "Narcotrafic : « C’est une crise »… Le patron de l’Ofast alerte sur l’explosion des saisies de cocaïne",
+          "resume": "Les saisies de cocaïne ont atteint un record de 84 tonnes en France en 2025, a annoncé ce mardi l’Ofast. Moins de dix réseaux contrôlent la quasi-totalité des importations",
+          "pourquoi_important": "Le volume record de saisies indique une hausse du trafic de cocaïne.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
@@ -46,57 +47,31 @@
           ]
         },
         {
-          "titre": "INFOGRAPHIE – Présidentielle 2027 : suivez la grande course des candidats",
-          "resume": "Certains sont dans un marathon, d’autres se réservent pour le sprint final. D’autres encore sont simplement là pour un tour de piste. Libération donne le top départ en infographie animée. Cap sur les 500 signatures pour les prétendants à l’Elysée.",
-          "pourquoi_important": "Selon Libération, l’infographie présente les étapes clés de la campagne présidentielle.",
-          "consequences": null,
+          "titre": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
+          "resume": "La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du Front national. Elle construit déjà le récit du retrait de son pourvoi, au risque d’un passage devant le juge de l’application des peines avant le premier tour.",
+          "pourquoi_important": "Le retrait du pourvoi pourrait éviter une inéligibilité.",
+          "consequences": "Risque d’inéligibilité",
           "statut": "information_rapportee",
           "sources": [
-            "Libération"
+            "Le Monde"
           ]
         }
       ],
       "monde": [
         {
-          "titre": "Guerre en Ukraine : A Zaporijjia, bombardée jour et nuit, la situation est « extrêmement difficile », affirme Volodymyr Zelensky",
-          "resume": "Le président ukrainien a appelé la population à respecter les alertes aériennes et demandé une accélération des livraisons de systèmes de défense antiaérienne.",
+          "titre": "Guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
+          "resume": "Six personnes ont été tuées et quatorze blessées à Kiev lors d'une attaque de missiles. Zaporijia a subi des frappes russes pendant près de trois heures.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "Le Monde International",
-            "20 Minutes"
+            "Le Monde International"
           ]
         },
         {
-          "titre": "Emmanuel Macron appelle \"au retrait de l'armée israélienne du territoire libanais\", lors d'un discours devant les Casques bleus français déployés au Liban",
-          "resume": "La France a obtenu le prolongement de certaines missions des Casques bleus jusqu'à fin 2027, malgré les pressions américaines et israéliennes.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "France Info",
-            "Le Monde International",
-            "France 24 International",
-            "Le Monde",
-            "20 Minutes"
-          ]
-        },
-        {
-          "titre": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
-          "resume": "Les autorités ont retrouvé les deux derniers corps des disparus, attribuant la catastrophe à de fortes pluies.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde International",
-            "Le Monde"
-          ]
-        },
-        {
-          "titre": "Explosion en Serbie : une enquête internationale pour redonner confiance dans la justice et l'UE",
-          "resume": "Selon les renseignements américains, la Russie serait impliquée dans le sabotage d'une usine d'explosifs à Baric, ravivant les tensions post-élection présidentielle.",
+          "titre": "Explosion en Serbie : le bilan passe à 20 morts, la Russie dément toute implication",
+          "resume": "L'explosion dans une usine d'explosifs à Baric a fait 20 morts et 1 800 blessés. Le Kremlin rejette catégoriquement toute implication, malgré des allégations de drones lancés sur ordre russe.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -105,48 +80,73 @@
           ]
         },
         {
-          "titre": "Cyberattaques : la BCE recommande de garder une réserve d'argent liquide chez soi",
-          "resume": "Un responsable de la BCE conseille aux citoyens européens de conserver de l'argent liquide pour parer aux perturbations liées à une hausse des cyberattaques.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "France 24 International",
-            "France Info"
-          ]
-        },
-        {
-          "titre": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
-          "resume": "Lors de son premier déplacement en Israël depuis la chute de Benyamin Nétanyahou, le ministre des affaires étrangères français a été autorisé à effectuer quelques pas dans l’enclave palestinienne. La France veut croire à un changement d’attitude du nouveau gouvernement israélien vis-à-vis de Gaza, où persistent la misère et les bombardements.",
+          "titre": "Entre Gadi Eisenkot, le nouveau premier ministre israélien, et Donald Trump, un premier terrain d’entente",
+          "resume": "Gadi Eisenkot a été reçu par Donald Trump en Floride pour discuter de l'Iran, de la bande de Gaza et de la Syrie, dans un contexte de relations tendues entre les deux pays.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "Libération",
+            "France Info",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Cuba : Les États-Unis entament des exercices militaires près de Guantánamo… Une invasion est-elle imminente ?",
+          "resume": "Les États-Unis mènent des exercices militaires dans les Caraïbes, à proximité de la base navale de Guantánamo à Cuba.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "20 Minutes",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Des drones tirés sur ordre de Moscou probablement à l'origine de l'explosion dans l'usine d'armement en Serbie, selon le \"New York Times\"",
+          "resume": "Les responsables occidentaux cités mardi par le journal américain disent cependant ne pas savoir qui a mené cette attaque de drones pour le compte de la Russie.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
             "Le Monde International"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Selon 20 Minutes, Guerre en Ukraine : La Russie intensifie les transferts vers Kaliningrad et son ombre plane sur l’explosion à Belgrade",
-          "resume": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce lundi, les transferts de troupes russes vers l’exclave de Kaliningrad semblent s’être intensifiés",
+          "titre": "Selon France 24 International, Ukraine en direct : bombardements russes meurtriers à quelques heures de la trêve de Noël",
+          "resume": "La Russie bombarde intensément plusieurs zones d'Ukraine dans la nuit de mardi à mercredi, faisant au moins un mort à Kiev et six à Zaporijjia (sud), à quelques heures de l'entrée en vigueur d'une trêve de Noël de deux jours. Suivez notre direct.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "20 Minutes"
+            "France 24 International"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Selon Libération, Projet d’attentat contre LFI, explosion au port de Beyrouth, la Russie veut enquêter sur les explosions en Serbie… L’actu de ce lundi 21 décembre",
-          "resume": "La rédaction de «Libération» récapitule les principales actualités de la journée du lundi 21 décembre.",
+          "titre": "Selon France Info, Intelligence artificielle, puces électroniques… Comment la guerre entre Washington et Pékin menace les intérêts européens",
+          "resume": "Au cœur de la rivalité technologique entre les Etats-Unis et la Chine, les semi-conducteurs sont devenus un enjeu stratégique majeur. En exigeant de ses alliés qu'ils suivent ses restrictions contre Pékin, Washington place l'Europe dans une position délicate.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "Libération"
+            "France Info"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Sénégal : un accord avec le FMI salué par le président Faye et critiqué par l'opposant Sonko",
+          "resume": "Le Fonds monétaire international a donné son feu vert, lundi, à un prêt très attendu par Dakar. Les négociations ont viré à l’affrontement entre le président Bassirou Diomaye Faye et son ancien Premier ministre Ousmane Sonko.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "France 24 International"
           ],
           "complete_par_code": true
         }
@@ -156,13 +156,8 @@
       "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
       "mouvements_notables": [
         {
-          "nom": "DAX",
-          "variation_pct": 1.26,
-          "explication": null
-        },
-        {
-          "nom": "Pétrole (Brent)",
-          "variation_pct": -1.8,
+          "nom": "Nasdaq",
+          "variation_pct": -1.08,
           "explication": null
         }
       ]
@@ -170,36 +165,36 @@
     "sport": {
       "items": [
         {
-          "sport": "football",
-          "texte": "Estéban Lepaul a inscrit un triplé lors de la victoire 6-0 du Rennes contre Sablé-sur-Sarthe en 32es de finale de la Coupe de France, tandis qu'Amine Gouiri a marqué deux buts lors du succès 5-0 de l'OM contre Castanet."
-        },
-        {
-          "sport": "football",
-          "texte": "Le club amateur de Reipertswiller a perdu 2-0 contre Lens en 32es de finale de la Coupe de France."
-        },
-        {
-          "sport": "football",
-          "texte": "Alysson a marqué deux buts, permettant à Aston Villa, réduit à dix joueurs, de battre Chelsea et d’allonger sa série d’invincibilité à douze matchs de Premier League."
-        },
-        {
-          "sport": "autres",
-          "texte": "La Nouvelle-Zélande a remporté une victoire de dernière minute contre l'Australie, obtenant ainsi sa première victoire en test face aux Wallabies depuis quinze ans."
-        },
-        {
-          "sport": "autres",
-          "texte": "Jersey a obtenu le statut d'équipe internationale en One‑Day International et s'est rapproché de la qualification pour la Coupe du monde de cricket 2027."
-        },
-        {
-          "sport": "tennis",
-          "texte": "La Fédération internationale de tennis a annoncé que le Final 8 de la Billie Jean King Cup se tiendra aux États-Unis à partir de 2027, la Chine n’étant plus hôte."
+          "sport": "basketball",
+          "texte": "Bourg-en-Bresse a perdu contre Trente (87-100) en Eurocoupe, après une défaite contre Strasbourg (86-90) en Betclic Élite."
         },
         {
           "sport": "basketball",
-          "texte": "Cooper Flagg a inscrit 48 points contre Chicago, contribuant à la victoire de Dallas 128-107 lors de son dernier match avant ses 20 ans."
+          "texte": "Nanterre 92 a battu Trabzonspor (91-84) et s’est qualifié pour le play‑in de la Ligue des champions."
         },
         {
-          "sport": "rugby",
-          "texte": "La Section paloise a battu l'UBB 30-7 à Bordeaux, obtenant le bonus offensif et se plaçant en tête du Top 14."
+          "sport": "basketball",
+          "texte": "Phoenix a vaincu Minnesota (119-113), portant à onze le nombre d’équipes de la Conférence Ouest affichant un bilan positif."
+        },
+        {
+          "sport": "tennis",
+          "texte": "L’Open d’Australie a publié la liste des inscrits aux qualifications, comprenant 12 Français, 6 Françaises, ainsi que Grigor Dimitrov et Jack Draper."
+        },
+        {
+          "sport": "football",
+          "texte": "Une Pussy Riot a interrompu la finale du Mondial 2018 et a défié Poutine."
+        },
+        {
+          "sport": "football",
+          "texte": "Dix ans après le crash aérien, la finale aller de la Copa Sudamericana entre Chapecoense et l’Atlético Nacional sera jouée virtuellement grâce à l’intelligence artificielle, une partie des recettes étant destinée aux familles."
+        },
+        {
+          "sport": "football",
+          "texte": "Thaon devrait recevoir l’OM au stade Marcel‑Picot de Nancy, tandis que le match Concarneau‑PSG se jouera à Rennes ou à Guingamp."
+        },
+        {
+          "sport": "autres",
+          "texte": "Gary Anderson a célébré son 56e anniversaire en battant Michael Smith à Alexandra Palace."
         }
       ],
       "rien_a_signaler": false,
@@ -222,312 +217,320 @@
     },
     "science": {
       "mode": "decouverte",
-      "titre": "2026 en science : une année marquée par des avancées majeures et des défis persistants",
-      "contenu_markdown": "L’année 2026 a été riche en découvertes scientifiques, comme le rappelle *Nature* dans un bilan humoristique et poétique intitulé *« Rest Ye Merry, Scientists »*. Cette publication, parue le **21 décembre 2026**, propose une revue des grandes avancées de l’année sous forme de chanson, mêlant rigueur et légèreté pour célébrer les progrès accomplis.\n\nParmi les thèmes abordés, on retrouve des percées dans des domaines variés, comme les sciences du climat, la biologie ou encore l’astronomie. Si le texte ne détaille pas les découvertes spécifiques, il souligne l’importance de ces travaux pour répondre à des enjeux mondiaux, tout en rappelant que de nombreuses questions restent ouvertes.\n\nPour approfondir les résultats précis de chaque domaine, les articles originaux cités dans cette revue sont disponibles sur la plateforme *Nature*.\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-04166-w\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Sommeil\n\nLe sommeil est un phénomène biologique complexe et universel, présent chez tous les animaux à rythme circadien. Chez l’humain, il occupe en moyenne un tiers de la vie et constitue, après la respiration et l’hydratation, l’un des trois besoins fondamentaux pour la survie. Pourtant, malgré son importance, ses mécanismes et ses fonctions restent partiellement mystérieux, même si les avancées scientifiques des XXe et XXIe siècles ont permis d’en éclairer les bases.\n\n## Pourquoi le sommeil est-il un besoin vital ?\n\nLe sommeil n’est pas une simple période de repos passif, mais un état actif et structuré, indispensable à la restauration physique et cognitive. Son absence ou sa perturbation prolongée entraîne des conséquences graves : troubles de la mémoire, affaiblissement du système immunitaire, prise de poids, et même des risques accrus de maladies cardiovasculaires ou de diabète. Des études historiques, comme celles du philosophe grec Théophraste au IIIᵉ siècle av. J.-C., soulignent déjà son rôle central dans la perception de la vie, bien que les mécanismes précis n’aient été identifiés que bien plus tard.\n\nChez l’adulte, les besoins en sommeil varient selon l’âge, le sexe et les conditions physiologiques. Par exemple, les femmes sont deux fois plus sujettes aux insomnies que les hommes, notamment pendant les règles ou la ménopause. Les personnes âgées dorment généralement moins profondément et moins longtemps que les jeunes, tandis que les hommes sont deux à trois fois plus exposés à l’apnée du sommeil, un trouble caractérisé par des pauses respiratoires nocturnes.\n\n## Explication du phénomène : un état modifié de conscience\n\nContrairement à l’inconscience (comme le coma), le sommeil préserve les réflexes de base : une personne endormie peut ouvrir les yeux ou réagir à une stimulation verbale ou tactile. Il se manifeste par une **diminution progressive du tonus musculaire** et une **modification de la conscience du monde extérieur**, sans pour autant supprimer la réception des stimuli sensoriels. Cette organisation repose sur deux rythmes principaux :\n- Le **rythme ultradien**, qui structure les cycles entre sommeil lent et sommeil paradoxal au sein d’une même nuit.\n\n## Fonctionnement et mécanismes : l’équilibre entre deux processus clés\n\nDeux systèmes majeurs orchestrent l’entrée et le maintien du sommeil :\n\n1. **Le processus homéostatique**.\n   Il dépend de l’accumulation d’une substance, l’**adénosine**, dont les niveaux augmentent au fil de la journée d’éveil. Plus cette molécule s’accumule, plus la pression vers le sommeil devient forte. Ce mécanisme explique pourquoi, après une nuit blanche, le besoin de sommeil est intense.\n\n2. **Le processus circadien**.\n   Il est contrôlé par l’**horloge centrale** située dans le **noyau suprachiasmatique** de l’hypothalamus, une région du cerveau sensible à la lumière. Cette horloge régule la production de mélatonine, une hormone favorisant l’endormissement le soir et son déclin au réveil. La lumière du jour, notamment celle du soleil, joue un rôle clé dans la synchronisation de ce rythme.\n\nCes deux processus sont intégrés par les **astrocytes du noyau ventrolatéral préoptique (VLPO)**, des cellules gliales (un type de cellule du système nerveux) qui :\n- **Évaluent les niveaux d’adénosine** et les signaux circadiens.\n- **Activent les neurones promoteurs du sommeil lent** dans le VLPO, qui à leur tour **inhiberont les centres de l’éveil** (comme ceux produisant de l’histamine ou d’autres substances stimulantes).\n- **Réduisent ainsi l’activité des réseaux cérébraux associés à la vigilance**, permettant le passage à l’état de sommeil.\n\nDurant le sommeil, le cerveau ne reste pas inactif : il entre dans des phases distinctes, chacune associée à des fonctions spécifiques. Le **sommeil lent** (profond ou léger) est essentiel à la récupération physique et au renforcement de la mémoire, tandis que le **sommeil paradoxal** (caractérisé par des mouvements oculaires rapides et une activité cérébrale intense) est lié à la consolidation des apprentissages et à la vie onirique. Ces phases alternent selon un schéma précis, régulé par les mécanismes décrits ci-dessus.\n\n## Données et résultats scientifiques\n\nLes recherches décrites dans les sources indiquent que le sommeil représente en moyenne près d’un tiers de la durée de vie humaine. Cette proportion a été établie à partir d’observations longitudinales sur de larges populations, sans précision chiffrée supplémentaire dans le texte source.  \n\nDes études épidémiologiques ont mis en évidence des différences de prévalence de troubles du sommeil selon le sexe et l’âge : les femmes sont deux fois plus susceptibles de présenter des insomnies pendant leurs cycles menstruels que les hommes, et la fréquence des insomnies augmente pendant la ménopause. Chez les personnes âgées, la qualité et la durée du sommeil tendent à diminuer par rapport aux jeunes adultes. En outre, les hommes présentent un risque d’apnée du sommeil deux à trois fois supérieur à celui des femmes.  \n\nCes observations sont corroborées par des enregistrements électroencéphalographiques (EEG) qui ont permis de caractériser les différentes phases du sommeil. Depuis les travaux pionniers d’Alfred Lee Loomis et de Nathaniel Kleitman, le sommeil a été segmenté en plusieurs stades, aujourd’hui généralement réduits à trois : deux stades de sommeil léger (stades 1 et 2) et un stade de sommeil lent profond (stade 3). Le sommeil paradoxal, identifié par les mouvements oculaires rapides (MOR), constitue une phase distincte associée aux rêves.  \n\n## Ce que les scientifiques savent\n\n- **Organisation du sommeil** : Le sommeil alterne entre des phases de sommeil lent (non‑REM) et de sommeil paradoxal (REM). Cette alternance suit un rythme ultradien, tandis que l’alternance veille‑sommeil suit le rythme circadien.  \n- **Régulation** : Deux mécanismes principaux contrôlent le sommeil :  \n  1. Le processus homéostatique, dépendant de l’accumulation d’adénosine pendant l’éveil.  \n  2. Le processus circadien, orchestré par l’horloge centrale du noyau suprachiasmatique et synchronisé principalement par la lumière.  \n- **Rôle du noyau ventrolatéral préoptique (VLPO)** : L’activation du VLPO, notamment via les astrocytes qui intègrent les signaux homéostatiques et circadiens, favorise le sommeil lent en inhibant les centres d’éveil et en réduisant la production d’histamine et d’autres substances aroussantes.  \n- **Fonctions physiologiques** : Pendant le sommeil, certaines synapses sont remodelées, un processus qui pourrait avoir des implications métaboliques, énergétiques, informationnelles et mémorielles.  \n- **Facteurs de vulnérabilité** : Les variations hormonales (règles, ménopause), le vieillissement et le sexe influencent la qualité du sommeil et la prévalence de troubles tels que l’insomnie ou l’apnée du sommeil.  \n\n## Ce qui reste incertain\n\n- **Mécanismes exacts du remodelage synaptique** : Bien que le remodelage synaptique pendant le sommeil soit observé, les détails de son impact sur la consolidation de la mémoire et le métabolisme cérébral restent à préciser.  \n- **Interactions entre astrocytes et neurones du VLPO** : Le rôle précis des astrocytes dans la modulation des niveaux d’adénosine et l’activation des neurones promoteurs du sommeil lent nécessite davantage d’études expérimentales.  \n- **Influence des facteurs environnementaux** : La façon dont la lumière, le bruit ou d’autres stimuli externes modulent le processus circadien chez différentes populations (par exemple, les travailleurs de nuit) n’est pas complètement élucidée.  \n- **Variabilité individuelle** : Les raisons pour lesquelles certaines personnes développent des troubles du sommeil plus sévères que d’autres, malgré des facteurs de risque similaires, restent partiellement inexpliquées.  \n\n## Limites et controverses éventuelles\n\n- **Définition des stades de sommeil** : La classification des stades a évolué depuis les premières descriptions à cinq phases (A‑E) jusqu’à la réduction actuelle à trois stades. Cette évolution reflète des débats méthodologiques sur la pertinence des critères EEG et la continuité des transitions entre les phases.  \n- **Mesure de la durée du sommeil** : Les estimations de la proportion du temps de vie consacré au sommeil reposent sur des auto‑déclarations et des mesures polysomnographiques qui peuvent varier selon les protocoles et les populations étudiées.  \n- **Impact des hormones sur le sommeil** : Bien que les différences de prévalence d’insomnie entre les sexes soient documentées, les mécanismes hormonaux exacts (par exemple, rôle des œstrogènes) font encore l’objet de discussions.  \n- **Apnée du sommeil et sexe** : Le constat que les hommes sont deux à trois fois plus susceptibles de souffrir d’apnée du sommeil que les femmes est établi, mais les facteurs contributifs (anatomiques, hormonaux, comportementaux) restent débattus.  \n\n## Conclusion\n\nLe sommeil, en tant que troisième besoin vital, occupe une part considérable de notre existence et repose sur une interaction complexe entre processus homéostatique et circadien, médiée par des structures cérébrales telles que le VLPO. Les avancées historiques, depuis les premiers enregistrements EEG jusqu’à la classification moderne en trois stades, ont permis de dégager des principes fondamentaux du fonctionnement du sommeil. Néanmoins, plusieurs aspects restent à élucider, notamment les mécanismes cellulaires du remodelage synaptique, les interactions gliales‑neurales et les influences individuelles et environnementales. Une meilleure compréhension de ces points pourrait ouvrir la voie à des interventions plus ciblées pour améliorer la santé du sommeil et, par extension, la santé globale.\n\n## Sources\n- Wikipédia (fr) — Sommeil — https://fr.wikipedia.org/wiki/Sommeil\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 3,
-      "nb_mots": 1627,
+      "titre": "Comment les poissons à mâchoires ont acquis leur visage grâce à une glande ancestrale",
+      "contenu_markdown": "Une étude publiée dans *Nature* le 22 décembre 2026 éclaire un mystère évolutif majeur : l’origine du visage des premiers vertébrés à mâchoires. Les chercheurs se sont penchés sur le rôle de l’**hypophyse** (ou glande pituitaire), une structure endocrine qui sécrète des hormones régulant notamment le développement facial.\n\n## Un mécanisme hormonal clé\nChez les vertébrés actuels, l’hypophyse joue un rôle central dans la formation des traits du visage. Les hormones produites par cette glande auraient ainsi façonné leur morphologie faciale primitive, posant les bases des structures observées aujourd’hui chez les poissons, les amphibiens, les reptiles, les oiseaux et les mammifères.\n\n## Une pièce manquante dans l’évolution\nJusqu’à présent, les mécanismes précis de l’émergence des visages chez ces animaux restaient flous. Cette découverte comble une lacune en reliant directement l’activité hormonale de l’hypophyse à l’apparition des mâchoires et des traits faciaux chez les premiers vertébrés. Elle confirme que cette glande, déjà présente chez les vertébrés sans mâchoires (comme les lamproies), a évolué pour acquérir une fonction supplémentaire : **organiser la croissance des tissus faciaux**.\n\n## Des limites à préciser\nL’étude s’appuie sur des fossiles et des comparaisons avec des espèces actuelles, mais certains détails restent à affiner. Par exemple, les interactions exactes entre les hormones de l’hypophyse et les gènes contrôlant le développement facial nécessitent des investigations complémentaires. Les chercheurs invitent à approfondir ces mécanismes dans des travaux futurs, notamment en étudiant des modèles génétiques ou des fossiles plus anciens.\n\nPour consulter les données fossiles et les analyses détaillées, se reporter à l’article publié dans *Nature* (DOI : [10.1038/d41586-026-04097-6](https://www.nature.com/articles/d41586-026-04097-6)).\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-04097-6\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Glucide\n\nLes glucides, ou sucres, sont des molécules organiques essentielles au fonctionnement des êtres vivants. Leur définition chimique, établie par l’Union internationale de chimie pure et appliquée (UICPA), repose sur la présence d’un groupe carbonyle (aldéhyde ou cétone) et d’au moins deux groupes hydroxyle (-OH). Cette famille inclut non seulement les sucres simples comme le glucose, mais aussi des dérivés obtenus par des transformations chimiques, comme la réduction du groupe carbonyle ou le remplacement de certains groupes hydroxyle par d’autres atomes ou groupes fonctionnels.\n\n## Pourquoi les glucides sont-ils importants ?\n\nLes glucides jouent un rôle central dans la biologie et la nutrition. Ils constituent, avec les protéines et les lipides, l’un des trois piliers de l’alimentation et du métabolisme des organismes vivants. Leur importance réside principalement dans leur fonction énergétique : lors de leur digestion, leur oxydation libère de l’énergie, estimée à environ **17 kilojoules par gramme** (mesurée en bombe calorimétrique). Chez les plantes, organismes autotrophes, les sucres sont convertis en **amidon** pour un stockage efficace. Chez les animaux et les humains, organismes hétérotrophes, ils sont stockés sous forme de **glycogène** dans le foie et les muscles, avant d’être mobilisés pour alimenter les réactions métaboliques.\n\nAu-delà de leur rôle énergétique, les glucides interviennent dans la structure cellulaire (comme la **cellulose** chez les végétaux) ou servent de marqueurs biologiques dans les membranes cellulaires. Leur diversité chimique permet aussi des fonctions spécifiques, comme la reconnaissance cellulaire ou la stabilisation de certaines protéines.\n\n## Explication du phénomène : une famille chimique aux multiples visages\n\nL’appellation « glucides » (ou « hydrates de carbone ») remonte à une observation ancienne selon laquelle leur formule brute semblait correspondre à un modèle **Cₙ(H₂O)ₚ**, comme si ces molécules étaient des combinaisons de carbone et d’eau. Cependant, le chimiste **Emil Fischer**, lauréat du prix Nobel en 1902, a démontré que cette analogie était trompeuse : les glucides ne contiennent pas d’eau sous forme libre, mais des groupes hydroxyle (-OH) liés de manière covalente au squelette carboné. Cette découverte a conduit à abandonner le terme « hydrates de carbone » dans les classifications modernes, bien que des langues comme l’anglais (« carbohydrates ») ou l’allemand (« Kohlenhydrate ») le conservent encore.\n\nLes glucides se présentent généralement sous forme de **cristaux blancs**, car leur structure moléculaire n’absorbe ni les rayonnements ultraviolets ni la lumière visible. Cette propriété explique leur apparence incolore et leur transparence en solution diluée.\n\n## Fonctionnement et mécanismes : de la molécule simple au polymère complexe\n\nLes glucides sont classés en deux grandes catégories selon leur complexité :\n1. **Les oses (ou monosaccharides)**, molécules simples non hydrolysables, comme le **glucose**, le **fructose** ou le **galactose**. Ils forment des cristaux incolores et sont les seuls à posséder un **pouvoir sucrant**.\n2. **Les osides (ou sucres complexes)**, polymères d’oses liés par des liaisons osidiques. Cette catégorie se divise en sous-groupes :\n   - **Les oligosaccharides** (degré de polymérisation < 10), comme les **disaccharides** (saccharose, lactose, maltose), qui résultent de la combinaison de deux oses.\n   - **Les polysaccharides** (degré de polymérisation > 10), insipides, tels l’**amidon** (stockage chez les végétaux), le **glycogène** (stockage chez les animaux), ou la **cellulose** (structure des parois végétales).\n\n## La structure des oses : aldoses et cétoses\nLes oses se distinguent par la position de leur groupe carbonyle :\n- **Les aldoses** possèdent un groupe **aldéhyde** sur le premier carbone (ex. : glucose, ribose).\n- **Les cétoses** ont un groupe **cétone** sur le deuxième carbone (ex. : fructose).\n\nIls existent sous deux formes principales :\n- **Forme acyclique** (chaîne linéaire), représentée par le **modèle de Fischer**, où les atomes de carbone sont disposés verticalement, avec le carbone le plus oxydé en haut.\n- **Forme cyclique**, plus stable en solution, formant des cycles à **5** (furanose) ou **6** atomes (pyranose) via une réaction avec un groupe hydroxyle.\n\n## Chiralité et isomérie\nLes oses sont des molécules **chirales** (sauf la dihydroxyacétone), c’est-à-dire qu’elles existent sous deux formes énantiomères (miroirs l’une de l’autre), notées **D** et **L**. La forme **D** est la plus répandue dans la nature (ex. : D-glucose). Par ailleurs, des **stéréoisomères** (isomères optiques) peuvent exister, comme les épimères, qui diffèrent par la configuration d’un seul carbone asymétrique (ex. : glucose et mannose).\n\nLes liaisons osidiques entre oses forment des polymères dont la structure dépend de la nature des oses et de la position des liaisons.\n- L’**amidon** est un **homopolyoside** (un seul type d’ose, le glucose) composé d’**amylose** (chaîne linéaire) et d’**amylopectine** (ramifiée).\n\nLes **hétérosides** introduisent une complexité supplémentaire : ils associent des oses à des molécules non glucidiques (aglycone), comme les **O-hétérosides** (liaison via un groupe alcool), les **N-hétérosides** (via un groupe amine) ou les **S-hétérosides** (via un groupe thiol). Ces composés jouent des rôles variés, comme la synthèse de pigments ou de signaux chimiques dans les plantes.\n\n## Données et résultats scientifiques\n\nLes glucides libèrent de l’énergie lors de leur oxydation. Selon les mesures réalisées avec une bombe calorimétrique, la combustion d’un gramme de glucide fournit environ **17 kJ** d’énergie. Cette valeur correspond à la quantité d’énergie disponible lorsqu’un glucide est entièrement oxydé en dioxyde de carbone et en eau.  \n\nLes études de classification chimique décrivent les glucides selon la longueur de leur chaîne carbonée : les trioses (3 C), tétroses (4 C), pentoses (5 C), hexoses (6 C), heptoses (7 C) et octoses (8 C). Chaque catégorie regroupe des molécules spécifiques (par exemple, le glucose et le galactose sont des hexoses).  \n\nLes polysaccharides sont distingués par leur degré de polymérisation : les oligoholosides (moins de 10 unités) et les polyholosides (plus de 10 unités). Parmi les polyholosides, on retrouve l’amidon, la cellulose ou le glycogène, qui diffèrent par la nature des liaisons osidiques et l’arrangement de leurs unités de sucre.  \n\n## Ce que les scientifiques savent\n\n- **Définition chimique** : un glucide possède un groupe carbonyle (aldéhyde ou cétone) et au moins deux groupes hydroxyle.  \n- **Origine du terme** : le nom « carbohydrate » provient d’une ancienne formule empirique Cₙ(H₂O)ₚ, mais Emil Fischer a montré que l’eau n’est pas réellement intégrée dans la structure moléculaire.  \n- **Rôle biologique** : les glucides sont l’un des trois macronutriments essentiels (avec les protéines et les lipides). Chez les plantes, ils sont stockés sous forme d’amidon ; chez les animaux, sous forme de glycogène.  \n- **Pouvoir sucrant** : seuls les monosaccharides et les disaccharides possèdent un goût sucré perceptible, tandis que les polysaccharides sont généralement insipides.  \n- **Propriétés physiques** : les glucides cristallisent habituellement en cristaux blancs et n’absorbent ni les rayonnements UV ni ceux du visible.  \n\n## Ce qui reste incertain\n\n- **Variabilité de l’énergie métabolique** : la valeur de 17 kJ g⁻¹ provient de mesures calorimétriques in vitro. La quantité réellement disponible pour l’organisme dépend de facteurs physiologiques (digestion, absorption, métabolisme) qui ne sont pas détaillés dans les sources.  \n- **Classification fonctionnelle** : la distinction entre « sucres simples » et « sucres complexes » repose sur le pouvoir sucrant, mais les effets métaboliques de différents polysaccharides (par exemple, fibres versus amidon) restent à préciser dans la littérature.  \n\n## Limites et controverses éventuelles\n\n- **Terminologie** : le terme « carbohydrate » continue d’être utilisé en anglais malgré la correction historique de Fischer.\n- **Nomenclature détaillée** : la classification en oses, osides, holosides, oligoholosides, etc., repose sur des critères structuraux (type de liaison, nombre d’unités). Certains auteurs proposent des systèmes simplifiés, ce qui peut entraîner des divergences de classification dans la littérature.  \n\n## Conclusion\n\nLes glucides constituent une classe de composés organiques caractérisée par la présence d’un groupe carbonyle et de plusieurs groupes hydroxyle. Leur rôle central dans le stockage et la fourniture d’énergie aux organismes vivants est bien établi, tout comme leurs propriétés physiques (cristaux blancs, absence d’absorption UV/visible). Les données calorimétriques indiquent une libération d’environ 17 kJ par gramme lors de la combustion, mais la disponibilité réelle de cette énergie dans le métabolisme humain dépend de processus physiologiques complexes. La classification détaillée des glucides, bien que rigoureuse, fait l’objet de discussions terminologiques et de simplifications dans certains contextes. Malgré ces points d’incertitude, la compréhension actuelle des glucides repose sur une base solide de chimie organique et de biologie nutritionnelle.\n\n## Sources\n- Wikipédia (fr) — Glucide — https://fr.wikipedia.org/wiki/Glucide\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 4,
+      "nb_mots": 1681,
       "matiere_source": "fine",
       "textes_sources_audit": [
         {
           "source": "Nature News",
-          "titre": "Rest Ye Merry, Scientists: a song for this year's science news",
-          "resume": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style."
+          "titre": "Fixing a hole in vertebrate evolution",
+          "resume": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04097-6 The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to give early jawed fish their faces."
         },
         {
           "source": "Wikipédia (fr)",
-          "titre": "Sommeil",
-          "resume": "Le sommeil est un état modifié de la conscience du monde extérieur (sans perte de la réception sensitive), accompagné d'une diminution progressive du tonus musculaire, survenant à intervalles réguliers. L'alternance veille-sommeil correspond à l'un des cycles fondamentaux chez les animaux appartenant au rythme circadien. Chez l'être humain, le sommeil occupe près d'un tiers de la vie en moyenne.\nC'est le troisième besoin de survie du corps, après la respiration et la soif.\nLe terme de narcose est utilisé pour désigner le sommeil artificiel ou provoqué, induit par des moyens médicamenteux ou autres.\nLe sommeil se distingue de l'inconscience (ou coma) par la préservation des réflexes et par la capacité de la personne endormie à ouvrir les yeux et à réagir à la parole et au toucher. Il existe une organisation du sommeil et de ses trois états. Il est question de rythme circadien pour l'alternance entre la veille et le sommeil. Il est question de rythme ultradien pour l'alternance entre le sommeil lent et le sommeil paradoxal.\nLe sommeil dépend en grande partie de l’activation du noyau ventrolatéral préoptique (VLPO). Deux grands mécanismes participent à la régulation du sommeil, le processus homéostatique, qui dépend de l'accumulation d'adénosine et le processus circadien, orchestré par l’horloge centrale du noyau suprachiasmatique et régulé par la lumière principalement. Les astrocytes du VLPO, des cellules gliales, intègrent les informations de ces deux processus pour adapter les niveaux d’adénosine et activer les neurones promoteurs du sommeil lent du VLPO. Ils inhiberont alors les centres associés à l'éveil, réduisant la production d'histamine et autres substances qui nous tiennent éveillés. Durant le sommeil, une partie des synapses sont remodelées et ce mécanisme pourrait avoir des explications et implications énergétiques, métaboliques, informationnelles et mémorielles.\nCertaines femmes dorment mal pendant leurs règles (elles sont deux fois plus sujettes aux insomnies que les hommes) et beaucoup d'entre elles durant la ménopause. Les personnes âgées dorment en général moins bien que les jeunes. Les hommes sont deux à trois fois plus susceptibles de souffrir d'apnée du sommeil que les femmes.\n\nHistoire\nPlaton a défini le sommeil comme un « percepteur de vie ». Le philosophe doxographe grec Théophraste avait écrit un ouvrage intitulé Du Sommeil et des Rêves (en grec ancien Περὶ ὕπνου καὶ ἐνυπνίων / perì húpnou kaì enupníōn) au IIIe siècle av. J.-C. ; le poète latin Virgile dans l’Énéide fait référence à un « premier sommeil » : la reconnaissance des différentes phases du sommeil est donc ancienne.\nLe sommeil, tant sa régulation que son rôle, reste un mystère pendant des siècles. Le développement de l'électroencéphalogramme (EEG) au XXe siècle permet son étude.\nDès 1937, le neurophysiologiste américain Alfred Lee Loomis met en évidence cinq phases dans une nuit de sommeil grâce à l'EEG ; il les énonce de A à E :\n\nA et B correspondaient à la phase d'endormissement ;\nC au sommeil léger ;\nD et E au sommeil profond.\nNathaniel Kleitman, directeur d'une unité de sommeil à l'université de Chicago, réduit le nombre de phases de sommeil à quatre :\n\nA et B constituaient un premier stade, I ;\nC un second stade ;\nD un troisième ;\nE un quatrième,\nl'ensemble constituant le sommeil lent (SL).\nUn de ses assistants, Eugene Aserinsky, remarque sur l'électroencéphalogramme des oscillations de grande amplitude, correspondant à des mouvements oculaires, un relâchement du tonus musculaire de la nuque (chez l'être humain qui peut relâcher volontairement ces muscles et ceux du menton), suivi d'une intense activité du cortex cérébral lorsque les sujets amorçaient le quatrième stade. La présence de mouvements oculaires rapides ou MOR (REM, Rapid eye movements en anglais) permet d'assimiler cette phase aux rêves : elle fut alors baptisée « sommeil rapide » ou « paradoxal » en 1961 par le Français Michel Jouvet, alors chercheur au CNRS à Lyon.\nDepuis 2011, le nombre de stades du sommeil a été réduit à 3. Les stades 1 et 2 correspondent au sommeil léger et le stade 3 correspond au sommeil lent profond."
+          "titre": "Glucide",
+          "resume": "Les glucides sont définis par l'Union internationale de chimie pure et appliquée (UICPA) comme une classe de composés organiques contenant un groupe carbonyle (aldéhyde ou cétone) et au moins deux groupes hydroxyle (-OH). On inclut dans cette classe les substances issues des monosaccharides par réduction du groupe carbonyle, par oxydation d'au moins un groupe à l'extrémité de la chaîne en acide carboxylique ou par remplacement d'un ou plusieurs groupes hydroxyle par un atome d'hydrogène, un groupe amino, un groupe thiol ou par tout atome similaire.\nLes glucides ont été initialement (et fautivement) nommés hydrates de carbone (ou carbohydrates), car on avait observé que leur composition élémentaire pourrait correspondre à un modèle Cn(H2O)p. Toutefois, le chimiste allemand Emil Fischer, qui obtint le prix Nobel de chimie en 1902, a découvert que ces composés ne sont pas des hydrates [parce que H2O ne s'y retrouve pas sous cette forme, avec un O et deux H qui lui sont liés, comme dans la molécule de glucose (ci-contre)], d'où un nécessaire changement de nom que n'ont pas encore complètement fait les anglophones, qui utilisent encore le terme « carbohydrates », ou les germanophones, qui parlent de « Kohlenhydrate ».\nIls se présentent généralement sous la forme de cristaux blancs, car ils n'absorbent pas les rayonnements du spectre UV, ni ceux du spectre visible.\nLes glucides font partie, avec les protéines et les lipides, des constituants essentiels des êtres vivants et de leur nutrition, car ils sont un des principaux intermédiaires biologiques de stockage et de consommation d'énergie. Chez les organismes autotrophes, comme les plantes, les sucres sont convertis en amidon pour le stockage. Chez les organismes hétérotrophes, comme les animaux, ils sont stockés sous forme de glycogène puis utilisés comme source d'énergie dans les réactions métaboliques, leur oxydation lors de la digestion des glucides apportant environ 17 kJ/g selon l'étude dans la bombe calorimétrique.\n\nTypologie\nLes glucides sont habituellement répartis entre oses (monosaccharides tels le glucose, le galactose ou le fructose) et osides, qui sont des polymères d'oses (oligosaccharides et polysaccharides). Les disaccharides (diholosides), tels le saccharose, le lactose ou le maltose font partie de cette dernière catégorie. Mais seuls les monosaccharides et les disaccharides ont un pouvoir sucrant. Les polysaccharides, comme l'amidon, sont insipides.\n\nLes oses (sucres simples) sont des molécules simples, non hydrolysables, formant des cristaux incolores.\nLes aldoses sont les glucides possédant un groupe aldéhyde sur le premier carbone.\nLes cétoses sont les glucides possédant un groupe cétone sur le deuxième carbone.\nLes osides (sucres complexes), hydrolysables sont des polymères d'oses liés par une liaison osidique :\nles holosides sont des polymères exclusivement d'oses ;\nles oligoholosides ont un degré de polymérisation inférieur à 10,\nles polyholosides ont un degré de polymérisation supérieur à 10 (ex. : amylose, amylopectine, cellulose, glycogène),\nles homopolyosides sont les glucides dont l'hydrolyse donne un seul type d'oses,\nles hétéropolyosides sont les glucides dont l'hydrolyse ne donne pas qu'un seul type d'oses ;\nles hétérosides sont des polymères d'oses et de molécule(s) non glucidique(s) (aglycone) :\nles O-hétérosides où un groupe alcool (-OH) de l'aglycone participe à la liaison osidique,\nles N-hétérosides où un groupe amine (-N=) de l'aglycone participe à la liaison osidique,\nles S-hétérosides où un groupe thiol (-SH) de l'aglycone participe à la liaison osidique.\n\nStructure, classification et nomenclature\n\nOses simples\nLes oses possèdent tous un groupe carbonyle mais celui-ci peut apparaître sous une forme « équivalente » ayant le même degré d'oxydation comme un acétal ou un hémiacétal, spécialement dans les formes cycliques. Les oses possédant un groupe aldéhyde, masqué ou non, sont nommés « aldoses ». Pour un groupe cétone, ils sont appelés « cétoses ».\nIls sont caractérisés par leur nombre d'atomes de carbone, toujours supérieur à trois :\n\nles trioses possèdent 3 carbones : dihydroxyacétone, glycéraldéhyde ;\nles tétroses possèdent 4 carbones : érythrose, thréose, érythrulose ;\nles pentoses possèdent 5 carbones : ribose, arabinose, xylose, lyxose, ribulose, xylulose ;\nles hexoses possèdent 6 carbones : allose, altrose, glucose, mannose, gulose, idose, galactose, talose, psicose, fructose, sorbose, tagatose ;\nles heptoses possèdent 7 carbones : sédoheptulose ;\nles octoses possèdent 8 carbones : heptahydroxyoctanal.\n\nReprésentation\nLes oses sont présents sous forme acyclique et cyclique (cycle de cinq ou six atomes), lesquelles sont détaillées ci-dessous.\n\nReprésentation linéaire : modèle de Fischer\n\nTous les oses possèdent un pouvoir rotatoire du fait de la présence d'un carbone asymétrique, les oses sont dits chiraux sauf la dihydroxyacétone.\nDeux énantiomères (antipodes optiques) ont les mêmes propriétés à l'exception d'une seule : leur pouvoir rotatoire opposé. La figure 1 représente les deux énantiomères du glucose, la forme D-glucose est la forme naturelle. Il est à noter que dans la représentation de Fischer, par convention, le carbone le plus oxydé est placé en haut, ce qui permet de définir sans ambiguïté le sens gauche/droite des substituants de la chaîne carbonée.\n\nDans la forme D, le groupe alcool (-OH) porté par le carbone n-1 est à droite (en représentation de Fischer).\nDans la forme L, le groupe alcool porté par le carbone n-1 est à gauche (en représentation de Fischer).\nIl existe aussi des stéréoisomères qui sont des isomères optiques. Tous les énantiomères sont des stéréoisomères."
         }
       ],
-      "nb_mots_decouverte": 160,
-      "nb_mots_approfondi": 1460,
-      "sujet_id": "sommeil",
+      "nb_mots_decouverte": 293,
+      "nb_mots_approfondi": 1381,
+      "sujet_id": "glucides",
       "origine": "encyclopedie"
     },
     "citation": {
-      "texte": "Le vent se lève !... Il faut tenter de vivre !",
-      "auteur": "Paul Valéry",
-      "source": "Le Cimetière marin",
-      "annee": 1920
+      "texte": "L'essentiel est invisible pour les yeux.",
+      "auteur": "Antoine de Saint-Exupéry",
+      "source": "Le Petit Prince, chapitre XXI",
+      "annee": 1943
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 7.6,
-          "temperature_max": 13.9,
-          "temperature_min": 6.5,
-          "precipitation_mm": 4.4,
-          "probabilite_pluie_pct": 80,
-          "vent_kmh": 1.0,
-          "vent_max_kmh": 33.3,
-          "rafales_max_kmh": 54.7,
-          "weather_code": 61,
-          "description": "pluie légère",
+          "temperature_actuelle": 7.3,
+          "temperature_max": 15.0,
+          "temperature_min": 7.3,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 4.7,
+          "vent_max_kmh": 8.8,
+          "rafales_max_kmh": 17.3,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.6,
-              "temperature_max": 12.0,
-              "probabilite_pluie_pct": 24,
+              "temperature_min": 7.3,
+              "temperature_max": 13.4,
+              "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 5,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 12.0,
-              "temperature_max": 13.5,
-              "probabilite_pluie_pct": 80,
-              "precipitation_mm": 4.4,
-              "vent_max_kmh": 27,
-              "weather_code": 61,
-              "description": "pluie légère"
+              "temperature_min": 13.0,
+              "temperature_max": 14.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Soir",
-              "temperature_min": 12.2,
-              "temperature_max": 13.9,
-              "probabilite_pluie_pct": 16,
+              "temperature_min": 8.9,
+              "temperature_max": 12.5,
+              "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 33,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 8.6,
-          "temperature_max": 13.6,
-          "temperature_min": 8.2,
-          "precipitation_mm": 1.8,
-          "probabilite_pluie_pct": 78,
-          "vent_kmh": 9.0,
-          "vent_max_kmh": 25.7,
-          "rafales_max_kmh": 49.7,
-          "weather_code": 61,
-          "description": "pluie légère",
+          "temperature_actuelle": 9.5,
+          "temperature_max": 14.1,
+          "temperature_min": 8.6,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 10.0,
+          "vent_max_kmh": 10.7,
+          "rafales_max_kmh": 17.7,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 8.3,
-              "temperature_max": 12.2,
-              "probabilite_pluie_pct": 29,
+              "temperature_min": 9.4,
+              "temperature_max": 12.4,
+              "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 10,
-              "weather_code": 3,
-              "description": "couvert"
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 12.3,
-              "temperature_max": 13.1,
-              "probabilite_pluie_pct": 65,
-              "precipitation_mm": 1.8,
-              "vent_max_kmh": 20,
-              "weather_code": 61,
-              "description": "pluie légère"
+              "temperature_min": 12.9,
+              "temperature_max": 14.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Soir",
-              "temperature_min": 12.7,
-              "temperature_max": 13.6,
-              "probabilite_pluie_pct": 18,
+              "temperature_min": 8.6,
+              "temperature_max": 11.8,
+              "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 26,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 5.1,
-          "temperature_max": 10.1,
-          "temperature_min": 5.1,
-          "precipitation_mm": 1.3,
-          "probabilite_pluie_pct": 75,
-          "vent_kmh": 7.2,
-          "vent_max_kmh": 7.6,
-          "rafales_max_kmh": 12.2,
-          "weather_code": 61,
-          "description": "pluie légère",
+          "temperature_actuelle": 6.5,
+          "temperature_max": 13.2,
+          "temperature_min": 6.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 7.1,
+          "vent_max_kmh": 7.3,
+          "rafales_max_kmh": 11.9,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 5.1,
-              "temperature_max": 9.0,
-              "probabilite_pluie_pct": 23,
+              "temperature_min": 6.1,
+              "temperature_max": 11.1,
+              "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 7,
-              "weather_code": 3,
-              "description": "couvert"
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 8.8,
-              "temperature_max": 10.0,
-              "probabilite_pluie_pct": 63,
-              "precipitation_mm": 1.1,
-              "vent_max_kmh": 7,
-              "weather_code": 61,
-              "description": "pluie légère"
-            },
-            {
-              "label": "Soir",
-              "temperature_min": 7.1,
-              "temperature_max": 8.5,
-              "probabilite_pluie_pct": 20,
-              "precipitation_mm": 0.2,
-              "vent_max_kmh": 6,
-              "weather_code": 3,
-              "description": "couvert"
-            }
-          ],
-          "alertes": []
-        },
-        {
-          "ville": "Grasse",
-          "temperature_actuelle": 4.9,
-          "temperature_max": 9.2,
-          "temperature_min": 4.8,
-          "precipitation_mm": 1.2,
-          "probabilite_pluie_pct": 80,
-          "vent_kmh": 9.6,
-          "vent_max_kmh": 9.7,
-          "rafales_max_kmh": 14.0,
-          "weather_code": 61,
-          "description": "pluie légère",
-          "periodes": [
-            {
-              "label": "Matin",
-              "temperature_min": 4.9,
-              "temperature_max": 8.3,
-              "probabilite_pluie_pct": 39,
+              "temperature_min": 11.0,
+              "temperature_max": 13.1,
+              "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 10,
-              "weather_code": 3,
-              "description": "couvert"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 8.0,
-              "temperature_max": 9.1,
-              "probabilite_pluie_pct": 63,
-              "precipitation_mm": 0.8,
               "vent_max_kmh": 5,
               "weather_code": 3,
               "description": "couvert"
             },
             {
               "label": "Soir",
-              "temperature_min": 7.0,
-              "temperature_max": 7.9,
-              "probabilite_pluie_pct": 25,
-              "precipitation_mm": 0.4,
+              "temperature_min": 7.5,
+              "temperature_max": 8.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
               "vent_max_kmh": 7,
-              "weather_code": 3,
-              "description": "couvert"
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 6.2,
+          "temperature_max": 12.3,
+          "temperature_min": 5.9,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 9.6,
+          "vent_max_kmh": 11.0,
+          "rafales_max_kmh": 19.4,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 6.0,
+              "temperature_max": 10.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 11,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.7,
+              "temperature_max": 12.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.8,
+              "temperature_max": 8.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 11,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         }
       ],
-      "temperature_max_zone": 13.9,
-      "temperature_min_zone": 4.8,
-      "probabilite_pluie_max_pct": 80,
-      "vent_max_kmh": 33.3,
-      "description_dominante": "pluie légère",
+      "temperature_max_zone": 15.0,
+      "temperature_min_zone": 5.9,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 11.0,
+      "description_dominante": "ciel dégagé",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 4.9,
-          "temperature_max": 12.2,
-          "probabilite_pluie_pct": 39,
+          "temperature_min": 6.0,
+          "temperature_max": 13.4,
+          "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 10,
-          "weather_code": 3,
-          "description": "couvert"
+          "vent_max_kmh": 11,
+          "weather_code": 0,
+          "description": "ciel dégagé"
         },
         {
           "label": "Après-midi",
-          "temperature_min": 8.0,
-          "temperature_max": 13.5,
-          "probabilite_pluie_pct": 80,
-          "precipitation_mm": 4.4,
-          "vent_max_kmh": 27,
-          "weather_code": 61,
-          "description": "pluie légère"
+          "temperature_min": 10.7,
+          "temperature_max": 14.9,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 3,
+          "description": "couvert"
         },
         {
           "label": "Soir",
-          "temperature_min": 7.0,
-          "temperature_max": 13.9,
-          "probabilite_pluie_pct": 25,
-          "precipitation_mm": 0.4,
-          "vent_max_kmh": 33,
-          "weather_code": 3,
-          "description": "couvert"
+          "temperature_min": 6.8,
+          "temperature_max": 12.5,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 11,
+          "weather_code": 0,
+          "description": "ciel dégagé"
         }
       ],
       "alertes": [],
-      "resume": "Couvert le matin, pluie légère l'après-midi, couvert le soir, de 5° à 14°."
+      "resume": "Ciel dégagé le matin, couvert l'après-midi, ciel dégagé le soir, de 6° à 15°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "Pride and Prejudice",
-      "auteur": "Jane Austen",
-      "annee": 1813,
+      "oeuvre": "Moby-Dick",
+      "auteur": "Herman Melville",
+      "annee": 1851,
       "segments": [
         {
-          "t": "It is a truth universally acknowledged",
-          "g": "reconnue de tous"
+          "t": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse",
+          "g": "la bourse, le porte-monnaie"
         },
         {
-          "t": ", that a single man in possession of a good fortune, must be in want of",
-          "g": "qui a besoin de"
+          "t": ", and nothing particular to interest me on shore",
+          "g": "à terre"
         },
         {
-          "t": " a wife. However little known",
-          "g": "Si peu connus soient"
+          "t": ", I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen",
+          "g": "la mauvaise humeur, le spleen"
         },
         {
-          "t": " the feelings or views of such a man may be on his first entering a neighbourhood",
-          "g": "le voisinage"
+          "t": " and regulating the circulation. Whenever I find myself growing grim",
+          "g": "sombre, renfrogné"
         },
         {
-          "t": ", this truth is so well fixed",
-          "g": "solidement ancrée"
+          "t": " about the mouth; whenever it is a damp, drizzly",
+          "g": "bruineux"
         },
         {
-          "t": " in the minds of the surrounding families, that he is considered the rightful property",
-          "g": "propriété légitime"
+          "t": " November in my soul; whenever I find myself involuntarily pausing before coffin warehouses",
+          "g": "entrepôts de cercueils"
         },
         {
-          "t": " of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last",
-          "g": "enfin louée"
+          "t": ", and bringing up the rear",
+          "g": "fermer la marche"
         },
         {
-          "t": "?\" Mr. Bennet replied that he had not. \"But it is,\" returned she",
-          "g": "répliqua-t-elle"
+          "t": " of every funeral I meet; and especially whenever my hypos",
+          "g": "idées noires"
         },
         {
-          "t": "; \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer",
-          "g": "ne répondit rien"
+          "t": " get such an upper hand",
+          "g": "le dessus"
         },
         {
-          "t": ".",
+          "t": " of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off",
+          "g": "faire voler le chapeau des passants"
+        },
+        {
+          "t": "—then, I account it high time",
+          "g": "juge qu'il est grand temps"
+        },
+        {
+          "t": " to get to sea as soon as I can.",
           "g": null
         }
       ],
-      "texte_glose": "It is a truth universally acknowledged (= reconnue de tous), that a single man in possession of a good fortune, must be in want of (= qui a besoin de) a wife. However little known (= Si peu connus soient) the feelings or views of such a man may be on his first entering a neighbourhood (= le voisinage), this truth is so well fixed (= solidement ancrée) in the minds of the surrounding families, that he is considered the rightful property (= propriété légitime) of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last (= enfin louée)?\" Mr. Bennet replied that he had not. \"But it is,\" returned she (= répliqua-t-elle); \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer (= ne répondit rien)."
+      "texte_glose": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse (= la bourse, le porte-monnaie), and nothing particular to interest me on shore (= à terre), I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen (= la mauvaise humeur, le spleen) and regulating the circulation. Whenever I find myself growing grim (= sombre, renfrogné) about the mouth; whenever it is a damp, drizzly (= bruineux) November in my soul; whenever I find myself involuntarily pausing before coffin warehouses (= entrepôts de cercueils), and bringing up the rear (= fermer la marche) of every funeral I meet; and especially whenever my hypos (= idées noires) get such an upper hand (= le dessus) of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off (= faire voler le chapeau des passants)—then, I account it high time (= juge qu'il est grand temps) to get to sea as soon as I can."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise."
+      "resume_1_phrase": "À la une : Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -592,5 +595,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-22T06:10:50.874761+01:00"
+  "debut_run": "2026-12-23T06:10:49.417301+01:00"
 }

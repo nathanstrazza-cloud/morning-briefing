@@ -1,0 +1,599 @@
+{
+  "date": "2026-12-23",
+  "derniere_mise_a_jour": "2026-12-23T06:14:47.781526+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
+          "resume": "Le dirigeant de l'ONG de défense de la liberté de la presse s'alarme mardi des nombreux messages hostiles aux journalistes publiés par le candidat à la présidentielle de La France insoumise.",
+          "pourquoi_important": "Cela concerne la liberté de la presse.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Grippe, Covid, bronchiolite... A l’approche du pic épidémique, Samu et hôpitaux tentent d’encaisser le choc : «C’est juste un hiver de plus à saturation»",
+          "resume": "Si la situation est comparable à celle de l’an dernier, cette fin d’année est rude pour les urgences face aux épidémies hivernales, notamment en Ile-de-France et dans les Hauts-de-France. Partout, les soignants appellent au respect des gestes barrières.",
+          "pourquoi_important": "Les urgences sont sous pression face aux épidémies hivernales.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
+          "resume": "Le ministre de l'Intérieur leur demande également de porter \"une attention toute particulière aux permanences électorales et aux sièges de campagne, en y assurant une vigilance accrue\".",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Narcotrafic : « C’est une crise »… Le patron de l’Ofast alerte sur l’explosion des saisies de cocaïne",
+          "resume": "Les saisies de cocaïne ont atteint un record de 84 tonnes en France en 2025, a annoncé ce mardi l’Ofast. Moins de dix réseaux contrôlent la quasi-totalité des importations",
+          "pourquoi_important": "Le volume record de saisies indique une hausse du trafic de cocaïne.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
+          "resume": "La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du Front national. Elle construit déjà le récit du retrait de son pourvoi, au risque d’un passage devant le juge de l’application des peines avant le premier tour.",
+          "pourquoi_important": "Le retrait du pourvoi pourrait éviter une inéligibilité.",
+          "consequences": "Risque d’inéligibilité",
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
+          "resume": "Six personnes ont été tuées et quatorze blessées à Kiev lors d'une attaque de missiles. Zaporijia a subi des frappes russes pendant près de trois heures.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Explosion en Serbie : le bilan passe à 20 morts, la Russie dément toute implication",
+          "resume": "L'explosion dans une usine d'explosifs à Baric a fait 20 morts et 1 800 blessés. Le Kremlin rejette catégoriquement toute implication, malgré des allégations de drones lancés sur ordre russe.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Entre Gadi Eisenkot, le nouveau premier ministre israélien, et Donald Trump, un premier terrain d’entente",
+          "resume": "Gadi Eisenkot a été reçu par Donald Trump en Floride pour discuter de l'Iran, de la bande de Gaza et de la Syrie, dans un contexte de relations tendues entre les deux pays.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France Info",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Cuba : Les États-Unis entament des exercices militaires près de Guantánamo… Une invasion est-elle imminente ?",
+          "resume": "Les États-Unis mènent des exercices militaires dans les Caraïbes, à proximité de la base navale de Guantánamo à Cuba.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "20 Minutes",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Des drones tirés sur ordre de Moscou probablement à l'origine de l'explosion dans l'usine d'armement en Serbie, selon le \"New York Times\"",
+          "resume": "Les responsables occidentaux cités mardi par le journal américain disent cependant ne pas savoir qui a mené cette attaque de drones pour le compte de la Russie.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Le Monde International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, Ukraine en direct : bombardements russes meurtriers à quelques heures de la trêve de Noël",
+          "resume": "La Russie bombarde intensément plusieurs zones d'Ukraine dans la nuit de mardi à mercredi, faisant au moins un mort à Kiev et six à Zaporijjia (sud), à quelques heures de l'entrée en vigueur d'une trêve de Noël de deux jours. Suivez notre direct.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France Info, Intelligence artificielle, puces électroniques… Comment la guerre entre Washington et Pékin menace les intérêts européens",
+          "resume": "Au cœur de la rivalité technologique entre les Etats-Unis et la Chine, les semi-conducteurs sont devenus un enjeu stratégique majeur. En exigeant de ses alliés qu'ils suivent ses restrictions contre Pékin, Washington place l'Europe dans une position délicate.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Sénégal : un accord avec le FMI salué par le président Faye et critiqué par l'opposant Sonko",
+          "resume": "Le Fonds monétaire international a donné son feu vert, lundi, à un prêt très attendu par Dakar. Les négociations ont viré à l’affrontement entre le président Bassirou Diomaye Faye et son ancien Premier ministre Ousmane Sonko.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "Nasdaq",
+          "variation_pct": -1.08,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "basketball",
+          "texte": "Bourg-en-Bresse a perdu contre Trente (87-100) en Eurocoupe, après une défaite contre Strasbourg (86-90) en Betclic Élite."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Nanterre 92 a battu Trabzonspor (91-84) et s’est qualifié pour le play‑in de la Ligue des champions."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Phoenix a vaincu Minnesota (119-113), portant à onze le nombre d’équipes de la Conférence Ouest affichant un bilan positif."
+        },
+        {
+          "sport": "tennis",
+          "texte": "L’Open d’Australie a publié la liste des inscrits aux qualifications, comprenant 12 Français, 6 Françaises, ainsi que Grigor Dimitrov et Jack Draper."
+        },
+        {
+          "sport": "football",
+          "texte": "Une Pussy Riot a interrompu la finale du Mondial 2018 et a défié Poutine."
+        },
+        {
+          "sport": "football",
+          "texte": "Dix ans après le crash aérien, la finale aller de la Copa Sudamericana entre Chapecoense et l’Atlético Nacional sera jouée virtuellement grâce à l’intelligence artificielle, une partie des recettes étant destinée aux familles."
+        },
+        {
+          "sport": "football",
+          "texte": "Thaon devrait recevoir l’OM au stade Marcel‑Picot de Nancy, tandis que le match Concarneau‑PSG se jouera à Rennes ou à Guingamp."
+        },
+        {
+          "sport": "autres",
+          "texte": "Gary Anderson a célébré son 56e anniversaire en battant Michael Smith à Alexandra Palace."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Brest – Marseille",
+          "competition": "Ligue 1",
+          "date_iso": "2027-01-02T16:00:00+00:00",
+          "date_texte": "samedi 2 janvier à 17h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Los Angeles Lakers – Denver Nuggets",
+          "competition": "NBA",
+          "date_iso": "2026-12-24T03:00:00+00:00",
+          "date_texte": "jeudi 24 décembre à 4h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "decouverte",
+      "titre": "Comment les poissons à mâchoires ont acquis leur visage grâce à une glande ancestrale",
+      "contenu_markdown": "Une étude publiée dans *Nature* le 22 décembre 2026 éclaire un mystère évolutif majeur : l’origine du visage des premiers vertébrés à mâchoires. Les chercheurs se sont penchés sur le rôle de l’**hypophyse** (ou glande pituitaire), une structure endocrine qui sécrète des hormones régulant notamment le développement facial.\n\n## Un mécanisme hormonal clé\nChez les vertébrés actuels, l’hypophyse joue un rôle central dans la formation des traits du visage. Les hormones produites par cette glande auraient ainsi façonné leur morphologie faciale primitive, posant les bases des structures observées aujourd’hui chez les poissons, les amphibiens, les reptiles, les oiseaux et les mammifères.\n\n## Une pièce manquante dans l’évolution\nJusqu’à présent, les mécanismes précis de l’émergence des visages chez ces animaux restaient flous. Cette découverte comble une lacune en reliant directement l’activité hormonale de l’hypophyse à l’apparition des mâchoires et des traits faciaux chez les premiers vertébrés. Elle confirme que cette glande, déjà présente chez les vertébrés sans mâchoires (comme les lamproies), a évolué pour acquérir une fonction supplémentaire : **organiser la croissance des tissus faciaux**.\n\n## Des limites à préciser\nL’étude s’appuie sur des fossiles et des comparaisons avec des espèces actuelles, mais certains détails restent à affiner. Par exemple, les interactions exactes entre les hormones de l’hypophyse et les gènes contrôlant le développement facial nécessitent des investigations complémentaires. Les chercheurs invitent à approfondir ces mécanismes dans des travaux futurs, notamment en étudiant des modèles génétiques ou des fossiles plus anciens.\n\nPour consulter les données fossiles et les analyses détaillées, se reporter à l’article publié dans *Nature* (DOI : [10.1038/d41586-026-04097-6](https://www.nature.com/articles/d41586-026-04097-6)).\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-04097-6\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Glucide\n\nLes glucides, ou sucres, sont des molécules organiques essentielles au fonctionnement des êtres vivants. Leur définition chimique, établie par l’Union internationale de chimie pure et appliquée (UICPA), repose sur la présence d’un groupe carbonyle (aldéhyde ou cétone) et d’au moins deux groupes hydroxyle (-OH). Cette famille inclut non seulement les sucres simples comme le glucose, mais aussi des dérivés obtenus par des transformations chimiques, comme la réduction du groupe carbonyle ou le remplacement de certains groupes hydroxyle par d’autres atomes ou groupes fonctionnels.\n\n## Pourquoi les glucides sont-ils importants ?\n\nLes glucides jouent un rôle central dans la biologie et la nutrition. Ils constituent, avec les protéines et les lipides, l’un des trois piliers de l’alimentation et du métabolisme des organismes vivants. Leur importance réside principalement dans leur fonction énergétique : lors de leur digestion, leur oxydation libère de l’énergie, estimée à environ **17 kilojoules par gramme** (mesurée en bombe calorimétrique). Chez les plantes, organismes autotrophes, les sucres sont convertis en **amidon** pour un stockage efficace. Chez les animaux et les humains, organismes hétérotrophes, ils sont stockés sous forme de **glycogène** dans le foie et les muscles, avant d’être mobilisés pour alimenter les réactions métaboliques.\n\nAu-delà de leur rôle énergétique, les glucides interviennent dans la structure cellulaire (comme la **cellulose** chez les végétaux) ou servent de marqueurs biologiques dans les membranes cellulaires. Leur diversité chimique permet aussi des fonctions spécifiques, comme la reconnaissance cellulaire ou la stabilisation de certaines protéines.\n\n## Explication du phénomène : une famille chimique aux multiples visages\n\nL’appellation « glucides » (ou « hydrates de carbone ») remonte à une observation ancienne selon laquelle leur formule brute semblait correspondre à un modèle **Cₙ(H₂O)ₚ**, comme si ces molécules étaient des combinaisons de carbone et d’eau. Cependant, le chimiste **Emil Fischer**, lauréat du prix Nobel en 1902, a démontré que cette analogie était trompeuse : les glucides ne contiennent pas d’eau sous forme libre, mais des groupes hydroxyle (-OH) liés de manière covalente au squelette carboné. Cette découverte a conduit à abandonner le terme « hydrates de carbone » dans les classifications modernes, bien que des langues comme l’anglais (« carbohydrates ») ou l’allemand (« Kohlenhydrate ») le conservent encore.\n\nLes glucides se présentent généralement sous forme de **cristaux blancs**, car leur structure moléculaire n’absorbe ni les rayonnements ultraviolets ni la lumière visible. Cette propriété explique leur apparence incolore et leur transparence en solution diluée.\n\n## Fonctionnement et mécanismes : de la molécule simple au polymère complexe\n\nLes glucides sont classés en deux grandes catégories selon leur complexité :\n1. **Les oses (ou monosaccharides)**, molécules simples non hydrolysables, comme le **glucose**, le **fructose** ou le **galactose**. Ils forment des cristaux incolores et sont les seuls à posséder un **pouvoir sucrant**.\n2. **Les osides (ou sucres complexes)**, polymères d’oses liés par des liaisons osidiques. Cette catégorie se divise en sous-groupes :\n   - **Les oligosaccharides** (degré de polymérisation < 10), comme les **disaccharides** (saccharose, lactose, maltose), qui résultent de la combinaison de deux oses.\n   - **Les polysaccharides** (degré de polymérisation > 10), insipides, tels l’**amidon** (stockage chez les végétaux), le **glycogène** (stockage chez les animaux), ou la **cellulose** (structure des parois végétales).\n\n## La structure des oses : aldoses et cétoses\nLes oses se distinguent par la position de leur groupe carbonyle :\n- **Les aldoses** possèdent un groupe **aldéhyde** sur le premier carbone (ex. : glucose, ribose).\n- **Les cétoses** ont un groupe **cétone** sur le deuxième carbone (ex. : fructose).\n\nIls existent sous deux formes principales :\n- **Forme acyclique** (chaîne linéaire), représentée par le **modèle de Fischer**, où les atomes de carbone sont disposés verticalement, avec le carbone le plus oxydé en haut.\n- **Forme cyclique**, plus stable en solution, formant des cycles à **5** (furanose) ou **6** atomes (pyranose) via une réaction avec un groupe hydroxyle.\n\n## Chiralité et isomérie\nLes oses sont des molécules **chirales** (sauf la dihydroxyacétone), c’est-à-dire qu’elles existent sous deux formes énantiomères (miroirs l’une de l’autre), notées **D** et **L**. La forme **D** est la plus répandue dans la nature (ex. : D-glucose). Par ailleurs, des **stéréoisomères** (isomères optiques) peuvent exister, comme les épimères, qui diffèrent par la configuration d’un seul carbone asymétrique (ex. : glucose et mannose).\n\nLes liaisons osidiques entre oses forment des polymères dont la structure dépend de la nature des oses et de la position des liaisons.\n- L’**amidon** est un **homopolyoside** (un seul type d’ose, le glucose) composé d’**amylose** (chaîne linéaire) et d’**amylopectine** (ramifiée).\n\nLes **hétérosides** introduisent une complexité supplémentaire : ils associent des oses à des molécules non glucidiques (aglycone), comme les **O-hétérosides** (liaison via un groupe alcool), les **N-hétérosides** (via un groupe amine) ou les **S-hétérosides** (via un groupe thiol). Ces composés jouent des rôles variés, comme la synthèse de pigments ou de signaux chimiques dans les plantes.\n\n## Données et résultats scientifiques\n\nLes glucides libèrent de l’énergie lors de leur oxydation. Selon les mesures réalisées avec une bombe calorimétrique, la combustion d’un gramme de glucide fournit environ **17 kJ** d’énergie. Cette valeur correspond à la quantité d’énergie disponible lorsqu’un glucide est entièrement oxydé en dioxyde de carbone et en eau.  \n\nLes études de classification chimique décrivent les glucides selon la longueur de leur chaîne carbonée : les trioses (3 C), tétroses (4 C), pentoses (5 C), hexoses (6 C), heptoses (7 C) et octoses (8 C). Chaque catégorie regroupe des molécules spécifiques (par exemple, le glucose et le galactose sont des hexoses).  \n\nLes polysaccharides sont distingués par leur degré de polymérisation : les oligoholosides (moins de 10 unités) et les polyholosides (plus de 10 unités). Parmi les polyholosides, on retrouve l’amidon, la cellulose ou le glycogène, qui diffèrent par la nature des liaisons osidiques et l’arrangement de leurs unités de sucre.  \n\n## Ce que les scientifiques savent\n\n- **Définition chimique** : un glucide possède un groupe carbonyle (aldéhyde ou cétone) et au moins deux groupes hydroxyle.  \n- **Origine du terme** : le nom « carbohydrate » provient d’une ancienne formule empirique Cₙ(H₂O)ₚ, mais Emil Fischer a montré que l’eau n’est pas réellement intégrée dans la structure moléculaire.  \n- **Rôle biologique** : les glucides sont l’un des trois macronutriments essentiels (avec les protéines et les lipides). Chez les plantes, ils sont stockés sous forme d’amidon ; chez les animaux, sous forme de glycogène.  \n- **Pouvoir sucrant** : seuls les monosaccharides et les disaccharides possèdent un goût sucré perceptible, tandis que les polysaccharides sont généralement insipides.  \n- **Propriétés physiques** : les glucides cristallisent habituellement en cristaux blancs et n’absorbent ni les rayonnements UV ni ceux du visible.  \n\n## Ce qui reste incertain\n\n- **Variabilité de l’énergie métabolique** : la valeur de 17 kJ g⁻¹ provient de mesures calorimétriques in vitro. La quantité réellement disponible pour l’organisme dépend de facteurs physiologiques (digestion, absorption, métabolisme) qui ne sont pas détaillés dans les sources.  \n- **Classification fonctionnelle** : la distinction entre « sucres simples » et « sucres complexes » repose sur le pouvoir sucrant, mais les effets métaboliques de différents polysaccharides (par exemple, fibres versus amidon) restent à préciser dans la littérature.  \n\n## Limites et controverses éventuelles\n\n- **Terminologie** : le terme « carbohydrate » continue d’être utilisé en anglais malgré la correction historique de Fischer.\n- **Nomenclature détaillée** : la classification en oses, osides, holosides, oligoholosides, etc., repose sur des critères structuraux (type de liaison, nombre d’unités). Certains auteurs proposent des systèmes simplifiés, ce qui peut entraîner des divergences de classification dans la littérature.  \n\n## Conclusion\n\nLes glucides constituent une classe de composés organiques caractérisée par la présence d’un groupe carbonyle et de plusieurs groupes hydroxyle. Leur rôle central dans le stockage et la fourniture d’énergie aux organismes vivants est bien établi, tout comme leurs propriétés physiques (cristaux blancs, absence d’absorption UV/visible). Les données calorimétriques indiquent une libération d’environ 17 kJ par gramme lors de la combustion, mais la disponibilité réelle de cette énergie dans le métabolisme humain dépend de processus physiologiques complexes. La classification détaillée des glucides, bien que rigoureuse, fait l’objet de discussions terminologiques et de simplifications dans certains contextes. Malgré ces points d’incertitude, la compréhension actuelle des glucides repose sur une base solide de chimie organique et de biologie nutritionnelle.\n\n## Sources\n- Wikipédia (fr) — Glucide — https://fr.wikipedia.org/wiki/Glucide\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 4,
+      "nb_mots": 1681,
+      "matiere_source": "fine",
+      "textes_sources_audit": [
+        {
+          "source": "Nature News",
+          "titre": "Fixing a hole in vertebrate evolution",
+          "resume": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04097-6 The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to give early jawed fish their faces."
+        },
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Glucide",
+          "resume": "Les glucides sont définis par l'Union internationale de chimie pure et appliquée (UICPA) comme une classe de composés organiques contenant un groupe carbonyle (aldéhyde ou cétone) et au moins deux groupes hydroxyle (-OH). On inclut dans cette classe les substances issues des monosaccharides par réduction du groupe carbonyle, par oxydation d'au moins un groupe à l'extrémité de la chaîne en acide carboxylique ou par remplacement d'un ou plusieurs groupes hydroxyle par un atome d'hydrogène, un groupe amino, un groupe thiol ou par tout atome similaire.\nLes glucides ont été initialement (et fautivement) nommés hydrates de carbone (ou carbohydrates), car on avait observé que leur composition élémentaire pourrait correspondre à un modèle Cn(H2O)p. Toutefois, le chimiste allemand Emil Fischer, qui obtint le prix Nobel de chimie en 1902, a découvert que ces composés ne sont pas des hydrates [parce que H2O ne s'y retrouve pas sous cette forme, avec un O et deux H qui lui sont liés, comme dans la molécule de glucose (ci-contre)], d'où un nécessaire changement de nom que n'ont pas encore complètement fait les anglophones, qui utilisent encore le terme « carbohydrates », ou les germanophones, qui parlent de « Kohlenhydrate ».\nIls se présentent généralement sous la forme de cristaux blancs, car ils n'absorbent pas les rayonnements du spectre UV, ni ceux du spectre visible.\nLes glucides font partie, avec les protéines et les lipides, des constituants essentiels des êtres vivants et de leur nutrition, car ils sont un des principaux intermédiaires biologiques de stockage et de consommation d'énergie. Chez les organismes autotrophes, comme les plantes, les sucres sont convertis en amidon pour le stockage. Chez les organismes hétérotrophes, comme les animaux, ils sont stockés sous forme de glycogène puis utilisés comme source d'énergie dans les réactions métaboliques, leur oxydation lors de la digestion des glucides apportant environ 17 kJ/g selon l'étude dans la bombe calorimétrique.\n\nTypologie\nLes glucides sont habituellement répartis entre oses (monosaccharides tels le glucose, le galactose ou le fructose) et osides, qui sont des polymères d'oses (oligosaccharides et polysaccharides). Les disaccharides (diholosides), tels le saccharose, le lactose ou le maltose font partie de cette dernière catégorie. Mais seuls les monosaccharides et les disaccharides ont un pouvoir sucrant. Les polysaccharides, comme l'amidon, sont insipides.\n\nLes oses (sucres simples) sont des molécules simples, non hydrolysables, formant des cristaux incolores.\nLes aldoses sont les glucides possédant un groupe aldéhyde sur le premier carbone.\nLes cétoses sont les glucides possédant un groupe cétone sur le deuxième carbone.\nLes osides (sucres complexes), hydrolysables sont des polymères d'oses liés par une liaison osidique :\nles holosides sont des polymères exclusivement d'oses ;\nles oligoholosides ont un degré de polymérisation inférieur à 10,\nles polyholosides ont un degré de polymérisation supérieur à 10 (ex. : amylose, amylopectine, cellulose, glycogène),\nles homopolyosides sont les glucides dont l'hydrolyse donne un seul type d'oses,\nles hétéropolyosides sont les glucides dont l'hydrolyse ne donne pas qu'un seul type d'oses ;\nles hétérosides sont des polymères d'oses et de molécule(s) non glucidique(s) (aglycone) :\nles O-hétérosides où un groupe alcool (-OH) de l'aglycone participe à la liaison osidique,\nles N-hétérosides où un groupe amine (-N=) de l'aglycone participe à la liaison osidique,\nles S-hétérosides où un groupe thiol (-SH) de l'aglycone participe à la liaison osidique.\n\nStructure, classification et nomenclature\n\nOses simples\nLes oses possèdent tous un groupe carbonyle mais celui-ci peut apparaître sous une forme « équivalente » ayant le même degré d'oxydation comme un acétal ou un hémiacétal, spécialement dans les formes cycliques. Les oses possédant un groupe aldéhyde, masqué ou non, sont nommés « aldoses ». Pour un groupe cétone, ils sont appelés « cétoses ».\nIls sont caractérisés par leur nombre d'atomes de carbone, toujours supérieur à trois :\n\nles trioses possèdent 3 carbones : dihydroxyacétone, glycéraldéhyde ;\nles tétroses possèdent 4 carbones : érythrose, thréose, érythrulose ;\nles pentoses possèdent 5 carbones : ribose, arabinose, xylose, lyxose, ribulose, xylulose ;\nles hexoses possèdent 6 carbones : allose, altrose, glucose, mannose, gulose, idose, galactose, talose, psicose, fructose, sorbose, tagatose ;\nles heptoses possèdent 7 carbones : sédoheptulose ;\nles octoses possèdent 8 carbones : heptahydroxyoctanal.\n\nReprésentation\nLes oses sont présents sous forme acyclique et cyclique (cycle de cinq ou six atomes), lesquelles sont détaillées ci-dessous.\n\nReprésentation linéaire : modèle de Fischer\n\nTous les oses possèdent un pouvoir rotatoire du fait de la présence d'un carbone asymétrique, les oses sont dits chiraux sauf la dihydroxyacétone.\nDeux énantiomères (antipodes optiques) ont les mêmes propriétés à l'exception d'une seule : leur pouvoir rotatoire opposé. La figure 1 représente les deux énantiomères du glucose, la forme D-glucose est la forme naturelle. Il est à noter que dans la représentation de Fischer, par convention, le carbone le plus oxydé est placé en haut, ce qui permet de définir sans ambiguïté le sens gauche/droite des substituants de la chaîne carbonée.\n\nDans la forme D, le groupe alcool (-OH) porté par le carbone n-1 est à droite (en représentation de Fischer).\nDans la forme L, le groupe alcool porté par le carbone n-1 est à gauche (en représentation de Fischer).\nIl existe aussi des stéréoisomères qui sont des isomères optiques. Tous les énantiomères sont des stéréoisomères."
+        }
+      ],
+      "nb_mots_decouverte": 293,
+      "nb_mots_approfondi": 1381,
+      "sujet_id": "glucides",
+      "origine": "encyclopedie"
+    },
+    "citation": {
+      "texte": "L'essentiel est invisible pour les yeux.",
+      "auteur": "Antoine de Saint-Exupéry",
+      "source": "Le Petit Prince, chapitre XXI",
+      "annee": 1943
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 7.3,
+          "temperature_max": 15.0,
+          "temperature_min": 7.3,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 4.7,
+          "vent_max_kmh": 8.8,
+          "rafales_max_kmh": 17.3,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.3,
+              "temperature_max": 13.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.0,
+              "temperature_max": 14.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 8.9,
+              "temperature_max": 12.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 9.5,
+          "temperature_max": 14.1,
+          "temperature_min": 8.6,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 10.0,
+          "vent_max_kmh": 10.7,
+          "rafales_max_kmh": 17.7,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 9.4,
+              "temperature_max": 12.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 10,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 12.9,
+              "temperature_max": 14.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 8.6,
+              "temperature_max": 11.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 6.5,
+          "temperature_max": 13.2,
+          "temperature_min": 6.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 7.1,
+          "vent_max_kmh": 7.3,
+          "rafales_max_kmh": 11.9,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 6.1,
+              "temperature_max": 11.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 11.0,
+              "temperature_max": 13.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.5,
+              "temperature_max": 8.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 6.2,
+          "temperature_max": 12.3,
+          "temperature_min": 5.9,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 9.6,
+          "vent_max_kmh": 11.0,
+          "rafales_max_kmh": 19.4,
+          "weather_code": 0,
+          "description": "ciel dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 6.0,
+              "temperature_max": 10.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 11,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.7,
+              "temperature_max": 12.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 6.8,
+              "temperature_max": 8.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 11,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 15.0,
+      "temperature_min_zone": 5.9,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 11.0,
+      "description_dominante": "ciel dégagé",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 6.0,
+          "temperature_max": 13.4,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 11,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 10.7,
+          "temperature_max": 14.9,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 3,
+          "description": "couvert"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 6.8,
+          "temperature_max": 12.5,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 11,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        }
+      ],
+      "alertes": [],
+      "resume": "Ciel dégagé le matin, couvert l'après-midi, ciel dégagé le soir, de 6° à 15°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "Moby-Dick",
+      "auteur": "Herman Melville",
+      "annee": 1851,
+      "segments": [
+        {
+          "t": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse",
+          "g": "la bourse, le porte-monnaie"
+        },
+        {
+          "t": ", and nothing particular to interest me on shore",
+          "g": "à terre"
+        },
+        {
+          "t": ", I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen",
+          "g": "la mauvaise humeur, le spleen"
+        },
+        {
+          "t": " and regulating the circulation. Whenever I find myself growing grim",
+          "g": "sombre, renfrogné"
+        },
+        {
+          "t": " about the mouth; whenever it is a damp, drizzly",
+          "g": "bruineux"
+        },
+        {
+          "t": " November in my soul; whenever I find myself involuntarily pausing before coffin warehouses",
+          "g": "entrepôts de cercueils"
+        },
+        {
+          "t": ", and bringing up the rear",
+          "g": "fermer la marche"
+        },
+        {
+          "t": " of every funeral I meet; and especially whenever my hypos",
+          "g": "idées noires"
+        },
+        {
+          "t": " get such an upper hand",
+          "g": "le dessus"
+        },
+        {
+          "t": " of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off",
+          "g": "faire voler le chapeau des passants"
+        },
+        {
+          "t": "—then, I account it high time",
+          "g": "juge qu'il est grand temps"
+        },
+        {
+          "t": " to get to sea as soon as I can.",
+          "g": null
+        }
+      ],
+      "texte_glose": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse (= la bourse, le porte-monnaie), and nothing particular to interest me on shore (= à terre), I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen (= la mauvaise humeur, le spleen) and regulating the circulation. Whenever I find myself growing grim (= sombre, renfrogné) about the mouth; whenever it is a damp, drizzly (= bruineux) November in my soul; whenever I find myself involuntarily pausing before coffin warehouses (= entrepôts de cercueils), and bringing up the rear (= fermer la marche) of every funeral I meet; and especially whenever my hypos (= idées noires) get such an upper hand (= le dessus) of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off (= faire voler le chapeau des passants)—then, I account it high time (= juge qu'il est grand temps) to get to sea as soon as I can."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_d": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-23T06:10:49.417301+01:00"
+}
