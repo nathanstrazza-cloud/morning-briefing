@@ -1,25 +1,44 @@
 {
-  "date": "2026-12-23",
-  "derniere_mise_a_jour": "2026-12-23T06:14:47.781526+01:00",
+  "date": "2026-12-24",
+  "derniere_mise_a_jour": "2026-12-24T06:14:57.834403+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
-          "resume": "Le dirigeant de l'ONG de défense de la liberté de la presse s'alarme mardi des nombreux messages hostiles aux journalistes publiés par le candidat à la présidentielle de La France insoumise.",
-          "pourquoi_important": "Cela concerne la liberté de la presse.",
+          "titre": "Présidentielle 2027 : les dates du vote avancées, une décision encore contestée",
+          "resume": "L’Elysée a finalement décidé d’avancer d’une semaine les jours de l’élection présidentielle au 11 et 25 avril. Quelles conséquences sur les autres dates clés du scrutin ? «Libé» fait le point.",
+          "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "France Info",
             "Libération",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : à quatre mois de l’élection, les « modérés » cherchent toujours leur candidat",
+          "resume": "Alors qu’Edouard Philippe et Gabriel Attal ont, jusqu’à présent, mené campagne à droite, le MoDem et de nombreux macronistes sont persuadés que la clé de l’élection à venir se trouve auprès des électeurs de droite et de gauche captés par Emmanuel Macron en 2017 et 2022.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Vous serez en vacances ? Tout ce qu’il faut savoir pour voter par procuration aux nouvelles dates",
+          "resume": "Les deux tours de la présidentielle 2027 tomberont pendant les vacances scolaires de printemps. Dates limites, démarches en ligne et choix du mandataire… Voici comment voter par procuration les 11 et 25 avril",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
             "20 Minutes"
           ]
         },
         {
-          "titre": "Grippe, Covid, bronchiolite... A l’approche du pic épidémique, Samu et hôpitaux tentent d’encaisser le choc : «C’est juste un hiver de plus à saturation»",
-          "resume": "Si la situation est comparable à celle de l’an dernier, cette fin d’année est rude pour les urgences face aux épidémies hivernales, notamment en Ile-de-France et dans les Hauts-de-France. Partout, les soignants appellent au respect des gestes barrières.",
-          "pourquoi_important": "Les urgences sont sous pression face aux épidémies hivernales.",
+          "titre": "Mort de Clint Eastwood, présidentielle avancée, menace terroriste… L’actu de ce mercredi 23 décembre",
+          "resume": "La rédaction de «Libération» récapitule les principales actualités de la journée du 23 décembre.",
+          "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
@@ -27,126 +46,106 @@
           ]
         },
         {
-          "titre": "Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
-          "resume": "Le ministre de l'Intérieur leur demande également de porter \"une attention toute particulière aux permanences électorales et aux sièges de campagne, en y assurant une vigilance accrue\".",
+          "titre": "Jeux de Noël : ce que les candidats à la présidentielle ont prévu pour assaisonner vos menus",
+          "resume": "Jeu de cartes, appli, IA, cahier : Mélenchon, Philippe, Attal et Glucksmann dégainent leur kit de persuasion spécial réveillon.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France Info"
-          ]
-        },
-        {
-          "titre": "Narcotrafic : « C’est une crise »… Le patron de l’Ofast alerte sur l’explosion des saisies de cocaïne",
-          "resume": "Les saisies de cocaïne ont atteint un record de 84 tonnes en France en 2025, a annoncé ce mardi l’Ofast. Moins de dix réseaux contrôlent la quasi-totalité des importations",
-          "pourquoi_important": "Le volume record de saisies indique une hausse du trafic de cocaïne.",
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "20 Minutes"
-          ]
-        },
-        {
-          "titre": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
-          "resume": "La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du Front national. Elle construit déjà le récit du retrait de son pourvoi, au risque d’un passage devant le juge de l’application des peines avant le premier tour.",
-          "pourquoi_important": "Le retrait du pourvoi pourrait éviter une inéligibilité.",
-          "consequences": "Risque d’inéligibilité",
-          "statut": "information_rapportee",
-          "sources": [
-            "Le Monde"
+            "Libération"
           ]
         }
       ],
       "monde": [
         {
-          "titre": "Guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
-          "resume": "Six personnes ont été tuées et quatorze blessées à Kiev lors d'une attaque de missiles. Zaporijia a subi des frappes russes pendant près de trois heures.",
+          "titre": "En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia",
+          "resume": "La ville est la cible d’une intensification des frappes aériennes. En détruisant les ouvrages franchissant le Dniepr et en menaçant d’y lancer un « safari humain » par drones, Moscou cherche à rendre invivable une agglomération vers laquelle ses troupes ne parviennent pas à progresser.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "Le Monde International"
-          ]
-        },
-        {
-          "titre": "Explosion en Serbie : le bilan passe à 20 morts, la Russie dément toute implication",
-          "resume": "L'explosion dans une usine d'explosifs à Baric a fait 20 morts et 1 800 blessés. Le Kremlin rejette catégoriquement toute implication, malgré des allégations de drones lancés sur ordre russe.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "Entre Gadi Eisenkot, le nouveau premier ministre israélien, et Donald Trump, un premier terrain d’entente",
-          "resume": "Gadi Eisenkot a été reçu par Donald Trump en Floride pour discuter de l'Iran, de la bande de Gaza et de la Syrie, dans un contexte de relations tendues entre les deux pays.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde",
-            "France Info",
             "Le Monde International",
             "France 24 International"
           ]
         },
         {
-          "titre": "Cuba : Les États-Unis entament des exercices militaires près de Guantánamo… Une invasion est-elle imminente ?",
-          "resume": "Les États-Unis mènent des exercices militaires dans les Caraïbes, à proximité de la base navale de Guantánamo à Cuba.",
+          "titre": "En Ukraine, les frappes russes se poursuivent à quelques heures du début de la trêve",
+          "resume": "Vladimir Poutine bombarde massivement alors qu'un cessez-le-feu devait entrer en vigueur, rendant improbable la trêve de Noël entre la Russie et l’Ukraine.",
           "pourquoi_important": null,
           "consequences": null,
-          "statut": "fait_confirme",
+          "statut": "information_rapportee",
           "sources": [
-            "France Info",
-            "20 Minutes",
-            "France 24 International"
+            "France Info"
           ]
         },
         {
-          "titre": "Des drones tirés sur ordre de Moscou probablement à l'origine de l'explosion dans l'usine d'armement en Serbie, selon le \"New York Times\"",
-          "resume": "Les responsables occidentaux cités mardi par le journal américain disent cependant ne pas savoir qui a mené cette attaque de drones pour le compte de la Russie.",
+          "titre": "Donald Trump est le \"meilleur ami d'Israël\", lance le nouveau Premier ministre israélien Gadi Eisenkot après leur première rencontre",
+          "resume": "Le président américain a minimisé les chances d'une nouvelle offensive des États-Unis et d'Israël contre l'Iran, déclarant : *« Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer. »*",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "France Info",
             "Le Monde International"
-          ],
-          "complete_par_code": true
+          ]
         },
         {
-          "titre": "Selon France 24 International, Ukraine en direct : bombardements russes meurtriers à quelques heures de la trêve de Noël",
-          "resume": "La Russie bombarde intensément plusieurs zones d'Ukraine dans la nuit de mardi à mercredi, faisant au moins un mort à Kiev et six à Zaporijjia (sud), à quelques heures de l'entrée en vigueur d'une trêve de Noël de deux jours. Suivez notre direct.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "France 24 International"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Selon France Info, Intelligence artificielle, puces électroniques… Comment la guerre entre Washington et Pékin menace les intérêts européens",
-          "resume": "Au cœur de la rivalité technologique entre les Etats-Unis et la Chine, les semi-conducteurs sont devenus un enjeu stratégique majeur. En exigeant de ses alliés qu'ils suivent ses restrictions contre Pékin, Washington place l'Europe dans une position délicate.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "France Info"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Sénégal : un accord avec le FMI salué par le président Faye et critiqué par l'opposant Sonko",
-          "resume": "Le Fonds monétaire international a donné son feu vert, lundi, à un prêt très attendu par Dakar. Les négociations ont viré à l’affrontement entre le président Bassirou Diomaye Faye et son ancien Premier ministre Ousmane Sonko.",
+          "titre": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
+          "resume": "L’Assemblée générale a confirmé le choix par le Conseil de sécurité de cette diplomate guyanaienne, en raison de l'incapacité à désigner un secrétaire général permanent.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "Libération",
+            "Le Monde",
+            "France Info",
+            "20 Minutes",
+            "Le Monde International",
             "France 24 International"
+          ]
+        },
+        {
+          "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
+          "resume": "Les autorités kényanes ont annoncé la fin de l’épidémie, 42 jours après la sortie de l’hôpital du dernier patient recensé, avec deux morts.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
+          "resume": "Cette décision vise à « éviter des interruptions évitables à l’économie » selon le secrétaire au Trésor américain, tout en cherchant à rebâtir les industries critiques.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril",
+          "resume": "L'Élysée a annoncé mercredi que le premier tour de l'élection présidentielle se tiendra finalement le 11 avril et le second tour le 25 avril, une semaine avant les dates initialement prévues. Les ​dates ‌des 18 avril et 2 mai étaient contestées par plusieurs responsables politiques, notamment ‌en raison de la tenue ⁠du second tour au lendemain des traditionnelles manifestations du 1er-Mai.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France 24 International",
+            "20 Minutes"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée",
+          "resume": "Alors que les conservateurs du Parti populaire et le parti d’extrême droite Vox ont pris le contrôle des Cortes, les deux formations poursuivent dans la plus grande discrétion leurs négociations sur les conditions de leur coalition. La droite espère une investiture à la mi-janvier, avant le prochain Conseil européen.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
           ],
           "complete_par_code": true
         }
@@ -156,8 +155,33 @@
       "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
       "mouvements_notables": [
         {
+          "nom": "CAC 40",
+          "variation_pct": 1.07,
+          "explication": null
+        },
+        {
           "nom": "Nasdaq",
-          "variation_pct": -1.08,
+          "variation_pct": 1.14,
+          "explication": null
+        },
+        {
+          "nom": "DAX",
+          "variation_pct": 1.41,
+          "explication": null
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "variation_pct": 1.11,
+          "explication": null
+        },
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -3.18,
+          "explication": null
+        },
+        {
+          "nom": "Or",
+          "variation_pct": 1.06,
           "explication": null
         }
       ]
@@ -166,35 +190,35 @@
       "items": [
         {
           "sport": "basketball",
-          "texte": "Bourg-en-Bresse a perdu contre Trente (87-100) en Eurocoupe, après une défaite contre Strasbourg (86-90) en Betclic Élite."
+          "texte": "Les San Antonio Spurs ont battu les Brooklyn Nets 94-90, obtenant ainsi leur troisième victoire consécutive, et Victor Wembanyama a également été performant."
         },
         {
           "sport": "basketball",
-          "texte": "Nanterre 92 a battu Trabzonspor (91-84) et s’est qualifié pour le play‑in de la Ligue des champions."
+          "texte": "Strasbourg a perdu 71-65 contre le Legia Varsovie et Cholet a été battu 68-73 par l'Hapoël Holon, les deux clubs terminant derniers de leur poule et étant éliminés de la Ligue des champions."
         },
         {
           "sport": "basketball",
-          "texte": "Phoenix a vaincu Minnesota (119-113), portant à onze le nombre d’équipes de la Conférence Ouest affichant un bilan positif."
+          "texte": "Leandro Bolmaro a aidé Milan à gagner 103-94 face au Paris Basketball avant de subir une commotion cérébrale après un dunk."
+        },
+        {
+          "sport": "football",
+          "texte": "Cristiano Ronaldo a marqué sur penalty lors de la finale de la Supercoupe d'Arabie saoudite, Al-Nassr l'emportant 3-1 contre Al-Ahli, portant son total à 992 buts en carrière."
+        },
+        {
+          "sport": "football",
+          "texte": "La FFF a confirmé la victoire de Clermont 6-1 sur le Red Star, rejeté le recours du club et qualifié Clermont pour les 16e de finale de la Coupe de France."
+        },
+        {
+          "sport": "football",
+          "texte": "Le Havre et Le Mans ciblent l'attaquant suédois de 20 ans Kalipha Jawla, qui sera libre le 1er janvier."
         },
         {
           "sport": "tennis",
-          "texte": "L’Open d’Australie a publié la liste des inscrits aux qualifications, comprenant 12 Français, 6 Françaises, ainsi que Grigor Dimitrov et Jack Draper."
+          "texte": "João Fonseca a annoncé son forfait pour le tournoi de Brisbane en raison d'une blessure persistante au genou gauche, espérant revenir pour l'Open d'Australie."
         },
         {
-          "sport": "football",
-          "texte": "Une Pussy Riot a interrompu la finale du Mondial 2018 et a défié Poutine."
-        },
-        {
-          "sport": "football",
-          "texte": "Dix ans après le crash aérien, la finale aller de la Copa Sudamericana entre Chapecoense et l’Atlético Nacional sera jouée virtuellement grâce à l’intelligence artificielle, une partie des recettes étant destinée aux familles."
-        },
-        {
-          "sport": "football",
-          "texte": "Thaon devrait recevoir l’OM au stade Marcel‑Picot de Nancy, tandis que le match Concarneau‑PSG se jouera à Rennes ou à Guingamp."
-        },
-        {
-          "sport": "autres",
-          "texte": "Gary Anderson a célébré son 56e anniversaire en battant Michael Smith à Alexandra Palace."
+          "sport": "cyclisme",
+          "texte": "Maximilian Schachmann a signé avec l'équipe Netcompany-Ineos après avoir été proche d'un engagement chez XEFI."
         }
       ],
       "rien_a_signaler": false,
@@ -207,119 +231,211 @@
           "sport": "football"
         },
         {
-          "affiche": "Los Angeles Lakers – Denver Nuggets",
+          "affiche": "Boston Celtics – Miami Heat",
           "competition": "NBA",
-          "date_iso": "2026-12-24T03:00:00+00:00",
-          "date_texte": "jeudi 24 décembre à 4h00",
+          "date_iso": "2026-12-25T19:30:00+00:00",
+          "date_texte": "vendredi 25 décembre à 20h30",
           "sport": "basketball"
         }
       ]
     },
     "science": {
       "mode": "decouverte",
-      "titre": "Comment les poissons à mâchoires ont acquis leur visage grâce à une glande ancestrale",
-      "contenu_markdown": "Une étude publiée dans *Nature* le 22 décembre 2026 éclaire un mystère évolutif majeur : l’origine du visage des premiers vertébrés à mâchoires. Les chercheurs se sont penchés sur le rôle de l’**hypophyse** (ou glande pituitaire), une structure endocrine qui sécrète des hormones régulant notamment le développement facial.\n\n## Un mécanisme hormonal clé\nChez les vertébrés actuels, l’hypophyse joue un rôle central dans la formation des traits du visage. Les hormones produites par cette glande auraient ainsi façonné leur morphologie faciale primitive, posant les bases des structures observées aujourd’hui chez les poissons, les amphibiens, les reptiles, les oiseaux et les mammifères.\n\n## Une pièce manquante dans l’évolution\nJusqu’à présent, les mécanismes précis de l’émergence des visages chez ces animaux restaient flous. Cette découverte comble une lacune en reliant directement l’activité hormonale de l’hypophyse à l’apparition des mâchoires et des traits faciaux chez les premiers vertébrés. Elle confirme que cette glande, déjà présente chez les vertébrés sans mâchoires (comme les lamproies), a évolué pour acquérir une fonction supplémentaire : **organiser la croissance des tissus faciaux**.\n\n## Des limites à préciser\nL’étude s’appuie sur des fossiles et des comparaisons avec des espèces actuelles, mais certains détails restent à affiner. Par exemple, les interactions exactes entre les hormones de l’hypophyse et les gènes contrôlant le développement facial nécessitent des investigations complémentaires. Les chercheurs invitent à approfondir ces mécanismes dans des travaux futurs, notamment en étudiant des modèles génétiques ou des fossiles plus anciens.\n\nPour consulter les données fossiles et les analyses détaillées, se reporter à l’article publié dans *Nature* (DOI : [10.1038/d41586-026-04097-6](https://www.nature.com/articles/d41586-026-04097-6)).\n\n## Sources\n- Nature News — https://www.nature.com/articles/d41586-026-04097-6\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Glucide\n\nLes glucides, ou sucres, sont des molécules organiques essentielles au fonctionnement des êtres vivants. Leur définition chimique, établie par l’Union internationale de chimie pure et appliquée (UICPA), repose sur la présence d’un groupe carbonyle (aldéhyde ou cétone) et d’au moins deux groupes hydroxyle (-OH). Cette famille inclut non seulement les sucres simples comme le glucose, mais aussi des dérivés obtenus par des transformations chimiques, comme la réduction du groupe carbonyle ou le remplacement de certains groupes hydroxyle par d’autres atomes ou groupes fonctionnels.\n\n## Pourquoi les glucides sont-ils importants ?\n\nLes glucides jouent un rôle central dans la biologie et la nutrition. Ils constituent, avec les protéines et les lipides, l’un des trois piliers de l’alimentation et du métabolisme des organismes vivants. Leur importance réside principalement dans leur fonction énergétique : lors de leur digestion, leur oxydation libère de l’énergie, estimée à environ **17 kilojoules par gramme** (mesurée en bombe calorimétrique). Chez les plantes, organismes autotrophes, les sucres sont convertis en **amidon** pour un stockage efficace. Chez les animaux et les humains, organismes hétérotrophes, ils sont stockés sous forme de **glycogène** dans le foie et les muscles, avant d’être mobilisés pour alimenter les réactions métaboliques.\n\nAu-delà de leur rôle énergétique, les glucides interviennent dans la structure cellulaire (comme la **cellulose** chez les végétaux) ou servent de marqueurs biologiques dans les membranes cellulaires. Leur diversité chimique permet aussi des fonctions spécifiques, comme la reconnaissance cellulaire ou la stabilisation de certaines protéines.\n\n## Explication du phénomène : une famille chimique aux multiples visages\n\nL’appellation « glucides » (ou « hydrates de carbone ») remonte à une observation ancienne selon laquelle leur formule brute semblait correspondre à un modèle **Cₙ(H₂O)ₚ**, comme si ces molécules étaient des combinaisons de carbone et d’eau. Cependant, le chimiste **Emil Fischer**, lauréat du prix Nobel en 1902, a démontré que cette analogie était trompeuse : les glucides ne contiennent pas d’eau sous forme libre, mais des groupes hydroxyle (-OH) liés de manière covalente au squelette carboné. Cette découverte a conduit à abandonner le terme « hydrates de carbone » dans les classifications modernes, bien que des langues comme l’anglais (« carbohydrates ») ou l’allemand (« Kohlenhydrate ») le conservent encore.\n\nLes glucides se présentent généralement sous forme de **cristaux blancs**, car leur structure moléculaire n’absorbe ni les rayonnements ultraviolets ni la lumière visible. Cette propriété explique leur apparence incolore et leur transparence en solution diluée.\n\n## Fonctionnement et mécanismes : de la molécule simple au polymère complexe\n\nLes glucides sont classés en deux grandes catégories selon leur complexité :\n1. **Les oses (ou monosaccharides)**, molécules simples non hydrolysables, comme le **glucose**, le **fructose** ou le **galactose**. Ils forment des cristaux incolores et sont les seuls à posséder un **pouvoir sucrant**.\n2. **Les osides (ou sucres complexes)**, polymères d’oses liés par des liaisons osidiques. Cette catégorie se divise en sous-groupes :\n   - **Les oligosaccharides** (degré de polymérisation < 10), comme les **disaccharides** (saccharose, lactose, maltose), qui résultent de la combinaison de deux oses.\n   - **Les polysaccharides** (degré de polymérisation > 10), insipides, tels l’**amidon** (stockage chez les végétaux), le **glycogène** (stockage chez les animaux), ou la **cellulose** (structure des parois végétales).\n\n## La structure des oses : aldoses et cétoses\nLes oses se distinguent par la position de leur groupe carbonyle :\n- **Les aldoses** possèdent un groupe **aldéhyde** sur le premier carbone (ex. : glucose, ribose).\n- **Les cétoses** ont un groupe **cétone** sur le deuxième carbone (ex. : fructose).\n\nIls existent sous deux formes principales :\n- **Forme acyclique** (chaîne linéaire), représentée par le **modèle de Fischer**, où les atomes de carbone sont disposés verticalement, avec le carbone le plus oxydé en haut.\n- **Forme cyclique**, plus stable en solution, formant des cycles à **5** (furanose) ou **6** atomes (pyranose) via une réaction avec un groupe hydroxyle.\n\n## Chiralité et isomérie\nLes oses sont des molécules **chirales** (sauf la dihydroxyacétone), c’est-à-dire qu’elles existent sous deux formes énantiomères (miroirs l’une de l’autre), notées **D** et **L**. La forme **D** est la plus répandue dans la nature (ex. : D-glucose). Par ailleurs, des **stéréoisomères** (isomères optiques) peuvent exister, comme les épimères, qui diffèrent par la configuration d’un seul carbone asymétrique (ex. : glucose et mannose).\n\nLes liaisons osidiques entre oses forment des polymères dont la structure dépend de la nature des oses et de la position des liaisons.\n- L’**amidon** est un **homopolyoside** (un seul type d’ose, le glucose) composé d’**amylose** (chaîne linéaire) et d’**amylopectine** (ramifiée).\n\nLes **hétérosides** introduisent une complexité supplémentaire : ils associent des oses à des molécules non glucidiques (aglycone), comme les **O-hétérosides** (liaison via un groupe alcool), les **N-hétérosides** (via un groupe amine) ou les **S-hétérosides** (via un groupe thiol). Ces composés jouent des rôles variés, comme la synthèse de pigments ou de signaux chimiques dans les plantes.\n\n## Données et résultats scientifiques\n\nLes glucides libèrent de l’énergie lors de leur oxydation. Selon les mesures réalisées avec une bombe calorimétrique, la combustion d’un gramme de glucide fournit environ **17 kJ** d’énergie. Cette valeur correspond à la quantité d’énergie disponible lorsqu’un glucide est entièrement oxydé en dioxyde de carbone et en eau.  \n\nLes études de classification chimique décrivent les glucides selon la longueur de leur chaîne carbonée : les trioses (3 C), tétroses (4 C), pentoses (5 C), hexoses (6 C), heptoses (7 C) et octoses (8 C). Chaque catégorie regroupe des molécules spécifiques (par exemple, le glucose et le galactose sont des hexoses).  \n\nLes polysaccharides sont distingués par leur degré de polymérisation : les oligoholosides (moins de 10 unités) et les polyholosides (plus de 10 unités). Parmi les polyholosides, on retrouve l’amidon, la cellulose ou le glycogène, qui diffèrent par la nature des liaisons osidiques et l’arrangement de leurs unités de sucre.  \n\n## Ce que les scientifiques savent\n\n- **Définition chimique** : un glucide possède un groupe carbonyle (aldéhyde ou cétone) et au moins deux groupes hydroxyle.  \n- **Origine du terme** : le nom « carbohydrate » provient d’une ancienne formule empirique Cₙ(H₂O)ₚ, mais Emil Fischer a montré que l’eau n’est pas réellement intégrée dans la structure moléculaire.  \n- **Rôle biologique** : les glucides sont l’un des trois macronutriments essentiels (avec les protéines et les lipides). Chez les plantes, ils sont stockés sous forme d’amidon ; chez les animaux, sous forme de glycogène.  \n- **Pouvoir sucrant** : seuls les monosaccharides et les disaccharides possèdent un goût sucré perceptible, tandis que les polysaccharides sont généralement insipides.  \n- **Propriétés physiques** : les glucides cristallisent habituellement en cristaux blancs et n’absorbent ni les rayonnements UV ni ceux du visible.  \n\n## Ce qui reste incertain\n\n- **Variabilité de l’énergie métabolique** : la valeur de 17 kJ g⁻¹ provient de mesures calorimétriques in vitro. La quantité réellement disponible pour l’organisme dépend de facteurs physiologiques (digestion, absorption, métabolisme) qui ne sont pas détaillés dans les sources.  \n- **Classification fonctionnelle** : la distinction entre « sucres simples » et « sucres complexes » repose sur le pouvoir sucrant, mais les effets métaboliques de différents polysaccharides (par exemple, fibres versus amidon) restent à préciser dans la littérature.  \n\n## Limites et controverses éventuelles\n\n- **Terminologie** : le terme « carbohydrate » continue d’être utilisé en anglais malgré la correction historique de Fischer.\n- **Nomenclature détaillée** : la classification en oses, osides, holosides, oligoholosides, etc., repose sur des critères structuraux (type de liaison, nombre d’unités). Certains auteurs proposent des systèmes simplifiés, ce qui peut entraîner des divergences de classification dans la littérature.  \n\n## Conclusion\n\nLes glucides constituent une classe de composés organiques caractérisée par la présence d’un groupe carbonyle et de plusieurs groupes hydroxyle. Leur rôle central dans le stockage et la fourniture d’énergie aux organismes vivants est bien établi, tout comme leurs propriétés physiques (cristaux blancs, absence d’absorption UV/visible). Les données calorimétriques indiquent une libération d’environ 17 kJ par gramme lors de la combustion, mais la disponibilité réelle de cette énergie dans le métabolisme humain dépend de processus physiologiques complexes. La classification détaillée des glucides, bien que rigoureuse, fait l’objet de discussions terminologiques et de simplifications dans certains contextes. Malgré ces points d’incertitude, la compréhension actuelle des glucides repose sur une base solide de chimie organique et de biologie nutritionnelle.\n\n## Sources\n- Wikipédia (fr) — Glucide — https://fr.wikipedia.org/wiki/Glucide\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 4,
-      "nb_mots": 1681,
+      "titre": "Découverte : le rôle clé des gènes HOX dans la formation des somites chez l’humain",
+      "contenu_markdown": "Une étude publiée dans *Nature* le 23 décembre 2026 révèle que l’absence de **gènes HOX** perturbe gravement la **somitogenèse**, c’est-à-dire la formation des **somites** chez l’embryon humain. Ces somites sont des blocs de tissu précurseurs des vertèbres, des muscles et d’autres structures du tronc.\n\n## Pourquoi cette découverte est-elle importante ?\nLes gènes HOX jouent un rôle central dans l’organisation du corps lors du développement embryonnaire. Leur dysfonctionnement est associé à des malformations congénitales graves, comme des anomalies de la colonne vertébrale ou des membres. Cette étude, menée sur des modèles humains, confirme leur implication directe dans la segmentation correcte des somites, un processus essentiel à la formation du squelette axial.\n\n## Ce qui reste à préciser\nL’étude ne détaille pas encore les mécanismes exacts par lesquels les gènes HOX agissent, ni les conséquences précises de leur absence sur d’autres tissus. Les chercheurs soulignent que ces résultats ouvrent des pistes pour comprendre certaines malformations congénitales, mais que des travaux complémentaires sont nécessaires pour affiner ces connaissances.\n\nPour consulter les données expérimentales et les détails méthodologiques, se reporter à l’article original dans *Nature* (DOI : [10.1038/s41586-026-11564-7](https://www.nature.com/articles/s41586-026-11564-7)).\n\n## Sources\n- Nature News — https://www.nature.com/articles/s41586-026-11564-7\n- Les chiffres et affirmations de cet article se limitent à ceux de ces sources ; les détails de l'étude sont à consulter sur les liens ci-dessus.\n\n## Pour aller plus loin : Cyclone tropical\n\n## Introduction\nLes cyclones tropicaux sont parmi les phénomènes météorologiques les plus puissants et les plus destructeurs sur Terre. Chaque année, ils frappent les régions côtières des zones intertropicales, provoquant des vents violents, des pluies diluviennes et des vagues géantes, avec des conséquences humaines et matérielles souvent catastrophiques. Pourtant, derrière leur apparence chaotique se cachent des mécanismes précis, étudiés depuis le XIXe siècle par des pionniers comme le capitaine Henry Piddington ou Louis Froc. Leur formation, leur structure et leur évolution relèvent d’une combinaison complexe de facteurs atmosphériques et océaniques, que la science a progressivement élucidée.\n\n## Pourquoi le sujet est important\nLes cyclones tropicaux illustrent l’interaction entre l’océan et l’atmosphère, où l’énergie thermique des eaux chaudes se transforme en énergie cinétique sous forme de vents et de précipitations. Leur étude est cruciale pour plusieurs raisons :\n- **Impact humain** : Ils figurent parmi les risques naturels les plus meurtriers, avec des centaines de victimes annuelles et des milliards de dollars de dégâts matériels. Leur surveillance et leur prévision sauvent des vies en permettant des évacuations préventives.\n- **Climat et environnement** : Leur intensité et leur fréquence pourraient évoluer avec le réchauffement climatique, modifiant les schémas de précipitations et les écosystèmes côtiers.\n- **Recherche scientifique** : Leur structure en \"noyau chaud\" et leur dynamique énergétique en font un laboratoire naturel pour comprendre les transferts de chaleur dans l’atmosphère, un enjeu central en météorologie.\n\nComprendre leur fonctionnement permet aussi d’améliorer les modèles de prévision, essentiels pour anticiper leur trajectoire et leur intensité.\n\n## Explication du phénomène\nIl se forme à partir d’une **perturbation atmosphérique** – une zone de basse pression associée à des nuages et des averses – qui s’organise progressivement sous l’effet de plusieurs conditions favorables :\n1. **Une humidité élevée** : La vapeur d’eau évaporée par l’océan alimente les nuages d’orage.\n2. **Un faible cisaillement des vents** : Si les vents en altitude varient trop en direction ou en vitesse, ils empêchent la perturbation de se structurer.\n3. **Une instabilité atmosphérique** : L’air chaud et humide s’élève, créant des courants ascendants puissants.\n\nQuand ces conditions sont réunies, la perturbation se transforme en **dépression tropicale**, puis en **tempête tropicale** si les vents atteignent **63 à 117 km/h**. Enfin, si les vents dépassent **118 km/h**, elle devient un cyclone tropical mature, avec un **œil central** – une zone de calme relatif entourée de murs nuageux où les vents et les pluies sont les plus violents.\n\n## Fonctionnement et mécanismes\nUn cyclone tropical fonctionne comme une **machine thermique**, selon les principes de la thermodynamique. Voici comment :\n- **Source d’énergie** : La chaleur latente libérée lors de la condensation de la vapeur d’eau dans les nuages d’orage chauffe l’air en altitude. Cette énergie thermique élève la température à l’intérieur du cyclone de **15 à 20 °C** par rapport à l’environnement, créant un **noyau chaud** caractéristique.\n- **Rotation et pression** : La force de Coriolis (liée à la rotation de la Terre) impose une rotation cyclonique dans l’hémisphère Nord (sens inverse des aiguilles d’une montre) et anticyclonique dans l’hémisphère Sud (sens horaire). Au centre, la pression atmosphérique chute brutalement, aspirant l’air humide des couches inférieures.\n- **Structure verticale** : Le cyclone s’étend sur plusieurs kilomètres d’altitude, avec :\n  - Une **base nuageuse** alimentée par l’évaporation océanique,\n  - Un **niveau moyen** où se forment les bandes spiralées de pluie,\n\nCette organisation en spirale, combinée à la chaleur latente, maintient le système en équilibre tant que les conditions océaniques et atmosphériques restent favorables. Dès que le cyclone survole des eaux plus froides ou un continent, il perd son approvisionnement en humidité et s’affaiblit rapidement.\n\n## Données et résultats scientifiques\n\nLes cyclones tropicaux sont caractérisés par plusieurs paramètres mesurables :  \n\n- **Vitesse du vent** : la transition entre les différentes phases est définie par des seuils précis. Une dépression tropicale possède des vents maximaux inférieurs à 17 m s⁻¹ (63 km h⁻¹). Une tempête tropicale a des vents compris entre 17 et 33 m s⁻¹ (63–117 km h⁻¹). Lorsque la vitesse dépasse 33 m s⁻¹ (≈ 118 km h⁻¹) le système est classé ouragan/typhon/cyclone et présente généralement un œil dégagé.  \n\n- **Température interne** : le dégagement de chaleur latente dans les niveaux supérieurs élève la température à l’intérieur du cyclone de 15 à 20 °C au-dessus de la température ambiante de la troposphère environnante.  \n\n- **Diamètre** : les cyclones tropicaux sont des systèmes de méso‑échelle, leur diamètre étant inférieur à celui d’une dépression synoptique classique.  \n\nCes valeurs proviennent d’observations satellitaires, de radiosondes et de mesures in situ réalisées par des avions de recherche. Elles sont régulièrement compilées par l’Organisation météorologique mondiale (OMM) et intégrées aux bases de données climatiques mondiales.  \n\n## Ce que les scientifiques savent\n\n- **Mécanisme énergétique** : la source principale d’énergie d’un cyclone tropical est le dégagement de chaleur latente lors de la condensation de la vapeur d’eau dans les orages qui le composent. Cette chaleur alimente le « noyau chaud » du cyclone, le maintenant en rotation et favorisant son intensification.  \n\n- **Classification internationale** : la nomenclature (dépression tropicale, tempête tropicale, ouragan/typhon/cyclone) et les seuils de vent sont définis par l’OMM et appliqués de façon homogène dans tous les bassins océaniques.  \n\n- **Rôle des observations** : un réseau mondial de stations météorologiques, de bouées, de radars et de satellites assure la surveillance continue des cyclones. Ces données permettent de suivre la trajectoire, la vitesse de déplacement et l’évolution de l’intensité.  \n\n- **Impact humain** : les cyclones tropicaux sont parmi les risques naturels les plus fréquents, causant chaque année des centaines à des milliers de victimes, principalement à cause des pluies torrentielles et des vents violents.  \n\n## Ce qui reste incertain\n\n- **Prévision de l’intensification rapide** : malgré les progrès des modèles numériques, la capacité à anticiper les phases d’intensification soudaine (où la vitesse du vent augmente de façon drastique en quelques heures) demeure limitée.  \n\n- **Interactions avec d’autres systèmes atmosphériques** : la façon dont les cyclones interagissent avec les ondes tropicales, les courants de jet ou les variations de la température de surface des océans n’est pas encore complètement comprise.  \n\n## Limites et controverses éventuelles\n\n- **Délimitations des catégories** : les seuils de vitesse du vent sont des conventions pratiques. Certains scientifiques débattent de la pertinence d’ajouter des sous‑catégories (par exemple, la catégorie 5 des ouragans) ou d’utiliser d’autres indicateurs (pression centrale, énergie cumulée) pour mieux refléter les dommages potentiels.  \n\n- **Terminologie régionale** : bien que l’OMM harmonise les définitions, les noms locaux (ouragan, typhon, cyclone, etc.) et les termes populaires (par exemple, « willy‑willy » en Australie, qui désigne en réalité un tourbillon de poussière) peuvent prêter à confusion dans la communication publique.  \n\n- **Modélisation des processus microscopiques** : la représentation précise de la condensation, de la libération de chaleur latente et des échanges d’énergie à l’échelle des nuages reste un défi pour les modèles climatiques, ce qui limite la précision des prévisions à long terme.  \n\n## Conclusion\n\nLes cyclones tropicaux sont des phénomènes météorologiques complexes, alimentés par la chaleur libérée lors de la condensation de la vapeur d’eau et caractérisés par des seuils de vent clairement définis. Les connaissances actuelles permettent de classer, suivre et prévoir leur trajectoire avec une précision croissante, grâce à un réseau mondial d’observations et à des modèles numériques sophistiqués. Néanmoins, des incertitudes subsistent, notamment concernant l’intensification rapide, les effets du réchauffement climatique et les interactions avec d’autres systèmes atmosphériques. La communauté scientifique continue d’affiner les modèles et d’élargir les bases de données afin de réduire ces incertitudes et d’améliorer la résilience des populations exposées.\n\n## Sources\n- Wikipédia (fr) — Cyclone tropical — https://fr.wikipedia.org/wiki/Cyclone_tropical\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 3,
+      "nb_mots": 1512,
       "matiere_source": "fine",
       "textes_sources_audit": [
         {
           "source": "Nature News",
-          "titre": "Fixing a hole in vertebrate evolution",
-          "resume": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04097-6 The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to give early jawed fish their faces."
+          "titre": "Defective human somitogenesis in the absence of <i>HOX</i> genes",
+          "resume": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes"
         },
         {
           "source": "Wikipédia (fr)",
-          "titre": "Glucide",
-          "resume": "Les glucides sont définis par l'Union internationale de chimie pure et appliquée (UICPA) comme une classe de composés organiques contenant un groupe carbonyle (aldéhyde ou cétone) et au moins deux groupes hydroxyle (-OH). On inclut dans cette classe les substances issues des monosaccharides par réduction du groupe carbonyle, par oxydation d'au moins un groupe à l'extrémité de la chaîne en acide carboxylique ou par remplacement d'un ou plusieurs groupes hydroxyle par un atome d'hydrogène, un groupe amino, un groupe thiol ou par tout atome similaire.\nLes glucides ont été initialement (et fautivement) nommés hydrates de carbone (ou carbohydrates), car on avait observé que leur composition élémentaire pourrait correspondre à un modèle Cn(H2O)p. Toutefois, le chimiste allemand Emil Fischer, qui obtint le prix Nobel de chimie en 1902, a découvert que ces composés ne sont pas des hydrates [parce que H2O ne s'y retrouve pas sous cette forme, avec un O et deux H qui lui sont liés, comme dans la molécule de glucose (ci-contre)], d'où un nécessaire changement de nom que n'ont pas encore complètement fait les anglophones, qui utilisent encore le terme « carbohydrates », ou les germanophones, qui parlent de « Kohlenhydrate ».\nIls se présentent généralement sous la forme de cristaux blancs, car ils n'absorbent pas les rayonnements du spectre UV, ni ceux du spectre visible.\nLes glucides font partie, avec les protéines et les lipides, des constituants essentiels des êtres vivants et de leur nutrition, car ils sont un des principaux intermédiaires biologiques de stockage et de consommation d'énergie. Chez les organismes autotrophes, comme les plantes, les sucres sont convertis en amidon pour le stockage. Chez les organismes hétérotrophes, comme les animaux, ils sont stockés sous forme de glycogène puis utilisés comme source d'énergie dans les réactions métaboliques, leur oxydation lors de la digestion des glucides apportant environ 17 kJ/g selon l'étude dans la bombe calorimétrique.\n\nTypologie\nLes glucides sont habituellement répartis entre oses (monosaccharides tels le glucose, le galactose ou le fructose) et osides, qui sont des polymères d'oses (oligosaccharides et polysaccharides). Les disaccharides (diholosides), tels le saccharose, le lactose ou le maltose font partie de cette dernière catégorie. Mais seuls les monosaccharides et les disaccharides ont un pouvoir sucrant. Les polysaccharides, comme l'amidon, sont insipides.\n\nLes oses (sucres simples) sont des molécules simples, non hydrolysables, formant des cristaux incolores.\nLes aldoses sont les glucides possédant un groupe aldéhyde sur le premier carbone.\nLes cétoses sont les glucides possédant un groupe cétone sur le deuxième carbone.\nLes osides (sucres complexes), hydrolysables sont des polymères d'oses liés par une liaison osidique :\nles holosides sont des polymères exclusivement d'oses ;\nles oligoholosides ont un degré de polymérisation inférieur à 10,\nles polyholosides ont un degré de polymérisation supérieur à 10 (ex. : amylose, amylopectine, cellulose, glycogène),\nles homopolyosides sont les glucides dont l'hydrolyse donne un seul type d'oses,\nles hétéropolyosides sont les glucides dont l'hydrolyse ne donne pas qu'un seul type d'oses ;\nles hétérosides sont des polymères d'oses et de molécule(s) non glucidique(s) (aglycone) :\nles O-hétérosides où un groupe alcool (-OH) de l'aglycone participe à la liaison osidique,\nles N-hétérosides où un groupe amine (-N=) de l'aglycone participe à la liaison osidique,\nles S-hétérosides où un groupe thiol (-SH) de l'aglycone participe à la liaison osidique.\n\nStructure, classification et nomenclature\n\nOses simples\nLes oses possèdent tous un groupe carbonyle mais celui-ci peut apparaître sous une forme « équivalente » ayant le même degré d'oxydation comme un acétal ou un hémiacétal, spécialement dans les formes cycliques. Les oses possédant un groupe aldéhyde, masqué ou non, sont nommés « aldoses ». Pour un groupe cétone, ils sont appelés « cétoses ».\nIls sont caractérisés par leur nombre d'atomes de carbone, toujours supérieur à trois :\n\nles trioses possèdent 3 carbones : dihydroxyacétone, glycéraldéhyde ;\nles tétroses possèdent 4 carbones : érythrose, thréose, érythrulose ;\nles pentoses possèdent 5 carbones : ribose, arabinose, xylose, lyxose, ribulose, xylulose ;\nles hexoses possèdent 6 carbones : allose, altrose, glucose, mannose, gulose, idose, galactose, talose, psicose, fructose, sorbose, tagatose ;\nles heptoses possèdent 7 carbones : sédoheptulose ;\nles octoses possèdent 8 carbones : heptahydroxyoctanal.\n\nReprésentation\nLes oses sont présents sous forme acyclique et cyclique (cycle de cinq ou six atomes), lesquelles sont détaillées ci-dessous.\n\nReprésentation linéaire : modèle de Fischer\n\nTous les oses possèdent un pouvoir rotatoire du fait de la présence d'un carbone asymétrique, les oses sont dits chiraux sauf la dihydroxyacétone.\nDeux énantiomères (antipodes optiques) ont les mêmes propriétés à l'exception d'une seule : leur pouvoir rotatoire opposé. La figure 1 représente les deux énantiomères du glucose, la forme D-glucose est la forme naturelle. Il est à noter que dans la représentation de Fischer, par convention, le carbone le plus oxydé est placé en haut, ce qui permet de définir sans ambiguïté le sens gauche/droite des substituants de la chaîne carbonée.\n\nDans la forme D, le groupe alcool (-OH) porté par le carbone n-1 est à droite (en représentation de Fischer).\nDans la forme L, le groupe alcool porté par le carbone n-1 est à gauche (en représentation de Fischer).\nIl existe aussi des stéréoisomères qui sont des isomères optiques. Tous les énantiomères sont des stéréoisomères."
+          "titre": "Cyclone tropical",
+          "resume": "Un cyclone tropical est un type de cyclone (dépression) qui prend forme dans les océans de la zone intertropicale à partir d'une perturbation atmosphérique qui s'organise en dépression tropicale puis en tempête. Son stade final est connu sous divers noms à travers le monde : ouragan dans l'Atlantique nord et le Pacifique nord-est, typhon dans le Pacifique nord-ouest et cyclone dans les autres bassins océaniques.\nStructurellement, un cyclone tropical est une large zone de nuages d'orage en rotation accompagnée de vents forts. On peut les classer dans la catégorie des systèmes convectifs de méso-échelle puisqu'ils ont un diamètre inférieur à une dépression classique, dite « synoptique », et que leur source d'énergie principale est le dégagement de chaleur latente causé par la condensation de la vapeur d'eau en altitude dans leurs orages. Le cyclone tropical est semblable à une machine thermique, au sens de la thermodynamique. Le dégagement de chaleur latente dans les niveaux supérieurs de la tempête élève la température à l'intérieur du cyclone de 15 à 20 °C au-dessus de la température ambiante dans la troposphère à l'extérieur du cyclone. Pour cette raison, les cyclones tropicaux sont des tempêtes à « noyau chaud ».\nLes cyclones tropicaux sont redoutés pour le caractère destructeur de leurs pluies torrentielles et de leurs vents. Ils sont classés parmi les risques naturels les plus courants et font chaque année des centaines, voire des milliers de victimes. Les régions les plus menacées ont mis en place des mesures de surveillance météorologique, coordonnée par l'Organisation météorologique mondiale, ainsi que des programmes de recherche et de prévision de la trajectoire et la vitesse de déplacement des cyclones.\n\nClassification et terminologie\n\nOrigine du terme\n\nLe terme cyclone, appliqué aux cyclones tropicaux, a été forgé par le Capitaine de navire anglais Henry Piddington (1797 – 1858) à la suite de ses études sur la terrible tempête tropicale de 1789, qui avait tué plus de 20 000 personnes dans la ville côtière indienne de Coringa. En 1844, il publia ses travaux sous le titre The Horn-book for the Law of Storms for the Indian and China Seas (« Mémoires sur les tempêtes de l'Inde »).\nLes marins du monde reconnurent la grande qualité de ses travaux et le nommèrent président de la Marine Court of Inquiry (Cour de marine) de Calcutta. En 1848, dans une nouvelle version agrandie et complétée de son livre, The Sailor's Horn-book for the Law of Storms (« Guide du marin sur la loi des tempêtes »), ce pionnier de la météorologie compara le phénomène météorologique à un serpent s'enroulant en cercle, kyklos en grec, d'où cyclone.\nLouis Froc (1859-1932) a été surnommé le « père ou le prêtre des typhons » pour avoir organisé le premier réseau d'observation permettant de prévoir et suivre les typhons en mer de Chine à la fin du XIXe siècle et au début du XXe siècle.\n\nNomenclature\n\nLes cyclones tropicaux sont divisés en trois stades de vie : les dépressions tropicales, les tempêtes tropicales et un troisième groupe dont le nom varie selon les régions. Ces stades sont en fait trois niveaux d'intensité et d'organisation qu'un cyclone tropical peut ou non atteindre. On retrouve donc dans l'ordre croissant d'intensité :\n\nla dépression tropicale. C'est un système organisé de nuages, d'eau et d'orages avec une circulation cyclonique fermée en surface et des vents dont la vitesse maximale est inférieure à 17 m/s (soit 63 km/h) ;\nla tempête tropicale. C'est un système cyclonique dont les vents ont une vitesse maximum comprise entre 17 et 33 m/s (soit entre 63 et 117 km/h) ;\nl'ouragan/typhon/cyclone. C'est un système cyclonique dont les vents ont une vitesse qui excède 33 m/s (environ 118 km/h) et qui a un œil dégagé en son centre.\nLe terme utilisé pour désigner les cyclones tropicaux supérieurs varie selon les régions, comme suit :\n\nouragan dans l'Atlantique Nord et l'océan Pacifique à l'est de la ligne de changement de date. L'origine du mot est contestée : d'huricán, du caraïbe pour « dieux du mal » ou « dieu des tempêtes », ou encore de l'arawak huracana signifiant « vent d'été ». Jean-Arnaud Bruneau de Rivedoux évoque, en 1572, « ce vent nommé Uracan [qui] souffle ordinairement aux mois d’août, septembre & octobre, és environ des Isles de Navace & Jamaïque, à quelque six-vingts lieues de l’Isle S. Dominique. Ce mot Uracan est un vocable des insulaires lequel signifie en leur langue les quatre vents joints ensemble & soufflant l’un contre l’autre. » ;\ntyphon dans le Pacifique Nord à l'ouest de la ligne de changement de date. Le mot viendrait du grec ancien Τυφών / tuphōn, un monstre de la mythologie grecque responsable des vents chauds et qui aurait voyagé vers l'Asie par l'arabe (tûfân) puis récupéré par les navigateurs portugais (tufão). D'autre part, les Chinois utilisent 颱風 (« grand vent »), prononcé tai fung en cantonais et le Japonais donne sur le même étymon taifû ;\ncyclone tropical dans le Pacifique Sud et dans l'océan Indien. Cependant, on utilise localement le terme de forte tempête tropicale dans l'océan Indien Nord ;\ndans l'Atlantique Sud, le terme à utiliser n'est pas déterminé. Jusqu'à présent, on n'a répertorié qu'un seul système de ce type en raison des conditions défavorables dans cette région.\nCette terminologie est définie par l'Organisation météorologique mondiale (OMM). En d'autres endroits dans le monde, les cyclones tropicaux ont reçu les noms de baguio aux Philippines, de chubasco au Mexique et taino en Haïti. Le terme willy-willy retrouvé souvent dans la littérature comme un terme local en Australie est erroné car il désigne en fait un tourbillon de poussière.\n\nCatégories"
         }
       ],
-      "nb_mots_decouverte": 293,
-      "nb_mots_approfondi": 1381,
-      "sujet_id": "glucides",
+      "nb_mots_decouverte": 219,
+      "nb_mots_approfondi": 1285,
+      "sujet_id": "cyclones",
       "origine": "encyclopedie"
     },
     "citation": {
-      "texte": "L'essentiel est invisible pour les yeux.",
+      "texte": "Pour ce qui est de l'avenir, il ne s'agit pas de le prévoir, mais de le rendre possible.",
       "auteur": "Antoine de Saint-Exupéry",
-      "source": "Le Petit Prince, chapitre XXI",
-      "annee": 1943
+      "source": "Citadelle",
+      "annee": 1948
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 7.3,
-          "temperature_max": 15.0,
-          "temperature_min": 7.3,
+          "temperature_actuelle": 7.5,
+          "temperature_max": 15.9,
+          "temperature_min": 7.0,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 4.7,
-          "vent_max_kmh": 8.8,
-          "rafales_max_kmh": 17.3,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "vent_kmh": 6.5,
+          "vent_max_kmh": 10.2,
+          "rafales_max_kmh": 17.6,
+          "weather_code": 3,
+          "description": "couvert",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.3,
-              "temperature_max": 13.4,
+              "temperature_min": 7.5,
+              "temperature_max": 13.8,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 5,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.0,
-              "temperature_max": 14.9,
+              "temperature_min": 13.5,
+              "temperature_max": 15.8,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
+              "vent_max_kmh": 10,
               "weather_code": 3,
               "description": "couvert"
             },
             {
               "label": "Soir",
-              "temperature_min": 8.9,
-              "temperature_max": 12.5,
+              "temperature_min": 10.3,
+              "temperature_max": 12.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 10,
+              "weather_code": 3,
+              "description": "couvert"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 9.5,
-          "temperature_max": 14.1,
-          "temperature_min": 8.6,
+          "temperature_actuelle": 8.7,
+          "temperature_max": 14.9,
+          "temperature_min": 8.3,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 10.0,
-          "vent_max_kmh": 10.7,
-          "rafales_max_kmh": 17.7,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "vent_kmh": 9.7,
+          "vent_max_kmh": 10.8,
+          "rafales_max_kmh": 18.0,
+          "weather_code": 3,
+          "description": "couvert",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 9.4,
-              "temperature_max": 12.4,
+              "temperature_min": 8.7,
+              "temperature_max": 13.4,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 10,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 12.9,
-              "temperature_max": 14.1,
+              "temperature_min": 13.3,
+              "temperature_max": 14.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 11,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 11.4,
+              "temperature_max": 13.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 9,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 7.0,
+          "temperature_max": 13.9,
+          "temperature_min": 6.8,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 5.9,
+          "vent_max_kmh": 7.6,
+          "rafales_max_kmh": 11.5,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 6.8,
+              "temperature_max": 12.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 11.7,
+              "temperature_max": 13.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.4,
+              "temperature_max": 12.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 6.9,
+          "temperature_max": 13.7,
+          "temperature_min": 6.6,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 10.4,
+          "vent_max_kmh": 10.9,
+          "rafales_max_kmh": 18.0,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 6.7,
+              "temperature_max": 11.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 11,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 12.0,
+              "temperature_max": 13.6,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 6,
@@ -328,209 +444,105 @@
             },
             {
               "label": "Soir",
-              "temperature_min": 8.6,
-              "temperature_max": 11.8,
+              "temperature_min": 10.9,
+              "temperature_max": 12.2,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            }
-          ],
-          "alertes": []
-        },
-        {
-          "ville": "Valbonne",
-          "temperature_actuelle": 6.5,
-          "temperature_max": 13.2,
-          "temperature_min": 6.1,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 7.1,
-          "vent_max_kmh": 7.3,
-          "rafales_max_kmh": 11.9,
-          "weather_code": 0,
-          "description": "ciel dégagé",
-          "periodes": [
-            {
-              "label": "Matin",
-              "temperature_min": 6.1,
-              "temperature_max": 11.1,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 11.0,
-              "temperature_max": 13.1,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 5,
+              "vent_max_kmh": 6,
               "weather_code": 3,
               "description": "couvert"
-            },
-            {
-              "label": "Soir",
-              "temperature_min": 7.5,
-              "temperature_max": 8.2,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            }
-          ],
-          "alertes": []
-        },
-        {
-          "ville": "Grasse",
-          "temperature_actuelle": 6.2,
-          "temperature_max": 12.3,
-          "temperature_min": 5.9,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 9.6,
-          "vent_max_kmh": 11.0,
-          "rafales_max_kmh": 19.4,
-          "weather_code": 0,
-          "description": "ciel dégagé",
-          "periodes": [
-            {
-              "label": "Matin",
-              "temperature_min": 6.0,
-              "temperature_max": 10.5,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 11,
-              "weather_code": 2,
-              "description": "partiellement nuageux"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 10.7,
-              "temperature_max": 12.3,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 5,
-              "weather_code": 2,
-              "description": "partiellement nuageux"
-            },
-            {
-              "label": "Soir",
-              "temperature_min": 6.8,
-              "temperature_max": 8.5,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 11,
-              "weather_code": 0,
-              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         }
       ],
-      "temperature_max_zone": 15.0,
-      "temperature_min_zone": 5.9,
+      "temperature_max_zone": 15.9,
+      "temperature_min_zone": 6.6,
       "probabilite_pluie_max_pct": 0,
-      "vent_max_kmh": 11.0,
-      "description_dominante": "ciel dégagé",
+      "vent_max_kmh": 10.9,
+      "description_dominante": "couvert",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 6.0,
-          "temperature_max": 13.4,
+          "temperature_min": 6.7,
+          "temperature_max": 13.8,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
           "vent_max_kmh": 11,
-          "weather_code": 0,
-          "description": "ciel dégagé"
+          "weather_code": 3,
+          "description": "couvert"
         },
         {
           "label": "Après-midi",
-          "temperature_min": 10.7,
-          "temperature_max": 14.9,
+          "temperature_min": 11.7,
+          "temperature_max": 15.8,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 8,
+          "vent_max_kmh": 11,
           "weather_code": 3,
           "description": "couvert"
         },
         {
           "label": "Soir",
-          "temperature_min": 6.8,
-          "temperature_max": 12.5,
+          "temperature_min": 10.3,
+          "temperature_max": 13.2,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 11,
-          "weather_code": 0,
-          "description": "ciel dégagé"
+          "vent_max_kmh": 10,
+          "weather_code": 3,
+          "description": "couvert"
         }
       ],
       "alertes": [],
-      "resume": "Ciel dégagé le matin, couvert l'après-midi, ciel dégagé le soir, de 6° à 15°."
+      "resume": "Couvert toute la journée, de 7° à 16°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "Moby-Dick",
-      "auteur": "Herman Melville",
-      "annee": 1851,
+      "oeuvre": "Alice's Adventures in Wonderland",
+      "auteur": "Lewis Carroll",
+      "annee": 1865,
       "segments": [
         {
-          "t": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse",
-          "g": "la bourse, le porte-monnaie"
+          "t": "Alice was beginning to get very tired of sitting by her sister on the bank",
+          "g": "la berge"
         },
         {
-          "t": ", and nothing particular to interest me on shore",
-          "g": "à terre"
+          "t": ", and of having nothing to do: once or twice she had peeped into",
+          "g": "jeté un coup d'œil dans"
         },
         {
-          "t": ", I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen",
-          "g": "la mauvaise humeur, le spleen"
+          "t": " the book her sister was reading, but it had no pictures or conversations in it, \"and what is the use of",
+          "g": "à quoi bon"
         },
         {
-          "t": " and regulating the circulation. Whenever I find myself growing grim",
-          "g": "sombre, renfrogné"
+          "t": " a book,\" thought Alice \"without pictures or conversations?\" So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid",
+          "g": "hébétée"
         },
         {
-          "t": " about the mouth; whenever it is a damp, drizzly",
-          "g": "bruineux"
+          "t": "), whether the pleasure of making a daisy-chain",
+          "g": "collier de pâquerettes"
         },
         {
-          "t": " November in my soul; whenever I find myself involuntarily pausing before coffin warehouses",
-          "g": "entrepôts de cercueils"
+          "t": " would be worth the trouble",
+          "g": "valoir la peine"
         },
         {
-          "t": ", and bringing up the rear",
-          "g": "fermer la marche"
+          "t": " of getting up and picking",
+          "g": "cueillir"
         },
         {
-          "t": " of every funeral I meet; and especially whenever my hypos",
-          "g": "idées noires"
+          "t": " the daisies, when suddenly a White Rabbit with pink eyes ran close by",
+          "g": "tout près de"
         },
         {
-          "t": " get such an upper hand",
-          "g": "le dessus"
-        },
-        {
-          "t": " of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off",
-          "g": "faire voler le chapeau des passants"
-        },
-        {
-          "t": "—then, I account it high time",
-          "g": "juge qu'il est grand temps"
-        },
-        {
-          "t": " to get to sea as soon as I can.",
+          "t": " her.",
           "g": null
         }
       ],
-      "texte_glose": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse (= la bourse, le porte-monnaie), and nothing particular to interest me on shore (= à terre), I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen (= la mauvaise humeur, le spleen) and regulating the circulation. Whenever I find myself growing grim (= sombre, renfrogné) about the mouth; whenever it is a damp, drizzly (= bruineux) November in my soul; whenever I find myself involuntarily pausing before coffin warehouses (= entrepôts de cercueils), and bringing up the rear (= fermer la marche) of every funeral I meet; and especially whenever my hypos (= idées noires) get such an upper hand (= le dessus) of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off (= faire voler le chapeau des passants)—then, I account it high time (= juge qu'il est grand temps) to get to sea as soon as I can."
+      "texte_glose": "Alice was beginning to get very tired of sitting by her sister on the bank (= la berge), and of having nothing to do: once or twice she had peeped into (= jeté un coup d'œil dans) the book her sister was reading, but it had no pictures or conversations in it, \"and what is the use of (= à quoi bon) a book,\" thought Alice \"without pictures or conversations?\" So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid (= hébétée)), whether the pleasure of making a daisy-chain (= collier de pâquerettes) would be worth the trouble (= valoir la peine) of getting up and picking (= cueillir) the daisies, when suddenly a White Rabbit with pink eyes ran close by (= tout près de) her."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»."
+      "resume_1_phrase": "À la une : Présidentielle 2027 : les dates du vote avancées, une décision encore contestée ; En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -595,5 +607,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-23T06:10:49.417301+01:00"
+  "debut_run": "2026-12-24T06:10:48.176889+01:00"
 }
