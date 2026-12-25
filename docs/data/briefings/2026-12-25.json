@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-25",
+  "derniere_mise_a_jour": "2026-12-25T06:13:53.839714+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
+          "resume": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France Info",
+            "Libération",
+            "20 Minutes",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
+          "resume": "Le candidat insoumis avait dénoncé une situation \"insupportable\" mercredi après la décision de l'Elysée d'avancer les dates du scrutin aux 11 et 25 avril 2027.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
+          "resume": "En avançant les dates de l’élection présidentielle 2027, l’Élysée a provoqué beaucoup de déçus chez les jeunes qui atteindront la majorité seulement la semaine suivant le premier ou le second tour",
+          "pourquoi_important": "Le nouveau calendrier risque d’exclure des jeunes électeurs atteignant la majorité après le premier tour.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Loi SRU : le ministère du Logement a demandé aux préfets de limiter les sanctions",
+          "resume": "Les communes ne respectant pas leurs quotas de logements sociaux seront sanctionnées avec une majoration jusqu’à 100 % maximum, bien en dessous des 400 % prévus par la loi.",
+          "pourquoi_important": "Le ministère cherche à réduire le poids des sanctions financières pour les communes en défaut de quotas de logements sociaux.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Présidentielle française avancée d'une semaine, des réactions mitigées",
+          "resume": "L'élection présidentielle ⁠de 2027 en France ​a été avancée d'une semaine et se déroulera désormais les 11 et 25 avril, a annoncé mercredi l'Elysée ​après plusieurs semaines de controverses sur le calendrier initial.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
+          "resume": "Un cessez-le-feu de Noël entre la Russie et l’Ukraine est globalement respecté, selon Volodymyr Zelensky, qui évoque des « violations » russes. Vladimir Poutine affirme que l’accord est « respecté par les deux parties » malgré des « violations mineures ».",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Venezuela : 34 800 personnes seraient mortes lors des séismes de juin selon une étude, bien plus que le bilan officiel",
+          "resume": "Selon l’étude du cabinet Anova, le séisme du 24 juin aurait fait 34.800 morts à La Guaira, au Venezuela. Un bilan plus de cinq fois supérieur au dernier chiffre officiel",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "20 Minutes",
+            "France Info"
+          ]
+        },
+        {
+          "titre": "En Syrie, l'explosion d'une voiture à Damas fait trois morts et sept blessés",
+          "resume": "Une explosion de voiture à Damas a causé trois morts et sept blessés, dans un contexte de violences persistantes depuis la chute de Bachar al-Assad.",
+          "pourquoi_important": "Cet attentat s’inscrit dans une série d’attaques récurrentes contre les civils ou les forces de sécurité en Syrie, illustrant une instabilité durable.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "Ebola : le Kenya annonce la fin de l’épidémie sur son territoire",
+          "resume": "Le Kenya déclare la fin de l’épidémie d’Ebola après 42 jours sans nouveau cas depuis la sortie du dernier patient hospitalisé.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
+          "resume": "Le président américain Donald Trump a renoncé à opposer son veto à une loi adoptée par le Congrès limitant les exportations de puces informatiques, malgré ses réserves initiales.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Selon France Info, Au Venezuela, le double séisme de juin a fait 34 800 morts, selon une étude probabiliste",
+          "resume": "Le bilan officiel fait pour l'instant état de 6 500 décès, avec un grand nombre de personnes disparues.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France 24 International, Non, les candidats à la présidentielle ne touchent pas un million d'euros dès 500 parrainages",
+          "resume": "Selon l'animateur français Cyril Hanouna, réunir 500 parrainages suffirait à toucher un million d'euros de l'État, de quoi \"faire vivre\" un parti sans dépenser un centime. La séquence, vue plus de 600 000 fois sur les réseaux sociaux, indigne les internautes. Mais que prévoit vraiment la loi ?",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon Libération, Trêve en Ukraine, calendrier de la présidentielle et violences vicariantes à Pantin... L’actu de ce jeudi 24 décembre au matin",
+          "resume": "La rédaction de «Libération» compile les principales infos du jour.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ],
+          "complete_par_code": true
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
+      "mouvements_notables": [
+        {
+          "nom": "DAX",
+          "variation_pct": 1.41,
+          "explication": null
+        },
+        {
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -2.68,
+          "explication": null
+        }
+      ]
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "basketball",
+          "texte": "Les San Antonio Spurs ont battu les Brooklyn Nets 94-90, remportant leur troisième victoire consécutive après un premier quart à 9 points, Victor Wembanyama a également joué."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Las Vegas accueillera la 31ᵉ franchise NBA à partir de la saison 2029‑2030, renforçant son rôle dans le sport américain."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Denver a vaincu les Lakers 132-110, Luka Doncic a quitté le match blessé et Jamal Murray a inscrit 39 points ; Oklahoma City a battu New Orleans 108-98 grâce à Aday Mara, et Memphis a dominé Toronto 141-104 avec un écart de 37 points."
+        },
+        {
+          "sport": "football",
+          "texte": "BBC Sport publie ses prévisions des grands gagnants et perdants de la saison 2027 dans les championnats mentionnés."
+        },
+        {
+          "sport": "football",
+          "texte": "Le district de football de Seine-et-Marne a suspendu pendant un mois les championnats seniors de Division 1 et 2 de futsal en raison d’une accumulation de violences et d’incivilités, selon le président Philippe Collot."
+        },
+        {
+          "sport": "football",
+          "texte": "Raphinha se rapproche du record de buts en une saison de Liga détenu par Lionel Messi, selon BBC Sport."
+        },
+        {
+          "sport": "autres",
+          "texte": "Sam Parkin a présenté ses meilleurs joueurs de la Championship à mi‑saison, mettant en avant les performances de Middlesbrough, Moylan et Morrison."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Trevor Nyakane a déclaré qu’Antoine Dupont doit gagner une Coupe du monde avant de pouvoir le critiquer."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Brest – Marseille",
+          "competition": "Ligue 1",
+          "date_iso": "2027-01-02T16:00:00+00:00",
+          "date_texte": "samedi 2 janvier à 17h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Boston Celtics – Miami Heat",
+          "competition": "NBA",
+          "date_iso": "2026-12-25T19:30:00+00:00",
+          "date_texte": "vendredi 25 décembre à 20h30",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "approfondi",
+      "titre": "Le champ magnétique : une force invisible qui façonne notre monde",
+      "contenu_markdown": "## Introduction\nLe champ magnétique est une notion fondamentale de la physique, omniprésente dans notre quotidien sans que nous en ayons toujours conscience. Que ce soit l’aiguille d’une boussole qui pointe vers le nord, les aimants qui fixent nos notes au réfrigérateur, ou les technologies modernes comme les moteurs électriques et les disques durs, ce phénomène invisible joue un rôle clé. Mais qu’est-ce exactement qu’un champ magnétique ? Comment se manifeste-t-il et quelles sont ses propriétés essentielles ? Pour répondre à ces questions, il faut plonger dans les concepts de l’électromagnétisme, où le champ magnétique apparaît comme une grandeur vectorielle, c’est-à-dire dotée d’une intensité, d’une direction et d’un sens, définie en chaque point de l’espace.\n\n---\n\n## Pourquoi le sujet est important\nComprendre le champ magnétique est essentiel pour saisir les principes à la base de nombreuses technologies et phénomènes naturels. Par exemple, le champ magnétique terrestre protège la vie en déviant les particules chargées du vent solaire, un mécanisme crucial pour la survie des espèces sur Terre. Dans le domaine industriel, les champs magnétiques sont exploités pour générer de l’électricité (centrales hydroélectriques), pour stocker des données (disques durs) ou pour créer des mouvements (moteurs électriques). Sans cette force invisible, des pans entiers de notre vie moderne – des transports aux communications – ne fonctionneraient pas.\n\nDe plus, le champ magnétique est au cœur de l’unification des théories physiques : il est indissociable du champ électrique dans le cadre de l’électromagnétisme, une théorie développée par Maxwell au XIXe siècle. Cette interdépendance explique pourquoi les deux phénomènes sont souvent étudiés conjointement, même si cet article se concentre sur le champ magnétique *statique*, c’est-à-dire celui qui ne varie pas avec le temps (comme celui produit par un aimant permanent ou un courant électrique continu).\n\n---\n\n## Explication du phénomène\nUn champ magnétique se manifeste par deux types d’effets principaux :\n1. **L’action sur les charges électriques en mouvement** : lorsqu’une particule chargée (comme un électron) se déplace dans un champ magnétique, elle subit une force appelée *force de Lorentz*. Cette force est perpendiculaire à la fois à la direction du champ et à la trajectoire de la particule, ce qui explique pourquoi les trajectoires des particules chargées dans un champ magnétique sont souvent courbes (par exemple, dans les accélérateurs de particules).\n2. **Les effets sur certains matériaux** : selon leur nature, les matériaux réagissent différemment à un champ magnétique. On distingue notamment :\n   - Le **diamagnétisme** (matériaux comme le cuivre ou l’eau, qui sont faiblement repoussés par le champ).\n   - Le **paramagnétisme** (matériaux comme l’aluminium, attirés faiblement par le champ).\n   - Le **ferromagnétisme** (matériaux comme le fer ou le nickel, qui peuvent devenir des aimants permanents et sont fortement attirés).\n\nCes réactions dépendent d’une propriété intrinsèque des matériaux appelée *susceptibilité magnétique*, qui mesure leur capacité à être aimantés ou à réagir à un champ externe.\n\n---\n## Fonctionnement / mécanismes\nDeux sources principales génèrent un champ magnétique :\n1. C’est le cas des aimants que l’on utilise dans les jouets ou les réfrigérateurs.\n2. **Les courants électriques** : lorsqu’un courant circule dans un fil conducteur, il produit un champ magnétique autour de lui. Ce principe, découvert par Ørsted au début du XIXe siècle, est à la base de nombreuses applications, comme les électroaimants (utilisés dans les moteurs ou les relais électriques).\n\n## Comment modéliser ces champs ?\nEn régime *statique* (courants ou champs constants dans le temps), le champ magnétique peut être calculé à l’aide de la **loi de Biot et Savart**, une équation qui relie la géométrie d’un circuit électrique à la forme du champ qu’il génère. Par exemple, un fil rectiligne parcouru par un courant crée un champ magnétique en forme de cercles concentriques autour du fil. Pour des configurations plus complexes (comme une bobine), des outils mathématiques comme les équations de Maxwell ou les solutions de Jefimenko permettent de décrire précisément le champ, en tenant compte de sa propagation à la vitesse de la lumière dans le vide.\n\n## Deux grandeurs pour décrire le champ\nEn physique, deux vecteurs sont utilisés pour caractériser le champ magnétique :\n- **Le champ d’induction magnétique (noté B)** : il mesure la \"densité de flux magnétique\" et est responsable des effets à distance (comme l’induction électromagnétique). Son unité est le **tesla (T)**. C’est ce champ qui est directement impliqué dans la force de Lorentz.\n- **Le champ d’aimantation (noté H)** : il décrit l’\"excitation magnétique\" d’un matériau sous l’effet d’un champ externe. Il est surtout utilisé en ingénierie pour étudier comment les matériaux réagissent aux champs appliqués (son unité est l’ampère par mètre, A/m).\n\nEn pratique, le terme \"champ magnétique\" désigne souvent le champ **B**, surtout en physique fondamentale, tandis que **H** est privilégié pour les études sur les milieux continus (comme les matériaux ou les circuits électriques).\n\n## Données et résultats scientifiques\n\nLe champ magnétique est décrit par un vecteur dont la norme, la direction et le sens sont définis en chaque point de l’espace.  \nLes équations fondamentales qui relient ce champ à ses sources sont les équations de Maxwell, dont les solutions générales sont les équations de Jefimenko. Elles montrent que le champ se propage à la vitesse de la lumière c dans le vide.  \n\nDans le régime statique, où les courants et les champs ne varient pas dans le temps, la loi de Biot‑Savart permet de calculer le champ B à partir de la distribution de courant. Cette loi a été vérifiée expérimentalement dans de nombreuses configurations (fil droit, boucle circulaire, solénoïde, etc.) et constitue la base des mesures de champ magnétique en laboratoire.  \n\nEn régime variable, le champ B variable engendre à son tour un champ électrique, conformément à la loi de Faraday‑Lenz. Cette interaction dynamique a été confirmée par les expériences d’induction électromagnétique, où la variation du flux magnétique à travers une boucle conduit à l’apparition d’une tension induite.  \n\nLes deux champs vectoriels associés, **B** (densité de flux magnétique, exprimée en tesla) et **H** (champ d’aimantation, exprimé en ampère par mètre), sont mesurés séparément dans les milieux matériels. Leur relation dépend de la susceptibilité magnétique du matériau, qui caractérise la réponse du matériau au champ appliqué.  \n\nLes mesures de la susceptibilité magnétique pour les différents types de matériaux (diamagnetiques, paramagnétiques, ferromagnétiques) sont bien établies et consignées dans les tables de référence.  \n\n## Ce que les scientifiques savent\n\n- **Nature vectorielle** : Le champ magnétique est un champ pseudo‑vectoriel, c’est‑à‑dire qu’il se comporte comme un vecteur sous les rotations mais change de signe sous une inversion de parité.  \n- **Sources** : Les seules sources fondamentales du champ magnétique sont les courants électriques (déplacement d’ensemble de charges) et les moments magnétiques permanents (aimants).  \n- **Propagation** : En vide, les perturbations du champ se propagent à la vitesse de la lumière c, comme le prédit la théorie électromagnétique.  \n- **Relation B–H** : Dans un milieu linéaire, homogène et isotrope (par exemple le vide), **B** et **H** sont proportionnels : **B** = μ₀ **H**, où μ₀ est la perméabilité du vide. Dans les milieux matériels, la relation implique la perméabilité relative μᵣ, liée à la susceptibilité magnétique χᵐ par μᵣ = 1 + χᵐ.  \n- **Mesure** : Le couple τ exercé sur une aiguille magnétique ou sur tout autre moment magnétique μ permet de déterminer localement **B** via τ = μ × **B**. Cette méthode constitue la base des magnétomètres.  \n- **Induction** : La variation du flux magnétique Φ = ∫ **B**·d**S** à travers une surface entraîne, selon la loi de Faraday, une force électromotrice ε = ‑dΦ/dt. Cette relation est à la fois théorique et expérimentale.  \n\n## Ce qui reste incertain\n\n- **Structure microscopique du champ** : Bien que les équations de Maxwell décrivent parfaitement le champ à l’échelle macroscopique, la description détaillée du champ à l’échelle quantique, notamment dans les matériaux fortement corrélés, demeure un sujet de recherche active.  \n- **Comportement dans les milieux non linéaires** : Dans les matériaux où la susceptibilité magnétique dépend fortement de l’intensité du champ (par exemple les matériaux ferroélectriques ou les supraconducteurs), la relation linéaire **B** = μ **H** ne s’applique plus. Les modèles exacts de ces réponses non linéaires restent à affiner.  \n- **Interaction champ magnétique – gravité** : La théorie quantique des champs prédit des effets très faibles de couplage entre le champ magnétique et la gravité, mais aucune mesure expérimentale directe n’a encore confirmé ces prédictions.  \n\n## Limites et controverses éventuelles\n\n- **Terminologie** : Il existe une ambiguïté historique quant à l’usage du terme « champ magnétique ». Les normes internationales réservent ce terme au champ **H**, alors que la communauté de la physique fondamentale l’emploie le plus souvent pour désigner **B**. Cette dualité terminologique peut prêter à confusion, surtout dans les textes pédagogiques.  \n- Les incertitudes liées à la calibration et aux effets non linéaires du capteur sont encore débattues.  \n- **Modélisation des champs transitoires** : Les équations de Jefimenko offrent une description complète des champs variables, mais leur résolution analytique est souvent impossible.\n\n## Conclusion\n\nLe champ magnétique, en tant que grandeur vectorielle, constitue l’un des piliers de l’électromagnétisme. Son comportement est parfaitement décrit, dans la plupart des situations classiques, par les équations de Maxwell et leurs solutions spécifiques (loi de Biot‑Savart, équations de Jefimenko). Les mesures expérimentales confirment ces lois et permettent de caractériser les matériaux via leur susceptibilité magnétique.  \n\nNéanmoins, des questions subsistent aux frontières de la physique moderne : la description quantique du champ dans les milieux fortement corrélés, les réponses non linéaires des matériaux complexes, et les éventuels effets gravitationnels restent des domaines où la recherche progresse. Les débats terminologiques et les limites techniques des mesures de champs très intenses soulignent la nécessité d’une vigilance continue dans l’interprétation des résultats.  \n\nEn somme, le champ magnétique est à la fois un concept mature, solidement ancré dans la physique classique, et un vecteur d’exploration pour les avancées futures de la science.\n\n## Sources\n- Wikipédia (fr) — Champ magnétique — https://fr.wikipedia.org/wiki/Champ_magn%C3%A9tique\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 3,
+      "nb_mots": 1670,
+      "sujet_id": "champ-magnetique",
+      "origine": "encyclopedie",
+      "matiere_source": "suffisante",
+      "textes_sources_audit": [
+        {
+          "source": "Wikipédia (fr)",
+          "titre": "Champ magnétique",
+          "resume": "En physique, dans le domaine de l'électromagnétisme, le champ magnétique est une grandeur ayant le caractère d'un champ vectoriel, c'est-à-dire caractérisée par la donnée d'une norme, d’une direction et d’un sens, définie en tout point de l'espace et permettant de modéliser et quantifier les effets magnétiques du courant électrique ou des matériaux magnétiques comme les aimants permanents.\nLa présence du champ magnétique se traduit par l'existence d'une force agissant sur les charges électriques en mouvement (dite force de Lorentz) et par divers effets affectant certains matériaux (diamagnétisme, paramagnétisme, ferromagnétisme, etc.). La grandeur qui détermine l'interaction entre un matériau et un champ magnétique est la susceptibilité magnétique.\nLes deux sources de champ magnétique sont les aimants permanents et le courant électrique (c'est-à-dire le déplacement d'ensemble de charges électriques). La relation directe liant le champ magnétique avec ses sources est donnée par les équations de Panofsky-Phillips ainsi que par les équations de Jefimenko, qui sont les solutions générales des équations de Maxwell. Ces équations prennent notamment en compte le fait que le champ magnétique se propage dans l'espace à la vitesse de la lumière dans le vide, notée c. Si l'on se place en régime statique, la loi de Biot et Savart suffit à exprimer le champ magnétique en fonction de ses sources.\nSauf exception, cet article traite du cas du régime statique ou indépendant du temps, pour lequel le champ magnétique existe indépendamment de tout champ électrique, soit en pratique celui créé par les aimants ou les courants électriques permanents. Toutefois, en régime variable, c'est-à-dire pour des courants électriques non permanents, ou des champs électriques variables, le champ magnétique créé, lui-même variable, est la source d'un champ électrique, et donc ne peut être considéré de façon indépendante (cf. champ électromagnétique).\n\nTerminologie\nDeux champs vectoriels apparentés servent en physique à décrire les phénomènes magnétiques et peuvent de ce fait prétendre au nom générique de « champ magnétique » :\n\nl'un, noté B→, décrit la « densité de flux magnétique » dans l'espace, qui est à l'origine des effets à distance du magnétisme, et notamment du phénomène d'induction électromagnétique, ce qui fait que ce champ est aussi nommé induction magnétique. Il s'exprime en teslas ;\nl'autre, noté H→, qui est en pratique plutôt utilisé dans l'étude de l'électromagnétisme des milieux continus, décrit au niveau local l'« aimantation » propre de la matière, ou son « excitation magnétique » sous l'effet d'un champ électromagnétique externe (dont l'effet global confère en particulier à un corps donné un moment magnétique d'ensemble). Il s'exprime en ampères par mètre (de symbole A/m ou A m−1).\nLorsqu'il est nécessaire de faire la différence entre les deux, le champ B→ peut être qualifié de « champ d'induction magnétique » et le champ H→ de « champ d'aimantation » ou de « champ d'excitation magnétique ». Cette nomenclature peut être comparée à d'autres champs homologues; le champ d'induction électrique D→ et le champ électrique E→, qui sont proportionnels, dans un milieu linéaire, homogène et isotrope comme le vide.\nBien que les normes internationales de terminologie prescrivent de réserver l’appellation de « champ magnétique » au seul champ vectoriel H→, en physique fondamentale, le terme pris absolument désigne le plus souvent le champ vectoriel B→, en dehors du cas spécifique de l'étude des milieux continus. C'est bien de ce champ B→ qu'il est question dans le présent article.\n\nDescription\n\nLa manifestation historique la plus élémentaire du champ magnétique est celle du champ magnétique terrestre, à travers sa tendance à faire tourner l'aiguille d'une boussole : laissée libre de tourner, l'aiguille s'aligne dans la direction du pôle nord, ce qui montre qu'elle subit un moment qui tend à l'aligner dans cette direction. Le coupleτ→ qui tend à ramener l'aiguille aimantée sur la direction du pôle magnétique est le produit vectoriel d'une grandeur vectorielle intensive caractéristique du lieu, le champ magnétique (ou densité de flux magnétique) B→ (supposé localement uniforme), et d'une quantité vectorielle extensive, caractéristique de l'aiguille, son moment magnétique μ→. Cette relation se traduit mathématiquement par :\n\nτ→=μ→∧B→.\nCette définition donne donc une méthode permettant, en pratique, de mesurer le champ B→ en un point à partir d'un système comportant un moment magnétique déterminé. La même méthode permet symétriquement de mesurer le moment magnétique d'un échantillon inconnu placé dans un champ magnétique connu.\nMathématiquement, le champ magnétique est ainsi décrit par un champ pseudo vectoriel, qui se rapproche d'un champ de vecteurs par plusieurs aspects, mais présente quelques subtilités au niveau des symétries. Ceci étant dit, cette expérience primitive ne dit rien sur la nature du champ magnétique, ni sur celle du moment magnétique d'un objet qui s'y déplace.\nAu XIXe siècle, l'étude de l'électromagnétisme a montré le lien entre électricité et magnétisme, à travers la force de Laplace : un conducteur parcouru par un courant électrique I est également soumis à une force linéique sur chaque élément de longueur dl→, donnée par :"
+        }
+      ]
+    },
+    "citation": {
+      "texte": "Sapere aude ! Aie le courage de te servir de ton propre entendement.",
+      "auteur": "Emmanuel Kant",
+      "source": "Qu'est-ce que les Lumières ?",
+      "annee": 1784
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 10.1,
+          "temperature_max": 19.2,
+          "temperature_min": 8.1,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 8.3,
+          "vent_max_kmh": 9.4,
+          "rafales_max_kmh": 13.3,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 10.1,
+              "temperature_max": 16.0,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 16.3,
+              "temperature_max": 19.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 12.1,
+              "temperature_max": 15.3,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 11.7,
+          "temperature_max": 18.2,
+          "temperature_min": 9.8,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 2.4,
+          "vent_max_kmh": 8.0,
+          "rafales_max_kmh": 13.0,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 10.9,
+              "temperature_max": 16.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 16.0,
+              "temperature_max": 18.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 5,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 12.6,
+              "temperature_max": 15.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 10.7,
+          "temperature_max": 16.9,
+          "temperature_min": 10.5,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 3.9,
+          "vent_max_kmh": 4.7,
+          "rafales_max_kmh": 9.0,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 10.7,
+              "temperature_max": 14.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 14.0,
+              "temperature_max": 16.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 11.5,
+              "temperature_max": 13.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 11.9,
+          "temperature_max": 17.1,
+          "temperature_min": 8.7,
+          "precipitation_mm": 0.0,
+          "probabilite_pluie_pct": 0,
+          "vent_kmh": 3.6,
+          "vent_max_kmh": 8.2,
+          "rafales_max_kmh": 14.4,
+          "weather_code": 1,
+          "description": "plutôt dégagé",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 11.4,
+              "temperature_max": 14.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 7,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.6,
+              "temperature_max": 17.1,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 4,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 12.2,
+              "temperature_max": 12.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 19.2,
+      "temperature_min_zone": 8.1,
+      "probabilite_pluie_max_pct": 0,
+      "vent_max_kmh": 9.4,
+      "description_dominante": "couvert",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 10.1,
+          "temperature_max": 16.6,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 3,
+          "description": "couvert"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 13.6,
+          "temperature_max": 19.2,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 6,
+          "weather_code": 1,
+          "description": "plutôt dégagé"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 11.5,
+          "temperature_max": 15.5,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 8,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        }
+      ],
+      "alertes": [],
+      "resume": "Couvert le matin, plutôt dégagé l'après-midi, ciel dégagé le soir, de 8° à 19°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "A Scandal in Bohemia",
+      "auteur": "Arthur Conan Doyle",
+      "annee": 1891,
+      "segments": [
+        {
+          "t": "To Sherlock Holmes she is always the woman. I have seldom",
+          "g": "rarement"
+        },
+        {
+          "t": " heard him mention her under any other name. In his eyes she eclipses",
+          "g": "éclipse"
+        },
+        {
+          "t": " and predominates",
+          "g": "domine"
+        },
+        {
+          "t": " the whole of her sex. It was not that he felt any emotion akin to",
+          "g": "apparenté à"
+        },
+        {
+          "t": " love for Irene Adler. All emotions, and that one particularly, were abhorrent",
+          "g": "odieuses"
+        },
+        {
+          "t": " to his cold, precise but admirably balanced mind. He was, I take it",
+          "g": "je suppose"
+        },
+        {
+          "t": ", the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position",
+          "g": "position déplacée"
+        },
+        {
+          "t": ". He never spoke of the softer passions, save with",
+          "g": "sauf avec"
+        },
+        {
+          "t": " a gibe",
+          "g": "la raillerie"
+        },
+        {
+          "t": " and a sneer",
+          "g": "le ricanement"
+        },
+        {
+          "t": ".",
+          "g": null
+        }
+      ],
+      "texte_glose": "To Sherlock Holmes she is always the woman. I have seldom (= rarement) heard him mention her under any other name. In his eyes she eclipses (= éclipse) and predominates (= domine) the whole of her sex. It was not that he felt any emotion akin to (= apparenté à) love for Irene Adler. All emotions, and that one particularly, were abhorrent (= odieuses) to his cold, precise but admirably balanced mind. He was, I take it (= je suppose), the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position (= position déplacée). He never spoke of the softer passions, save with (= sauf avec) a gibe (= la raillerie) and a sneer (= le ricanement)."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq+mistral",
+    "_erreur_llm": null,
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "marches": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      },
+      "science_a": {
+        "genere_par_llm": true,
+        "provider": "mistral",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq+mistral",
+      "erreur": null
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2026-12-25T06:10:47.919883+01:00"
+}
