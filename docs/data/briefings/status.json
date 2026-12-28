@@ -1,6 +1,6 @@
 {
-  "derniere_execution": "2026-12-25T06:13:53.839714+01:00",
-  "date_visee": "2026-12-25",
+  "derniere_execution": "2026-12-28T18:34:07.768512+01:00",
+  "date_visee": "2026-12-28",
   "succes": true,
   "erreur": null,
   "synthese_llm": true,
@@ -21,6 +21,12 @@
     "erreur": null
   },
   "sources_rss_en_erreur": [
+    {
+      "source": "Nature News",
+      "categorie": "sciences",
+      "statut": "erreur",
+      "detail": "HTTP 503"
+    },
     {
       "source": "L'Équipe Hand",
       "categorie": "sport",
@@ -49,14 +55,14 @@
   "sources_marches_en_erreur": [],
   "funnel_actualite": {
     "france": {
-      "bruts": 82,
+      "bruts": 79,
       "evenements_uniques": 66,
-      "retenus_apres_seuil": 24
+      "retenus_apres_seuil": 25
     },
     "monde": {
-      "bruts": 89,
-      "evenements_uniques": 74,
-      "retenus_apres_seuil": 31
+      "bruts": 143,
+      "evenements_uniques": 119,
+      "retenus_apres_seuil": 49
     }
   }
 }

@@ -1,48 +1,25 @@
 {
-  "date": "2026-12-25",
-  "derniere_mise_a_jour": "2026-12-25T06:13:53.839714+01:00",
+  "date": "2026-12-28",
+  "derniere_mise_a_jour": "2026-12-28T18:34:07.768512+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
-          "resume": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril.",
+          "titre": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
+          "resume": "« Je suis, d’une certaine manière, en réserve de la République », a encore affirmé l’ancien chef de l’Etat dans un podcast de « Paris Match », disant toutefois qu’il ne savait pas « encore quelle forme prendra » son engagement dans la présidentielle.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "France Info",
             "Libération",
-            "20 Minutes",
-            "Le Monde International",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
-          "resume": "Le candidat insoumis avait dénoncé une situation \"insupportable\" mercredi après la décision de l'Elysée d'avancer les dates du scrutin aux 11 et 25 avril 2027.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "France Info"
-          ]
-        },
-        {
-          "titre": "Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
-          "resume": "En avançant les dates de l’élection présidentielle 2027, l’Élysée a provoqué beaucoup de déçus chez les jeunes qui atteindront la majorité seulement la semaine suivant le premier ou le second tour",
-          "pourquoi_important": "Le nouveau calendrier risque d’exclure des jeunes électeurs atteignant la majorité après le premier tour.",
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
             "20 Minutes"
           ]
         },
         {
-          "titre": "Loi SRU : le ministère du Logement a demandé aux préfets de limiter les sanctions",
-          "resume": "Les communes ne respectant pas leurs quotas de logements sociaux seront sanctionnées avec une majoration jusqu’à 100 % maximum, bien en dessous des 400 % prévus par la loi.",
-          "pourquoi_important": "Le ministère cherche à réduire le poids des sanctions financières pour les communes en défaut de quotas de logements sociaux.",
+          "titre": "Présidentielle en Serbie : «C’est un changement tectonique de l’ensemble du système de gouvernance»",
+          "resume": "Deux mois après leur victoire aux législatives, les étudiants ont fait élire leur candidat à la présidence ce dimanche 27 décembre. Pour la politiste Milena Mihajlovic Denic, le défi sera désormais de tenir leurs promesses démocratiques.",
+          "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
@@ -50,99 +27,162 @@
           ]
         },
         {
-          "titre": "Présidentielle française avancée d'une semaine, des réactions mitigées",
-          "resume": "L'élection présidentielle ⁠de 2027 en France ​a été avancée d'une semaine et se déroulera désormais les 11 et 25 avril, a annoncé mercredi l'Elysée ​après plusieurs semaines de controverses sur le calendrier initial.",
+          "titre": "Frappes américaines à Cuba : de Mélenchon à Le Pen en passant par Macron, une attaque unanimement condamnée",
+          "resume": "En France, l’opération des Etats-Unis, qui a ciblé le port de La Havane lundi 28 décembre, n’a reçu aucun soutien parmi les principaux prétendants à l’Elysée. Le président sortant appelle, lui, à la «retenue».",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France 24 International"
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Présidentielle 2027 : la démocratie, ça se vit, et c’est maintenant qu’il faut la faire vivre ! par Marshall Ganz",
+          "resume": "Alors que la France est en pleine présidentielle, Marshall Ganz, qui a conçu l’organisation de terrain de la campagne d’Obama en 2008, partage avec ses amis français son expérience autour de deux manières distinctes de faire de la politique : le «marketing», basé sur les données, ou l’«organizing», qui se fonde sur les personnes. Une seule est démocratique.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "Marche antiraciste, accident de manège, présidentielle en Serbie… L’actu de ce lundi 28 décembre au matin",
+          "resume": "La rédaction de «Libération» compile les principales infos du jour",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
           ]
         }
       ],
       "monde": [
         {
-          "titre": "Guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
-          "resume": "Un cessez-le-feu de Noël entre la Russie et l’Ukraine est globalement respecté, selon Volodymyr Zelensky, qui évoque des « violations » russes. Vladimir Poutine affirme que l’accord est « respecté par les deux parties » malgré des « violations mineures ».",
+          "titre": "Attaque contre Cuba : bombardements américains à La Havane",
+          "resume": "L’armée américaine a bombardé tôt lundi une installation militaire et un chantier naval dans le port de La Havane. Le secrétaire général des Nations unies a condamné ces frappes. Donald Trump a justifié l’action et évoqué des représailles supplémentaires.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "Venezuela : 34 800 personnes seraient mortes lors des séismes de juin selon une étude, bien plus que le bilan officiel",
-          "resume": "Selon l’étude du cabinet Anova, le séisme du 24 juin aurait fait 34.800 morts à La Guaira, au Venezuela. Un bilan plus de cinq fois supérieur au dernier chiffre officiel",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
             "20 Minutes",
             "France Info"
           ]
         },
         {
-          "titre": "En Syrie, l'explosion d'une voiture à Damas fait trois morts et sept blessés",
-          "resume": "Une explosion de voiture à Damas a causé trois morts et sept blessés, dans un contexte de violences persistantes depuis la chute de Bachar al-Assad.",
-          "pourquoi_important": "Cet attentat s’inscrit dans une série d’attaques récurrentes contre les civils ou les forces de sécurité en Syrie, illustrant une instabilité durable.",
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "France Info"
-          ]
-        },
-        {
-          "titre": "Ebola : le Kenya annonce la fin de l’épidémie sur son territoire",
-          "resume": "Le Kenya déclare la fin de l’épidémie d’Ebola après 42 jours sans nouveau cas depuis la sortie du dernier patient hospitalisé.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
-          "resume": "Le président américain Donald Trump a renoncé à opposer son veto à une loi adoptée par le Congrès limitant les exportations de puces informatiques, malgré ses réserves initiales.",
+          "titre": "Guerre en Ukraine : frappe russe dans la région de Kharkiv",
+          "resume": "Une frappe russe a détruit une maison et en a endommagé d’autres dans la région de Kharkiv, provoquant un incendie maîtrisé. Au moins quatre morts sont à déplorer.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
-            "Le Monde"
+            "France Info",
+            "France 24 International"
           ]
         },
         {
-          "titre": "Selon France Info, Au Venezuela, le double séisme de juin a fait 34 800 morts, selon une étude probabiliste",
-          "resume": "Le bilan officiel fait pour l'instant état de 6 500 décès, avec un grand nombre de personnes disparues.",
+          "titre": "Au Bangladesh, refus d’entrée pour Sheikh Hasina",
+          "resume": "Les autorités de Dacca ont refusé l’entrée à l’ancienne première ministre bangladaise, qui tentait de retourner malgré une condamnation à mort et une menace d’arrestation.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "New York Times World"
+          ]
+        },
+        {
+          "titre": "Nigeria : 52 morts dans des mouvements de foule lors de distributions de nourriture",
+          "resume": "Selon des sources, au moins 52 personnes sont mortes dans des bousculades lors de distributions alimentaires organisées par des responsables politiques, en pleine campagne présidentielle.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France Info"
-          ],
-          "complete_par_code": true
+            "Le Monde International"
+          ]
         },
         {
-          "titre": "Selon France 24 International, Non, les candidats à la présidentielle ne touchent pas un million d'euros dès 500 parrainages",
-          "resume": "Selon l'animateur français Cyril Hanouna, réunir 500 parrainages suffirait à toucher un million d'euros de l'État, de quoi \"faire vivre\" un parti sans dépenser un centime. La séquence, vue plus de 600 000 fois sur les réseaux sociaux, indigne les internautes. Mais que prévoit vraiment la loi ?",
+          "titre": "Ebola en RDC : centre de santé vandalisé à Beni",
+          "resume": "Des jeunes ont vandalisé un centre de traitement Ebola à Beni, illustrant la défiance envers les efforts de lutte contre l’épidémie, qui a déjà causé plus de 7 000 morts.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
             "France 24 International"
+          ]
+        },
+        {
+          "titre": "Attaque contre Cuba : Macron déplore une « violation du droit international » et appelle Trump à « la retenue »",
+          "resume": "Le secrétaire général des Nations unies a « condamné » le bombardement par l’armée américaine, tôt lundi, d’une installation militaire et d’un chantier naval dans le port de La Havane. Lors d’une conférence de presse, Donald Trump a justifié ces bombardements et envisagé de « ne pas en rester là ».",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "20 Minutes",
+            "Le Monde International",
+            "France Info"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Selon Libération, Trêve en Ukraine, calendrier de la présidentielle et violences vicariantes à Pantin... L’actu de ce jeudi 24 décembre au matin",
-          "resume": "La rédaction de «Libération» compile les principales infos du jour.",
+          "titre": "Après les frappes américaines à Cuba, les habitants de La Havane découvrent les dégâts et ceux de Miami célèbrent Donald Trump",
+          "resume": "Donald Trump a annoncé lundi que les Etats-Unis avaient mené une attaque contre Cuba, détruisant des installations dans la capitale.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Au Bangladesh, la tentative de retour avortée de Sheikh Hasina, ancienne première ministre",
+          "resume": "L’ex-dirigeante bangladaise a déclaré, lundi 28 décembre, que les autorités de Dacca lui avaient refusé l’entrée dans son pays, où elle entendait retourner malgré sa condamnation à mort et la menace d’une arrestation immédiate à son arrivée.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde International",
+            "Le Monde",
+            "New York Times World"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "A Leverkusen, en Allemagne, deux morts et plusieurs personnes portées disparues après l’effondrement d’un immeuble",
+          "resume": "L’immeuble s’est écroulé tôt dans la matinée, et les secours ont pu sauver trois personnes des décombres. « Nous ne pouvons absolument rien dire sur la cause » de l’explosion, a déclaré le maire de Leverkusen.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "20 Minutes",
+            "Le Monde International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon Le Monde International, Nigeria : en pleine campagne présidentielle, les dons de nourriture tournent aux drames à répétition",
+          "resume": "Au moins 52 personnes sont mortes dans des mouvements de foules, alors que beaucoup espéraient recevoir des dons alimentaires de responsables politiques. A trois semaines des élections présidentielle et législatives prévues le 16 janvier 2027, l’opposition accuse le pouvoir d’exploiter la pauvreté.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "Libération"
+            "Le Monde International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon Le Monde International, Guerre en Ukraine : le prochain échange de prisonniers entre la Russie et l’Ukraine aura lieu le 30 décembre, selon Kiev",
+          "resume": "« Encore 700 héros pourront accueillir le Nouvel An chez eux », a déclaré lundi le négociateur ukrainien David Arakhamia. L’armée ukrainienne estime par ailleurs qu’une prochaine salve russe de grande ampleur pourrait survenir dans les quarante-huit heures.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde International"
           ],
           "complete_par_code": true
         }
@@ -152,13 +192,13 @@
       "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
       "mouvements_notables": [
         {
-          "nom": "DAX",
-          "variation_pct": 1.41,
+          "nom": "Pétrole (Brent)",
+          "variation_pct": -3.56,
           "explication": null
         },
         {
-          "nom": "Pétrole (Brent)",
-          "variation_pct": -2.68,
+          "nom": "Or",
+          "variation_pct": -1.21,
           "explication": null
         }
       ]
@@ -166,36 +206,36 @@
     "sport": {
       "items": [
         {
-          "sport": "basketball",
-          "texte": "Les San Antonio Spurs ont battu les Brooklyn Nets 94-90, remportant leur troisième victoire consécutive après un premier quart à 9 points, Victor Wembanyama a également joué."
-        },
-        {
-          "sport": "basketball",
-          "texte": "Las Vegas accueillera la 31ᵉ franchise NBA à partir de la saison 2029‑2030, renforçant son rôle dans le sport américain."
-        },
-        {
-          "sport": "basketball",
-          "texte": "Denver a vaincu les Lakers 132-110, Luka Doncic a quitté le match blessé et Jamal Murray a inscrit 39 points ; Oklahoma City a battu New Orleans 108-98 grâce à Aday Mara, et Memphis a dominé Toronto 141-104 avec un écart de 37 points."
+          "sport": "football",
+          "texte": "Chelsea a battu Coventry 3-1 grâce à un triplé de Joao Pedro, titularisé pour la première fois depuis le 17 octobre."
         },
         {
           "sport": "football",
-          "texte": "BBC Sport publie ses prévisions des grands gagnants et perdants de la saison 2027 dans les championnats mentionnés."
+          "texte": "Le LOSC prévoit de poursuivre sa route en Ligue des champions et de remonter vers les premières places du Championnat."
         },
         {
           "sport": "football",
-          "texte": "Le district de football de Seine-et-Marne a suspendu pendant un mois les championnats seniors de Division 1 et 2 de futsal en raison d’une accumulation de violences et d’incivilités, selon le président Philippe Collot."
-        },
-        {
-          "sport": "football",
-          "texte": "Raphinha se rapproche du record de buts en une saison de Liga détenu par Lionel Messi, selon BBC Sport."
-        },
-        {
-          "sport": "autres",
-          "texte": "Sam Parkin a présenté ses meilleurs joueurs de la Championship à mi‑saison, mettant en avant les performances de Middlesbrough, Moylan et Morrison."
+          "texte": "Mikel Arteta a déclaré que la défaite d’Arsenal en finale de la Ligue des champions 2026 contre le PSG (1-1, 4-3 aux tirs au but) était le moment le plus douloureux qu’il ait vécu."
         },
         {
           "sport": "rugby",
-          "texte": "Trevor Nyakane a déclaré qu’Antoine Dupont doit gagner une Coupe du monde avant de pouvoir le critiquer."
+          "texte": "Pau, champion d’automne après sa victoire 30-26 contre Clermont, considère ce résultat comme un chemin vers la qualification en juin."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Le Stade Toulousain a remporté une victoire 31-6 contre Toulon, terminant la phase aller du Top 14 à la deuxième place."
+        },
+        {
+          "sport": "rugby",
+          "texte": "Pau a conservé son invincibilité à domicile avec une victoire 30-26 contre Clermont, assurant le titre de champion d’automne avec huit points d’avance sur Toulouse."
+        },
+        {
+          "sport": "tennis",
+          "texte": "Matthew Dellavedova, classé 519e mondial, a remporté plus de 100 victoires en 2026, dont 11 titres, après être passé des Challengers aux Futures."
+        },
+        {
+          "sport": "tennis",
+          "texte": "Alexander Zverev et Lorenzo Musetti ont gagné leurs quarts de finale du Six Kings Slam en deux sets et accèdent aux demi-finales aux côtés de Novak Djokovic et Carlos Alcaraz."
         }
       ],
       "rien_a_signaler": false,
@@ -208,79 +248,79 @@
           "sport": "football"
         },
         {
-          "affiche": "Boston Celtics – Miami Heat",
+          "affiche": "Denver Nuggets – New York Knicks",
           "competition": "NBA",
-          "date_iso": "2026-12-25T19:30:00+00:00",
-          "date_texte": "vendredi 25 décembre à 20h30",
+          "date_iso": "2027-01-02T22:00:00+00:00",
+          "date_texte": "samedi 2 janvier à 23h00",
           "sport": "basketball"
         }
       ]
     },
     "science": {
       "mode": "approfondi",
-      "titre": "Le champ magnétique : une force invisible qui façonne notre monde",
-      "contenu_markdown": "## Introduction\nLe champ magnétique est une notion fondamentale de la physique, omniprésente dans notre quotidien sans que nous en ayons toujours conscience. Que ce soit l’aiguille d’une boussole qui pointe vers le nord, les aimants qui fixent nos notes au réfrigérateur, ou les technologies modernes comme les moteurs électriques et les disques durs, ce phénomène invisible joue un rôle clé. Mais qu’est-ce exactement qu’un champ magnétique ? Comment se manifeste-t-il et quelles sont ses propriétés essentielles ? Pour répondre à ces questions, il faut plonger dans les concepts de l’électromagnétisme, où le champ magnétique apparaît comme une grandeur vectorielle, c’est-à-dire dotée d’une intensité, d’une direction et d’un sens, définie en chaque point de l’espace.\n\n---\n\n## Pourquoi le sujet est important\nComprendre le champ magnétique est essentiel pour saisir les principes à la base de nombreuses technologies et phénomènes naturels. Par exemple, le champ magnétique terrestre protège la vie en déviant les particules chargées du vent solaire, un mécanisme crucial pour la survie des espèces sur Terre. Dans le domaine industriel, les champs magnétiques sont exploités pour générer de l’électricité (centrales hydroélectriques), pour stocker des données (disques durs) ou pour créer des mouvements (moteurs électriques). Sans cette force invisible, des pans entiers de notre vie moderne – des transports aux communications – ne fonctionneraient pas.\n\nDe plus, le champ magnétique est au cœur de l’unification des théories physiques : il est indissociable du champ électrique dans le cadre de l’électromagnétisme, une théorie développée par Maxwell au XIXe siècle. Cette interdépendance explique pourquoi les deux phénomènes sont souvent étudiés conjointement, même si cet article se concentre sur le champ magnétique *statique*, c’est-à-dire celui qui ne varie pas avec le temps (comme celui produit par un aimant permanent ou un courant électrique continu).\n\n---\n\n## Explication du phénomène\nUn champ magnétique se manifeste par deux types d’effets principaux :\n1. **L’action sur les charges électriques en mouvement** : lorsqu’une particule chargée (comme un électron) se déplace dans un champ magnétique, elle subit une force appelée *force de Lorentz*. Cette force est perpendiculaire à la fois à la direction du champ et à la trajectoire de la particule, ce qui explique pourquoi les trajectoires des particules chargées dans un champ magnétique sont souvent courbes (par exemple, dans les accélérateurs de particules).\n2. **Les effets sur certains matériaux** : selon leur nature, les matériaux réagissent différemment à un champ magnétique. On distingue notamment :\n   - Le **diamagnétisme** (matériaux comme le cuivre ou l’eau, qui sont faiblement repoussés par le champ).\n   - Le **paramagnétisme** (matériaux comme l’aluminium, attirés faiblement par le champ).\n   - Le **ferromagnétisme** (matériaux comme le fer ou le nickel, qui peuvent devenir des aimants permanents et sont fortement attirés).\n\nCes réactions dépendent d’une propriété intrinsèque des matériaux appelée *susceptibilité magnétique*, qui mesure leur capacité à être aimantés ou à réagir à un champ externe.\n\n---\n## Fonctionnement / mécanismes\nDeux sources principales génèrent un champ magnétique :\n1. C’est le cas des aimants que l’on utilise dans les jouets ou les réfrigérateurs.\n2. **Les courants électriques** : lorsqu’un courant circule dans un fil conducteur, il produit un champ magnétique autour de lui. Ce principe, découvert par Ørsted au début du XIXe siècle, est à la base de nombreuses applications, comme les électroaimants (utilisés dans les moteurs ou les relais électriques).\n\n## Comment modéliser ces champs ?\nEn régime *statique* (courants ou champs constants dans le temps), le champ magnétique peut être calculé à l’aide de la **loi de Biot et Savart**, une équation qui relie la géométrie d’un circuit électrique à la forme du champ qu’il génère. Par exemple, un fil rectiligne parcouru par un courant crée un champ magnétique en forme de cercles concentriques autour du fil. Pour des configurations plus complexes (comme une bobine), des outils mathématiques comme les équations de Maxwell ou les solutions de Jefimenko permettent de décrire précisément le champ, en tenant compte de sa propagation à la vitesse de la lumière dans le vide.\n\n## Deux grandeurs pour décrire le champ\nEn physique, deux vecteurs sont utilisés pour caractériser le champ magnétique :\n- **Le champ d’induction magnétique (noté B)** : il mesure la \"densité de flux magnétique\" et est responsable des effets à distance (comme l’induction électromagnétique). Son unité est le **tesla (T)**. C’est ce champ qui est directement impliqué dans la force de Lorentz.\n- **Le champ d’aimantation (noté H)** : il décrit l’\"excitation magnétique\" d’un matériau sous l’effet d’un champ externe. Il est surtout utilisé en ingénierie pour étudier comment les matériaux réagissent aux champs appliqués (son unité est l’ampère par mètre, A/m).\n\nEn pratique, le terme \"champ magnétique\" désigne souvent le champ **B**, surtout en physique fondamentale, tandis que **H** est privilégié pour les études sur les milieux continus (comme les matériaux ou les circuits électriques).\n\n## Données et résultats scientifiques\n\nLe champ magnétique est décrit par un vecteur dont la norme, la direction et le sens sont définis en chaque point de l’espace.  \nLes équations fondamentales qui relient ce champ à ses sources sont les équations de Maxwell, dont les solutions générales sont les équations de Jefimenko. Elles montrent que le champ se propage à la vitesse de la lumière c dans le vide.  \n\nDans le régime statique, où les courants et les champs ne varient pas dans le temps, la loi de Biot‑Savart permet de calculer le champ B à partir de la distribution de courant. Cette loi a été vérifiée expérimentalement dans de nombreuses configurations (fil droit, boucle circulaire, solénoïde, etc.) et constitue la base des mesures de champ magnétique en laboratoire.  \n\nEn régime variable, le champ B variable engendre à son tour un champ électrique, conformément à la loi de Faraday‑Lenz. Cette interaction dynamique a été confirmée par les expériences d’induction électromagnétique, où la variation du flux magnétique à travers une boucle conduit à l’apparition d’une tension induite.  \n\nLes deux champs vectoriels associés, **B** (densité de flux magnétique, exprimée en tesla) et **H** (champ d’aimantation, exprimé en ampère par mètre), sont mesurés séparément dans les milieux matériels. Leur relation dépend de la susceptibilité magnétique du matériau, qui caractérise la réponse du matériau au champ appliqué.  \n\nLes mesures de la susceptibilité magnétique pour les différents types de matériaux (diamagnetiques, paramagnétiques, ferromagnétiques) sont bien établies et consignées dans les tables de référence.  \n\n## Ce que les scientifiques savent\n\n- **Nature vectorielle** : Le champ magnétique est un champ pseudo‑vectoriel, c’est‑à‑dire qu’il se comporte comme un vecteur sous les rotations mais change de signe sous une inversion de parité.  \n- **Sources** : Les seules sources fondamentales du champ magnétique sont les courants électriques (déplacement d’ensemble de charges) et les moments magnétiques permanents (aimants).  \n- **Propagation** : En vide, les perturbations du champ se propagent à la vitesse de la lumière c, comme le prédit la théorie électromagnétique.  \n- **Relation B–H** : Dans un milieu linéaire, homogène et isotrope (par exemple le vide), **B** et **H** sont proportionnels : **B** = μ₀ **H**, où μ₀ est la perméabilité du vide. Dans les milieux matériels, la relation implique la perméabilité relative μᵣ, liée à la susceptibilité magnétique χᵐ par μᵣ = 1 + χᵐ.  \n- **Mesure** : Le couple τ exercé sur une aiguille magnétique ou sur tout autre moment magnétique μ permet de déterminer localement **B** via τ = μ × **B**. Cette méthode constitue la base des magnétomètres.  \n- **Induction** : La variation du flux magnétique Φ = ∫ **B**·d**S** à travers une surface entraîne, selon la loi de Faraday, une force électromotrice ε = ‑dΦ/dt. Cette relation est à la fois théorique et expérimentale.  \n\n## Ce qui reste incertain\n\n- **Structure microscopique du champ** : Bien que les équations de Maxwell décrivent parfaitement le champ à l’échelle macroscopique, la description détaillée du champ à l’échelle quantique, notamment dans les matériaux fortement corrélés, demeure un sujet de recherche active.  \n- **Comportement dans les milieux non linéaires** : Dans les matériaux où la susceptibilité magnétique dépend fortement de l’intensité du champ (par exemple les matériaux ferroélectriques ou les supraconducteurs), la relation linéaire **B** = μ **H** ne s’applique plus. Les modèles exacts de ces réponses non linéaires restent à affiner.  \n- **Interaction champ magnétique – gravité** : La théorie quantique des champs prédit des effets très faibles de couplage entre le champ magnétique et la gravité, mais aucune mesure expérimentale directe n’a encore confirmé ces prédictions.  \n\n## Limites et controverses éventuelles\n\n- **Terminologie** : Il existe une ambiguïté historique quant à l’usage du terme « champ magnétique ». Les normes internationales réservent ce terme au champ **H**, alors que la communauté de la physique fondamentale l’emploie le plus souvent pour désigner **B**. Cette dualité terminologique peut prêter à confusion, surtout dans les textes pédagogiques.  \n- Les incertitudes liées à la calibration et aux effets non linéaires du capteur sont encore débattues.  \n- **Modélisation des champs transitoires** : Les équations de Jefimenko offrent une description complète des champs variables, mais leur résolution analytique est souvent impossible.\n\n## Conclusion\n\nLe champ magnétique, en tant que grandeur vectorielle, constitue l’un des piliers de l’électromagnétisme. Son comportement est parfaitement décrit, dans la plupart des situations classiques, par les équations de Maxwell et leurs solutions spécifiques (loi de Biot‑Savart, équations de Jefimenko). Les mesures expérimentales confirment ces lois et permettent de caractériser les matériaux via leur susceptibilité magnétique.  \n\nNéanmoins, des questions subsistent aux frontières de la physique moderne : la description quantique du champ dans les milieux fortement corrélés, les réponses non linéaires des matériaux complexes, et les éventuels effets gravitationnels restent des domaines où la recherche progresse. Les débats terminologiques et les limites techniques des mesures de champs très intenses soulignent la nécessité d’une vigilance continue dans l’interprétation des résultats.  \n\nEn somme, le champ magnétique est à la fois un concept mature, solidement ancré dans la physique classique, et un vecteur d’exploration pour les avancées futures de la science.\n\n## Sources\n- Wikipédia (fr) — Champ magnétique — https://fr.wikipedia.org/wiki/Champ_magn%C3%A9tique\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 3,
-      "nb_mots": 1670,
-      "sujet_id": "champ-magnetique",
+      "titre": "Le dioxyde de carbone : rôle clé dans les cycles naturels et enjeux climatiques",
+      "contenu_markdown": "## Introduction\nLe dioxyde de carbone, ou CO₂, est un composé chimique omniprésent dans notre environnement. Sous forme de gaz incolore et inodore, il joue un rôle fondamental dans les processus biologiques, géologiques et climatiques de la Terre. Bien que souvent associé aux débats sur le réchauffement climatique, ce gaz est aussi un acteur essentiel des cycles naturels, comme la photosynthèse ou la respiration des êtres vivants. Sa concentration dans l’atmosphère a cependant connu une augmentation significative depuis le XIXe siècle, modifiant son impact sur le climat et les écosystèmes.\n\n## Pourquoi le sujet est important\nLe CO₂ est au cœur de plusieurs enjeux scientifiques, environnementaux et sociétaux majeurs. D’une part, il est indispensable à la vie des végétaux, qui l’utilisent pour produire de la matière organique via la photosynthèse. D’autre part, son accumulation dans l’atmosphère perturbe l’équilibre thermique de la planète en piégeant la chaleur, contribuant ainsi au changement climatique. Selon les données disponibles, sa concentration est passée de **283 parties par million en volume (ppmv) en 1839** à **428 ppmv en 2025**, soit une hausse d’environ **51 % en 186 ans**. Cette augmentation, liée notamment à la combustion des énergies fossiles et aux activités industrielles, soulève des questions sur les conséquences à long terme pour les écosystèmes et les sociétés humaines.\n\nPar ailleurs, le CO₂ influence aussi la chimie des océans en acidifiant l’eau de mer, ce qui menace la survie de nombreux organismes marins, comme les coraux ou les mollusques. Comprendre son cycle, ses sources et ses puits est donc crucial pour anticiper les défis climatiques futurs.\n\n## Explication du phénomène\nLe dioxyde de carbone est un gaz à effet de serre, ce qui signifie qu’il absorbe une partie des rayonnements infrarouges émis par la Terre après réchauffement par le Soleil. Contrairement à la lumière visible, qu’il laisse passer, il bloque une fraction de l’énergie thermique qui serait normalement réémise vers l’espace. Ce mécanisme naturel, amplifié par l’augmentation de sa concentration, renforce l’effet de serre et contribue au réchauffement global.\n\nLe CO₂ est également un acteur central du **cycle du carbone**, un processus dynamique qui régule sa distribution entre l’atmosphère, les océans, la biosphère et les réservoirs géologiques. Les végétaux, par exemple, l’absorbent lors de la photosynthèse pour produire du glucose et de l’oxygène, tandis que les animaux, les champignons et les micro-organismes le rejettent lors de leur respiration, un processus qui oxyde les nutriments pour libérer de l’énergie. Les océans, quant à eux, en dissolvent une partie, formant de l’acide carbonique (H₂CO₃), qui peut ensuite se transformer en bicarbonates ou en carbonates, influençant ainsi la chimie marine.\n\nEnfin, le CO₂ est émis naturellement par des phénomènes géologiques, comme les volcans ou les sources chaudes, mais aussi par l’activité humaine, notamment la combustion des carburants fossiles (charbon, pétrole, gaz naturel) et des biomasses. Ces émissions anthropiques ont accru sa présence dans l’atmosphère bien au-delà des variations naturelles observées sur des millénaires.\n\n## Fonctionnement / mécanismes\nLe CO₂ intervient dans deux grands mécanismes biogéochimiques complémentaires : la **photosynthèse** et la **respiration**, qui forment les piliers du cycle du carbone.\n\n1. **La photosynthèse**.\n   Les plantes, les algues et certaines bactéries captent le CO₂ atmosphérique grâce à une protéine sensible à la lumière, la chlorophylle. En présence d’eau et d’énergie solaire, ce gaz est réduit pour former des sucres simples, comme le glucose, tout en libérant de l’oxygène. Ce processus, décrit par le **cycle de Calvin**, est à la base de la production de biomasse et de l’oxygène disponible sur Terre.\n\n2. **La respiration cellulaire**.\n   À l’inverse, les organismes vivants, y compris les végétaux, rejettent du CO₂ lors de leur métabolisme énergétique. Dans les mitochondries des cellules, les glucides et les lipides sont oxydés en présence d’oxygène pour produire de l’énergie sous forme d’ATP (adénosine triphosphate) et de pouvoir réducteur (NADH + H⁺). Ce processus, appelé **cycle de Krebs**, génère du CO₂ comme sous-produit inévitable.\n\n3. **Les échanges avec les océans**.\n   Le CO₂ se dissout dans l’eau selon une réaction réversible : il forme d’abord de l’acide carbonique (H₂CO₃), qui se dissocie ensuite en ions hydrogénocarbonate (HCO₃⁻) et carbonate (CO₃²⁻). Cette dissolution acidifie légèrement les océans, ce qui peut dissoudre les coquilles et squelettes calcaires d’organismes marins. À l’inverse, lorsque le CO₂ est dégazé (par exemple dans les zones côtières agitées), les carbonates peuvent précipiter, formant des structures comme les stalactites ou les stalagmites.\n\n4. **Les phases solides et les clathrates**.\n   À des pressions extrêmes (supérieures à 30 gigapascals), il peut aussi former des structures polymériques. Par ailleurs, dans des environnements froids et sous haute pression, comme les fonds marins, le CO₂ peut être piégé dans des **cages d’eau** appelées clathrates, une propriété exploitée pour son stockage ou sa séparation industrielle.\n\nCes mécanismes illustrent la complexité du cycle du carbone, où le CO₂ alterne entre réservoirs atmosphériques, biologiques, océaniques et géologiques, avec des temps de séjour variables selon les compartiments.\n\n## Données et résultats scientifiques\n\nLes mesures atmosphériques montrent que la concentration de dioxyde de carbone (CO₂) dans l’air était de 283 ppmv en 1839, selon l’analyse de carottes de glace prélevées en Antarctique. En mars 2025, cette concentration était de 428 ppmv, soit une augmentation d’environ 51 % en 186 ans. Le CO₂ représente environ 0,0428 % du volume de l’atmosphère.  \n\nSur le plan physique, le CO₂ se sublime à –78,5 °C à pression atmosphérique et ne possède pas de point de fusion à cette pression. La phase liquide n’apparaît qu’à une pression minimale de 519 kPa (≈ 5,12 atm) et dans une plage de température de –56,6 °C à 31,1 °C, jusqu’à un point critique de 7,38 MPa (≈ 72,8 atm).  \n\nLe gaz possède plusieurs phases solides selon la pression et la température : au moins cinq phases moléculaires (glace sèche, phases I à IV, VII) et trois phases polymériques (V, VI, amorphe).  \n\nEn solution aqueuse, le CO₂ se dissout et forme de l’acide carbonique (équilibre avec constante d’hydratation Kh ≈ 1,70 × 10⁻³ à 25 °C). Dans des milieux basiques, il se transforme en ions bicarbonate et carbonate, augmentant ainsi sa solubilité.  \n\nLe CO₂ absorbe dans le domaine infrarouge, contribuant à environ 26 % de l’effet de serre naturel (la vapeur d’eau en assurant 60 %). Son augmentation est identifiée comme le principal facteur du réchauffement climatique observé depuis la fin du XXᵉ siècle.  \n\n## Ce que les scientifiques savent\n\n- **Rôle biogéochimique** : Le CO₂ est un réactif central du cycle du carbone. Il est fixé par les plantes lors de la photosynthèse pour produire des glucides, puis libéré lors du catabolisme (respiration) des plantes, animaux, champignons et micro‑organismes.  \n- **Sources anthropiques** : La combustion des énergies fossiles (charbon, gaz naturel, pétrole) et la combustion de matières organiques génèrent du CO₂ en grande quantité, constituant la principale source supplémentaire par rapport aux cycles naturels.  \n- **Sources naturelles** : Volcans, geysers et autres phénomènes géothermiques libèrent également du CO₂, mais à des échelles bien inférieures aux émissions humaines actuelles.  \n- **Effet de serre** : En absorbant le rayonnement infrarouge réémis par la surface terrestre, le CO₂ retient de l’énergie thermique, ce qui augmente la température moyenne de la planète.  \n- **Acidification des océans** : La dissolution du CO₂ atmosphérique dans l’eau de mer forme de l’acide carbonique, diminuant le pH océanique et menaçant les organismes calcifiants.  \n\n## Ce qui reste incertain\n\n- **Quantification précise des rétroactions climatiques** : Bien que le rôle du CO₂ dans le réchauffement soit établi, l’amplitude exacte des rétroactions (par exemple, la réponse des nuages ou du cycle du carbone terrestre) demeure incertaine et fait l’objet de recherches actives.  \n- **Évolution future des concentrations** : Les scénarios de trajectoires futures de CO₂ dépendent fortement des politiques d’émission, des technologies de capture et de stockage, ainsi que des réponses biologiques du système terrestre, ce qui introduit une marge d’incertitude importante.  \n- **Comportement à très haute pression et basse température** : Les propriétés du CO₂ sous conditions extrêmes (formation de clathrates, phases polymériques) sont étudiées, mais leur pertinence pour les applications industrielles de séquestration reste à préciser.  \n\n## Limites et controverses éventuelles\n\n- **Mesure des sources naturelles** : La quantification exacte des émissions volcaniques et géothermiques de CO₂ est difficile, ce qui peut introduire des incertitudes dans le bilan global du carbone.  \n- **Effet de l’acidification océanique** : Les projections concernant la survie des organismes marins calcifiants avant la fin du XXIᵉ siècle sont basées sur des modèles qui intègrent de nombreuses variables biologiques et chimiques ; les résultats varient selon les hypothèses utilisées.  \n\n## Conclusion\n\nLe dioxyde de carbone occupe une place centrale dans le fonctionnement de la Terre, tant du point de vue du cycle du carbone que de l’effet de serre. Les mesures montrent une hausse marquée de sa concentration atmosphérique depuis le XIXᵉ siècle, corrélée à l’activité humaine. Les connaissances actuelles permettent de quantifier son rôle dans le réchauffement climatique et l’acidification des océans, ainsi que ses propriétés physiques et chimiques sous diverses conditions. Néanmoins, des incertitudes subsistent concernant les rétroactions climatiques, les scénarios d’évolution future et certaines applications technologiques comme le stockage géologique. La poursuite des observations, des modèles climatiques et des études expérimentales reste indispensable pour affiner notre compréhension et guider les décisions politiques.\n\n## Sources\n- Wikipédia (fr) — Dioxyde de carbone — https://fr.wikipedia.org/wiki/Dioxyde_de_carbone\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 2,
+      "nb_mots": 1562,
+      "sujet_id": "co2",
       "origine": "encyclopedie",
       "matiere_source": "suffisante",
       "textes_sources_audit": [
         {
           "source": "Wikipédia (fr)",
-          "titre": "Champ magnétique",
-          "resume": "En physique, dans le domaine de l'électromagnétisme, le champ magnétique est une grandeur ayant le caractère d'un champ vectoriel, c'est-à-dire caractérisée par la donnée d'une norme, d’une direction et d’un sens, définie en tout point de l'espace et permettant de modéliser et quantifier les effets magnétiques du courant électrique ou des matériaux magnétiques comme les aimants permanents.\nLa présence du champ magnétique se traduit par l'existence d'une force agissant sur les charges électriques en mouvement (dite force de Lorentz) et par divers effets affectant certains matériaux (diamagnétisme, paramagnétisme, ferromagnétisme, etc.). La grandeur qui détermine l'interaction entre un matériau et un champ magnétique est la susceptibilité magnétique.\nLes deux sources de champ magnétique sont les aimants permanents et le courant électrique (c'est-à-dire le déplacement d'ensemble de charges électriques). La relation directe liant le champ magnétique avec ses sources est donnée par les équations de Panofsky-Phillips ainsi que par les équations de Jefimenko, qui sont les solutions générales des équations de Maxwell. Ces équations prennent notamment en compte le fait que le champ magnétique se propage dans l'espace à la vitesse de la lumière dans le vide, notée c. Si l'on se place en régime statique, la loi de Biot et Savart suffit à exprimer le champ magnétique en fonction de ses sources.\nSauf exception, cet article traite du cas du régime statique ou indépendant du temps, pour lequel le champ magnétique existe indépendamment de tout champ électrique, soit en pratique celui créé par les aimants ou les courants électriques permanents. Toutefois, en régime variable, c'est-à-dire pour des courants électriques non permanents, ou des champs électriques variables, le champ magnétique créé, lui-même variable, est la source d'un champ électrique, et donc ne peut être considéré de façon indépendante (cf. champ électromagnétique).\n\nTerminologie\nDeux champs vectoriels apparentés servent en physique à décrire les phénomènes magnétiques et peuvent de ce fait prétendre au nom générique de « champ magnétique » :\n\nl'un, noté B→, décrit la « densité de flux magnétique » dans l'espace, qui est à l'origine des effets à distance du magnétisme, et notamment du phénomène d'induction électromagnétique, ce qui fait que ce champ est aussi nommé induction magnétique. Il s'exprime en teslas ;\nl'autre, noté H→, qui est en pratique plutôt utilisé dans l'étude de l'électromagnétisme des milieux continus, décrit au niveau local l'« aimantation » propre de la matière, ou son « excitation magnétique » sous l'effet d'un champ électromagnétique externe (dont l'effet global confère en particulier à un corps donné un moment magnétique d'ensemble). Il s'exprime en ampères par mètre (de symbole A/m ou A m−1).\nLorsqu'il est nécessaire de faire la différence entre les deux, le champ B→ peut être qualifié de « champ d'induction magnétique » et le champ H→ de « champ d'aimantation » ou de « champ d'excitation magnétique ». Cette nomenclature peut être comparée à d'autres champs homologues; le champ d'induction électrique D→ et le champ électrique E→, qui sont proportionnels, dans un milieu linéaire, homogène et isotrope comme le vide.\nBien que les normes internationales de terminologie prescrivent de réserver l’appellation de « champ magnétique » au seul champ vectoriel H→, en physique fondamentale, le terme pris absolument désigne le plus souvent le champ vectoriel B→, en dehors du cas spécifique de l'étude des milieux continus. C'est bien de ce champ B→ qu'il est question dans le présent article.\n\nDescription\n\nLa manifestation historique la plus élémentaire du champ magnétique est celle du champ magnétique terrestre, à travers sa tendance à faire tourner l'aiguille d'une boussole : laissée libre de tourner, l'aiguille s'aligne dans la direction du pôle nord, ce qui montre qu'elle subit un moment qui tend à l'aligner dans cette direction. Le coupleτ→ qui tend à ramener l'aiguille aimantée sur la direction du pôle magnétique est le produit vectoriel d'une grandeur vectorielle intensive caractéristique du lieu, le champ magnétique (ou densité de flux magnétique) B→ (supposé localement uniforme), et d'une quantité vectorielle extensive, caractéristique de l'aiguille, son moment magnétique μ→. Cette relation se traduit mathématiquement par :\n\nτ→=μ→∧B→.\nCette définition donne donc une méthode permettant, en pratique, de mesurer le champ B→ en un point à partir d'un système comportant un moment magnétique déterminé. La même méthode permet symétriquement de mesurer le moment magnétique d'un échantillon inconnu placé dans un champ magnétique connu.\nMathématiquement, le champ magnétique est ainsi décrit par un champ pseudo vectoriel, qui se rapproche d'un champ de vecteurs par plusieurs aspects, mais présente quelques subtilités au niveau des symétries. Ceci étant dit, cette expérience primitive ne dit rien sur la nature du champ magnétique, ni sur celle du moment magnétique d'un objet qui s'y déplace.\nAu XIXe siècle, l'étude de l'électromagnétisme a montré le lien entre électricité et magnétisme, à travers la force de Laplace : un conducteur parcouru par un courant électrique I est également soumis à une force linéique sur chaque élément de longueur dl→, donnée par :"
+          "titre": "Dioxyde de carbone",
+          "resume": "Le dioxyde de carbone, aussi appelé gaz carbonique ou anhydride carbonique, est un composé inorganique dont la formule chimique est CO2, la molécule ayant une structure linéaire de la forme O=C=O. Il se présente, sous les conditions normales de température et de pression, comme un gaz incolore, inodore, à la saveur piquante.\nLe CO2 est utilisé par l'anabolisme des végétaux pour produire de la biomasse à travers la photosynthèse, processus qui consiste à réduire le dioxyde de carbone par l'eau, grâce à l'énergie lumineuse reçue du Soleil et captée par la chlorophylle, en libérant de l'oxygène pour produire des oses, et en premier lieu du glucose par le cycle de Calvin. Le CO2 est libéré, à travers le cycle de Krebs, par le catabolisme des plantes, des animaux, des fungi (mycètes, ou champignons) et des micro-organismes. Ce catabolisme consiste notamment à oxyder les lipides et les glucides en eau et en dioxyde de carbone grâce à l'oxygène de l'air pour produire de l'énergie et du pouvoir réducteur, sous forme respectivement d'ATP et de NADH + H+. Le CO2 est par conséquent un élément fondamental du cycle du carbone sur notre planète. Il est également produit par la combustion des énergies fossiles telles que le charbon, le gaz naturel et le pétrole, ainsi que par celle de toutes les matières organiques en général. C'est un sous-produit indésirable dans les processus industriels à grande échelle.\nDes quantités significatives de CO2 sont par ailleurs rejetées par les volcans et autres phénomènes géothermiques tels que les geysers.\nEn mars 2025, l'atmosphère terrestre comportait 428 ppmv (parties par million en volume) de CO2, soit 0,0428 %. Cette teneur était de 283 ppmv en 1839 d'après des carottes de glace prélevées dans l'Antarctique, soit une augmentation globale d'environ 51 % en 186 ans.\nLe CO2 est un gaz à effet de serre majeur, transparent en lumière visible mais absorbant dans le domaine infrarouge, de sorte qu'il tend à bloquer la réémission vers l'espace de l'énergie thermique reçue au sol sous l'effet du rayonnement solaire. Il est responsable d'environ 26 % de l'effet de serre à l'œuvre dans l'atmosphère terrestre (la vapeur d'eau en assurant 60 %) ; l'augmentation de sa concentration est responsable de l'essentiel du changement climatique constaté à l'échelle de notre planète depuis les dernières décennies du XXe siècle. Par ailleurs, l'acidification des océans résultant de la dissolution du dioxyde de carbone atmosphérique pourrait compromettre la survie de nombreux organismes marins avant la fin du XXIe siècle.\n\nCaractéristiques physico-chimiques\nÀ la pression atmosphérique, il se sublime à −78,5 °C (passage de l'état solide à l'état gazeux), mais ne fond pas (passage de l'état solide à l'état liquide).\nLa phase liquide ne peut exister qu'à une pression minimale de 519 kPa (soit 5,12 atm), et dans un intervalle de température allant de −56,6 °C (point triple) à 31,1 °C au maximum à 7,38 MPa (soit 72,8 atm) (point critique).\n\nIl existerait au moins cinq phases solides moléculaires (existant à « basse » pression, moins de 30 à 60 GPa) et trois phases solides polymériques (aux pressions plus élevées) du CO2 :\n\nphases moléculaires :\nI : la « glace sèche », jusqu'à 800 K et 11-12 GPa\nII : entre 400 et 5-600 K et une pression de 12 à environ 50 GPa\nIII : au-delà de 12 GPA et moins de 500 K\nIV : au-delà de 11 GPa et plus de 500 K\nVII : de 600 à 900 K (jusqu'à 1000 K en incluant la partie supercritique) et 11 à 20 GPa\nphases polymériques :\nV : plus de 30 GPa et plus d'environ 1 300 K\nVI : température comprise entre environ 500 K et 1 300 K et pression supérieure à de 30 (à 1300 K) à 50 GPa (à 500 K)\namorphe, à moins de 500 K et plus de 50 GPa\n\nSolubilité aqueuse\nLe CO2 se dissout dans l’eau et y forme de l’acide carbonique H2CO3 :\nCO2 (aq) + H2O (l)  ⇌  H2CO3 (aq), avec Kh = [H2CO3] / [CO2] ≈ 1,70 × 10−3 à 25 °C.\nIl est également liposoluble (soluble dans les corps gras).\nL’acide carbonique n’est que modérément stable et il se décompose facilement en H2O et CO2. En revanche, lorsque le dioxyde de carbone se dissout dans une solution aqueuse basique (soude, potasse…), la base déprotone l’acide carbonique pour former un ion hydrogénocarbonate HCO–3, aussi appelé ion bicarbonate, puis un ion carbonate CO2–3. De cette façon, la solubilité du CO2 est considérablement augmentée. Le carbonate de potassium K2CO3 a par exemple une solubilité de 1,12 kg/l d'eau à 20 °C.\nC'est ainsi que le calcaire se dissout dans l'eau, dans la plage de pH dans laquelle l'hydrogénocarbonate acide est stable, en produisant une solution d'hydrogénocarbonate(s) (de calcium et de magnésium…). Il est donc susceptible de précipiter lorsque le CO2 dissous est dégazé, comme dans la formation des stalagmites et des stalactites. Le calcaire a ainsi, en présence de CO2, une solubilité qui diminue quand la température augmente, à l'instar des gaz et au contraire de la plupart des solides (dont la solubilité augmente généralement avec la température).\nDans certaines conditions (haute pression + basse température) le CO2 peut être piégé dans des cages d'eau dites clathrates. C'est un des moyens possibles de séparation industrielle du CO2 contenu dans un gaz en pré- ou postcombustion. C'est aussi un des moyens envisagés de séquestration industrielle de CO2 ou de stockage géologique étudié, éventuellement corrélativement à la désalinisation d'eau de mer (il peut théoriquement même être substitué à l'hydrate de méthane).\n\nHistorique des connaissances"
         }
       ]
     },
     "citation": {
-      "texte": "Sapere aude ! Aie le courage de te servir de ton propre entendement.",
-      "auteur": "Emmanuel Kant",
-      "source": "Qu'est-ce que les Lumières ?",
-      "annee": 1784
+      "texte": "Ce qui ne me tue pas me rend plus fort.",
+      "auteur": "Friedrich Nietzsche",
+      "source": "Crépuscule des idoles, « Maximes et pointes », 8",
+      "annee": 1888
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 10.1,
-          "temperature_max": 19.2,
+          "temperature_actuelle": 12.3,
+          "temperature_max": 15.6,
           "temperature_min": 8.1,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 8.3,
-          "vent_max_kmh": 9.4,
-          "rafales_max_kmh": 13.3,
-          "weather_code": 3,
-          "description": "couvert",
+          "vent_kmh": 5.7,
+          "vent_max_kmh": 10.5,
+          "rafales_max_kmh": 19.8,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 10.1,
-              "temperature_max": 16.0,
+              "temperature_min": 8.8,
+              "temperature_max": 13.4,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 3,
-              "description": "couvert"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 16.3,
-              "temperature_max": 19.2,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
+              "vent_max_kmh": 10,
               "weather_code": 0,
               "description": "ciel dégagé"
             },
             {
-              "label": "Soir",
-              "temperature_min": 12.1,
-              "temperature_max": 15.3,
+              "label": "Après-midi",
+              "temperature_min": 13.7,
+              "temperature_max": 14.8,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
+              "vent_max_kmh": 10,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.2,
+              "temperature_max": 13.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
               "weather_code": 0,
               "description": "ciel dégagé"
             }
@@ -289,44 +329,44 @@
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 11.7,
-          "temperature_max": 18.2,
-          "temperature_min": 9.8,
+          "temperature_actuelle": 13.1,
+          "temperature_max": 15.5,
+          "temperature_min": 10.1,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 2.4,
-          "vent_max_kmh": 8.0,
-          "rafales_max_kmh": 13.0,
-          "weather_code": 3,
-          "description": "couvert",
+          "vent_kmh": 8.5,
+          "vent_max_kmh": 11.8,
+          "rafales_max_kmh": 20.5,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 10.9,
-              "temperature_max": 16.6,
+              "temperature_min": 10.2,
+              "temperature_max": 12.5,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 6,
+              "vent_max_kmh": 8,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.7,
+              "temperature_max": 15.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 8,
               "weather_code": 3,
               "description": "couvert"
             },
             {
-              "label": "Après-midi",
-              "temperature_min": 16.0,
-              "temperature_max": 18.2,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 5,
-              "weather_code": 2,
-              "description": "partiellement nuageux"
-            },
-            {
               "label": "Soir",
-              "temperature_min": 12.6,
-              "temperature_max": 15.5,
+              "temperature_min": 12.4,
+              "temperature_max": 13.4,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 4,
+              "vent_max_kmh": 12,
               "weather_code": 0,
               "description": "ciel dégagé"
             }
@@ -335,192 +375,200 @@
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 10.7,
-          "temperature_max": 16.9,
-          "temperature_min": 10.5,
+          "temperature_actuelle": 8.9,
+          "temperature_max": 14.0,
+          "temperature_min": 7.6,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 3.9,
-          "vent_max_kmh": 4.7,
-          "rafales_max_kmh": 9.0,
-          "weather_code": 3,
-          "description": "couvert",
+          "vent_kmh": 6.6,
+          "vent_max_kmh": 7.9,
+          "rafales_max_kmh": 13.7,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 10.7,
-              "temperature_max": 14.6,
+              "temperature_min": 7.7,
+              "temperature_max": 12.0,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 4,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 14.0,
-              "temperature_max": 16.9,
+              "temperature_min": 11.7,
+              "temperature_max": 14.0,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 4,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 11.5,
-              "temperature_max": 13.2,
+              "temperature_min": 8.0,
+              "temperature_max": 9.3,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 4,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 6,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Grasse",
-          "temperature_actuelle": 11.9,
-          "temperature_max": 17.1,
-          "temperature_min": 8.7,
+          "temperature_actuelle": 8.5,
+          "temperature_max": 13.3,
+          "temperature_min": 7.0,
           "precipitation_mm": 0.0,
           "probabilite_pluie_pct": 0,
-          "vent_kmh": 3.6,
-          "vent_max_kmh": 8.2,
-          "rafales_max_kmh": 14.4,
-          "weather_code": 1,
-          "description": "plutôt dégagé",
+          "vent_kmh": 6.0,
+          "vent_max_kmh": 10.2,
+          "rafales_max_kmh": 19.1,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 11.4,
-              "temperature_max": 14.1,
+              "temperature_min": 7.2,
+              "temperature_max": 11.3,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 9,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.6,
-              "temperature_max": 17.1,
+              "temperature_min": 10.7,
+              "temperature_max": 13.2,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 4,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "vent_max_kmh": 5,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 12.2,
-              "temperature_max": 12.8,
+              "temperature_min": 8.3,
+              "temperature_max": 8.7,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 7,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         }
       ],
-      "temperature_max_zone": 19.2,
-      "temperature_min_zone": 8.1,
+      "temperature_max_zone": 15.6,
+      "temperature_min_zone": 7.0,
       "probabilite_pluie_max_pct": 0,
-      "vent_max_kmh": 9.4,
-      "description_dominante": "couvert",
+      "vent_max_kmh": 11.8,
+      "description_dominante": "ciel dégagé",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 10.1,
-          "temperature_max": 16.6,
+          "temperature_min": 7.2,
+          "temperature_max": 13.4,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 8,
+          "vent_max_kmh": 10,
+          "weather_code": 0,
+          "description": "ciel dégagé"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 10.7,
+          "temperature_max": 15.2,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 10,
           "weather_code": 3,
           "description": "couvert"
         },
         {
-          "label": "Après-midi",
-          "temperature_min": 13.6,
-          "temperature_max": 19.2,
-          "probabilite_pluie_pct": 0,
-          "precipitation_mm": 0.0,
-          "vent_max_kmh": 6,
-          "weather_code": 1,
-          "description": "plutôt dégagé"
-        },
-        {
           "label": "Soir",
-          "temperature_min": 11.5,
-          "temperature_max": 15.5,
+          "temperature_min": 8.0,
+          "temperature_max": 13.9,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 8,
+          "vent_max_kmh": 12,
           "weather_code": 0,
           "description": "ciel dégagé"
         }
       ],
       "alertes": [],
-      "resume": "Couvert le matin, plutôt dégagé l'après-midi, ciel dégagé le soir, de 8° à 19°."
+      "resume": "Ciel dégagé le matin, couvert l'après-midi, ciel dégagé le soir, de 7° à 16°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "A Scandal in Bohemia",
-      "auteur": "Arthur Conan Doyle",
-      "annee": 1891,
+      "oeuvre": "The Fall of the House of Usher",
+      "auteur": "Edgar Allan Poe",
+      "annee": 1839,
       "segments": [
         {
-          "t": "To Sherlock Holmes she is always the woman. I have seldom",
-          "g": "rarement"
+          "t": "During the whole of a dull",
+          "g": "terne"
         },
         {
-          "t": " heard him mention her under any other name. In his eyes she eclipses",
-          "g": "éclipse"
+          "t": ", dark, and soundless",
+          "g": "sans un bruit"
         },
         {
-          "t": " and predominates",
-          "g": "domine"
+          "t": " day in the autumn of the year, when the clouds hung oppressively",
+          "g": "de façon oppressante"
         },
         {
-          "t": " the whole of her sex. It was not that he felt any emotion akin to",
-          "g": "apparenté à"
+          "t": " low in the heavens, I had been passing alone, on horseback",
+          "g": "à cheval"
         },
         {
-          "t": " love for Irene Adler. All emotions, and that one particularly, were abhorrent",
-          "g": "odieuses"
+          "t": ", through a singularly",
+          "g": "singulièrement"
         },
         {
-          "t": " to his cold, precise but admirably balanced mind. He was, I take it",
-          "g": "je suppose"
+          "t": " dreary",
+          "g": "désolée"
         },
         {
-          "t": ", the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position",
-          "g": "position déplacée"
+          "t": " tract",
+          "g": "l'étendue"
         },
         {
-          "t": ". He never spoke of the softer passions, save with",
-          "g": "sauf avec"
+          "t": " of country; and at length",
+          "g": "enfin"
         },
         {
-          "t": " a gibe",
-          "g": "la raillerie"
+          "t": " found myself, as the shades of the evening drew on",
+          "g": "le crépuscule approchait"
         },
         {
-          "t": " and a sneer",
-          "g": "le ricanement"
+          "t": ", within view of the melancholy House of Usher. I know not how it was—but, with the first glimpse",
+          "g": "l'aperçu"
         },
         {
-          "t": ".",
+          "t": " of the building, a sense of insufferable gloom",
+          "g": "la tristesse sombre"
+        },
+        {
+          "t": " pervaded",
+          "g": "envahissait"
+        },
+        {
+          "t": " my spirit.",
           "g": null
         }
       ],
-      "texte_glose": "To Sherlock Holmes she is always the woman. I have seldom (= rarement) heard him mention her under any other name. In his eyes she eclipses (= éclipse) and predominates (= domine) the whole of her sex. It was not that he felt any emotion akin to (= apparenté à) love for Irene Adler. All emotions, and that one particularly, were abhorrent (= odieuses) to his cold, precise but admirably balanced mind. He was, I take it (= je suppose), the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position (= position déplacée). He never spoke of the softer passions, save with (= sauf avec) a gibe (= la raillerie) and a sneer (= le ricanement)."
+      "texte_glose": "During the whole of a dull (= terne), dark, and soundless (= sans un bruit) day in the autumn of the year, when the clouds hung oppressively (= de façon oppressante) low in the heavens, I had been passing alone, on horseback (= à cheval), through a singularly (= singulièrement) dreary (= désolée) tract (= l'étendue) of country; and at length (= enfin) found myself, as the shades of the evening drew on (= le crépuscule approchait), within view of the melancholy House of Usher. I know not how it was—but, with the first glimpse (= l'aperçu) of the building, a sense of insufferable gloom (= la tristesse sombre) pervaded (= envahissait) my spirit."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France."
+      "resume_1_phrase": "À la une : Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature ; Attaque contre Cuba : bombardements américains à La Havane."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -579,5 +627,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-25T06:10:47.919883+01:00"
+  "debut_run": "2026-12-28T18:31:00.582484+01:00"
 }
