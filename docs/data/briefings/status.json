@@ -1,6 +1,6 @@
 {
-  "derniere_execution": "2026-12-28T18:34:07.768512+01:00",
-  "date_visee": "2026-12-28",
+  "derniere_execution": "2026-12-29T16:41:21.989905+01:00",
+  "date_visee": "2026-12-29",
   "succes": true,
   "erreur": null,
   "synthese_llm": true,
@@ -25,7 +25,7 @@
       "source": "Nature News",
       "categorie": "sciences",
       "statut": "erreur",
-      "detail": "HTTP 503"
+      "detail": "HTTP 404"
     },
     {
       "source": "L'Équipe Hand",
@@ -55,14 +55,14 @@
   "sources_marches_en_erreur": [],
   "funnel_actualite": {
     "france": {
-      "bruts": 79,
-      "evenements_uniques": 66,
-      "retenus_apres_seuil": 25
+      "bruts": 76,
+      "evenements_uniques": 63,
+      "retenus_apres_seuil": 16
     },
     "monde": {
-      "bruts": 143,
-      "evenements_uniques": 119,
-      "retenus_apres_seuil": 49
+      "bruts": 132,
+      "evenements_uniques": 114,
+      "retenus_apres_seuil": 50
     }
   }
 }
