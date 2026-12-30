@@ -1,32 +1,33 @@
 {
-  "date": "2026-12-29",
-  "derniere_mise_a_jour": "2026-12-29T16:41:21.989905+01:00",
+  "date": "2026-12-30",
+  "derniere_mise_a_jour": "2026-12-30T15:56:51.765481+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Le plan Vigipirate maintenu à son niveau intermédiaire \"vigilance renforcée\" jusqu'à la présidentielle",
-          "resume": "\"Le travail d'analyse de la menace conduit par nos services ne justifie pas, à ce jour, de relever ces niveaux d'alerte\", a justifié Sébastien Lecornu.",
-          "pourquoi_important": "Le maintien du niveau intermédiaire du plan Vigipirate indique une vigilance accrue des autorités avant la présidentielle.",
+          "titre": "Nouvel An : Les conducteurs prévoient de boire davantage d’alcool qu’en 2025",
+          "resume": "Les résultats du baromètre annuel de la Prévention routière inquiètent les responsables de l’association.",
+          "pourquoi_important": null,
           "consequences": null,
-          "statut": "information_rapportee",
+          "statut": "fait_confirme",
           "sources": [
-            "France Info"
+            "Libération",
+            "20 Minutes"
           ]
         },
         {
-          "titre": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
-          "resume": "La date limite de dépôt des parrainages a été avancée d'une semaine, après le décalage des dates de l'élection présidentielle. Elle est désormais fixée au 5 mars 2027.",
-          "pourquoi_important": "L'enregistrement de 1 000 intentions de parrainage montre une mobilisation précoce autour de la candidature de Raphaël Glucksmann.",
+          "titre": "Entre Cuba et l’Ukraine, La France insoumise accusée d’un «deux poids, deux mesures»",
+          "resume": "Le candidat insoumis à la présidentielle, Jean-Luc Mélenchon, très actif après les bombardements américains sur La Havane, lundi 28 décembre, s’expose aux critiques et aux comparaisons avec sa position sur l’invasion russe de l’Ukraine.",
+          "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France Info"
+            "Libération"
           ]
         },
         {
-          "titre": "Après l’attentat de Trappes, l’antiracisme divise plus qu’il ne rassemble à gauche",
-          "resume": "Longtemps facteur de rassemblement, la lutte contre le racisme oppose aujourd’hui deux conceptions irréconciliables : l’une « morale », issue des années 1980-1990 et défendue par le Parti socialiste ; l’autre « systémique », portée par La France insoumise et une nouvelle génération de militants.",
+          "titre": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
+          "resume": "Marine Le Pen et David Lisnard – et, dans une moindre mesure, Jean-Luc Mélenchon – multiplient les propositions pour passer outre le texte de 1958 et contestent le travail des juges constitutionnels. Un combat qui signe une régression démocratique.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -35,88 +36,88 @@
           ]
         },
         {
-          "titre": "Les catastrophes climatiques ont coûté plus de 125 milliards d'euros dans le monde en 2026, dont plus de 25 milliards en Europe",
-          "resume": "Rien qu'en Europe, la facture des inondations et des tempêtes a atteint plus de 25 milliards d'euros en 2026.",
+          "titre": "Campagne présidentielle : face à l’extrême droite, les influenceurs à la rescousse des associations",
+          "resume": "Menacés de perdre leurs subventions, notamment par Marine Le Pen et David Lisnard ces dernières semaines, de nombreux collectifs organisent la riposte. Entre vidéos, formules choc et partenariats avec des créateurs de contenu, ils choisissent de se battre sur les réseaux, malgré les coûts.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France Info"
+            "Libération"
           ]
         },
         {
-          "titre": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
-          "resume": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques de diverses institutions, rappelle l’urgence à réduire la consommation d’énergies fossiles pour lutter contre les événements extrêmes.",
-          "pourquoi_important": "L'attribution des catastrophes de 2026 au réchauffement d'origine humaine renforce l'urgence de réduire les émissions de gaz à effet de serre.",
+          "titre": "Face à la \"vague de cyberattaques\" en France, Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l'Etat\"",
+          "resume": "Le premier ministre, Sébastien Lecornu, a demandé à l’Agence nationale de la sécurité des systèmes d’information de « renforcer ses capacités d’intervention auprès des ministères » et fixera, dès janvier, « à chaque ministre ses priorités en matière de cybersécurité ».",
+          "pourquoi_important": "Le gouvernement renforce la cybersécurité des systèmes de l'État pour répondre à une vague de cyberattaques et aux menaces liées à l'IA.",
           "consequences": null,
-          "statut": "information_rapportee",
+          "statut": "fait_confirme",
           "sources": [
-            "Le Monde"
+            "Le Monde",
+            "France Info"
           ]
         }
       ],
       "monde": [
         {
-          "titre": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
-          "resume": "Le ministère de la santé du Hamas indique que 75 000 personnes ont été tuées depuis le début de la guerre, un an après le cessez-le-feu négocié par les États-Unis en octobre 2025. Les bombardements israéliens ont diminué mais n'ont jamais cessé.",
+          "titre": "Guerre en Ukraine : un premier échange de 350 prisonniers de guerre russes et ukrainiens a eu lieu en Biélorussie",
+          "resume": "Trois cent cinquante prisonniers de guerre russes ont été rapatriés d’Ukraine et se trouvent en Biélorussie. La Russie et l’Ukraine doivent échanger chacune 700 prisonniers de guerre mercredi et jeudi.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
-            "Libération",
+            "20 Minutes",
             "Le Monde International"
           ]
         },
         {
-          "titre": "Guerre en Ukraine : Au moins quatre morts dans des attaques russes à Zaporijjia, un nouvel échange de prisonniers se prépare",
-          "resume": "Des frappes russes ont fait au moins trois morts et huit blessés à Zaporijjia, selon la police ukrainienne.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "20 Minutes",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "A La Havane, après les frappes des États-Unis : « Si Trump veut Cuba, qu’il vienne en paix »",
-          "resume": "La population cubaine, déjà touchée par une crise économique et sociale, réagit aux frappes américaines sur un site militaire à La Havane, renforçant les craintes d'escalade militaire.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Libération",
-            "France 24 International"
-          ]
-        },
-        {
-          "titre": "Donald Trump confirme un échange de 1 400 prisonniers russes et ukrainiens les 30 et 31 décembre",
-          "resume": "Des responsables ukrainien et russe avaient annoncé, dès mardi matin, un accord sur les listes en vue d'un prochain échange de prisonniers de guerre, en cette fin d'année.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "France Info"
-          ]
-        },
-        {
-          "titre": "Attaque à Cuba : Le Conseil de sécurité de l’ONU est-il utile ? « C’est le droit international qui est un droit faible »",
-          "resume": "Sur le papier, le Conseil de sécurité peut prendre un ensemble de mesures pour maintenir la paix ou réduire les tensions, mais l'organisation risque de se heurter au droit de veto des Etats-Unis, l'un de ses cinq membres permanents.",
+          "titre": "Après les frappes américaines sur Cuba, de nombreuses incertitudes sur les discussions entre Washington et La Havane",
+          "resume": "Les États-Unis assurent être en pourparlers avec des responsables cubains après les frappes sur La Havane, mais le régime cubain ne semble pas prêt à négocier.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "France Info",
             "Libération",
-            "France 24 International",
-            "20 Minutes"
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Bombardements américains à Cuba : un pouvoir cubain centralisé qui laisse peu d’espace à l’émergence d’une figure de transition",
+          "resume": "Le régime cubain reste organisé autour du Parti communiste de Cuba et des militaires. Miguel Diaz-Canel, désigné par Raul Castro, occupe le poste de président jusqu’en 2028, avec des rumeurs sur la succession de membres de la famille Castro.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Selon France 24 International, La Russie affirme avoir échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
+          "resume": "Un premier échange de 700 prisonniers de guerre a eu lieu entre l'Ukraine et la Russie mercredi, dans le cadre d'un accord conclu en novembre. Un second échange doit avoir lieu jeudi.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Selon Le Monde International, La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser »",
-          "resume": "Olga et Sasha Kurovska sont deux sœurs ukrainiennes. L’une vit à Paris, l’autre à Kiev. Tandis que Sasha s’efforce de préserver la magie de Noël pour son petit garçon, Olga, à défaut de pouvoir être près des siens en Ukraine, leur a demandé de lui raconter comment ils allaient passer les fêtes de fin d’année.",
+          "titre": "Selon France 24 International, Présidentielle 2027 : les candidats à la recherche des 500 parrainages",
+          "resume": "À un peu plus de trois mois de l’élection présidentielle de 2027, les candidats multiplient les déplacements et les rencontres avec les élus pour obtenir les 500 parrainages indispensables à leur candidature.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon Le Monde International, Allemagne : le bilan de l’effondrement d’un immeuble à Leverkusen s’alourdit à huit morts, une enquête a été ouverte contre un habitant",
+          "resume": "L’homme de 56 ans est soupçonné d’avoir provoqué une explosion. Mais « la cause exacte de l’effondrement de l’immeuble tout comme les circonstances et les mobiles éventuels restent encore à éclaircir », selon la police.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -126,24 +127,24 @@
           "complete_par_code": true
         },
         {
-          "titre": "Selon France 24 International, La présidente mexicaine Claudia Sheinbaum s'oppose aux frappes américaines",
-          "resume": "La présidente mexicaine Claudia Sheinbaum a exigé lundi 28 décembre le respect \"sans condition\" de la souveraineté de Cuba et demandé aux États-Unis de renoncer à \"toute action militaire\" qui menacerait la population, après leurs frappes dans la nuit contre La Havane.",
+          "titre": "Selon 20 Minutes, Munster, neufchâtel… Comment les Etats-Unis relancent la « guerre des fromages »",
+          "resume": "Une loi promulguée par Donald Trump entend défendre à l’étranger l’usage par les producteurs de fromages américains de noms chers à l’Europe. En France, la filière laitière craint pour ses AOP",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France 24 International"
+            "20 Minutes"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Selon France 24 International, Des milliers de Cubains rassemblés à La Havane pour protester contre l'attaque des États-Unis",
-          "resume": "Des milliers de Cubains sont ⁠descendus lundi 28 décembre dans ​les rues de la capitale La Havane pour protester contre les bombardements effectués au cours de la nuit précédente par les Etats-Unis, dénonçant cette attaque ​et promettant de résister à toute nouvelle offensive américaine.",
+          "titre": "Selon Libération, Frappes sur La Havane : «Trump veut le scalp de la révolution cubaine»",
+          "resume": "Après les bombardements américains du lundi 28 décembre, Washington espère faire tomber le régime communiste. Mais pour le politiste Thomas Posado, les dirigeants de l’île sont prêts à faire des concessions économiques, pas à abandonner leur monopole politique.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France 24 International"
+            "Libération"
           ],
           "complete_par_code": true
         }
@@ -154,7 +155,7 @@
       "mouvements_notables": [
         {
           "nom": "Pétrole (Brent)",
-          "variation_pct": -2.12,
+          "variation_pct": -4.96,
           "explication": null
         }
       ]
@@ -163,35 +164,35 @@
       "items": [
         {
           "sport": "autres",
-          "texte": "Beau Greaves, âgée de 22 ans, s’est qualifiée pour les huitièmes de finale du championnat du monde de fléchettes, première joueuse à atteindre ce stade, la compétition se poursuivant jusqu’au 3 janvier à Londres."
+          "texte": "Beau Greaves, âgée de 22 ans, s’est qualifiée pour les huitièmes de finale du championnat du monde de fléchettes à Londres, première joueuse à atteindre ce stade, avant d’être battue mardi soir et de ne pas atteindre les quarts."
+        },
+        {
+          "sport": "cyclisme",
+          "texte": "Fem Van Empel, triple championne du monde de cyclo-cross, a repris la compétition cet automne après un break d’un an et demi pour traiter un syndrome Red‑S et a terminé dixième à Besançon lors d’une étape de la Coupe du monde."
+        },
+        {
+          "sport": "cyclisme",
+          "texte": "Tibor Del Grosso a remporté son premier succès de l’hiver en cyclo‑cross à Besançon, en s’imposant dans le bourbier et en prenant la tête du classement général de la Coupe du monde."
         },
         {
           "sport": "golf",
-          "texte": "Rory McIlroy a remporté un doublé au Masters et a ajouté une huitième couronne européenne en 2026, marquant ainsi l’histoire de son sport."
-        },
-        {
-          "sport": "tennis",
-          "texte": "Novak Djokovic a battu Alexander Zverev 6‑3, 6‑4 en demi‑finale du Six Kings Slam et affrontera Lorenzo Musetti en finale."
-        },
-        {
-          "sport": "rugby",
-          "texte": "Pau a été déclaré champion d’automne après sa victoire 30‑26 contre Clermont, mais la section reste prudente quant à la suite du projet."
-        },
-        {
-          "sport": "rugby",
-          "texte": "Castres a été battu par Bordeaux‑Bègles, restant lanterne rouge du Top 14, tandis que Vannes a gagné face à La Rochelle et Perpignan a battu Lyon."
-        },
-        {
-          "sport": "football américain",
-          "texte": "Les Kansas City Chiefs ont battu les 49ers et les Jaguars ont vaincu les Cowboys lors de la semaine 16 de la NFL, prolongeant une série record de matchs."
-        },
-        {
-          "sport": "basketball",
-          "texte": "Rudy Gobert a inscrit 17 points et 20 rebonds, les Minnesota Timberwolves ont battu Denver 113‑101 à Denver."
+          "texte": "Rory McIlroy, classé n° 2 mondial, a ajouté à son palmarès un doublé au Masters et une huitième couronne européenne en 2026, sans atteindre les 18 titres de Jack Nicklaus."
         },
         {
           "sport": "football",
-          "texte": "Cristiano Ronaldo a déclaré que Kylian Mbappé méritait le Ballon d’Or cette année et qu’il serait sacré à l’avenir."
+          "texte": "Leeds United a battu Hull City 5‑0, mettant fin à l’invincibilité à domicile de Hull cette saison et se plaçant dans le top four de la Premier League."
+        },
+        {
+          "sport": "football",
+          "texte": "Omar Marmoush a marqué pour Tottenham, mais le match s’est soldé par un 1‑1 contre Brighton en Premier League."
+        },
+        {
+          "sport": "football",
+          "texte": "Manchester City, privé de Donnarumma, a fait match nul 0‑0 face à Everton en Premier League, restant à trois points du leader Arsenal."
+        },
+        {
+          "sport": "natation",
+          "texte": "Léon Marchand, après deux titres européens en grand bassin et trois records du monde en petit bassin, occupe la deuxième place du classement des personnalités préférées des Français selon l’Ifop."
         }
       ],
       "rien_a_signaler": false,
@@ -214,317 +215,301 @@
     },
     "science": {
       "mode": "approfondi",
-      "titre": "L’apprentissage automatique : quand les ordinateurs apprennent à partir des données",
-      "contenu_markdown": "L’apprentissage automatique, ou *machine learning* (ML), est une branche de l’intelligence artificielle qui permet aux systèmes informatiques d’améliorer leurs performances dans une tâche donnée sans être explicitement programmés pour chaque cas particulier. Contrairement à un logiciel classique, qui suit des règles prédéfinies, un système d’apprentissage automatique analyse des données pour identifier des motifs, puis généralise ces connaissances à de nouvelles situations. Cette approche repose sur des méthodes statistiques et mathématiques pour construire des modèles capables de prédire, classer ou regrouper des informations.\n\n---\n\n## Pourquoi ce sujet est-il important ?\n\nL’apprentissage automatique a transformé de nombreux secteurs en offrant des solutions plus efficaces, précises et adaptatives que les méthodes traditionnelles. Par exemple, il permet de :\n- **Optimiser les recommandations** (films, produits, trajets) en fonction des comportements passés ;\n- **Détecter des fraudes** ou des anomalies dans des flux de données financières ou industrielles ;\n- **Améliorer la traduction automatique** ou la reconnaissance vocale.\n\nSon impact dépasse la recherche académique : il est aujourd’hui intégré dans des applications grand public (assistants vocaux, moteurs de recherche) comme dans des infrastructures critiques (prévision météo, gestion des réseaux électriques). Son développement reflète aussi les enjeux contemporains, comme la gestion massive de données (*big data*) ou l’automatisation des processus décisionnels.\n\n---\n\n## Explication du phénomène : comment un ordinateur \"apprend\" ?\n\nL’apprentissage automatique repose sur une idée simple : **un système s’améliore en analysant des exemples**. Prenons l’exemple d’un programme chargé de reconnaître des chats dans des photos. Au lieu de lui décrire chaque détail d’un chat (forme des oreilles, couleur des yeux), on lui fournit des milliers d’images *étiquetées* (avec la mention \"chat\" ou \"non-chat\"). Le système identifie alors des *caractéristiques communes* (contours, textures) qui distinguent un chat d’un chien ou d’un paysage. Après entraînement, il peut classer de nouvelles images sans avoir été programmé pour chaque cas.\n\nCe processus s’appuie sur trois piliers :\n1. **Des données** : plus elles sont variées et représentatives, meilleure sera la qualité de l’apprentissage.\n2. **Un modèle** : une structure mathématique (comme un réseau de neurones artificiels) qui capture les relations dans les données.\n3. **Un algorithme d’optimisation** : une méthode pour ajuster les paramètres du modèle afin de minimiser les erreurs (par exemple, en comparant les prédictions du système aux réponses attendues).\n\nL’objectif n’est pas de reproduire le raisonnement humain, mais de trouver des *règles statistiques* qui fonctionnent pour le problème posé.\n\n---\n\n## Fonctionnement et mécanismes : des phases clés\n\nLe processus d’apprentissage automatique se déroule généralement en **deux phases distinctes**, bien que certaines méthodes (comme l’apprentissage incrémental) permettent une mise à jour continue du modèle.\n\n## La phase d’apprentissage (ou entraînement)\nCette étape consiste à **construire le modèle** à partir d’un jeu de données dédié, appelé *jeu d’entraînement*. Voici comment elle fonctionne concrètement :\n- **Préparation des données** : les informations brutes (images, textes, valeurs numériques) sont nettoyées, structurées et parfois transformées (par exemple, une photo est découpée en pixels ou en régions d’intérêt).\n- **Choix du modèle** : selon la tâche (reconnaissance d’images, prédiction de prix, etc.), on sélectionne un type de modèle adapté.\n  - Un *classificateur* pour attribuer une catégorie (spam/non-spam).\n  - Un *régressor* pour prédire une valeur continue (prix d’un bien immobilier).\n  - Un *cluster* pour regrouper des données similaires sans étiquettes (apprentissage non supervisé).\n- **Optimisation des paramètres** : l’algorithme ajuste les paramètres du modèle pour réduire l’*erreur* (écart entre les prédictions et les réponses réelles). Cette étape utilise souvent des techniques comme la **descente de gradient**, qui modifie itérativement les paramètres dans la direction améliorant les performances. Pour des modèles complexes (comme les réseaux de neurones), cette optimisation peut nécessiter des ressources informatiques importantes et des heures, voire des jours, de calcul.\n\n## La phase de prédiction (ou déploiement)\nUne fois le modèle entraîné, il est testé sur un *jeu de validation* pour évaluer sa robustesse (capacité à généraliser à des données inconnues). Si ses performances sont satisfaisantes, il peut être déployé pour traiter de nouvelles données.\n- Un modèle entraîné sur des emails étiquetés \"spam\" ou \"non-spam\" filtrera automatiquement les futurs messages.\n- Un système de reconnaissance vocale, formé à partir d’enregistrements de phrases, transcrira des conversations en temps réel.\n\n## Les paradigmes d’apprentissage : adapter la méthode à la tâche\nLe choix de la méthode dépend de la nature des données disponibles :\n- **Apprentissage supervisé** : les données sont *étiquetées* (la réponse correcte est connue). Le système apprend à associer des entrées à des sorties précises, comme dans la détection de spam ou la traduction automatique.\n- **Apprentissage non supervisé** : les données ne sont pas étiquetées. Le système doit découvrir des structures cachées, par exemple regrouper des clients selon leurs habitudes d’achat ou réduire la dimensionnalité des données (passer de milliers de variables à quelques indicateurs synthétiques).\n- **Apprentissage par renforcement** : le système apprend en interagissant avec son environnement et en recevant des *récompenses* ou des *sanctions* pour ses actions.\n\nChaque paradigme repose sur des algorithmes spécifiques, mais tous partagent un même objectif : **extraire des connaissances utiles à partir de données pour améliorer les décisions ou les actions automatiques**.\n\n## Données et résultats scientifiques\n\nL’apprentissage automatique repose sur l’exploitation d’un jeu de données pour ajuster les paramètres d’un modèle mathématique. Les résultats obtenus sont généralement évalués à l’aide de mesures d’erreur statistique moyenne, qui quantifient l’écart entre les prédictions du modèle et les valeurs réelles.  \n\nDans la phase d’apprentissage, les chercheurs résolvent un problème d’optimisation ; les algorithmes les plus couramment cités sont la descente de gradient et la descente de gradient stochastique. Pour les réseaux de neurones artificiels, l’entraînement utilise la rétropropagation du gradient, qui estime l’influence de chaque paramètre sur l’erreur globale et ajuste les poids en conséquence.  \n\nLes performances varient selon le type de tâche : régression, classification, partitionnement ou réduction de dimensionnalité. Les études montrent que, lorsqu’un modèle est bien adapté à la complexité des données, l’erreur statistique moyenne peut être réduite de façon significative par rapport à des approches non‑apprenantes. Les données chiffrées détaillées (taux d’erreur, courbes d’apprentissage, etc.) sont disponibles dans les publications scientifiques citées dans les sources.  \n\n## Ce que les scientifiques savent\n\n- **Principe fondamental** : l’apprentissage automatique permet à un système informatique d’améliorer ses performances sur une tâche donnée en s’appuyant sur l’analyse de données empiriques passées.  \n- **Phases distinctes** : une première phase d’entraînement, où le modèle est estimé à partir d’un jeu de données d’entraînement, suivie d’une phase d’inférence, où le modèle entraîné effectue des prédictions sur de nouvelles données.  \n- **Classification des méthodes** : les approches se distinguent selon le paradigme d’apprentissage (supervisé, non‑supervisé, par renforcement) et le type de problème visé (régression, classification, etc.).  \n- **Importance du choix du modèle** : un compromis existe entre simplicité (moins de paramètres, entraînement plus facile) et expressivité (plus de paramètres, capacité à capturer des relations complexes).  \n- **Algorithmes d’optimisation** : la plupart des méthodes d’apprentissage sont formulées comme des problèmes d’optimisation, résolus par des algorithmes tels que la descente de gradient ou ses variantes stochastiques.  \n\n## Ce qui reste incertain\n\n- **Généralisation** : la capacité d’un modèle entraîné à bien performer sur des données jamais vues reste un sujet de recherche actif, notamment lorsqu’il s’agit de données très différentes de celles du jeu d’entraînement.  \n- **Choix optimal du modèle** : il n’existe pas de règle universelle permettant de déterminer a priori le niveau de complexité adéquat pour un problème donné ; les pratiques reposent souvent sur des essais empiriques.  \n- **Apprentissage incrémental** : bien que les méthodes puissent continuer à apprendre en production, les conditions sous lesquelles l’apprentissage continu améliore réellement les performances sans introduire de dérives restent à préciser.  \n\n## Limites et controverses éventuelles\n\n- **Biais des données** : si le jeu de données d’entraînement comporte des biais (par exemple, une représentation inégale de certaines catégories), le modèle reproduira ces biais dans ses prédictions.  \n- **Coût computationnel** : les modèles très complexes, notamment les réseaux de neurones profonds, exigent des ressources de calcul importantes, ce qui peut limiter leur déploiement dans des environnements contraints.  \n- **Interprétabilité** : les modèles les plus performants sont souvent des « boîtes noires » dont le fonctionnement interne est difficile à interpréter, ce qui soulève des questions d’explicabilité, notamment dans des domaines sensibles.  \n- **Débat sur la supervision** : la frontière entre apprentissage supervisé et non‑supervisé peut être floue dans certaines applications hybrides, et la communauté discute des meilleures pratiques pour exploiter des données partiellement étiquetées.  \n\n## Conclusion\n\nL’apprentissage automatique constitue aujourd’hui un pilier de l’intelligence artificielle, fondé sur des principes mathématiques et statistiques permettant aux ordinateurs d’ajuster leurs comportements à partir de données. Les recherches ont établi des bases solides : la distinction entre phases d’entraînement et d’inférence, la classification des méthodes selon le paradigme d’apprentissage, et l’importance du compromis entre simplicité et complexité du modèle.  \n\nNéanmoins, plusieurs aspects restent à approfondir, notamment la capacité de généralisation, la gestion des biais de données, le coût computationnel et l’interprétabilité des modèles. Les avancées futures devront concilier performance, robustesse et transparence pour que l’apprentissage automatique continue de s’intégrer de façon fiable dans les multiples domaines d’application.\n\n## Sources\n- Wikipédia (fr) — Apprentissage automatique — https://fr.wikipedia.org/wiki/Apprentissage_automatique\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 4,
-      "nb_mots": 1545,
-      "sujet_id": "apprentissage-automatique",
+      "titre": "Le cerveau humain : structure, complexité et évolution",
+      "contenu_markdown": "Le cerveau humain est un organe fascinant, à la fois héritier de l’évolution des mammifères et porteur d’une complexité unique. Bien que sa masse (environ 1,5 kg en moyenne) soit inférieure à celle de certains grands animaux comme la baleine bleue (6,92 kg), sa taille relative par rapport au corps en fait le cerveau le plus développé du règne animal. Ce qui distingue particulièrement le cerveau humain, c’est son **coefficient d’encéphalisation**, sept fois supérieur à la moyenne des mammifères. Cette particularité s’explique notamment par le développement exceptionnel du **cortex cérébral**, une couche externe plissée qui abrite la majorité des fonctions supérieures.\n\n## Pourquoi le cerveau humain est-il si important ?\n\nLe cerveau humain est bien plus qu’un simple organe de contrôle : c’est le siège de la conscience, de la pensée, des émotions et des capacités cognitives qui définissent l’espèce humaine. Contrairement à d’autres organes, il ne fonctionne pas de manière homogène, mais comme un réseau de **territoires spécialisés**, chacun jouant un rôle précis dans des processus aussi variés que la perception sensorielle, la mémoire, le langage ou la prise de décision.\n\nSon importance réside aussi dans sa vulnérabilité. Protégé par le crâne, la **barrière hémato-encéphalique** (une membrane sélective qui régule les échanges entre le sang et le cerveau) et le **liquide cérébrospinal** (un fluide amortisseur), il reste exposé à de nombreuses pathologies. Les traumatismes crâniens, les maladies neurodégénératives (comme Alzheimer) ou les troubles psychiques (comme la schizophrénie) en sont des exemples fréquents. Ces affections soulignent à quel point la compréhension de son fonctionnement est cruciale pour la médecine et les sciences cognitives.\n\n## Explication du phénomène : un organe aux multiples spécialisations\n\nLe cerveau humain se compose de plusieurs régions aux fonctions distinctes, mais interdépendantes. Parmi les plus marquantes, on trouve :\n- **Les lobes frontaux** (représentant plus de 30 % de la surface cérébrale), impliqués dans la **planification**, le **langage** et les **mouvements volontaires**. Leur développement accru chez l’humain explique en partie nos capacités de raisonnement abstrait et de prise de décision.\n- **Le cortex sensoriel**, qui occupe près de la moitié du cortex, est principalement dédié à l’**analyse des informations sensorielles**, avec une place dominante accordée à la **vision**.\n- **D’autres zones**, comme le cervelet (lié à la coordination motrice) ou l’hippocampe (essentiel à la mémoire), jouent des rôles tout aussi critiques.\n\nCette organisation en \"cartographie fonctionnelle\" montre que le cerveau n’est pas un simple agrégat de cellules, mais un système **modulaire et hiérarchisé**, où chaque région communique avec les autres via des réseaux de **neurones** (cellules nerveuses) et de **connexions synaptiques**.\n\n## Fonctionnement et mécanismes : comment le cerveau \"calcule\"\n\nLe cerveau fonctionne grâce à une activité électrique et chimique constante. Les **neurones**, unités de base du système nerveux, transmettent des signaux sous forme d’**impulsions électriques** (potentiels d’action) et de **molécules messagères** (neurotransmetteurs). Ces échanges permettent la coordination des fonctions cognitives, motrices et sensorielles.\n\nPlusieurs mécanismes clés illustrent son fonctionnement :\n1. **La plasticité cérébrale** : le cerveau a la capacité de se **reconfigurer** en fonction des expériences, en renforçant ou affaiblissant les connexions entre neurones. Ce phénomène est à la base de l’apprentissage et de la récupération après une lésion.\n2. **La spécialisation hémisphérique** : bien que les deux hémisphères (droit et gauche) collaborent, certains processus sont plus marqués d’un côté que de l’autre. Par exemple, le langage est souvent traité dans l’hémisphère gauche, tandis que les tâches spatiales peuvent impliquer davantage l’hémisphère droit.\n3. **L’intégration multisensorielle** : le cerveau fusionne en temps réel les informations venues des différents sens (vue, ouïe, toucher) pour former une perception cohérente du monde. Par exemple, reconnaître un visage repose sur la combinaison de signaux visuels, auditifs (si la personne parle) et même olfactifs (si elle porte un parfum).\n\nCes mécanismes, étudiés depuis l’Antiquité, ont été progressivement élucidés grâce à des avancées méthodologiques, comme l’observation des lésions cérébrales chez des patients (méthode utilisée dès le XVIIIe siècle par des chercheurs comme **Paul Broca**) ou l’imagerie cérébrale moderne. Cependant, de nombreuses questions restent ouvertes sur la manière dont ces processus s’articulent pour donner naissance à la conscience ou à la pensée abstraite.\n\n## Données et résultats scientifiques\n\n- Le cerveau humain pèse en moyenne **environ 1,5 kg**, alors que le plus lourd parmi les mammifères, celui de la baleine bleue, atteint **6,92 kg**.  \n- Le **coefficient d’encéphalisation** (rapport entre le volume cérébral et la taille du corps) de l’homme est le plus élevé chez les mammifères et **sept fois supérieur** à la moyenne de ce groupe.  \n- Le **cortex cérébral** représente la majeure partie du volume cérébral humain. Les **lobes frontaux** occupent **plus de 30 % de la surface corticale** et sont associés à la planification, au langage et au mouvement volontaire.  \n- **Près de la moitié du cortex** est dédié à l’analyse sensorielle, la vision étant la modalité dominante.  \n\nCes chiffres proviennent d’études comparatives de la morphologie cérébrale chez les mammifères et d’observations anatomiques humaines.\n\n## Ce que les scientifiques savent\n\n- **Structure générale** : Le cerveau humain partage la même organisation de base que les autres mammifères (cortex, sous-cortex, cervelet, tronc cérébral).  \n- **Spécialisation du cortex** : Le développement du cortex, notamment des lobes frontaux, est caractéristique de l’espèce humaine et sous-tend des fonctions cognitives avancées.  \n- **Barrières protectrices** : Le cerveau est isolé du sang par la **barrière hémato‑encéphalique**, est enfermé dans le crâne et baigne dans le liquide cérébrospinal, ce qui limite l’accès de substances étrangères.  \n- **Vulnérabilités** : Malgré ces protections, le cerveau reste sujet aux traumatismes crâniens, aux maladies neurotoxiques, neurologiques et neurodégénératives. Certaines pathologies psychiatriques, comme la schizophrénie, sont associées à des dysfonctionnements cérébraux, bien que les mécanismes précis restent mal compris.  \n\n## Ce qui reste incertain\n\n- **Origine des troubles psychiques** : La relation causale entre les altérations cérébrales et des troubles tels que la schizophrénie n’est pas encore clairement établie ; les études suggèrent des contributions multiples (génétiques, environnementales, neurodéveloppementales).  \n- **Fonctions exactes de certaines zones** : Bien que le rôle général des lobes frontaux soit identifié, la répartition fine des fonctions (ex. prise de décision, contrôle émotionnel) fait encore l’objet de recherches.  \n- **Évolution du volume cérébral** : Les facteurs précis qui ont conduit à l’augmentation disproportionnée du cortex humain par rapport aux autres primates restent débattus (pression sélective, changements socioculturels, alimentation).  \n\n## Limites et controverses éventuelles\n\n- Chaque technique a ses limites de résolution spatiale ou temporelle, ce qui peut biaiser l’interprétation des fonctions cérébrales.  \n- **Interprétation des corrélations anatomoclinique** : Les liens entre lésions observées et déficits fonctionnels sont parfois complexes ; des zones peuvent être compensées par la plasticité cérébrale, rendant difficile l’attribution d’une fonction unique à une région précise.  \n- **Débats historiques** : Bien que la communauté scientifique moderne accepte le cerveau comme siège de la cognition, des vestiges de conceptions anciennes (ex. le cœur comme centre des émotions) persistent dans le langage populaire, ce qui peut entraîner des malentendus sur la localisation des fonctions affectives.  \n\n## Conclusion\n\nLe cerveau humain, bien que partageant la même architecture de base que les autres mammifères, se distingue par son volume relatif très élevé, son cortex particulièrement développé et la proportion importante de lobes frontaux. Ces caractéristiques sont à l’origine de nos capacités cognitives avancées, mais le cerveau demeure vulnérable aux traumatismes et aux maladies. Les connaissances actuelles reposent sur des observations anatomiques et des techniques d’imagerie, qui ont permis de cartographier de nombreuses fonctions cérébrales. Néanmoins, des incertitudes subsistent quant aux mécanismes précis de certaines pathologies psychiatriques, à la fine répartition fonctionnelle du cortex et aux facteurs évolutifs ayant conduit à l’expansion cérébrale humaine. Les recherches futures, notamment grâce à des méthodes d’imagerie de plus haute résolution et à des études longitudinales, sont essentielles pour approfondir notre compréhension du cerveau et de ses limites.\n\n## Sources\n- Wikipédia (fr) — Cerveau humain — https://fr.wikipedia.org/wiki/Cerveau_humain\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "phrases_retirees_garde_fou": 1,
+      "nb_mots": 1322,
+      "sujet_id": "cerveau",
       "origine": "encyclopedie",
       "matiere_source": "suffisante",
       "textes_sources_audit": [
         {
           "source": "Wikipédia (fr)",
-          "titre": "Apprentissage automatique",
-          "resume": "L'apprentissage automatique (en anglais : machine learning (ML), litt. « apprentissage machine »), apprentissage artificiel ou apprentissage statistique est un champ d'étude de l'intelligence artificielle qui se fonde sur des approches mathématiques et statistiques pour donner aux ordinateurs la capacité d'« apprendre » à partir de données, c'est-à-dire d'améliorer leurs performances à résoudre des tâches sans être explicitement programmés pour chacune. Plus largement, il concerne la conception, l'analyse, l'optimisation, le développement et l'implémentation de telles méthodes. On parle d'apprentissage statistique car l'apprentissage consiste à créer un modèle dont l'erreur statistique moyenne est la plus faible possible.\nL'apprentissage automatique comporte généralement deux phases. La première, dite phase d'apprentissage ou d'entraînement, consiste à estimer un modèle à partir d'un jeu de données d'entraînement. Cette étape est souvent formulée comme un problème d'optimisation.\nLa seconde phase consiste à utiliser le modèle entraîné afin d'effectuer des prédictions sur de nouvelles données.\nLes méthodes d'apprentissage incrémental peuvent continuer à apprendre une fois en production.\nPlusieurs critères permettent de classifier les méthodes existantes.\nLe paradigme d'apprentissage (supervisé, non-supervisé, par renforcement…) est déterminé par la nature des données, et notamment la disponibilité ou non de données étiquetées, c'est-à-dire pour lesquelles la réponse au problème est connue.\nPar ailleurs, chaque méthode cherche à résoudre un problème d'apprentissage précis : on distingue les problèmes de régression, de classification, de partitionnement, et de réduction de dimensionnalité.\nEnfin, pour une tâche identifiée, une méthode d'apprentissage est caractérisée par le choix d'un modèle ainsi que d'algorithmes permettant d'entraîner ce modèle.\nL'apprentissage automatique peut être appliqué à divers types de données, tels des graphes, des arbres, des courbes, ou plus simplement des vecteurs de caractéristiques, qui peuvent être des variables qualitatives ou quantitatives continues ou discrètes.\nSi le modèle apprend de manière incrémentale, en fonction d'une récompense reçue par le programme pour chacune des actions entreprises, on parle d'apprentissage par renforcement.\n\nPrincipes\nL'apprentissage automatique permet à un système piloté ou assisté par ordinateur d'adapter ses réponses ou comportements aux situations rencontrées, en se fondant sur l'analyse de données empiriques passées issues de bases de données, de capteurs, ou du web.\n\nDonnées et paradigme d'apprentissage\nLe point commun à toutes les méthodes d'apprentissage automatique est d'exploiter de l'information contenue dans un jeu de données. Ces données peuvent toutefois être de nature très différentes : des données numériques, des séries temporelles, un corpus de textes, une collection d'images, de signaux audio ou vidéo, de graphes, etc.\nLa nature et la richesse des données disponibles définissent le paradigme d'apprentissage, c'est-à-dire la manière dont les données guident le processus d'apprentissage. Par exemple, si l'on cherche à apprendre un détecteur de spam à partir d'une collection d'emails ayant été manuellement annotés comme désirables ou indésirables, on parle d'apprentissage supervisé : les données contiennent de l'information issue d'une supervision humaine, qui permet d'expliquer ce que l'on cherche à prédire.\n\nModèle d'apprentissage\nUn système d'apprentissage repose sur le choix d'un modèle, c'est-à-dire d'un objet mathématique, décrit le plus souvent par des paramètres, permettant de capturer et d'expliquer certaines structures ou relations dans les données étudiées. Les paramètres du modèle sont ajustés à partir des données d'entraînement afin d'en décrire au mieux la structure.\nLe choix du modèle est sujet à un compromis : un modèle simple contenant peu de paramètres est plus facile à entraîner, mais peut se révéler insuffisant si les données à modéliser sont complexes (par exemple fortement non linéaires) ; à l'inverse, un modèle complexe contenant de nombreux paramètres sera typiquement plus expressif et performant, mais il sera beaucoup plus difficile et coûteux d'en ajuster les paramètres.\n\nL'entraînement du modèle : un problème d'optimisation\n\nLa phase d'apprentissage consiste à rechercher la valeur des paramètres du modèle permettant d'expliquer au mieux les données observées. Elle est souvent formulée comme un problème d'optimisation, qui peut être convexe ou non convexe selon la complexité du modèle, et dont la résolution est typiquement effectuée en utilisant des algorithmes comme la descente de gradient ou descente de gradient stochastique.\nL'entraînement de réseaux de neurones artificiels\nest par exemple un problème non convexe, et est classiquement résolu en utilisant la méthode de rétropropagation du gradient. Cette technique consiste à estimer itérativement, pour chaque couche du modèle et chaque paramètre de chaque couche, dans quelle mesure il a contribué à une bonne réponse ou à une erreur du modèle, et à l'ajuster en conséquence.\n\nHistorique"
+          "titre": "Cerveau humain",
+          "resume": "Le cerveau humain a la même structure générale que le cerveau des autres mammifères, mais il est celui dont la taille relative par rapport au reste du corps est devenue la plus grande au cours de l'évolution. Le cerveau humain est la structure vivante la plus complexe que nous connaissons. Cet organe n'est pas homogène et sa complexité est représentée par la juxtaposition de différents territoires dont les fonctions sont spécifiées\nSi la baleine bleue a le cerveau le plus lourd avec 6,92 kilogrammes contre environ 1,5 kg pour celui de l'homme, le coefficient d'encéphalisation humain est le plus élevé et est sept fois supérieur à celui de la moyenne des mammifères. L'augmentation du volume cérébral humain vient en grande partie du développement du cortex cérébral qui est bien distinct de celui des autres Primates, en particulier les lobes frontaux qui représentent plus de 30 % de la surface cérébrale et interviennent essentiellement dans la planification, le langage et le mouvement volontaire. Près de la moitié du cortex cérébral est consacré à l'analyse sensorielle, principalement la vision.\nBien qu'il soit protégé par la barrière hémato-encéphalique et les os épais du crâne et qu'il baigne dans le liquide cérébrospinal, le cerveau humain reste soumis à des blessures et maladies dont les plus fréquentes sont le traumatisme crânien, les maladies neurotoxiques, neurologiques et neurodégénératives. Un certain nombre de troubles psychiques, comme la schizophrénie sont considérés comme associés à des dysfonctionnements du cerveau, bien que la cause de ces troubles soit mal comprise.\n\nHistoire de la connaissance du cerveau humain\n\nHistoriquement, les avis se sont souvent opposés pour savoir qui du cerveau ou du cœur était le siège de l'âme. Dans un sens, il était impossible de nier que la conscience semble comme localisée dans la tête, qu'un coup à la tête provoque bien plus facilement l'inconscience qu'un coup sur le torse, et que secouer la tête donne des vertiges.\nDans un autre sens, le cerveau soumis à un examen superficiel semble inerte, tandis que le cœur bat constamment. L'arrêt des battements cardiaques provoque la mort, tandis que les émotions induisent des changements de la fréquence cardiaque et que le chagrin produit souvent une sensation de douleur au niveau du cœur (« cœur brisé »).\nPour Aristote, le siège de l'âme était le cœur. Le cerveau, organe de refroidissement, servait simplement à assurer la circulation du sang (théorie philosophique et médicale du cardiocentrisme). Démocrite divise l'âme en trois parties : l'intellect dans la tête, l'émotion dans le cœur, le désir autour du foie.\nHippocrate était sûr que l'âme se trouvait dans le cerveau (théorie philosophique et médicale du cérébrocentrisme ou céphalocentrisme).\nPour Hérophile, le cerveau était le centre de l’intelligence.\n\nGalien a aussi défendu l'importance du cerveau, et élaboré des théories assez avancées sur sa manière de fonctionner. Même après la reconnaissance de la primauté du cerveau par la société savante, l'idée du cœur comme siège de l'intelligence a continué de survivre dans les idiomes populaires. Galien a entrepris un long travail pour décrire les relations anatomiques entre le cerveau, les nerfs, et les muscles, démontrant que tous les muscles du corps sont connectés au cerveau par un réseau de nerfs. Il postulait que les nerfs activent les muscles mécaniquement, en transportant une substance mystérieuse qu'il appelle le pneuma psychique (ou « esprit animal »). Ses idées connaissent une relative renommée pendant le Moyen Âge, mais ne progressent pas jusqu'à la Renaissance.\nÀ la Renaissance, des études anatomiques détaillées résument et combinent les idées de Galien avec celles de Descartes et ses successeurs. Comme Galien, Descartes pensait le système nerveux en termes hydrauliques. Il est convaincu que les plus hautes fonctions cognitives, le langage notamment, sont effectuées par une « chose pensante » non-physique (res cogitans), mais que la majorité des comportements humains et animaux peuvent s'expliquer mécaniquement. Le premier grand pas vers la médecine moderne provient des recherches de Luigi Galvani, qui découvre qu'une décharge d'électricité statique appliquée sur le nerf d'une grenouille morte provoque la contraction de sa jambe.\nChaque grande avancée dans la compréhension du cerveau a suivi plus ou moins directement le développement d'une nouvelle méthode d'analyse.\nAu XVIIe siècle, Thomas Willis, père des neurosciences modernes, prend le contrepied de la théorie dualiste de Descartes, privilégiant l'approche matérialiste grâce à sa description du fonctionnement des nerfs. Préoccupé par la recherche du lien entre cerveau et esprit, Willis étend les concepts proposés par Galien, selon lesquels le cerveau était l'organe responsable de l'excrétion des « esprits animaux » (théorie ventriculaire des cerveaux), et situe la pensée dans le cortex cérébral.\nAu XVIIIe siècle, Vincenzo Malacarne, fondateur de l'anatomie topographique et de la neuropsychologie, pose les principes de l'existence de signes cliniques de ses patients reliés à l’observation post-mortem de lésions de leur cerveau. Paul Broca démontre cette corrélation anatomoclinique.\nAu XIXe siècle, Franz Joseph Gall développe grâce à des techniques organologiques, une théorie localisationiste selon laquelle les fonctions cognitives sont au niveau des circonvolutions du cortex cérébral. Les chirurgiens Charles Scott Sherrington et C.S. Roy observent le cerveau en salle d'opération et remarquent qu'une zone du cortex rougit lorsque le patient bouge une partie précise de son corps, montrant la consommation d'oxygène cérébrale.\nJusqu'au début du XXe siècle, les principales avancées ont découlé de la découverte de nouveaux colorants histologiques. Sans coloration, le tissu cérébral apparait au microscope comme un impénétrable enchevêtrement de fibres protoplasmiques dans lequel il était impossible de déterminer une quelconque structure."
         }
       ]
     },
     "citation": {
-      "texte": "Je pense, donc je suis.",
-      "auteur": "René Descartes",
-      "source": "Discours de la méthode (4e partie)",
-      "annee": 1637
+      "texte": "L'homme est condamné à être libre.",
+      "auteur": "Jean-Paul Sartre",
+      "source": "L'existentialisme est un humanisme",
+      "annee": 1946
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 15.2,
-          "temperature_max": 16.4,
-          "temperature_min": 8.7,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 7.8,
-          "vent_max_kmh": 9.3,
-          "rafales_max_kmh": 15.1,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "temperature_actuelle": 14.5,
+          "temperature_max": 15.0,
+          "temperature_min": 9.6,
+          "precipitation_mm": 5.7,
+          "probabilite_pluie_pct": 5,
+          "vent_kmh": 11.8,
+          "vent_max_kmh": 12.0,
+          "rafales_max_kmh": 22.7,
+          "weather_code": 3,
+          "description": "couvert",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 8.9,
-              "temperature_max": 13.9,
+              "temperature_min": 11.8,
+              "temperature_max": 13.6,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 10,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 14.8,
-              "temperature_max": 15.9,
+              "temperature_min": 13.5,
+              "temperature_max": 14.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "vent_max_kmh": 12,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Soir",
-              "temperature_min": 11.4,
-              "temperature_max": 14.1,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "temperature_min": 11.0,
+              "temperature_max": 13.1,
+              "probabilite_pluie_pct": 5,
+              "precipitation_mm": 5.7,
+              "vent_max_kmh": 11,
+              "weather_code": 63,
+              "description": "pluie"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 15.4,
-          "temperature_max": 15.9,
-          "temperature_min": 10.7,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 8.3,
-          "vent_max_kmh": 10.8,
-          "rafales_max_kmh": 21.2,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "temperature_actuelle": 14.3,
+          "temperature_max": 15.0,
+          "temperature_min": 11.1,
+          "precipitation_mm": 4.6,
+          "probabilite_pluie_pct": 3,
+          "vent_kmh": 10.2,
+          "vent_max_kmh": 11.5,
+          "rafales_max_kmh": 19.1,
+          "weather_code": 3,
+          "description": "couvert",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 10.7,
-              "temperature_max": 14.5,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 11,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 15.0,
-              "temperature_max": 15.7,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Soir",
-              "temperature_min": 11.7,
-              "temperature_max": 14.2,
+              "temperature_min": 11.8,
+              "temperature_max": 13.6,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 10,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 13.5,
+              "temperature_max": 14.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 12,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 11.6,
+              "temperature_max": 13.0,
+              "probabilite_pluie_pct": 3,
+              "precipitation_mm": 4.6,
+              "vent_max_kmh": 8,
+              "weather_code": 63,
+              "description": "pluie"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 12.4,
-          "temperature_max": 14.0,
-          "temperature_min": 6.8,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 6.1,
-          "vent_max_kmh": 10.7,
-          "rafales_max_kmh": 19.4,
-          "weather_code": 1,
-          "description": "plutôt dégagé",
+          "temperature_actuelle": 12.3,
+          "temperature_max": 13.1,
+          "temperature_min": 7.1,
+          "precipitation_mm": 0.5,
+          "probabilite_pluie_pct": 3,
+          "vent_kmh": 8.1,
+          "vent_max_kmh": 8.2,
+          "rafales_max_kmh": 14.0,
+          "weather_code": 3,
+          "description": "couvert",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.0,
+              "temperature_min": 7.6,
               "temperature_max": 11.8,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "vent_max_kmh": 7,
+              "weather_code": 2,
+              "description": "partiellement nuageux"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 11.6,
-              "temperature_max": 14.0,
+              "temperature_min": 11.0,
+              "temperature_max": 13.1,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 11,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "vent_max_kmh": 8,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Soir",
-              "temperature_min": 7.4,
-              "temperature_max": 10.2,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "temperature_min": 8.9,
+              "temperature_max": 10.0,
+              "probabilite_pluie_pct": 3,
+              "precipitation_mm": 0.5,
+              "vent_max_kmh": 6,
+              "weather_code": 3,
+              "description": "couvert"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Grasse",
-          "temperature_actuelle": 11.3,
+          "temperature_actuelle": 11.5,
           "temperature_max": 12.9,
-          "temperature_min": 6.3,
-          "precipitation_mm": 0.0,
-          "probabilite_pluie_pct": 0,
-          "vent_kmh": 5.2,
-          "vent_max_kmh": 9.7,
-          "rafales_max_kmh": 18.7,
-          "weather_code": 1,
-          "description": "plutôt dégagé",
+          "temperature_min": 7.1,
+          "precipitation_mm": 0.5,
+          "probabilite_pluie_pct": 3,
+          "vent_kmh": 7.2,
+          "vent_max_kmh": 8.3,
+          "rafales_max_kmh": 15.1,
+          "weather_code": 2,
+          "description": "partiellement nuageux",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 6.6,
-              "temperature_max": 11.9,
+              "temperature_min": 7.7,
+              "temperature_max": 12.0,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 8,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "weather_code": 2,
+              "description": "partiellement nuageux"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 10.4,
+              "temperature_min": 10.1,
               "temperature_max": 12.9,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 10,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "vent_max_kmh": 7,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Soir",
-              "temperature_min": 7.4,
-              "temperature_max": 8.8,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 9,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "temperature_min": 8.9,
+              "temperature_max": 9.4,
+              "probabilite_pluie_pct": 3,
+              "precipitation_mm": 0.5,
+              "vent_max_kmh": 8,
+              "weather_code": 3,
+              "description": "couvert"
             }
           ],
           "alertes": []
         }
       ],
-      "temperature_max_zone": 16.4,
-      "temperature_min_zone": 6.3,
-      "probabilite_pluie_max_pct": 0,
-      "vent_max_kmh": 10.8,
-      "description_dominante": "ciel dégagé",
+      "temperature_max_zone": 15.0,
+      "temperature_min_zone": 7.1,
+      "probabilite_pluie_max_pct": 5,
+      "vent_max_kmh": 12.0,
+      "description_dominante": "couvert",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 6.6,
-          "temperature_max": 14.5,
-          "probabilite_pluie_pct": 0,
-          "precipitation_mm": 0.0,
-          "vent_max_kmh": 11,
-          "weather_code": 0,
-          "description": "ciel dégagé"
-        },
-        {
-          "label": "Après-midi",
-          "temperature_min": 10.4,
-          "temperature_max": 15.9,
-          "probabilite_pluie_pct": 0,
-          "precipitation_mm": 0.0,
-          "vent_max_kmh": 11,
-          "weather_code": 0,
-          "description": "ciel dégagé"
-        },
-        {
-          "label": "Soir",
-          "temperature_min": 7.4,
-          "temperature_max": 14.2,
+          "temperature_min": 7.6,
+          "temperature_max": 13.6,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
           "vent_max_kmh": 10,
-          "weather_code": 0,
-          "description": "ciel dégagé"
+          "weather_code": 3,
+          "description": "couvert"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 10.1,
+          "temperature_max": 14.9,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 12,
+          "weather_code": 3,
+          "description": "couvert"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 8.9,
+          "temperature_max": 13.1,
+          "probabilite_pluie_pct": 5,
+          "precipitation_mm": 5.7,
+          "vent_max_kmh": 11,
+          "weather_code": 63,
+          "description": "pluie"
         }
       ],
       "alertes": [],
-      "resume": "Ciel dégagé toute la journée, de 6° à 16°."
+      "resume": "Couvert le matin, couvert l'après-midi, pluie le soir, de 7° à 15°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "A Christmas Carol",
+      "oeuvre": "A Tale of Two Cities",
       "auteur": "Charles Dickens",
-      "annee": 1843,
+      "annee": 1859,
       "segments": [
         {
-          "t": "Marley was dead: to begin with",
-          "g": "pour commencer"
+          "t": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness",
+          "g": "la sottise"
         },
         {
-          "t": ". There is no doubt whatever about that. The register of his burial",
-          "g": "l'enterrement"
+          "t": ", it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct",
+          "g": "tout droit"
         },
         {
-          "t": " was signed by the clergyman",
-          "g": "le pasteur"
+          "t": " to Heaven, we were all going direct the other way – in short",
+          "g": "bref"
         },
         {
-          "t": ", the clerk, the undertaker",
-          "g": "le croque-mort"
+          "t": ", the period was so far like",
+          "g": "si semblable à"
         },
         {
-          "t": ", and the chief mourner",
-          "g": "le principal parent en deuil"
+          "t": " the present period, that some of its noisiest",
+          "g": "les plus bruyants"
         },
         {
-          "t": ". Scrooge signed it: and Scrooge's name was good upon 'Change",
-          "g": "la Bourse"
+          "t": " authorities insisted on",
+          "g": "exigeaient que"
         },
         {
-          "t": ", for anything he chose to put his hand to",
-          "g": "apposer sa signature à"
+          "t": " its being received",
+          "g": "accueillie, admise"
         },
         {
-          "t": ". Old Marley was as dead as a door-nail",
-          "g": "bel et bien mort"
+          "t": ", for good or for evil",
+          "g": "pour le meilleur ou pour le pire"
         },
         {
-          "t": ". Mind! I don't mean to say that I know, of my own knowledge, what there is particularly dead about a door-nail. I might have been inclined, myself, to regard a coffin-nail as the deadest piece of ironmongery",
-          "g": "la quincaillerie"
-        },
-        {
-          "t": " in the trade. But the wisdom of our ancestors is in the simile",
-          "g": "la comparaison"
-        },
-        {
-          "t": "; and my unhallowed",
-          "g": "profanes"
-        },
-        {
-          "t": " hands shall not disturb it, or the Country's done for",
-          "g": "fichu"
-        },
-        {
-          "t": ".",
+          "t": ", in the superlative degree of comparison only.",
           "g": null
         }
       ],
-      "texte_glose": "Marley was dead: to begin with (= pour commencer). There is no doubt whatever about that. The register of his burial (= l'enterrement) was signed by the clergyman (= le pasteur), the clerk, the undertaker (= le croque-mort), and the chief mourner (= le principal parent en deuil). Scrooge signed it: and Scrooge's name was good upon 'Change (= la Bourse), for anything he chose to put his hand to (= apposer sa signature à). Old Marley was as dead as a door-nail (= bel et bien mort). Mind! I don't mean to say that I know, of my own knowledge, what there is particularly dead about a door-nail. I might have been inclined, myself, to regard a coffin-nail as the deadest piece of ironmongery (= la quincaillerie) in the trade. But the wisdom of our ancestors is in the simile (= la comparaison); and my unhallowed (= profanes) hands shall not disturb it, or the Country's done for (= fichu)."
+      "texte_glose": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness (= la sottise), it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct (= tout droit) to Heaven, we were all going direct the other way – in short (= bref), the period was so far like (= si semblable à) the present period, that some of its noisiest (= les plus bruyants) authorities insisted on (= exigeaient que) its being received (= accueillie, admise), for good or for evil (= pour le meilleur ou pour le pire), in the superlative degree of comparison only."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Le plan Vigipirate maintenu à son niveau intermédiaire \"vigilance renforcée\" jusqu'à la présidentielle."
+      "resume_1_phrase": "À la une : Nouvel An : Les conducteurs prévoient de boire davantage d’alcool qu’en 2025 ; Guerre en Ukraine : un premier échange de 350 prisonniers de guerre russes et ukrainiens a eu lieu en Biélorussie."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -544,9 +529,9 @@
       },
       "marches": {
         "genere_par_llm": true,
-        "provider": "mistral",
+        "provider": "groq",
         "erreur": null,
-        "essais_echoues": 2
+        "essais_echoues": 1
       },
       "science_a": {
         "genere_par_llm": true,
@@ -583,5 +568,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-29T16:37:57.659294+01:00"
+  "debut_run": "2026-12-30T15:53:45.572632+01:00"
 }
