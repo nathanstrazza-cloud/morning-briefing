@@ -1,6 +1,79 @@
 {
   "entries": [
     {
+      "derniere_execution": "2026-12-31T16:08:07.275750+01:00",
+      "date_visee": "2026-12-31",
+      "succes": true,
+      "erreur": null,
+      "synthese_llm": true,
+      "erreur_llm": null,
+      "llm_bloc": {
+        "genere_par_llm": true,
+        "provider": "groq+mistral",
+        "erreur": null
+      },
+      "llm_science": {
+        "genere_par_llm": true,
+        "provider": "groq+mistral",
+        "erreur": null
+      },
+      "llm_anglais": {
+        "genere_par_llm": false,
+        "provider": null,
+        "erreur": null
+      },
+      "sources_rss_en_erreur": [
+        {
+          "source": "L'Équipe Hand",
+          "categorie": "sport",
+          "statut": "vide",
+          "detail": null
+        },
+        {
+          "source": "L'Équipe Volley",
+          "categorie": "sport",
+          "statut": "vide",
+          "detail": null
+        },
+        {
+          "source": "ESPN NBA News",
+          "categorie": "sport",
+          "statut": "vide",
+          "detail": null
+        },
+        {
+          "source": "ESPN Top Headlines",
+          "categorie": "sport",
+          "statut": "vide",
+          "detail": null
+        }
+      ],
+      "sources_marches_en_erreur": [
+        {
+          "source": "Pétrole (Brent)",
+          "symbol": "BZ=F",
+          "detail": "champs manquants/insuffisants (cours=88.99, marketState=None)"
+        },
+        {
+          "source": "Or",
+          "symbol": "GC=F",
+          "detail": "champs manquants/insuffisants (cours=3583.6, marketState=None)"
+        }
+      ],
+      "funnel_actualite": {
+        "france": {
+          "bruts": 94,
+          "evenements_uniques": 79,
+          "retenus_apres_seuil": 31
+        },
+        "monde": {
+          "bruts": 96,
+          "evenements_uniques": 79,
+          "retenus_apres_seuil": 38
+        }
+      }
+    },
+    {
       "derniere_execution": "2026-12-30T15:56:51.765481+01:00",
       "date_visee": "2026-12-30",
       "succes": true,
@@ -3053,68 +3126,6 @@
           "bruts": 77,
           "evenements_uniques": 67,
           "retenus_apres_seuil": 33
-        }
-      }
-    },
-    {
-      "derniere_execution": "2026-10-22T06:17:09.804214+02:00",
-      "date_visee": "2026-10-22",
-      "succes": true,
-      "erreur": null,
-      "synthese_llm": true,
-      "erreur_llm": null,
-      "llm_bloc": {
-        "genere_par_llm": true,
-        "provider": "groq+mistral+nvidia",
-        "erreur": null
-      },
-      "llm_science": {
-        "genere_par_llm": true,
-        "provider": "groq+mistral+nvidia",
-        "erreur": null
-      },
-      "llm_anglais": {
-        "genere_par_llm": false,
-        "provider": null,
-        "erreur": null
-      },
-      "sources_rss_en_erreur": [
-        {
-          "source": "L'Équipe Hand",
-          "categorie": "sport",
-          "statut": "vide",
-          "detail": null
-        },
-        {
-          "source": "L'Équipe Volley",
-          "categorie": "sport",
-          "statut": "vide",
-          "detail": null
-        },
-        {
-          "source": "ESPN NBA News",
-          "categorie": "sport",
-          "statut": "vide",
-          "detail": null
-        },
-        {
-          "source": "ESPN Top Headlines",
-          "categorie": "sport",
-          "statut": "vide",
-          "detail": null
-        }
-      ],
-      "sources_marches_en_erreur": [],
-      "funnel_actualite": {
-        "france": {
-          "bruts": 107,
-          "evenements_uniques": 85,
-          "retenus_apres_seuil": 37
-        },
-        "monde": {
-          "bruts": 89,
-          "evenements_uniques": 74,
-          "retenus_apres_seuil": 35
         }
       }
     }

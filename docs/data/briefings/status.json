@@ -1,6 +1,6 @@
 {
-  "derniere_execution": "2026-12-30T15:56:51.765481+01:00",
-  "date_visee": "2026-12-30",
+  "derniere_execution": "2026-12-31T16:08:07.275750+01:00",
+  "date_visee": "2026-12-31",
   "succes": true,
   "erreur": null,
   "synthese_llm": true,
@@ -48,21 +48,26 @@
   ],
   "sources_marches_en_erreur": [
     {
+      "source": "Pétrole (Brent)",
+      "symbol": "BZ=F",
+      "detail": "champs manquants/insuffisants (cours=88.99, marketState=None)"
+    },
+    {
       "source": "Or",
       "symbol": "GC=F",
-      "detail": "champs manquants/insuffisants (cours=3555.3, marketState=None)"
+      "detail": "champs manquants/insuffisants (cours=3583.6, marketState=None)"
     }
   ],
   "funnel_actualite": {
     "france": {
-      "bruts": 79,
-      "evenements_uniques": 64,
-      "retenus_apres_seuil": 20
+      "bruts": 94,
+      "evenements_uniques": 79,
+      "retenus_apres_seuil": 31
     },
     "monde": {
-      "bruts": 119,
-      "evenements_uniques": 100,
-      "retenus_apres_seuil": 43
+      "bruts": 96,
+      "evenements_uniques": 79,
+      "retenus_apres_seuil": 38
     }
   }
 }

@@ -1,34 +1,13 @@
 {
-  "date": "2026-12-30",
-  "derniere_mise_a_jour": "2026-12-30T15:56:51.765481+01:00",
+  "date": "2026-12-31",
+  "derniere_mise_a_jour": "2026-12-31T16:08:07.275750+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Nouvel An : Les conducteurs prévoient de boire davantage d’alcool qu’en 2025",
-          "resume": "Les résultats du baromètre annuel de la Prévention routière inquiètent les responsables de l’association.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Libération",
-            "20 Minutes"
-          ]
-        },
-        {
-          "titre": "Entre Cuba et l’Ukraine, La France insoumise accusée d’un «deux poids, deux mesures»",
-          "resume": "Le candidat insoumis à la présidentielle, Jean-Luc Mélenchon, très actif après les bombardements américains sur La Havane, lundi 28 décembre, s’expose aux critiques et aux comparaisons avec sa position sur l’invasion russe de l’Ukraine.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "Libération"
-          ]
-        },
-        {
-          "titre": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
-          "resume": "Marine Le Pen et David Lisnard – et, dans une moindre mesure, Jean-Luc Mélenchon – multiplient les propositions pour passer outre le texte de 1958 et contestent le travail des juges constitutionnels. Un combat qui signe une régression démocratique.",
-          "pourquoi_important": null,
+          "titre": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+          "resume": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements.",
+          "pourquoi_important": "L'absence de financement bancaire pourrait obliger la candidate à modifier le déroulement de sa campagne électorale.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
@@ -36,8 +15,8 @@
           ]
         },
         {
-          "titre": "Campagne présidentielle : face à l’extrême droite, les influenceurs à la rescousse des associations",
-          "resume": "Menacés de perdre leurs subventions, notamment par Marine Le Pen et David Lisnard ces dernières semaines, de nombreux collectifs organisent la riposte. Entre vidéos, formules choc et partenariats avec des créateurs de contenu, ils choisissent de se battre sur les réseaux, malgré les coûts.",
+          "titre": "Frappes américaines sur La Havane : le président cubain affirme que son pays ne compte pas «s’agenouiller devant l’empire»",
+          "resume": "Mercredi 30 décembre au soir, Miguel Díaz-Canel a réaffirmé sa résistance aux attaques américaines. La veille, Donald Trump disait pourtant mener des «discussions extrêmement bonnes» avec le régime.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -46,89 +25,120 @@
           ]
         },
         {
-          "titre": "Face à la \"vague de cyberattaques\" en France, Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l'Etat\"",
-          "resume": "Le premier ministre, Sébastien Lecornu, a demandé à l’Agence nationale de la sécurité des systèmes d’information de « renforcer ses capacités d’intervention auprès des ministères » et fixera, dès janvier, « à chaque ministre ses priorités en matière de cybersécurité ».",
-          "pourquoi_important": "Le gouvernement renforce la cybersécurité des systèmes de l'État pour répondre à une vague de cyberattaques et aux menaces liées à l'IA.",
+          "titre": "Une question de «crédibilité» : les procureurs poursuivent leur bataille pour une réforme de leur statut avant la présidentielle",
+          "resume": "Façon de sanctuariser une relative indépendance, les procureurs demandent l’inscription dans la Constitution de la réforme de leur statut. Ils restent pour l’heure sans nouvelles.",
+          "pourquoi_important": "La réforme du statut des procureurs pourrait renforcer leur indépendance institutionnelle avant l'élection présidentielle.",
           "consequences": null,
-          "statut": "fait_confirme",
+          "statut": "information_rapportee",
           "sources": [
-            "Le Monde",
-            "France Info"
-          ]
-        }
-      ],
-      "monde": [
-        {
-          "titre": "Guerre en Ukraine : un premier échange de 350 prisonniers de guerre russes et ukrainiens a eu lieu en Biélorussie",
-          "resume": "Trois cent cinquante prisonniers de guerre russes ont été rapatriés d’Ukraine et se trouvent en Biélorussie. La Russie et l’Ukraine doivent échanger chacune 700 prisonniers de guerre mercredi et jeudi.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "Le Monde",
-            "20 Minutes",
-            "Le Monde International"
+            "Libération"
           ]
         },
         {
-          "titre": "Après les frappes américaines sur Cuba, de nombreuses incertitudes sur les discussions entre Washington et La Havane",
-          "resume": "Les États-Unis assurent être en pourparlers avec des responsables cubains après les frappes sur La Havane, mais le régime cubain ne semble pas prêt à négocier.",
+          "titre": "Le site de Parcoursup indisponible, le cybercriminel derrière l'attaque contre le site de l'Assemblée nationale revendique un vol de données",
+          "resume": "Parmi les données sensibles, franceinfo a repéré les identifiants d'une soixantaine d'administrateurs et de contributeurs, accompagnés de leurs clés d'authentification.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "France Info",
-            "Libération",
-            "France 24 International"
+            "Libération"
           ]
         },
         {
-          "titre": "Bombardements américains à Cuba : un pouvoir cubain centralisé qui laisse peu d’espace à l’émergence d’une figure de transition",
-          "resume": "Le régime cubain reste organisé autour du Parti communiste de Cuba et des militaires. Miguel Diaz-Canel, désigné par Raul Castro, occupe le poste de président jusqu’en 2028, avec des rumeurs sur la succession de membres de la famille Castro.",
+          "titre": "Le syndicat Samu-Urgences de France appelle à la grève à partir du 4 janvier pour obtenir plus de moyens",
+          "resume": "Dans un communiqué, le syndicat d'urgentistes dénonce une \"crise de trop\" et \"l'absence de réponses\" du gouvernement. Il estimé que \"la qualité, la sécurité comme la continuité des soins sont directement menacées\".",
+          "pourquoi_important": "La grève des urgentistes menace la continuité et la sécurité des soins d’urgence en France.",
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "Libération"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "Guerre en Ukraine : un enfant mort à Kharkiv à la suite de frappes de drones russes ; la Russie accuse Kiev d’avoir violé la trêve du Nouvel An en menant plusieurs centaines d’attaques",
+          "resume": "Un enfant est mort à Kharkiv après des frappes de drones russes. La Russie accuse l'Ukraine d'avoir violé la trêve du Nouvel An, en vigueur depuis mercredi soir, avec plusieurs centaines d'attaques.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
+            "France Info",
+            "20 Minutes",
             "Le Monde International"
           ]
         },
         {
-          "titre": "Selon France 24 International, La Russie affirme avoir échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
-          "resume": "Un premier échange de 700 prisonniers de guerre a eu lieu entre l'Ukraine et la Russie mercredi, dans le cadre d'un accord conclu en novembre. Un second échange doit avoir lieu jeudi.",
+          "titre": "Cuba : l’opposant Manuel Cuesta Morua, arrêté après les bombardements américains, a été libéré",
+          "resume": "Manuel Cuesta Morua, président du Conseil pour la transition démocratique à Cuba, a été libéré après 57 heures de détention dans une cellule.",
           "pourquoi_important": null,
           "consequences": null,
-          "statut": "information_rapportee",
+          "statut": "fait_confirme",
           "sources": [
-            "France 24 International"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Selon France 24 International, Présidentielle 2027 : les candidats à la recherche des 500 parrainages",
-          "resume": "À un peu plus de trois mois de l’élection présidentielle de 2027, les candidats multiplient les déplacements et les rencontres avec les élus pour obtenir les 500 parrainages indispensables à leur candidature.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "France 24 International"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Selon Le Monde International, Allemagne : le bilan de l’effondrement d’un immeuble à Leverkusen s’alourdit à huit morts, une enquête a été ouverte contre un habitant",
-          "resume": "L’homme de 56 ans est soupçonné d’avoir provoqué une explosion. Mais « la cause exacte de l’effondrement de l’immeuble tout comme les circonstances et les mobiles éventuels restent encore à éclaircir », selon la police.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
+            "France Info",
             "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Iran : Donald Trump envisage de nouvelles frappes, selon plusieurs médias",
+          "resume": "Le chef de la diplomatie iranienne, Abbas Araghchi, affirme que l'Iran est « prêt » à une reprise de la guerre avec les États-Unis, alors que Donald Trump envisagerait de nouvelles frappes.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "The Year When Ukraine Went Back on the Offensive",
+          "resume": "Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "New York Times World"
+          ]
+        },
+        {
+          "titre": "Cuba : après les frappes, les inquiétudes des habitants",
+          "resume": "Les bombardements américains sur La Havane, décidés au mépris du droit international, ont offert à la Chine un précédent pour justifier une éventuelle attaque sur Taipei. D’autant qu’au même moment, Donald Trump donne des signes de lâchage de l’île démocratique.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "France 24 International"
           ],
           "complete_par_code": true
         },
         {
-          "titre": "Selon 20 Minutes, Munster, neufchâtel… Comment les Etats-Unis relancent la « guerre des fromages »",
-          "resume": "Une loi promulguée par Donald Trump entend défendre à l’étranger l’usage par les producteurs de fromages américains de noms chers à l’Europe. En France, la filière laitière craint pour ses AOP",
+          "titre": "Selon France 24 International, Présidentielle 2027 : le temps des parrainages",
+          "resume": "À un peu plus de trois mois de l’élection présidentielle de 2027, les candidats multiplient les déplacements et les rencontres avec les élus pour obtenir les 500 parrainages indispensables à leur candidature. Les précisions d'Alexandre Eyries, enseignant chercheur HDR en sciences de l'information et de la communication.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon France Info, L'Iran se dit \"prêt\" à une éventuelle reprise de la guerre avec les Etats-Unis",
+          "resume": "\"The New York Times\" et Axios affirment que le président américain a tenu une réunion sur le sujet avec ses plus proches conseillers. \"Ne nous menacez pas\", a répondu le chef de la diplomatie iranienne.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ],
+          "complete_par_code": true
+        },
+        {
+          "titre": "Selon 20 Minutes, Agriculture : La ministre Annie Genevard dénonce une « offensive » des Etats-Unis et veut protéger les appellations",
+          "resume": "Annie Genevard veut mobiliser l’UE face à la nouvelle loi américaine qui vise à permettre aux producteurs américains d’utiliser librement des appellations comme le munster ou le neufchâtel à l’étranger",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
@@ -136,63 +146,46 @@
             "20 Minutes"
           ],
           "complete_par_code": true
-        },
-        {
-          "titre": "Selon Libération, Frappes sur La Havane : «Trump veut le scalp de la révolution cubaine»",
-          "resume": "Après les bombardements américains du lundi 28 décembre, Washington espère faire tomber le régime communiste. Mais pour le politiste Thomas Posado, les dirigeants de l’île sont prêts à faire des concessions économiques, pas à abandonner leur monopole politique.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "Libération"
-          ],
-          "complete_par_code": true
         }
       ]
     },
     "marches": {
-      "resume_court": "Aucune cause fiable n'a pu être établie à partir des articles collectés ce matin.",
-      "mouvements_notables": [
-        {
-          "nom": "Pétrole (Brent)",
-          "variation_pct": -4.96,
-          "explication": null
-        }
-      ]
+      "resume_court": "",
+      "mouvements_notables": []
     },
     "sport": {
       "items": [
         {
-          "sport": "autres",
-          "texte": "Beau Greaves, âgée de 22 ans, s’est qualifiée pour les huitièmes de finale du championnat du monde de fléchettes à Londres, première joueuse à atteindre ce stade, avant d’être battue mardi soir et de ne pas atteindre les quarts."
+          "sport": "football",
+          "texte": "Khvitcha Kvaratskhelia a été sacré meilleur footballeur géorgien de l'année 2026, sixième trophée, malgré une rupture des ligaments croisés depuis octobre, il a remercié ses proches et réaffirmé son soutien à la sélection."
+        },
+        {
+          "sport": "football",
+          "texte": "Liverpool a remporté la victoire 5-2 contre Aston Villa à Villa Park, après avoir été mené 2-0, jouant à onze contre dix pendant plus d'une heure et ayant perdu Bradley Barcola sur blessure; le résultat leur rapporte trois points et les place quatrième de la Premier League."
+        },
+        {
+          "sport": "football",
+          "texte": "Selon BBC Sport, Alisson et Nyoni ont inspiré le retour de Liverpool, qui a renversé un déficit de deux buts pour battre Aston Villa 5-2 à Villa Park en Premier League."
+        },
+        {
+          "sport": "tennis",
+          "texte": "Carlos Alcaraz a remporté la petite finale du Six Kings Slam contre Alexander Zverev à Riyad, avec un score de 6-3, 6-1, clôturant l'année avec cette victoire d'exhibition."
+        },
+        {
+          "sport": "basketball",
+          "texte": "L'Asvel a officialisé l'arrivée de Patrick Baldwin Jr, ancien joueur NBA, comme remplaçant médical d'Yves Pons, afin de renforcer un intérieur décimé après une onzième défaite consécutive en Euroligue."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Alexandre Sarr a inscrit 24 points et 4 rebonds lors de son premier match avec Washington contre Toronto, mais son équipe a perdu 113-100; Noa Essengué a égalé son record."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Boston a battu Chicago 115-100 à Chicago, obtenant sa treizième victoire consécutive et consolidant sa position en tête de la Conférence Est."
         },
         {
           "sport": "cyclisme",
-          "texte": "Fem Van Empel, triple championne du monde de cyclo-cross, a repris la compétition cet automne après un break d’un an et demi pour traiter un syndrome Red‑S et a terminé dixième à Besançon lors d’une étape de la Coupe du monde."
-        },
-        {
-          "sport": "cyclisme",
-          "texte": "Tibor Del Grosso a remporté son premier succès de l’hiver en cyclo‑cross à Besançon, en s’imposant dans le bourbier et en prenant la tête du classement général de la Coupe du monde."
-        },
-        {
-          "sport": "golf",
-          "texte": "Rory McIlroy, classé n° 2 mondial, a ajouté à son palmarès un doublé au Masters et une huitième couronne européenne en 2026, sans atteindre les 18 titres de Jack Nicklaus."
-        },
-        {
-          "sport": "football",
-          "texte": "Leeds United a battu Hull City 5‑0, mettant fin à l’invincibilité à domicile de Hull cette saison et se plaçant dans le top four de la Premier League."
-        },
-        {
-          "sport": "football",
-          "texte": "Omar Marmoush a marqué pour Tottenham, mais le match s’est soldé par un 1‑1 contre Brighton en Premier League."
-        },
-        {
-          "sport": "football",
-          "texte": "Manchester City, privé de Donnarumma, a fait match nul 0‑0 face à Everton en Premier League, restant à trois points du leader Arsenal."
-        },
-        {
-          "sport": "natation",
-          "texte": "Léon Marchand, après deux titres européens en grand bassin et trois records du monde en petit bassin, occupe la deuxième place du classement des personnalités préférées des Français selon l’Ifop."
+          "texte": "Wout van Aert a remporté la septième manche du Superprestige à Diegem, quelques jours après sa victoire à Namur en Coupe du monde, en l'absence de Mathieu Van der Poel."
         }
       ],
       "rien_a_signaler": false,
@@ -215,301 +208,305 @@
     },
     "science": {
       "mode": "approfondi",
-      "titre": "Le cerveau humain : structure, complexité et évolution",
-      "contenu_markdown": "Le cerveau humain est un organe fascinant, à la fois héritier de l’évolution des mammifères et porteur d’une complexité unique. Bien que sa masse (environ 1,5 kg en moyenne) soit inférieure à celle de certains grands animaux comme la baleine bleue (6,92 kg), sa taille relative par rapport au corps en fait le cerveau le plus développé du règne animal. Ce qui distingue particulièrement le cerveau humain, c’est son **coefficient d’encéphalisation**, sept fois supérieur à la moyenne des mammifères. Cette particularité s’explique notamment par le développement exceptionnel du **cortex cérébral**, une couche externe plissée qui abrite la majorité des fonctions supérieures.\n\n## Pourquoi le cerveau humain est-il si important ?\n\nLe cerveau humain est bien plus qu’un simple organe de contrôle : c’est le siège de la conscience, de la pensée, des émotions et des capacités cognitives qui définissent l’espèce humaine. Contrairement à d’autres organes, il ne fonctionne pas de manière homogène, mais comme un réseau de **territoires spécialisés**, chacun jouant un rôle précis dans des processus aussi variés que la perception sensorielle, la mémoire, le langage ou la prise de décision.\n\nSon importance réside aussi dans sa vulnérabilité. Protégé par le crâne, la **barrière hémato-encéphalique** (une membrane sélective qui régule les échanges entre le sang et le cerveau) et le **liquide cérébrospinal** (un fluide amortisseur), il reste exposé à de nombreuses pathologies. Les traumatismes crâniens, les maladies neurodégénératives (comme Alzheimer) ou les troubles psychiques (comme la schizophrénie) en sont des exemples fréquents. Ces affections soulignent à quel point la compréhension de son fonctionnement est cruciale pour la médecine et les sciences cognitives.\n\n## Explication du phénomène : un organe aux multiples spécialisations\n\nLe cerveau humain se compose de plusieurs régions aux fonctions distinctes, mais interdépendantes. Parmi les plus marquantes, on trouve :\n- **Les lobes frontaux** (représentant plus de 30 % de la surface cérébrale), impliqués dans la **planification**, le **langage** et les **mouvements volontaires**. Leur développement accru chez l’humain explique en partie nos capacités de raisonnement abstrait et de prise de décision.\n- **Le cortex sensoriel**, qui occupe près de la moitié du cortex, est principalement dédié à l’**analyse des informations sensorielles**, avec une place dominante accordée à la **vision**.\n- **D’autres zones**, comme le cervelet (lié à la coordination motrice) ou l’hippocampe (essentiel à la mémoire), jouent des rôles tout aussi critiques.\n\nCette organisation en \"cartographie fonctionnelle\" montre que le cerveau n’est pas un simple agrégat de cellules, mais un système **modulaire et hiérarchisé**, où chaque région communique avec les autres via des réseaux de **neurones** (cellules nerveuses) et de **connexions synaptiques**.\n\n## Fonctionnement et mécanismes : comment le cerveau \"calcule\"\n\nLe cerveau fonctionne grâce à une activité électrique et chimique constante. Les **neurones**, unités de base du système nerveux, transmettent des signaux sous forme d’**impulsions électriques** (potentiels d’action) et de **molécules messagères** (neurotransmetteurs). Ces échanges permettent la coordination des fonctions cognitives, motrices et sensorielles.\n\nPlusieurs mécanismes clés illustrent son fonctionnement :\n1. **La plasticité cérébrale** : le cerveau a la capacité de se **reconfigurer** en fonction des expériences, en renforçant ou affaiblissant les connexions entre neurones. Ce phénomène est à la base de l’apprentissage et de la récupération après une lésion.\n2. **La spécialisation hémisphérique** : bien que les deux hémisphères (droit et gauche) collaborent, certains processus sont plus marqués d’un côté que de l’autre. Par exemple, le langage est souvent traité dans l’hémisphère gauche, tandis que les tâches spatiales peuvent impliquer davantage l’hémisphère droit.\n3. **L’intégration multisensorielle** : le cerveau fusionne en temps réel les informations venues des différents sens (vue, ouïe, toucher) pour former une perception cohérente du monde. Par exemple, reconnaître un visage repose sur la combinaison de signaux visuels, auditifs (si la personne parle) et même olfactifs (si elle porte un parfum).\n\nCes mécanismes, étudiés depuis l’Antiquité, ont été progressivement élucidés grâce à des avancées méthodologiques, comme l’observation des lésions cérébrales chez des patients (méthode utilisée dès le XVIIIe siècle par des chercheurs comme **Paul Broca**) ou l’imagerie cérébrale moderne. Cependant, de nombreuses questions restent ouvertes sur la manière dont ces processus s’articulent pour donner naissance à la conscience ou à la pensée abstraite.\n\n## Données et résultats scientifiques\n\n- Le cerveau humain pèse en moyenne **environ 1,5 kg**, alors que le plus lourd parmi les mammifères, celui de la baleine bleue, atteint **6,92 kg**.  \n- Le **coefficient d’encéphalisation** (rapport entre le volume cérébral et la taille du corps) de l’homme est le plus élevé chez les mammifères et **sept fois supérieur** à la moyenne de ce groupe.  \n- Le **cortex cérébral** représente la majeure partie du volume cérébral humain. Les **lobes frontaux** occupent **plus de 30 % de la surface corticale** et sont associés à la planification, au langage et au mouvement volontaire.  \n- **Près de la moitié du cortex** est dédié à l’analyse sensorielle, la vision étant la modalité dominante.  \n\nCes chiffres proviennent d’études comparatives de la morphologie cérébrale chez les mammifères et d’observations anatomiques humaines.\n\n## Ce que les scientifiques savent\n\n- **Structure générale** : Le cerveau humain partage la même organisation de base que les autres mammifères (cortex, sous-cortex, cervelet, tronc cérébral).  \n- **Spécialisation du cortex** : Le développement du cortex, notamment des lobes frontaux, est caractéristique de l’espèce humaine et sous-tend des fonctions cognitives avancées.  \n- **Barrières protectrices** : Le cerveau est isolé du sang par la **barrière hémato‑encéphalique**, est enfermé dans le crâne et baigne dans le liquide cérébrospinal, ce qui limite l’accès de substances étrangères.  \n- **Vulnérabilités** : Malgré ces protections, le cerveau reste sujet aux traumatismes crâniens, aux maladies neurotoxiques, neurologiques et neurodégénératives. Certaines pathologies psychiatriques, comme la schizophrénie, sont associées à des dysfonctionnements cérébraux, bien que les mécanismes précis restent mal compris.  \n\n## Ce qui reste incertain\n\n- **Origine des troubles psychiques** : La relation causale entre les altérations cérébrales et des troubles tels que la schizophrénie n’est pas encore clairement établie ; les études suggèrent des contributions multiples (génétiques, environnementales, neurodéveloppementales).  \n- **Fonctions exactes de certaines zones** : Bien que le rôle général des lobes frontaux soit identifié, la répartition fine des fonctions (ex. prise de décision, contrôle émotionnel) fait encore l’objet de recherches.  \n- **Évolution du volume cérébral** : Les facteurs précis qui ont conduit à l’augmentation disproportionnée du cortex humain par rapport aux autres primates restent débattus (pression sélective, changements socioculturels, alimentation).  \n\n## Limites et controverses éventuelles\n\n- Chaque technique a ses limites de résolution spatiale ou temporelle, ce qui peut biaiser l’interprétation des fonctions cérébrales.  \n- **Interprétation des corrélations anatomoclinique** : Les liens entre lésions observées et déficits fonctionnels sont parfois complexes ; des zones peuvent être compensées par la plasticité cérébrale, rendant difficile l’attribution d’une fonction unique à une région précise.  \n- **Débats historiques** : Bien que la communauté scientifique moderne accepte le cerveau comme siège de la cognition, des vestiges de conceptions anciennes (ex. le cœur comme centre des émotions) persistent dans le langage populaire, ce qui peut entraîner des malentendus sur la localisation des fonctions affectives.  \n\n## Conclusion\n\nLe cerveau humain, bien que partageant la même architecture de base que les autres mammifères, se distingue par son volume relatif très élevé, son cortex particulièrement développé et la proportion importante de lobes frontaux. Ces caractéristiques sont à l’origine de nos capacités cognitives avancées, mais le cerveau demeure vulnérable aux traumatismes et aux maladies. Les connaissances actuelles reposent sur des observations anatomiques et des techniques d’imagerie, qui ont permis de cartographier de nombreuses fonctions cérébrales. Néanmoins, des incertitudes subsistent quant aux mécanismes précis de certaines pathologies psychiatriques, à la fine répartition fonctionnelle du cortex et aux facteurs évolutifs ayant conduit à l’expansion cérébrale humaine. Les recherches futures, notamment grâce à des méthodes d’imagerie de plus haute résolution et à des études longitudinales, sont essentielles pour approfondir notre compréhension du cerveau et de ses limites.\n\n## Sources\n- Wikipédia (fr) — Cerveau humain — https://fr.wikipedia.org/wiki/Cerveau_humain\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
+      "titre": "Le neurone : l'unité fondamentale du système nerveux et ses mécanismes de communication",
+      "contenu_markdown": "## Introduction\nLe neurone, ou cellule nerveuse, est l’élément de base du système nerveux, qu’il soit central (cerveau, moelle épinière) ou périphérique. Ces cellules spécialisées permettent la transmission rapide et précise de l’information sous forme d’un signal électrique, l’*influx nerveux*, qui constitue la base de toutes les fonctions cognitives, motrices et sensorielles. Sans neurones, ni pensée, ni mouvement, ni perception ne seraient possibles. Leur étude, au cœur des neurosciences, a révolutionné notre compréhension du cerveau humain et inspiré des domaines aussi variés que la médecine, la psychologie ou l’intelligence artificielle.\n\n## Pourquoi le sujet est important\nLes neurones jouent un rôle central dans presque tous les aspects de la vie : de la mémoire à la prise de décision, en passant par la régulation des fonctions vitales comme la respiration ou le rythme cardiaque. Leur dysfonctionnement est impliqué dans des maladies neurodégénératives (Alzheimer, Parkinson), des troubles psychiatriques (dépression, schizophrénie) ou des handicaps moteurs (sclérose en plaques). Par ailleurs, leur fonctionnement inspire les *réseaux de neurones artificiels*, algorithmes utilisés en intelligence artificielle pour traiter des données complexes, comme le langage ou les images. Enfin, la découverte de nouveaux types de neurones, comme le *« rosehip »* identifié en 2018 dans le cortex humain, montre que la recherche sur ces cellules est encore loin d’être exhaustive.\n\n## Explication du phénomène : le neurone, une cellule unique\nContrairement à la plupart des cellules du corps, le neurone est une cellule *excitabile* : elle peut générer et propager un signal électrique en réponse à une stimulation. Cette propriété repose sur deux mécanismes fondamentaux :\n1. **L’excitabilité** : capacité à convertir un stimulus (chimique, électrique ou mécanique) en un signal électrique, l’*impulsion nerveuse* ou *potentiel d’action*.\n2. **La conductivité** : capacité à transmettre ce signal le long de sa membrane, puis vers d’autres neurones ou tissus cibles.\n\nCes caractéristiques distinguent le neurone des autres cellules. Par exemple, une cellule musculaire se contracte en réponse à un signal, mais ne le génère pas elle-même. Le neurone, en revanche, est à la fois *récepteur* et *émetteur* d’informations.\n\n## Fonctionnement et mécanismes : comment le signal voyage dans le neurone\nLe neurone est organisé comme un circuit électrique miniature, composé de trois parties principales.\n\n## Le soma (corps cellulaire)\nC’est le centre métabolique du neurone, où se trouvent le noyau et les organites (mitochondries, ribosomes). Le soma intègre les signaux reçus par les *dendrites* (prolongements ramifiés) et décide s’ils sont suffisamment forts pour déclencher un potentiel d’action. Cette décision dépend de l’équilibre entre deux types de signaux :\n- **Signaux excitateurs** (qui augmentent la probabilité de déclencher un potentiel d’action).\n- **Signaux inhibiteurs** (qui la diminuent).\n\n## L’axone : le câble de transmission\nL’axone est un prolongement unique et allongé (de quelques millimètres à plus d’un mètre chez l’humain) qui conduit le potentiel d’action depuis le *cône axonique* (zone de départ) jusqu’à ses *terminaisons axonales*. Cette gaine isole l’axone et permet au signal de « sauter » de nœud en nœud (via les *nœuds de Ranvier*), un mécanisme appelé *conduction saltatoire*.\n\n## La synapse : l’interface chimique entre neurones\nÀ l’extrémité de l’axone, les *terminaisons axonales* ne touchent pas directement les dendrites du neurone suivant. Elles sont séparées par un espace minuscule, la *fente synaptique*. Lorsqu’un potentiel d’action atteint une terminaison, il provoque la libération de *molécules messagères* (neurotransmetteurs) dans cette fente. Ces molécules se fixent alors sur des récepteurs spécifiques de la membrane du neurone suivant, déclenchant chez lui un nouveau potentiel d’action (ou l’inhibant, selon le type de neurotransmetteur). Ce processus, appelé *transmission synaptique*, est à la fois électrique (le potentiel d’action) et chimique (les neurotransmetteurs).\n\n## Un réseau en constante interaction\nLes neurones ne fonctionnent pas isolément : ils forment des *réseaux* où chaque cellule peut recevoir des signaux de milliers d’autres neurones et en envoyer à leur tour. Cette organisation complexe permet au cerveau de traiter des informations parallèlement, comme un supercalculateur biologique. Par exemple, une décision motrice simple (comme lever la main) implique l’activation coordonnée de millions de neurones, depuis les zones sensorielles du cortex jusqu’aux motoneurones de la moelle épinière.\n\n## Données et résultats scientifiques\n\n- Le cerveau humain contient entre **86 et 100 milliards** de neurones, selon les estimations issues de comptages post‑mortem et d’imagerie.  \n- Le système nerveux entérique (intestin) renferme environ **500 millions** de neurones, tandis que le cœur en possède près de **40 000**.  \n- Le rapport typique entre cellules gliales et neurones est d’environ **3 gliales pour 1 neurone**, ce qui signifie que les cellules de soutien sont majoritaires dans le tissu nerveux.  \n- Un neurone possède en moyenne **7 000 dendrites** et un seul axone. La morphologie (nombre et forme des prolongements, taille du soma) varie fortement d’une famille de neurones à l’autre, ce qui sous‑tend la classification en neurones unipolaires, pseudo‑unipolaires, bipolaires et multipolaires.  \n\n## Ce que les scientifiques savent\n\n- **Fonctions fondamentales** : les neurones assurent l’excitabilité (réponse aux stimulations) et la conductivité (transmission de l’influx nerveux).  \n- **Mécanisme de l’influx** : les travaux d’Hodgkin et Huxley (début des années 1950) ont démontré que le potentiel d’action résulte de variations de la perméabilité membranaire aux ions, ce qui génère une dépolarisation qui se propage le long de l’axone.  \n- **Organisation synaptique** : depuis la description de la synapse par Charles Sherrington (1897), il est établi que les neurones communiquent par des jonctions spécialisées où les neurotransmetteurs sont libérés.  \n- **Diversité cellulaire** : la découverte en 2018 d’un nouveau type de neurone humain, le « rosehip », montre que le recensement des types cellulaires du cerveau est encore incomplet, mais que des méthodes combinant anatomie et génétique permettent d’identifier des sous‑populations très spécialisées.  \n\n## Ce qui reste incertain\n\n- **Origine évolutive** : deux hypothèses majeures coexistent – les neurones seraient apparus chez les eumétazoaires comme synapomorphie, ou ils seraient apparus indépendamment chez les eumétazoaires et les cténaires. Les données génomiques et transcriptomiques d’éponges (ex. *Amphimedon queenslandica*, *Spongilla lacustris*) suggèrent une possible origine à partir de cellules digestives, mais la trajectoire exacte de l’évolution du système nerveux reste à préciser.  \n- **Fonction exacte de certains types rares** : le rôle physiologique précis du neurone « rosehip » et de ses homologues chez d’autres espèces n’est pas encore complètement élucidé.  \n- **Quantification fine des connexions** : bien que le nombre total de neurones soit estimé, le nombre exact de synapses et la topologie complète du réseau neuronal humain demeurent difficiles à mesurer à l’échelle du cerveau entier.  \n\n## Limites et controverses éventuelles\n\n- **Méthodes de comptage** : les estimations du nombre de neurones reposent sur des techniques de stereologie et d’imagerie qui peuvent varier selon les protocoles, d’où la fourchette de 86 à 100 milliards.  \n- **Interprétation des données d’éponges** : l’identification de gènes « synaptiques » exprimés dans des cellules neuroïdes d’éponges a été interprétée comme une preuve d’une origine digestive des neurones, mais certains chercheurs soulignent que la fonction de ces gènes dans un organisme dépourvu de système nerveux reste à clarifier.  \n- **Classification morphologique vs fonctionnelle** : la catégorisation des neurones selon le nombre de prolongements ou leur fonction (sensitif, moteur, interneurone) est utile, mais les neurones peuvent présenter des caractéristiques mixtes, ce qui rend les frontières entre les classes parfois floues.  \n\n## Conclusion\n\nLes neurones constituent l’unité fonctionnelle du système nerveux, caractérisée par excitabilité et conductivité. Les connaissances actuelles reposent sur des découvertes historiques (Cajal, Hodgkin‑Huxley) et sur des avancées récentes en génomique et en microscopie, qui ont permis d’affiner le recensement des types cellulaires et d’éclairer les possibles origines évolutives. Malgré des données solides sur la structure, le nombre et les mécanismes de base, plusieurs questions restent ouvertes, notamment l’évolution précise des neurones et la fonction détaillée de certains sous‑types rares. La poursuite des recherches en neurobiologie, combinant approches anatomiques, génétiques et physiologiques, est essentielle pour combler ces lacunes et approfondir notre compréhension du cerveau.\n\n## Sources\n- Wikipédia (fr) — Neurone — https://fr.wikipedia.org/wiki/Neurone\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
       "phrases_retirees_garde_fou": 1,
-      "nb_mots": 1322,
-      "sujet_id": "cerveau",
+      "nb_mots": 1338,
+      "sujet_id": "neurone",
       "origine": "encyclopedie",
       "matiere_source": "suffisante",
       "textes_sources_audit": [
         {
           "source": "Wikipédia (fr)",
-          "titre": "Cerveau humain",
-          "resume": "Le cerveau humain a la même structure générale que le cerveau des autres mammifères, mais il est celui dont la taille relative par rapport au reste du corps est devenue la plus grande au cours de l'évolution. Le cerveau humain est la structure vivante la plus complexe que nous connaissons. Cet organe n'est pas homogène et sa complexité est représentée par la juxtaposition de différents territoires dont les fonctions sont spécifiées\nSi la baleine bleue a le cerveau le plus lourd avec 6,92 kilogrammes contre environ 1,5 kg pour celui de l'homme, le coefficient d'encéphalisation humain est le plus élevé et est sept fois supérieur à celui de la moyenne des mammifères. L'augmentation du volume cérébral humain vient en grande partie du développement du cortex cérébral qui est bien distinct de celui des autres Primates, en particulier les lobes frontaux qui représentent plus de 30 % de la surface cérébrale et interviennent essentiellement dans la planification, le langage et le mouvement volontaire. Près de la moitié du cortex cérébral est consacré à l'analyse sensorielle, principalement la vision.\nBien qu'il soit protégé par la barrière hémato-encéphalique et les os épais du crâne et qu'il baigne dans le liquide cérébrospinal, le cerveau humain reste soumis à des blessures et maladies dont les plus fréquentes sont le traumatisme crânien, les maladies neurotoxiques, neurologiques et neurodégénératives. Un certain nombre de troubles psychiques, comme la schizophrénie sont considérés comme associés à des dysfonctionnements du cerveau, bien que la cause de ces troubles soit mal comprise.\n\nHistoire de la connaissance du cerveau humain\n\nHistoriquement, les avis se sont souvent opposés pour savoir qui du cerveau ou du cœur était le siège de l'âme. Dans un sens, il était impossible de nier que la conscience semble comme localisée dans la tête, qu'un coup à la tête provoque bien plus facilement l'inconscience qu'un coup sur le torse, et que secouer la tête donne des vertiges.\nDans un autre sens, le cerveau soumis à un examen superficiel semble inerte, tandis que le cœur bat constamment. L'arrêt des battements cardiaques provoque la mort, tandis que les émotions induisent des changements de la fréquence cardiaque et que le chagrin produit souvent une sensation de douleur au niveau du cœur (« cœur brisé »).\nPour Aristote, le siège de l'âme était le cœur. Le cerveau, organe de refroidissement, servait simplement à assurer la circulation du sang (théorie philosophique et médicale du cardiocentrisme). Démocrite divise l'âme en trois parties : l'intellect dans la tête, l'émotion dans le cœur, le désir autour du foie.\nHippocrate était sûr que l'âme se trouvait dans le cerveau (théorie philosophique et médicale du cérébrocentrisme ou céphalocentrisme).\nPour Hérophile, le cerveau était le centre de l’intelligence.\n\nGalien a aussi défendu l'importance du cerveau, et élaboré des théories assez avancées sur sa manière de fonctionner. Même après la reconnaissance de la primauté du cerveau par la société savante, l'idée du cœur comme siège de l'intelligence a continué de survivre dans les idiomes populaires. Galien a entrepris un long travail pour décrire les relations anatomiques entre le cerveau, les nerfs, et les muscles, démontrant que tous les muscles du corps sont connectés au cerveau par un réseau de nerfs. Il postulait que les nerfs activent les muscles mécaniquement, en transportant une substance mystérieuse qu'il appelle le pneuma psychique (ou « esprit animal »). Ses idées connaissent une relative renommée pendant le Moyen Âge, mais ne progressent pas jusqu'à la Renaissance.\nÀ la Renaissance, des études anatomiques détaillées résument et combinent les idées de Galien avec celles de Descartes et ses successeurs. Comme Galien, Descartes pensait le système nerveux en termes hydrauliques. Il est convaincu que les plus hautes fonctions cognitives, le langage notamment, sont effectuées par une « chose pensante » non-physique (res cogitans), mais que la majorité des comportements humains et animaux peuvent s'expliquer mécaniquement. Le premier grand pas vers la médecine moderne provient des recherches de Luigi Galvani, qui découvre qu'une décharge d'électricité statique appliquée sur le nerf d'une grenouille morte provoque la contraction de sa jambe.\nChaque grande avancée dans la compréhension du cerveau a suivi plus ou moins directement le développement d'une nouvelle méthode d'analyse.\nAu XVIIe siècle, Thomas Willis, père des neurosciences modernes, prend le contrepied de la théorie dualiste de Descartes, privilégiant l'approche matérialiste grâce à sa description du fonctionnement des nerfs. Préoccupé par la recherche du lien entre cerveau et esprit, Willis étend les concepts proposés par Galien, selon lesquels le cerveau était l'organe responsable de l'excrétion des « esprits animaux » (théorie ventriculaire des cerveaux), et situe la pensée dans le cortex cérébral.\nAu XVIIIe siècle, Vincenzo Malacarne, fondateur de l'anatomie topographique et de la neuropsychologie, pose les principes de l'existence de signes cliniques de ses patients reliés à l’observation post-mortem de lésions de leur cerveau. Paul Broca démontre cette corrélation anatomoclinique.\nAu XIXe siècle, Franz Joseph Gall développe grâce à des techniques organologiques, une théorie localisationiste selon laquelle les fonctions cognitives sont au niveau des circonvolutions du cortex cérébral. Les chirurgiens Charles Scott Sherrington et C.S. Roy observent le cerveau en salle d'opération et remarquent qu'une zone du cortex rougit lorsque le patient bouge une partie précise de son corps, montrant la consommation d'oxygène cérébrale.\nJusqu'au début du XXe siècle, les principales avancées ont découlé de la découverte de nouveaux colorants histologiques. Sans coloration, le tissu cérébral apparait au microscope comme un impénétrable enchevêtrement de fibres protoplasmiques dans lequel il était impossible de déterminer une quelconque structure."
+          "titre": "Neurone",
+          "resume": "Un neurone, ou une cellule nerveuse, est une cellule excitable constituant l'unité fonctionnelle de la base du système nerveux.\nLes neurones assurent la transmission d'un signal bioélectrique appelé influx nerveux. Ils ont deux propriétés physiologiques : l'excitabilité, c'est-à-dire la capacité de répondre aux stimulations et de convertir celles-ci en impulsions nerveuses, et la conductivité, c'est-à-dire la capacité de transmettre les impulsions.\nLa compréhension du fonctionnement du neurone et du système nerveux, particulièrement chez l'homme, est l'objet d'étude des neurosciences. Ses applications recouvrent la médecine, la psychologie et l'informatique (via les réseaux de neurones artificiels).\n\nHistoire\nGrâce au développement de la microscopie optique et à la coloration, Santiago Ramon y Cajal a été le premier à réaliser des descriptions histologiques détaillées du système nerveux. Il décrit le système nerveux central comme composé de différents types de cellules disposant de prolongements dendritiques et axonaux. Entre ces neurones, il identifie une discontinuité que Charles Scott Sherrington nommera « synapse » en 1897.\nLe terme « neurone » est introduit dans le vocabulaire médical en 1891 par l'anatomiste allemand Heinrich Wilhelm Waldeyer.\nDès le début des années 1950, les biologistes Alan Hodgkin et Andrew Huxley ont découvert que l'influx nerveux provenait de changements de la perméabilité membranaire aux ions.\nDe nouveaux types de neurones sont régulièrement découverts au sein des organismes de diverses espèces. Plus rarement on en découvre encore chez l'humain, avec par exemple en 2018 la description d'un nouveau type de cellule neuronale trouvé dans la couche externe du cortex, une zone du cerveau qui abrite de nombreux types de neurone capables d'inhiber l'activité d'autres neurones. Il a été trouvé lors d'une étude cherchant à répertorier tous les types de cellules humaines cérébrales en combinant l'anatomie et la génétique. Baptisé « rosehip », cette cellule est plus petite et compacte que les autres neurones, organisée en faisceau dense et buissonnant autour d’un gros bouton central en forme de bulbe. Selon l'étude parue dans Nature Neurosciences, ce type de neurone et son expression génétique semblent manquer chez la souris.\n\nDans le règne animal\n\nLes neurones sont présents chez tous les animaux à l'exception des éponges et des placozoaires.\nChez les cnidaires et les cténaires, les neurones ne sont pas polarisés, le signal nerveux passe dans les deux sens. On ne parle donc pas de dendrites ou d'axones mais de neurites.\nChez les bilatériens, il y a apparition d'une spécialisation des neurites en prolongement émetteur (axone) ou récepteur (dendrite).\n\nOrigine\nIl existe deux hypothèses majeures concernant l'apparition des neurones :\n\nils seraient apparus chez les eumétazoaires et constitueraient donc une synapomorphie de ce groupe. Dans cette hypothèse les cténaires font partie des eumétazoaires. Il s'agit de l'hypothèse dominante actuellement ;\nils seraient apparus indépendamment chez les eumétazoaires et les cténaires (qui ne font alors pas partie des eumétazoaires).\nLe génome d’Amphimedon queenslandica, une éponge de la Grande Barrière de corail, a été séquencé en 2010. Il comporte plusieurs gènes qui, chez les eumétazoaires, sont impliqués dans le fonctionnement des synapses, alors que les éponges n'ont pas de système nerveux. En 2021, l'ARN de cellules individuelles de Spongilla lacustris, une éponge d'eau douce, a révélé que ces gènes « synaptiques » sont exprimés dans des cellules concentrées autour des chambres digestives de l'éponge. L'examen de ces cellules « neuroïdes », par microscopie électronique et imagerie X, montre qu'elles tendent de longues protubérances vers les choanocytes, qui sont d'autres cellules chargées du système de filtrage de l'éponge et de la capture de la nourriture, et qui portent elles-mêmes des protrusions. L'interprétation des chercheurs est que les protubérances permettent aux cellules neuroïdes de communiquer avec les choanocytes, pour qu'ils interrompent le filtrage et permettent ainsi de nettoyer les chambres digestives des débris accumulés. Cette étude suggère que les neurones ont évolué à partir de cellules digestives.\n\nChez l'être humain\n\nDénombrement\nLe nombre total de neurones du cerveau humain est estimé dans une fourchette de 86 à 100 milliards (1011). L'intestin en compte environ 500 millions, et le cœur environ 40 000.\nLes neurones sont toutefois moins nombreux que les cellules gliales (il y a généralement 3 cellules gliales pour un neurone). Ces dernières sont le second composant du tissu nerveux assurant plusieurs fonctions dont le soutien et la nutrition des neurones.\n\nStructure\n\nLe neurone est composé d'un corps appelé péricaryon ou corps cellulaire ou encore soma, et de deux types de prolongements : l'axone, unique, qui en tant qu'émetteur conduit le potentiel d'action du cône axonique vers sa terminaison, et les dendrites, qui sont en moyenne 7 000 par neurone et qui sont pour un neurone jouant un rôle de transmetteur les récepteurs du potentiel d'action. La morphologie, la localisation et le nombre de ces prolongements, ainsi que la forme du soma, varient et contribuent à définir différentes familles morphologiques de neurones.\nClassement morphologique (en fonction du nombre de neurites) : \n\nneurones unipolaires (un seul axone), cas de la plupart des neurones sensitifs. Dans ce cas, la fonction de réception est assurée par des récepteurs sensoriels, sortes de dendrites spécialisées présentes à l'extrémité d'un prolongement périphérique de l'axone) ;\nneurones pseudo-unipolaires : forme transitoire des neurones bipolaires pendant leur développement ;\nneurones bipolaires : un seul axone et une seule dendrite,  présents dans quelques organes sensoriels ;\nneurones multipolaires : un seul axone, nombreuses dendrites ; cas des interneurones et neurones moteurs.\nClassement fonctionnel (selon leur fonction) :"
         }
       ]
     },
     "citation": {
-      "texte": "L'homme est condamné à être libre.",
-      "auteur": "Jean-Paul Sartre",
-      "source": "L'existentialisme est un humanisme",
-      "annee": 1946
+      "texte": "On ne naît pas femme : on le devient.",
+      "auteur": "Simone de Beauvoir",
+      "source": "Le Deuxième Sexe",
+      "annee": 1949
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 14.5,
+          "temperature_actuelle": 14.3,
           "temperature_max": 15.0,
-          "temperature_min": 9.6,
-          "precipitation_mm": 5.7,
-          "probabilite_pluie_pct": 5,
-          "vent_kmh": 11.8,
-          "vent_max_kmh": 12.0,
-          "rafales_max_kmh": 22.7,
-          "weather_code": 3,
-          "description": "couvert",
+          "temperature_min": 9.8,
+          "precipitation_mm": 2.2,
+          "probabilite_pluie_pct": 98,
+          "vent_kmh": 22.1,
+          "vent_max_kmh": 29.8,
+          "rafales_max_kmh": 54.7,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 11.8,
-              "temperature_max": 13.6,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 10,
-              "weather_code": 3,
-              "description": "couvert"
+              "temperature_min": 11.4,
+              "temperature_max": 13.0,
+              "probabilite_pluie_pct": 98,
+              "precipitation_mm": 2.2,
+              "vent_max_kmh": 28,
+              "weather_code": 61,
+              "description": "pluie légère"
             },
             {
               "label": "Après-midi",
               "temperature_min": 13.5,
-              "temperature_max": 14.9,
+              "temperature_max": 14.6,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 12,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 30,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 11.0,
-              "temperature_max": 13.1,
-              "probabilite_pluie_pct": 5,
-              "precipitation_mm": 5.7,
-              "vent_max_kmh": 11,
-              "weather_code": 63,
-              "description": "pluie"
+              "temperature_min": 10.1,
+              "temperature_max": 12.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 24,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 14.3,
-          "temperature_max": 15.0,
-          "temperature_min": 11.1,
-          "precipitation_mm": 4.6,
-          "probabilite_pluie_pct": 3,
-          "vent_kmh": 10.2,
-          "vent_max_kmh": 11.5,
-          "rafales_max_kmh": 19.1,
-          "weather_code": 3,
-          "description": "couvert",
+          "temperature_actuelle": 14.0,
+          "temperature_max": 14.6,
+          "temperature_min": 9.6,
+          "precipitation_mm": 1.5,
+          "probabilite_pluie_pct": 98,
+          "vent_kmh": 29.2,
+          "vent_max_kmh": 35.4,
+          "rafales_max_kmh": 52.2,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 11.8,
-              "temperature_max": 13.6,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 10,
-              "weather_code": 3,
-              "description": "couvert"
+              "temperature_min": 11.5,
+              "temperature_max": 12.7,
+              "probabilite_pluie_pct": 98,
+              "precipitation_mm": 1.5,
+              "vent_max_kmh": 27,
+              "weather_code": 61,
+              "description": "pluie légère"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.5,
-              "temperature_max": 14.8,
+              "temperature_min": 13.3,
+              "temperature_max": 14.3,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 12,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 35,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 11.6,
-              "temperature_max": 13.0,
-              "probabilite_pluie_pct": 3,
-              "precipitation_mm": 4.6,
-              "vent_max_kmh": 8,
-              "weather_code": 63,
-              "description": "pluie"
+              "temperature_min": 10.2,
+              "temperature_max": 12.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 30,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 12.3,
-          "temperature_max": 13.1,
+          "temperature_actuelle": 11.4,
+          "temperature_max": 13.7,
           "temperature_min": 7.1,
-          "precipitation_mm": 0.5,
-          "probabilite_pluie_pct": 3,
-          "vent_kmh": 8.1,
-          "vent_max_kmh": 8.2,
-          "rafales_max_kmh": 14.0,
-          "weather_code": 3,
-          "description": "couvert",
+          "precipitation_mm": 1.1,
+          "probabilite_pluie_pct": 98,
+          "vent_kmh": 24.3,
+          "vent_max_kmh": 24.3,
+          "rafales_max_kmh": 43.6,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.6,
-              "temperature_max": 11.8,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 2,
-              "description": "partiellement nuageux"
+              "temperature_min": 7.8,
+              "temperature_max": 12.7,
+              "probabilite_pluie_pct": 98,
+              "precipitation_mm": 1.1,
+              "vent_max_kmh": 10,
+              "weather_code": 80,
+              "description": "averses légères"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 11.0,
-              "temperature_max": 13.1,
+              "temperature_min": 10.3,
+              "temperature_max": 13.6,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 24,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 8.9,
-              "temperature_max": 10.0,
-              "probabilite_pluie_pct": 3,
-              "precipitation_mm": 0.5,
-              "vent_max_kmh": 6,
-              "weather_code": 3,
-              "description": "couvert"
+              "temperature_min": 7.3,
+              "temperature_max": 9.5,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 15,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Grasse",
-          "temperature_actuelle": 11.5,
-          "temperature_max": 12.9,
-          "temperature_min": 7.1,
-          "precipitation_mm": 0.5,
-          "probabilite_pluie_pct": 3,
-          "vent_kmh": 7.2,
-          "vent_max_kmh": 8.3,
-          "rafales_max_kmh": 15.1,
-          "weather_code": 2,
-          "description": "partiellement nuageux",
+          "temperature_actuelle": 10.2,
+          "temperature_max": 12.5,
+          "temperature_min": 6.7,
+          "precipitation_mm": 0.7,
+          "probabilite_pluie_pct": 93,
+          "vent_kmh": 24.5,
+          "vent_max_kmh": 24.5,
+          "rafales_max_kmh": 45.4,
+          "weather_code": 0,
+          "description": "ciel dégagé",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.7,
-              "temperature_max": 12.0,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 8,
-              "weather_code": 2,
-              "description": "partiellement nuageux"
+              "temperature_min": 7.6,
+              "temperature_max": 12.2,
+              "probabilite_pluie_pct": 93,
+              "precipitation_mm": 0.7,
+              "vent_max_kmh": 11,
+              "weather_code": 1,
+              "description": "plutôt dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 10.1,
-              "temperature_max": 12.9,
+              "temperature_min": 9.3,
+              "temperature_max": 12.5,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
-              "vent_max_kmh": 7,
-              "weather_code": 3,
-              "description": "couvert"
+              "vent_max_kmh": 24,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Soir",
-              "temperature_min": 8.9,
-              "temperature_max": 9.4,
-              "probabilite_pluie_pct": 3,
-              "precipitation_mm": 0.5,
-              "vent_max_kmh": 8,
-              "weather_code": 3,
-              "description": "couvert"
+              "temperature_min": 7.1,
+              "temperature_max": 8.8,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 17,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             }
           ],
           "alertes": []
         }
       ],
       "temperature_max_zone": 15.0,
-      "temperature_min_zone": 7.1,
-      "probabilite_pluie_max_pct": 5,
-      "vent_max_kmh": 12.0,
-      "description_dominante": "couvert",
+      "temperature_min_zone": 6.7,
+      "probabilite_pluie_max_pct": 98,
+      "vent_max_kmh": 35.4,
+      "description_dominante": "ciel dégagé",
       "periodes": [
         {
           "label": "Matin",
           "temperature_min": 7.6,
-          "temperature_max": 13.6,
-          "probabilite_pluie_pct": 0,
-          "precipitation_mm": 0.0,
-          "vent_max_kmh": 10,
-          "weather_code": 3,
-          "description": "couvert"
+          "temperature_max": 13.0,
+          "probabilite_pluie_pct": 98,
+          "precipitation_mm": 2.2,
+          "vent_max_kmh": 28,
+          "weather_code": 80,
+          "description": "averses légères"
         },
         {
           "label": "Après-midi",
-          "temperature_min": 10.1,
-          "temperature_max": 14.9,
+          "temperature_min": 9.3,
+          "temperature_max": 14.6,
           "probabilite_pluie_pct": 0,
           "precipitation_mm": 0.0,
-          "vent_max_kmh": 12,
-          "weather_code": 3,
-          "description": "couvert"
+          "vent_max_kmh": 35,
+          "weather_code": 0,
+          "description": "ciel dégagé"
         },
         {
           "label": "Soir",
-          "temperature_min": 8.9,
-          "temperature_max": 13.1,
-          "probabilite_pluie_pct": 5,
-          "precipitation_mm": 5.7,
-          "vent_max_kmh": 11,
-          "weather_code": 63,
-          "description": "pluie"
+          "temperature_min": 7.1,
+          "temperature_max": 12.8,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 30,
+          "weather_code": 0,
+          "description": "ciel dégagé"
         }
       ],
       "alertes": [],
-      "resume": "Couvert le matin, couvert l'après-midi, pluie le soir, de 7° à 15°."
+      "resume": "Averses légères le matin, ciel dégagé l'après-midi, ciel dégagé le soir, de 7° à 15°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "A Tale of Two Cities",
-      "auteur": "Charles Dickens",
-      "annee": 1859,
+      "oeuvre": "Pride and Prejudice",
+      "auteur": "Jane Austen",
+      "annee": 1813,
       "segments": [
         {
-          "t": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness",
-          "g": "la sottise"
+          "t": "It is a truth universally acknowledged",
+          "g": "reconnue de tous"
         },
         {
-          "t": ", it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct",
-          "g": "tout droit"
+          "t": ", that a single man in possession of a good fortune, must be in want of",
+          "g": "qui a besoin de"
         },
         {
-          "t": " to Heaven, we were all going direct the other way – in short",
-          "g": "bref"
+          "t": " a wife. However little known",
+          "g": "Si peu connus soient"
         },
         {
-          "t": ", the period was so far like",
-          "g": "si semblable à"
+          "t": " the feelings or views of such a man may be on his first entering a neighbourhood",
+          "g": "le voisinage"
         },
         {
-          "t": " the present period, that some of its noisiest",
-          "g": "les plus bruyants"
+          "t": ", this truth is so well fixed",
+          "g": "solidement ancrée"
         },
         {
-          "t": " authorities insisted on",
-          "g": "exigeaient que"
+          "t": " in the minds of the surrounding families, that he is considered the rightful property",
+          "g": "propriété légitime"
         },
         {
-          "t": " its being received",
-          "g": "accueillie, admise"
+          "t": " of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last",
+          "g": "enfin louée"
         },
         {
-          "t": ", for good or for evil",
-          "g": "pour le meilleur ou pour le pire"
+          "t": "?\" Mr. Bennet replied that he had not. \"But it is,\" returned she",
+          "g": "répliqua-t-elle"
         },
         {
-          "t": ", in the superlative degree of comparison only.",
+          "t": "; \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer",
+          "g": "ne répondit rien"
+        },
+        {
+          "t": ".",
           "g": null
         }
       ],
-      "texte_glose": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness (= la sottise), it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct (= tout droit) to Heaven, we were all going direct the other way – in short (= bref), the period was so far like (= si semblable à) the present period, that some of its noisiest (= les plus bruyants) authorities insisted on (= exigeaient que) its being received (= accueillie, admise), for good or for evil (= pour le meilleur ou pour le pire), in the superlative degree of comparison only."
+      "texte_glose": "It is a truth universally acknowledged (= reconnue de tous), that a single man in possession of a good fortune, must be in want of (= qui a besoin de) a wife. However little known (= Si peu connus soient) the feelings or views of such a man may be on his first entering a neighbourhood (= le voisinage), this truth is so well fixed (= solidement ancrée) in the minds of the surrounding families, that he is considered the rightful property (= propriété légitime) of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last (= enfin louée)?\" Mr. Bennet replied that he had not. \"But it is,\" returned she (= répliqua-t-elle); \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer (= ne répondit rien)."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Nouvel An : Les conducteurs prévoient de boire davantage d’alcool qu’en 2025 ; Guerre en Ukraine : un premier échange de 350 prisonniers de guerre russes et ukrainiens a eu lieu en Biélorussie."
+      "resume_1_phrase": "À la une : Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne."
     },
     "_genere_par_llm": true,
     "_provider": "groq+mistral",
@@ -568,5 +565,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-30T15:53:45.572632+01:00"
+  "debut_run": "2026-12-31T16:04:51.112301+01:00"
 }
