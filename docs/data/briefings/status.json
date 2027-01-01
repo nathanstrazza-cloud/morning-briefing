@@ -1,19 +1,19 @@
 {
-  "derniere_execution": "2026-12-31T16:08:07.275750+01:00",
-  "date_visee": "2026-12-31",
+  "derniere_execution": "2027-01-01T16:40:10.241604+01:00",
+  "date_visee": "2027-01-01",
   "succes": true,
   "erreur": null,
   "synthese_llm": true,
-  "erreur_llm": null,
+  "erreur_llm": "marches[nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t`  | mistral: 402 Payment Required (provider=mistral): {\"object\":] | science_a[mistral: 402 Payment Required (provider=mistral): {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"pa | nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"m]",
   "llm_bloc": {
     "genere_par_llm": true,
-    "provider": "groq+mistral",
-    "erreur": null
+    "provider": "groq",
+    "erreur": "marches[nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t`  | mistral: 402 Payment Required (provider=mistral): {\""
   },
   "llm_science": {
     "genere_par_llm": true,
-    "provider": "groq+mistral",
-    "erreur": null
+    "provider": "groq",
+    "erreur": "science_a[mistral: 402 Payment Required (provider=mistral): {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"pa | nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\""
   },
   "llm_anglais": {
     "genere_par_llm": false,
@@ -50,24 +50,24 @@
     {
       "source": "Pétrole (Brent)",
       "symbol": "BZ=F",
-      "detail": "champs manquants/insuffisants (cours=88.99, marketState=None)"
+      "detail": "champs manquants/insuffisants (cours=90.26, marketState=None)"
     },
     {
       "source": "Or",
       "symbol": "GC=F",
-      "detail": "champs manquants/insuffisants (cours=3583.6, marketState=None)"
+      "detail": "champs manquants/insuffisants (cours=3588.9, marketState=None)"
     }
   ],
   "funnel_actualite": {
     "france": {
-      "bruts": 94,
-      "evenements_uniques": 79,
-      "retenus_apres_seuil": 31
+      "bruts": 87,
+      "evenements_uniques": 72,
+      "retenus_apres_seuil": 21
     },
     "monde": {
-      "bruts": 96,
-      "evenements_uniques": 79,
-      "retenus_apres_seuil": 38
+      "bruts": 95,
+      "evenements_uniques": 76,
+      "retenus_apres_seuil": 31
     }
   }
 }

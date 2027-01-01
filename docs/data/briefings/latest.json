@@ -1,13 +1,44 @@
 {
-  "date": "2026-12-31",
-  "derniere_mise_a_jour": "2026-12-31T16:08:07.275750+01:00",
+  "date": "2027-01-01",
+  "derniere_mise_a_jour": "2027-01-01T16:40:10.241604+01:00",
   "briefing": {
     "actualite": {
       "france": [
         {
-          "titre": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
-          "resume": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements.",
-          "pourquoi_important": "L'absence de financement bancaire pourrait obliger la candidate à modifier le déroulement de sa campagne électorale.",
+          "titre": "Plus de vingt personnes blessées, dont six grièvement, dans une explosion lors d'un feu de joie pour le Nouvel An dans l'Oise",
+          "resume": "Selon la préfecture, six personnes sont en \"urgence absolue\" et souffrent de \"brûlures ou de traumas\".",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
+          "resume": "Le passage à la nouvelle année est l'occasion pour les candidats à l'Elysée de s'exprimer sur leurs programmes, à tout juste cent jours du premier tour de l'élection présidentielle.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "2027 : entre turbulences et surprises, une campagne présidentielle plus que jamais indécise",
+          "resume": "L’irruption de David Lisnard dans le paysage démontre une fois de plus que les scénarios trop écrits à l’avance se produisent rarement. Alors que la vraie campagne va démarrer, revue des troupes et des enjeux majeurs de la bataille pour l’Elysée, cruciale pour l’avenir du pays.",
+          "pourquoi_important": "L'arrivée de nouveaux acteurs comme David Lisnard montre l'incertitude de la campagne présidentielle, soulignant l'importance des enjeux pour l'avenir du pays.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
+          "resume": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de l’Etat.",
+          "pourquoi_important": "Le thème du déclassement et de l'impuissance de l'État occupe le débat public et la campagne présidentielle, influençant les priorités politiques.",
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
@@ -15,177 +46,147 @@
           ]
         },
         {
-          "titre": "Frappes américaines sur La Havane : le président cubain affirme que son pays ne compte pas «s’agenouiller devant l’empire»",
-          "resume": "Mercredi 30 décembre au soir, Miguel Díaz-Canel a réaffirmé sa résistance aux attaques américaines. La veille, Donald Trump disait pourtant mener des «discussions extrêmement bonnes» avec le régime.",
+          "titre": "Pour les derniers vœux de Macron, une audience moyenne et des héritiers mutiques",
+          "resume": "Si cet ultime rendez-vous du 31 décembre a suscité des critiques attendues à gauche, elle a laissé de glace bon nombre de figures du macronisme, à commencer par les anciens Premier ministres et candidats à la présidentielle, Edouard Philippe et Gabriel Attal.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "Libération"
-          ]
-        },
-        {
-          "titre": "Une question de «crédibilité» : les procureurs poursuivent leur bataille pour une réforme de leur statut avant la présidentielle",
-          "resume": "Façon de sanctuariser une relative indépendance, les procureurs demandent l’inscription dans la Constitution de la réforme de leur statut. Ils restent pour l’heure sans nouvelles.",
-          "pourquoi_important": "La réforme du statut des procureurs pourrait renforcer leur indépendance institutionnelle avant l'élection présidentielle.",
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "Libération"
-          ]
-        },
-        {
-          "titre": "Le site de Parcoursup indisponible, le cybercriminel derrière l'attaque contre le site de l'Assemblée nationale revendique un vol de données",
-          "resume": "Parmi les données sensibles, franceinfo a repéré les identifiants d'une soixantaine d'administrateurs et de contributeurs, accompagnés de leurs clés d'authentification.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "France Info",
-            "Libération"
-          ]
-        },
-        {
-          "titre": "Le syndicat Samu-Urgences de France appelle à la grève à partir du 4 janvier pour obtenir plus de moyens",
-          "resume": "Dans un communiqué, le syndicat d'urgentistes dénonce une \"crise de trop\" et \"l'absence de réponses\" du gouvernement. Il estimé que \"la qualité, la sécurité comme la continuité des soins sont directement menacées\".",
-          "pourquoi_important": "La grève des urgentistes menace la continuité et la sécurité des soins d’urgence en France.",
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "France Info",
             "Libération"
           ]
         }
       ],
       "monde": [
         {
-          "titre": "Guerre en Ukraine : un enfant mort à Kharkiv à la suite de frappes de drones russes ; la Russie accuse Kiev d’avoir violé la trêve du Nouvel An en menant plusieurs centaines d’attaques",
-          "resume": "Un enfant est mort à Kharkiv après des frappes de drones russes. La Russie accuse l'Ukraine d'avoir violé la trêve du Nouvel An, en vigueur depuis mercredi soir, avec plusieurs centaines d'attaques.",
+          "titre": "A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+          "resume": "L’armée israélienne dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Le Monde",
             "France Info",
-            "20 Minutes",
-            "Le Monde International"
-          ]
-        },
-        {
-          "titre": "Cuba : l’opposant Manuel Cuesta Morua, arrêté après les bombardements américains, a été libéré",
-          "resume": "Manuel Cuesta Morua, président du Conseil pour la transition démocratique à Cuba, a été libéré après 57 heures de détention dans une cellule.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "fait_confirme",
-          "sources": [
-            "France Info",
-            "Le Monde International"
-          ]
-        },
-        {
-          "titre": "Iran : Donald Trump envisage de nouvelles frappes, selon plusieurs médias",
-          "resume": "Le chef de la diplomatie iranienne, Abbas Araghchi, affirme que l'Iran est « prêt » à une reprise de la guerre avec les États-Unis, alors que Donald Trump envisagerait de nouvelles frappes.",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
+            "Libération",
+            "Le Monde International",
             "France 24 International"
           ]
         },
         {
-          "titre": "The Year When Ukraine Went Back on the Offensive",
-          "resume": "Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.",
+          "titre": "Guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
+          "resume": "Accusée par l’armée ukrainienne d’avoir rompu la trêve par des attaques de drones et des bombardements, qui ont fait six morts parmi les civils, l’armée russe accuse l’Ukraine d’avoir violé le cessez-le-feu à « 4 007 reprises ».",
           "pourquoi_important": null,
           "consequences": null,
-          "statut": "information_rapportee",
+          "statut": "fait_confirme",
           "sources": [
-            "New York Times World"
+            "Le Monde",
+            "Le Monde International",
+            "France 24 International"
           ]
         },
         {
-          "titre": "Cuba : après les frappes, les inquiétudes des habitants",
-          "resume": "Les bombardements américains sur La Havane, décidés au mépris du droit international, ont offert à la Chine un précédent pour justifier une éventuelle attaque sur Taipei. D’autant qu’au même moment, Donald Trump donne des signes de lâchage de l’île démocratique.",
+          "titre": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant »",
+          "resume": "« Les Baltes dans le viseur de Moscou » (3/3). Fondée en 1919, l’Union des tireurs de Lituanie compte de plus en plus de membres depuis l’invasion de l’Ukraine par la Russie, en 2022. Un phénomène comparable s’est produit dans les deux autres Etats baltes, où existent des organisations similaires.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
+          "resume": "Al-Tayeb Hassan, 41 ans, a été tué dans la nuit de mercredi à ce jeudi 31 décembre dans une frappe sur son hôtel à Gedaref, où il était venu couvrir les conséquences des attaques des paramilitaires RSF le long de la frontière éthiopienne.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "fait_confirme",
           "sources": [
             "Libération",
             "France 24 International"
-          ],
-          "complete_par_code": true
+          ]
         },
         {
-          "titre": "Selon France 24 International, Présidentielle 2027 : le temps des parrainages",
-          "resume": "À un peu plus de trois mois de l’élection présidentielle de 2027, les candidats multiplient les déplacements et les rencontres avec les élus pour obtenir les 500 parrainages indispensables à leur candidature. Les précisions d'Alexandre Eyries, enseignant chercheur HDR en sciences de l'information et de la communication.",
+          "titre": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
+          "resume": "De son côté, Donald Trump a estimé que la famille Castro devait quitter l’île. Le président américain a déclaré que son pays menait des «discussions extrêmement bonnes» avec des dirigeants cubains. Ce que dément le gouvernement de l’île.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+          "resume": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux",
+          "resume": "🇳🇬 À Lagos, les habitants accueillent 2027 sous les feux d’artifice. Mais l’année s’ouvre sur une présidentielle et des législatives prévues le 16 janvier. Après des années difficiles, les Nigérians espèrent un avenir meilleur.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
             "France 24 International"
-          ],
-          "complete_par_code": true
+          ]
         },
         {
-          "titre": "Selon France Info, L'Iran se dit \"prêt\" à une éventuelle reprise de la guerre avec les Etats-Unis",
-          "resume": "\"The New York Times\" et Axios affirment que le président américain a tenu une réunion sur le sujet avec ses plus proches conseillers. \"Ne nous menacez pas\", a répondu le chef de la diplomatie iranienne.",
+          "titre": "Six civils ukrainiens tués par des frappes russes malgré la trêve du nouvel an",
+          "resume": "L’état-major ukrainien a recensé plus de 4 600 attaques de drones et près de 1 000 bombardements russes depuis le début du fragile cessez-le-feu de 48 heures, traditionnel de la fin de l’année.",
           "pourquoi_important": null,
           "consequences": null,
           "statut": "information_rapportee",
           "sources": [
-            "France Info"
-          ],
-          "complete_par_code": true
-        },
-        {
-          "titre": "Selon 20 Minutes, Agriculture : La ministre Annie Genevard dénonce une « offensive » des Etats-Unis et veut protéger les appellations",
-          "resume": "Annie Genevard veut mobiliser l’UE face à la nouvelle loi américaine qui vise à permettre aux producteurs américains d’utiliser librement des appellations comme le munster ou le neufchâtel à l’étranger",
-          "pourquoi_important": null,
-          "consequences": null,
-          "statut": "information_rapportee",
-          "sources": [
-            "20 Minutes"
-          ],
-          "complete_par_code": true
+            "Libération"
+          ]
         }
       ]
     },
     "marches": {
-      "resume_court": "",
+      "resume_court": "Synthèse rédigée indisponible (LLM hors service) — voir chiffres bruts.",
       "mouvements_notables": []
     },
     "sport": {
       "items": [
         {
-          "sport": "football",
-          "texte": "Khvitcha Kvaratskhelia a été sacré meilleur footballeur géorgien de l'année 2026, sixième trophée, malgré une rupture des ligaments croisés depuis octobre, il a remercié ses proches et réaffirmé son soutien à la sélection."
-        },
-        {
-          "sport": "football",
-          "texte": "Liverpool a remporté la victoire 5-2 contre Aston Villa à Villa Park, après avoir été mené 2-0, jouant à onze contre dix pendant plus d'une heure et ayant perdu Bradley Barcola sur blessure; le résultat leur rapporte trois points et les place quatrième de la Premier League."
-        },
-        {
-          "sport": "football",
-          "texte": "Selon BBC Sport, Alisson et Nyoni ont inspiré le retour de Liverpool, qui a renversé un déficit de deux buts pour battre Aston Villa 5-2 à Villa Park en Premier League."
-        },
-        {
-          "sport": "tennis",
-          "texte": "Carlos Alcaraz a remporté la petite finale du Six Kings Slam contre Alexander Zverev à Riyad, avec un score de 6-3, 6-1, clôturant l'année avec cette victoire d'exhibition."
+          "sport": "basketball",
+          "texte": "Pacôme Dadiet a obtenu sa première titularisation avec New York et a inscrit 12 points lors de la défaite 102-121 à Phoenix. Moussa Diabaté (8 points) et Tidjane Salaün (6 points) n'ont pas pu empêcher la victoire des Spurs."
         },
         {
           "sport": "basketball",
-          "texte": "L'Asvel a officialisé l'arrivée de Patrick Baldwin Jr, ancien joueur NBA, comme remplaçant médical d'Yves Pons, afin de renforcer un intérieur décimé après une onzième défaite consécutive en Euroligue."
+          "texte": "Victor Wembanyama a établi un nouveau record en inscrivant 25 points ou plus lors de 19 matchs consécutifs, ajoutant 13 rebonds et quatre contres lors du match des Spurs contre les Hornets pour le Nouvel An."
         },
         {
           "sport": "basketball",
-          "texte": "Alexandre Sarr a inscrit 24 points et 4 rebonds lors de son premier match avec Washington contre Toronto, mais son équipe a perdu 113-100; Noa Essengué a égalé son record."
+          "texte": "Les Spurs ont remporté leur septième victoire d'affilée à Charlotte (115-93) grâce aux 31 points, 13 rebonds et quatre contres de Victor Wembanyama, portant à 19 le nombre de matchs consécutifs où un Français de la franchise a dépassé les 25 points."
         },
         {
-          "sport": "basketball",
-          "texte": "Boston a battu Chicago 115-100 à Chicago, obtenant sa treizième victoire consécutive et consolidant sa position en tête de la Conférence Est."
+          "sport": "football",
+          "texte": "Le PSG se fixe sept défis pour 2027, dont viser un triplé historique en Ligue des champions, gagner la Coupe de France et choisir un nouveau stade."
+        },
+        {
+          "sport": "football américain",
+          "texte": "Les Bengals de Cincinnati ont battu les Ravens de Baltimore en prolongation, ce qui leur a permis de se qualifier pour les play‑offs de la NFL."
+        },
+        {
+          "sport": "rugby",
+          "texte": "À la mi‑saison du Top 14, la Section Paloise se distingue par son jeu offensif, Lyon possède deux redoutables grenades offensives, et la famille Willis se montre particulièrement unique."
         },
         {
           "sport": "cyclisme",
-          "texte": "Wout van Aert a remporté la septième manche du Superprestige à Diegem, quelques jours après sa victoire à Namur en Coupe du monde, en l'absence de Mathieu Van der Poel."
+          "texte": "Pour le Tour de France 2027, Tadej Pogacar et Demi Vollering visent à réaliser des performances inédites."
+        },
+        {
+          "sport": "tennis",
+          "texte": "Arthur Fils espère briller à Roland‑Garros 2027 et devenir le premier Français à atteindre le dernier carré depuis 2016."
         }
       ],
       "rien_a_signaler": false,
@@ -208,309 +209,305 @@
     },
     "science": {
       "mode": "approfondi",
-      "titre": "Le neurone : l'unité fondamentale du système nerveux et ses mécanismes de communication",
-      "contenu_markdown": "## Introduction\nLe neurone, ou cellule nerveuse, est l’élément de base du système nerveux, qu’il soit central (cerveau, moelle épinière) ou périphérique. Ces cellules spécialisées permettent la transmission rapide et précise de l’information sous forme d’un signal électrique, l’*influx nerveux*, qui constitue la base de toutes les fonctions cognitives, motrices et sensorielles. Sans neurones, ni pensée, ni mouvement, ni perception ne seraient possibles. Leur étude, au cœur des neurosciences, a révolutionné notre compréhension du cerveau humain et inspiré des domaines aussi variés que la médecine, la psychologie ou l’intelligence artificielle.\n\n## Pourquoi le sujet est important\nLes neurones jouent un rôle central dans presque tous les aspects de la vie : de la mémoire à la prise de décision, en passant par la régulation des fonctions vitales comme la respiration ou le rythme cardiaque. Leur dysfonctionnement est impliqué dans des maladies neurodégénératives (Alzheimer, Parkinson), des troubles psychiatriques (dépression, schizophrénie) ou des handicaps moteurs (sclérose en plaques). Par ailleurs, leur fonctionnement inspire les *réseaux de neurones artificiels*, algorithmes utilisés en intelligence artificielle pour traiter des données complexes, comme le langage ou les images. Enfin, la découverte de nouveaux types de neurones, comme le *« rosehip »* identifié en 2018 dans le cortex humain, montre que la recherche sur ces cellules est encore loin d’être exhaustive.\n\n## Explication du phénomène : le neurone, une cellule unique\nContrairement à la plupart des cellules du corps, le neurone est une cellule *excitabile* : elle peut générer et propager un signal électrique en réponse à une stimulation. Cette propriété repose sur deux mécanismes fondamentaux :\n1. **L’excitabilité** : capacité à convertir un stimulus (chimique, électrique ou mécanique) en un signal électrique, l’*impulsion nerveuse* ou *potentiel d’action*.\n2. **La conductivité** : capacité à transmettre ce signal le long de sa membrane, puis vers d’autres neurones ou tissus cibles.\n\nCes caractéristiques distinguent le neurone des autres cellules. Par exemple, une cellule musculaire se contracte en réponse à un signal, mais ne le génère pas elle-même. Le neurone, en revanche, est à la fois *récepteur* et *émetteur* d’informations.\n\n## Fonctionnement et mécanismes : comment le signal voyage dans le neurone\nLe neurone est organisé comme un circuit électrique miniature, composé de trois parties principales.\n\n## Le soma (corps cellulaire)\nC’est le centre métabolique du neurone, où se trouvent le noyau et les organites (mitochondries, ribosomes). Le soma intègre les signaux reçus par les *dendrites* (prolongements ramifiés) et décide s’ils sont suffisamment forts pour déclencher un potentiel d’action. Cette décision dépend de l’équilibre entre deux types de signaux :\n- **Signaux excitateurs** (qui augmentent la probabilité de déclencher un potentiel d’action).\n- **Signaux inhibiteurs** (qui la diminuent).\n\n## L’axone : le câble de transmission\nL’axone est un prolongement unique et allongé (de quelques millimètres à plus d’un mètre chez l’humain) qui conduit le potentiel d’action depuis le *cône axonique* (zone de départ) jusqu’à ses *terminaisons axonales*. Cette gaine isole l’axone et permet au signal de « sauter » de nœud en nœud (via les *nœuds de Ranvier*), un mécanisme appelé *conduction saltatoire*.\n\n## La synapse : l’interface chimique entre neurones\nÀ l’extrémité de l’axone, les *terminaisons axonales* ne touchent pas directement les dendrites du neurone suivant. Elles sont séparées par un espace minuscule, la *fente synaptique*. Lorsqu’un potentiel d’action atteint une terminaison, il provoque la libération de *molécules messagères* (neurotransmetteurs) dans cette fente. Ces molécules se fixent alors sur des récepteurs spécifiques de la membrane du neurone suivant, déclenchant chez lui un nouveau potentiel d’action (ou l’inhibant, selon le type de neurotransmetteur). Ce processus, appelé *transmission synaptique*, est à la fois électrique (le potentiel d’action) et chimique (les neurotransmetteurs).\n\n## Un réseau en constante interaction\nLes neurones ne fonctionnent pas isolément : ils forment des *réseaux* où chaque cellule peut recevoir des signaux de milliers d’autres neurones et en envoyer à leur tour. Cette organisation complexe permet au cerveau de traiter des informations parallèlement, comme un supercalculateur biologique. Par exemple, une décision motrice simple (comme lever la main) implique l’activation coordonnée de millions de neurones, depuis les zones sensorielles du cortex jusqu’aux motoneurones de la moelle épinière.\n\n## Données et résultats scientifiques\n\n- Le cerveau humain contient entre **86 et 100 milliards** de neurones, selon les estimations issues de comptages post‑mortem et d’imagerie.  \n- Le système nerveux entérique (intestin) renferme environ **500 millions** de neurones, tandis que le cœur en possède près de **40 000**.  \n- Le rapport typique entre cellules gliales et neurones est d’environ **3 gliales pour 1 neurone**, ce qui signifie que les cellules de soutien sont majoritaires dans le tissu nerveux.  \n- Un neurone possède en moyenne **7 000 dendrites** et un seul axone. La morphologie (nombre et forme des prolongements, taille du soma) varie fortement d’une famille de neurones à l’autre, ce qui sous‑tend la classification en neurones unipolaires, pseudo‑unipolaires, bipolaires et multipolaires.  \n\n## Ce que les scientifiques savent\n\n- **Fonctions fondamentales** : les neurones assurent l’excitabilité (réponse aux stimulations) et la conductivité (transmission de l’influx nerveux).  \n- **Mécanisme de l’influx** : les travaux d’Hodgkin et Huxley (début des années 1950) ont démontré que le potentiel d’action résulte de variations de la perméabilité membranaire aux ions, ce qui génère une dépolarisation qui se propage le long de l’axone.  \n- **Organisation synaptique** : depuis la description de la synapse par Charles Sherrington (1897), il est établi que les neurones communiquent par des jonctions spécialisées où les neurotransmetteurs sont libérés.  \n- **Diversité cellulaire** : la découverte en 2018 d’un nouveau type de neurone humain, le « rosehip », montre que le recensement des types cellulaires du cerveau est encore incomplet, mais que des méthodes combinant anatomie et génétique permettent d’identifier des sous‑populations très spécialisées.  \n\n## Ce qui reste incertain\n\n- **Origine évolutive** : deux hypothèses majeures coexistent – les neurones seraient apparus chez les eumétazoaires comme synapomorphie, ou ils seraient apparus indépendamment chez les eumétazoaires et les cténaires. Les données génomiques et transcriptomiques d’éponges (ex. *Amphimedon queenslandica*, *Spongilla lacustris*) suggèrent une possible origine à partir de cellules digestives, mais la trajectoire exacte de l’évolution du système nerveux reste à préciser.  \n- **Fonction exacte de certains types rares** : le rôle physiologique précis du neurone « rosehip » et de ses homologues chez d’autres espèces n’est pas encore complètement élucidé.  \n- **Quantification fine des connexions** : bien que le nombre total de neurones soit estimé, le nombre exact de synapses et la topologie complète du réseau neuronal humain demeurent difficiles à mesurer à l’échelle du cerveau entier.  \n\n## Limites et controverses éventuelles\n\n- **Méthodes de comptage** : les estimations du nombre de neurones reposent sur des techniques de stereologie et d’imagerie qui peuvent varier selon les protocoles, d’où la fourchette de 86 à 100 milliards.  \n- **Interprétation des données d’éponges** : l’identification de gènes « synaptiques » exprimés dans des cellules neuroïdes d’éponges a été interprétée comme une preuve d’une origine digestive des neurones, mais certains chercheurs soulignent que la fonction de ces gènes dans un organisme dépourvu de système nerveux reste à clarifier.  \n- **Classification morphologique vs fonctionnelle** : la catégorisation des neurones selon le nombre de prolongements ou leur fonction (sensitif, moteur, interneurone) est utile, mais les neurones peuvent présenter des caractéristiques mixtes, ce qui rend les frontières entre les classes parfois floues.  \n\n## Conclusion\n\nLes neurones constituent l’unité fonctionnelle du système nerveux, caractérisée par excitabilité et conductivité. Les connaissances actuelles reposent sur des découvertes historiques (Cajal, Hodgkin‑Huxley) et sur des avancées récentes en génomique et en microscopie, qui ont permis d’affiner le recensement des types cellulaires et d’éclairer les possibles origines évolutives. Malgré des données solides sur la structure, le nombre et les mécanismes de base, plusieurs questions restent ouvertes, notamment l’évolution précise des neurones et la fonction détaillée de certains sous‑types rares. La poursuite des recherches en neurobiologie, combinant approches anatomiques, génétiques et physiologiques, est essentielle pour combler ces lacunes et approfondir notre compréhension du cerveau.\n\n## Sources\n- Wikipédia (fr) — Neurone — https://fr.wikipedia.org/wiki/Neurone\n- Source encyclopédique (non primaire) : les chiffres et affirmations se limitent à cet article ; à recouper avec les publications scientifiques pour aller plus loin.",
-      "phrases_retirees_garde_fou": 1,
-      "nb_mots": 1338,
-      "sujet_id": "neurone",
-      "origine": "encyclopedie",
-      "matiere_source": "suffisante",
-      "textes_sources_audit": [
-        {
-          "source": "Wikipédia (fr)",
-          "titre": "Neurone",
-          "resume": "Un neurone, ou une cellule nerveuse, est une cellule excitable constituant l'unité fonctionnelle de la base du système nerveux.\nLes neurones assurent la transmission d'un signal bioélectrique appelé influx nerveux. Ils ont deux propriétés physiologiques : l'excitabilité, c'est-à-dire la capacité de répondre aux stimulations et de convertir celles-ci en impulsions nerveuses, et la conductivité, c'est-à-dire la capacité de transmettre les impulsions.\nLa compréhension du fonctionnement du neurone et du système nerveux, particulièrement chez l'homme, est l'objet d'étude des neurosciences. Ses applications recouvrent la médecine, la psychologie et l'informatique (via les réseaux de neurones artificiels).\n\nHistoire\nGrâce au développement de la microscopie optique et à la coloration, Santiago Ramon y Cajal a été le premier à réaliser des descriptions histologiques détaillées du système nerveux. Il décrit le système nerveux central comme composé de différents types de cellules disposant de prolongements dendritiques et axonaux. Entre ces neurones, il identifie une discontinuité que Charles Scott Sherrington nommera « synapse » en 1897.\nLe terme « neurone » est introduit dans le vocabulaire médical en 1891 par l'anatomiste allemand Heinrich Wilhelm Waldeyer.\nDès le début des années 1950, les biologistes Alan Hodgkin et Andrew Huxley ont découvert que l'influx nerveux provenait de changements de la perméabilité membranaire aux ions.\nDe nouveaux types de neurones sont régulièrement découverts au sein des organismes de diverses espèces. Plus rarement on en découvre encore chez l'humain, avec par exemple en 2018 la description d'un nouveau type de cellule neuronale trouvé dans la couche externe du cortex, une zone du cerveau qui abrite de nombreux types de neurone capables d'inhiber l'activité d'autres neurones. Il a été trouvé lors d'une étude cherchant à répertorier tous les types de cellules humaines cérébrales en combinant l'anatomie et la génétique. Baptisé « rosehip », cette cellule est plus petite et compacte que les autres neurones, organisée en faisceau dense et buissonnant autour d’un gros bouton central en forme de bulbe. Selon l'étude parue dans Nature Neurosciences, ce type de neurone et son expression génétique semblent manquer chez la souris.\n\nDans le règne animal\n\nLes neurones sont présents chez tous les animaux à l'exception des éponges et des placozoaires.\nChez les cnidaires et les cténaires, les neurones ne sont pas polarisés, le signal nerveux passe dans les deux sens. On ne parle donc pas de dendrites ou d'axones mais de neurites.\nChez les bilatériens, il y a apparition d'une spécialisation des neurites en prolongement émetteur (axone) ou récepteur (dendrite).\n\nOrigine\nIl existe deux hypothèses majeures concernant l'apparition des neurones :\n\nils seraient apparus chez les eumétazoaires et constitueraient donc une synapomorphie de ce groupe. Dans cette hypothèse les cténaires font partie des eumétazoaires. Il s'agit de l'hypothèse dominante actuellement ;\nils seraient apparus indépendamment chez les eumétazoaires et les cténaires (qui ne font alors pas partie des eumétazoaires).\nLe génome d’Amphimedon queenslandica, une éponge de la Grande Barrière de corail, a été séquencé en 2010. Il comporte plusieurs gènes qui, chez les eumétazoaires, sont impliqués dans le fonctionnement des synapses, alors que les éponges n'ont pas de système nerveux. En 2021, l'ARN de cellules individuelles de Spongilla lacustris, une éponge d'eau douce, a révélé que ces gènes « synaptiques » sont exprimés dans des cellules concentrées autour des chambres digestives de l'éponge. L'examen de ces cellules « neuroïdes », par microscopie électronique et imagerie X, montre qu'elles tendent de longues protubérances vers les choanocytes, qui sont d'autres cellules chargées du système de filtrage de l'éponge et de la capture de la nourriture, et qui portent elles-mêmes des protrusions. L'interprétation des chercheurs est que les protubérances permettent aux cellules neuroïdes de communiquer avec les choanocytes, pour qu'ils interrompent le filtrage et permettent ainsi de nettoyer les chambres digestives des débris accumulés. Cette étude suggère que les neurones ont évolué à partir de cellules digestives.\n\nChez l'être humain\n\nDénombrement\nLe nombre total de neurones du cerveau humain est estimé dans une fourchette de 86 à 100 milliards (1011). L'intestin en compte environ 500 millions, et le cœur environ 40 000.\nLes neurones sont toutefois moins nombreux que les cellules gliales (il y a généralement 3 cellules gliales pour un neurone). Ces dernières sont le second composant du tissu nerveux assurant plusieurs fonctions dont le soutien et la nutrition des neurones.\n\nStructure\n\nLe neurone est composé d'un corps appelé péricaryon ou corps cellulaire ou encore soma, et de deux types de prolongements : l'axone, unique, qui en tant qu'émetteur conduit le potentiel d'action du cône axonique vers sa terminaison, et les dendrites, qui sont en moyenne 7 000 par neurone et qui sont pour un neurone jouant un rôle de transmetteur les récepteurs du potentiel d'action. La morphologie, la localisation et le nombre de ces prolongements, ainsi que la forme du soma, varient et contribuent à définir différentes familles morphologiques de neurones.\nClassement morphologique (en fonction du nombre de neurites) : \n\nneurones unipolaires (un seul axone), cas de la plupart des neurones sensitifs. Dans ce cas, la fonction de réception est assurée par des récepteurs sensoriels, sortes de dendrites spécialisées présentes à l'extrémité d'un prolongement périphérique de l'axone) ;\nneurones pseudo-unipolaires : forme transitoire des neurones bipolaires pendant leur développement ;\nneurones bipolaires : un seul axone et une seule dendrite,  présents dans quelques organes sensoriels ;\nneurones multipolaires : un seul axone, nombreuses dendrites ; cas des interneurones et neurones moteurs.\nClassement fonctionnel (selon leur fonction) :"
-        }
-      ]
+      "titre": "Muscle strié squelettique",
+      "contenu_markdown": "Synthèse rédigée indisponible pour le moment (LLM hors service). Article source : https://fr.wikipedia.org/wiki/Muscle_squelettique"
     },
     "citation": {
-      "texte": "On ne naît pas femme : on le devient.",
-      "auteur": "Simone de Beauvoir",
-      "source": "Le Deuxième Sexe",
-      "annee": 1949
+      "texte": "Il faut imaginer Sisyphe heureux.",
+      "auteur": "Albert Camus",
+      "source": "Le Mythe de Sisyphe",
+      "annee": 1942
     },
     "meteo": {
       "villes_detail": [
         {
           "ville": "Antibes",
-          "temperature_actuelle": 14.3,
-          "temperature_max": 15.0,
-          "temperature_min": 9.8,
-          "precipitation_mm": 2.2,
-          "probabilite_pluie_pct": 98,
-          "vent_kmh": 22.1,
-          "vent_max_kmh": 29.8,
-          "rafales_max_kmh": 54.7,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "temperature_actuelle": 10.7,
+          "temperature_max": 12.1,
+          "temperature_min": 7.6,
+          "precipitation_mm": 1.0,
+          "probabilite_pluie_pct": 93,
+          "vent_kmh": 17.1,
+          "vent_max_kmh": 28.0,
+          "rafales_max_kmh": 54.0,
+          "weather_code": 3,
+          "description": "couvert",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 11.4,
-              "temperature_max": 13.0,
-              "probabilite_pluie_pct": 98,
-              "precipitation_mm": 2.2,
-              "vent_max_kmh": 28,
-              "weather_code": 61,
-              "description": "pluie légère"
-            },
-            {
-              "label": "Après-midi",
-              "temperature_min": 13.5,
-              "temperature_max": 14.6,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 30,
-              "weather_code": 0,
-              "description": "ciel dégagé"
-            },
-            {
-              "label": "Soir",
-              "temperature_min": 10.1,
-              "temperature_max": 12.8,
+              "temperature_min": 7.6,
+              "temperature_max": 10.4,
               "probabilite_pluie_pct": 0,
               "precipitation_mm": 0.0,
               "vent_max_kmh": 24,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.6,
+              "temperature_max": 11.9,
+              "probabilite_pluie_pct": 73,
+              "precipitation_mm": 0.4,
+              "vent_max_kmh": 28,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.2,
+              "temperature_max": 11.0,
+              "probabilite_pluie_pct": 93,
+              "precipitation_mm": 0.6,
+              "vent_max_kmh": 17,
+              "weather_code": 3,
+              "description": "couvert"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Cannes",
-          "temperature_actuelle": 14.0,
-          "temperature_max": 14.6,
-          "temperature_min": 9.6,
-          "precipitation_mm": 1.5,
-          "probabilite_pluie_pct": 98,
-          "vent_kmh": 29.2,
-          "vent_max_kmh": 35.4,
-          "rafales_max_kmh": 52.2,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "temperature_actuelle": 10.7,
+          "temperature_max": 12.2,
+          "temperature_min": 8.0,
+          "precipitation_mm": 1.2,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 19.8,
+          "vent_max_kmh": 36.3,
+          "rafales_max_kmh": 51.5,
+          "weather_code": 51,
+          "description": "bruine légère",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 11.5,
-              "temperature_max": 12.7,
-              "probabilite_pluie_pct": 98,
-              "precipitation_mm": 1.5,
-              "vent_max_kmh": 27,
-              "weather_code": 61,
-              "description": "pluie légère"
+              "temperature_min": 8.0,
+              "temperature_max": 9.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 29,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 13.3,
-              "temperature_max": 14.3,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 35,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "temperature_min": 10.2,
+              "temperature_max": 11.5,
+              "probabilite_pluie_pct": 93,
+              "precipitation_mm": 0.4,
+              "vent_max_kmh": 29,
+              "weather_code": 3,
+              "description": "couvert"
             },
             {
               "label": "Soir",
-              "temperature_min": 10.2,
-              "temperature_max": 12.5,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 30,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "temperature_min": 10.4,
+              "temperature_max": 11.7,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 0.8,
+              "vent_max_kmh": 22,
+              "weather_code": 3,
+              "description": "couvert"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Valbonne",
-          "temperature_actuelle": 11.4,
-          "temperature_max": 13.7,
-          "temperature_min": 7.1,
-          "precipitation_mm": 1.1,
-          "probabilite_pluie_pct": 98,
-          "vent_kmh": 24.3,
-          "vent_max_kmh": 24.3,
-          "rafales_max_kmh": 43.6,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "temperature_actuelle": 8.4,
+          "temperature_max": 11.2,
+          "temperature_min": 5.1,
+          "precipitation_mm": 4.3,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 18.9,
+          "vent_max_kmh": 27.1,
+          "rafales_max_kmh": 50.0,
+          "weather_code": 61,
+          "description": "pluie légère",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.8,
-              "temperature_max": 12.7,
-              "probabilite_pluie_pct": 98,
-              "precipitation_mm": 1.1,
-              "vent_max_kmh": 10,
-              "weather_code": 80,
-              "description": "averses légères"
+              "temperature_min": 5.2,
+              "temperature_max": 8.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 16,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 10.3,
-              "temperature_max": 13.6,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 24,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "temperature_min": 8.3,
+              "temperature_max": 11.2,
+              "probabilite_pluie_pct": 93,
+              "precipitation_mm": 1.6,
+              "vent_max_kmh": 27,
+              "weather_code": 61,
+              "description": "pluie légère"
             },
             {
               "label": "Soir",
-              "temperature_min": 7.3,
-              "temperature_max": 9.5,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 15,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "temperature_min": 7.8,
+              "temperature_max": 9.1,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 2.7,
+              "vent_max_kmh": 20,
+              "weather_code": 61,
+              "description": "pluie légère"
             }
           ],
           "alertes": []
         },
         {
           "ville": "Grasse",
-          "temperature_actuelle": 10.2,
-          "temperature_max": 12.5,
-          "temperature_min": 6.7,
-          "precipitation_mm": 0.7,
-          "probabilite_pluie_pct": 93,
-          "vent_kmh": 24.5,
-          "vent_max_kmh": 24.5,
-          "rafales_max_kmh": 45.4,
-          "weather_code": 0,
-          "description": "ciel dégagé",
+          "temperature_actuelle": 7.8,
+          "temperature_max": 10.2,
+          "temperature_min": 3.9,
+          "precipitation_mm": 7.1,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 19.6,
+          "vent_max_kmh": 26.1,
+          "rafales_max_kmh": 49.3,
+          "weather_code": 61,
+          "description": "pluie légère",
           "periodes": [
             {
               "label": "Matin",
-              "temperature_min": 7.6,
-              "temperature_max": 12.2,
-              "probabilite_pluie_pct": 93,
-              "precipitation_mm": 0.7,
-              "vent_max_kmh": 11,
-              "weather_code": 1,
-              "description": "plutôt dégagé"
+              "temperature_min": 3.9,
+              "temperature_max": 8.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 12,
+              "weather_code": 0,
+              "description": "ciel dégagé"
             },
             {
               "label": "Après-midi",
-              "temperature_min": 9.3,
-              "temperature_max": 12.5,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 24,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "temperature_min": 7.7,
+              "temperature_max": 10.2,
+              "probabilite_pluie_pct": 98,
+              "precipitation_mm": 2.2,
+              "vent_max_kmh": 26,
+              "weather_code": 61,
+              "description": "pluie légère"
             },
             {
               "label": "Soir",
-              "temperature_min": 7.1,
+              "temperature_min": 7.2,
               "temperature_max": 8.8,
-              "probabilite_pluie_pct": 0,
-              "precipitation_mm": 0.0,
-              "vent_max_kmh": 17,
-              "weather_code": 0,
-              "description": "ciel dégagé"
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 4.9,
+              "vent_max_kmh": 18,
+              "weather_code": 61,
+              "description": "pluie légère"
             }
           ],
           "alertes": []
         }
       ],
-      "temperature_max_zone": 15.0,
-      "temperature_min_zone": 6.7,
-      "probabilite_pluie_max_pct": 98,
-      "vent_max_kmh": 35.4,
-      "description_dominante": "ciel dégagé",
+      "temperature_max_zone": 12.2,
+      "temperature_min_zone": 3.9,
+      "probabilite_pluie_max_pct": 100,
+      "vent_max_kmh": 36.3,
+      "description_dominante": "pluie légère",
       "periodes": [
         {
           "label": "Matin",
-          "temperature_min": 7.6,
-          "temperature_max": 13.0,
-          "probabilite_pluie_pct": 98,
-          "precipitation_mm": 2.2,
-          "vent_max_kmh": 28,
-          "weather_code": 80,
-          "description": "averses légères"
+          "temperature_min": 3.9,
+          "temperature_max": 10.4,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 29,
+          "weather_code": 3,
+          "description": "couvert"
         },
         {
           "label": "Après-midi",
-          "temperature_min": 9.3,
-          "temperature_max": 14.6,
-          "probabilite_pluie_pct": 0,
-          "precipitation_mm": 0.0,
-          "vent_max_kmh": 35,
-          "weather_code": 0,
-          "description": "ciel dégagé"
+          "temperature_min": 7.7,
+          "temperature_max": 11.9,
+          "probabilite_pluie_pct": 98,
+          "precipitation_mm": 2.2,
+          "vent_max_kmh": 29,
+          "weather_code": 61,
+          "description": "pluie légère"
         },
         {
           "label": "Soir",
-          "temperature_min": 7.1,
-          "temperature_max": 12.8,
-          "probabilite_pluie_pct": 0,
-          "precipitation_mm": 0.0,
-          "vent_max_kmh": 30,
-          "weather_code": 0,
-          "description": "ciel dégagé"
+          "temperature_min": 7.2,
+          "temperature_max": 11.7,
+          "probabilite_pluie_pct": 100,
+          "precipitation_mm": 4.9,
+          "vent_max_kmh": 22,
+          "weather_code": 61,
+          "description": "pluie légère"
         }
       ],
       "alertes": [],
-      "resume": "Averses légères le matin, ciel dégagé l'après-midi, ciel dégagé le soir, de 7° à 15°."
+      "resume": "Couvert le matin, pluie légère l'après-midi, pluie légère le soir, de 4° à 12°."
     },
     "anglais": {
       "mode": "litterature",
-      "oeuvre": "Pride and Prejudice",
-      "auteur": "Jane Austen",
-      "annee": 1813,
+      "oeuvre": "Moby-Dick",
+      "auteur": "Herman Melville",
+      "annee": 1851,
       "segments": [
         {
-          "t": "It is a truth universally acknowledged",
-          "g": "reconnue de tous"
+          "t": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse",
+          "g": "la bourse, le porte-monnaie"
         },
         {
-          "t": ", that a single man in possession of a good fortune, must be in want of",
-          "g": "qui a besoin de"
+          "t": ", and nothing particular to interest me on shore",
+          "g": "à terre"
         },
         {
-          "t": " a wife. However little known",
-          "g": "Si peu connus soient"
+          "t": ", I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen",
+          "g": "la mauvaise humeur, le spleen"
         },
         {
-          "t": " the feelings or views of such a man may be on his first entering a neighbourhood",
-          "g": "le voisinage"
+          "t": " and regulating the circulation. Whenever I find myself growing grim",
+          "g": "sombre, renfrogné"
         },
         {
-          "t": ", this truth is so well fixed",
-          "g": "solidement ancrée"
+          "t": " about the mouth; whenever it is a damp, drizzly",
+          "g": "bruineux"
         },
         {
-          "t": " in the minds of the surrounding families, that he is considered the rightful property",
-          "g": "propriété légitime"
+          "t": " November in my soul; whenever I find myself involuntarily pausing before coffin warehouses",
+          "g": "entrepôts de cercueils"
         },
         {
-          "t": " of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last",
-          "g": "enfin louée"
+          "t": ", and bringing up the rear",
+          "g": "fermer la marche"
         },
         {
-          "t": "?\" Mr. Bennet replied that he had not. \"But it is,\" returned she",
-          "g": "répliqua-t-elle"
+          "t": " of every funeral I meet; and especially whenever my hypos",
+          "g": "idées noires"
         },
         {
-          "t": "; \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer",
-          "g": "ne répondit rien"
+          "t": " get such an upper hand",
+          "g": "le dessus"
         },
         {
-          "t": ".",
+          "t": " of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off",
+          "g": "faire voler le chapeau des passants"
+        },
+        {
+          "t": "—then, I account it high time",
+          "g": "juge qu'il est grand temps"
+        },
+        {
+          "t": " to get to sea as soon as I can.",
           "g": null
         }
       ],
-      "texte_glose": "It is a truth universally acknowledged (= reconnue de tous), that a single man in possession of a good fortune, must be in want of (= qui a besoin de) a wife. However little known (= Si peu connus soient) the feelings or views of such a man may be on his first entering a neighbourhood (= le voisinage), this truth is so well fixed (= solidement ancrée) in the minds of the surrounding families, that he is considered the rightful property (= propriété légitime) of some one or other of their daughters. \"My dear Mr. Bennet,\" said his lady to him one day, \"have you heard that Netherfield Park is let at last (= enfin louée)?\" Mr. Bennet replied that he had not. \"But it is,\" returned she (= répliqua-t-elle); \"for Mrs. Long has just been here, and she told me all about it.\" Mr. Bennet made no answer (= ne répondit rien)."
+      "texte_glose": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse (= la bourse, le porte-monnaie), and nothing particular to interest me on shore (= à terre), I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen (= la mauvaise humeur, le spleen) and regulating the circulation. Whenever I find myself growing grim (= sombre, renfrogné) about the mouth; whenever it is a damp, drizzly (= bruineux) November in my soul; whenever I find myself involuntarily pausing before coffin warehouses (= entrepôts de cercueils), and bringing up the rear (= fermer la marche) of every funeral I meet; and especially whenever my hypos (= idées noires) get such an upper hand (= le dessus) of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off (= faire voler le chapeau des passants)—then, I account it high time (= juge qu'il est grand temps) to get to sea as soon as I can."
     },
     "meta": {
-      "resume_1_phrase": "À la une : Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne."
+      "resume_1_phrase": "À la une : Plus de vingt personnes blessées, dont six grièvement, dans une explosion lors d'un feu de joie pour le Nouvel An dans l'Oise."
     },
     "_genere_par_llm": true,
-    "_provider": "groq+mistral",
-    "_erreur_llm": null,
+    "_provider": "groq",
+    "_erreur_llm": "marches[nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t`  | mistral: 402 Payment Required (provider=mistral): {\"object\":] | science_a[mistral: 402 Payment Required (provider=mistral): {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"pa | nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"m]",
     "_parts": {
       "actu_france": {
         "genere_par_llm": true,
@@ -520,21 +517,21 @@
       },
       "actu_monde": {
         "genere_par_llm": true,
-        "provider": "mistral",
-        "erreur": null,
-        "essais_echoues": 0
-      },
-      "marches": {
-        "genere_par_llm": true,
         "provider": "groq",
         "erreur": null,
-        "essais_echoues": 1
+        "essais_echoues": 2
+      },
+      "marches": {
+        "genere_par_llm": false,
+        "provider": null,
+        "erreur": "nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t`  | mistral: 402 Payment Required (provider=mistral): {\"object\":",
+        "essais_echoues": 4
       },
       "science_a": {
-        "genere_par_llm": true,
-        "provider": "mistral",
-        "erreur": null,
-        "essais_echoues": 0
+        "genere_par_llm": false,
+        "provider": null,
+        "erreur": "mistral: 402 Payment Required (provider=mistral): {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"pa | nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"m",
+        "essais_echoues": 4
       },
       "science_b": {
         "genere_par_llm": true,
@@ -551,13 +548,13 @@
     },
     "_bloc": {
       "genere_par_llm": true,
-      "provider": "groq+mistral",
-      "erreur": null
+      "provider": "groq",
+      "erreur": "marches[nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t`  | mistral: 402 Payment Required (provider=mistral): {\""
     },
     "_science": {
       "genere_par_llm": true,
-      "provider": "groq+mistral",
-      "erreur": null
+      "provider": "groq",
+      "erreur": "science_a[mistral: 402 Payment Required (provider=mistral): {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"pa | nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\""
     },
     "_anglais": {
       "genere_par_llm": false,
@@ -565,5 +562,5 @@
       "erreur": null
     }
   },
-  "debut_run": "2026-12-31T16:04:51.112301+01:00"
+  "debut_run": "2027-01-01T16:37:14.849869+01:00"
 }

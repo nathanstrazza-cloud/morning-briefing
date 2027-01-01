@@ -1,0 +1,566 @@
+{
+  "date": "2027-01-01",
+  "derniere_mise_a_jour": "2027-01-01T16:40:10.241604+01:00",
+  "briefing": {
+    "actualite": {
+      "france": [
+        {
+          "titre": "Plus de vingt personnes blessées, dont six grièvement, dans une explosion lors d'un feu de joie pour le Nouvel An dans l'Oise",
+          "resume": "Selon la préfecture, six personnes sont en \"urgence absolue\" et souffrent de \"brûlures ou de traumas\".",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "France Info",
+            "20 Minutes"
+          ]
+        },
+        {
+          "titre": "Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
+          "resume": "Le passage à la nouvelle année est l'occasion pour les candidats à l'Elysée de s'exprimer sur leurs programmes, à tout juste cent jours du premier tour de l'élection présidentielle.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France Info"
+          ]
+        },
+        {
+          "titre": "2027 : entre turbulences et surprises, une campagne présidentielle plus que jamais indécise",
+          "resume": "L’irruption de David Lisnard dans le paysage démontre une fois de plus que les scénarios trop écrits à l’avance se produisent rarement. Alors que la vraie campagne va démarrer, revue des troupes et des enjeux majeurs de la bataille pour l’Elysée, cruciale pour l’avenir du pays.",
+          "pourquoi_important": "L'arrivée de nouveaux acteurs comme David Lisnard montre l'incertitude de la campagne présidentielle, soulignant l'importance des enjeux pour l'avenir du pays.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        },
+        {
+          "titre": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
+          "resume": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de l’Etat.",
+          "pourquoi_important": "Le thème du déclassement et de l'impuissance de l'État occupe le débat public et la campagne présidentielle, influençant les priorités politiques.",
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Le Monde"
+          ]
+        },
+        {
+          "titre": "Pour les derniers vœux de Macron, une audience moyenne et des héritiers mutiques",
+          "resume": "Si cet ultime rendez-vous du 31 décembre a suscité des critiques attendues à gauche, elle a laissé de glace bon nombre de figures du macronisme, à commencer par les anciens Premier ministres et candidats à la présidentielle, Edouard Philippe et Gabriel Attal.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        }
+      ],
+      "monde": [
+        {
+          "titre": "A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+          "resume": "L’armée israélienne dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "France Info",
+            "Libération",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
+          "resume": "Accusée par l’armée ukrainienne d’avoir rompu la trêve par des attaques de drones et des bombardements, qui ont fait six morts parmi les civils, l’armée russe accuse l’Ukraine d’avoir violé le cessez-le-feu à « 4 007 reprises ».",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant »",
+          "resume": "« Les Baltes dans le viseur de Moscou » (3/3). Fondée en 1919, l’Union des tireurs de Lituanie compte de plus en plus de membres depuis l’invasion de l’Ukraine par la Russie, en 2022. Un phénomène comparable s’est produit dans les deux autres Etats baltes, où existent des organisations similaires.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
+          "resume": "Al-Tayeb Hassan, 41 ans, a été tué dans la nuit de mercredi à ce jeudi 31 décembre dans une frappe sur son hôtel à Gedaref, où il était venu couvrir les conséquences des attaques des paramilitaires RSF le long de la frontière éthiopienne.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
+          "resume": "De son côté, Donald Trump a estimé que la famille Castro devait quitter l’île. Le président américain a déclaré que son pays menait des «discussions extrêmement bonnes» avec des dirigeants cubains. Ce que dément le gouvernement de l’île.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Libération",
+            "Le Monde International",
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+          "resume": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "fait_confirme",
+          "sources": [
+            "Le Monde",
+            "Le Monde International"
+          ]
+        },
+        {
+          "titre": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux",
+          "resume": "🇳🇬 À Lagos, les habitants accueillent 2027 sous les feux d’artifice. Mais l’année s’ouvre sur une présidentielle et des législatives prévues le 16 janvier. Après des années difficiles, les Nigérians espèrent un avenir meilleur.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "France 24 International"
+          ]
+        },
+        {
+          "titre": "Six civils ukrainiens tués par des frappes russes malgré la trêve du nouvel an",
+          "resume": "L’état-major ukrainien a recensé plus de 4 600 attaques de drones et près de 1 000 bombardements russes depuis le début du fragile cessez-le-feu de 48 heures, traditionnel de la fin de l’année.",
+          "pourquoi_important": null,
+          "consequences": null,
+          "statut": "information_rapportee",
+          "sources": [
+            "Libération"
+          ]
+        }
+      ]
+    },
+    "marches": {
+      "resume_court": "Synthèse rédigée indisponible (LLM hors service) — voir chiffres bruts.",
+      "mouvements_notables": []
+    },
+    "sport": {
+      "items": [
+        {
+          "sport": "basketball",
+          "texte": "Pacôme Dadiet a obtenu sa première titularisation avec New York et a inscrit 12 points lors de la défaite 102-121 à Phoenix. Moussa Diabaté (8 points) et Tidjane Salaün (6 points) n'ont pas pu empêcher la victoire des Spurs."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Victor Wembanyama a établi un nouveau record en inscrivant 25 points ou plus lors de 19 matchs consécutifs, ajoutant 13 rebonds et quatre contres lors du match des Spurs contre les Hornets pour le Nouvel An."
+        },
+        {
+          "sport": "basketball",
+          "texte": "Les Spurs ont remporté leur septième victoire d'affilée à Charlotte (115-93) grâce aux 31 points, 13 rebonds et quatre contres de Victor Wembanyama, portant à 19 le nombre de matchs consécutifs où un Français de la franchise a dépassé les 25 points."
+        },
+        {
+          "sport": "football",
+          "texte": "Le PSG se fixe sept défis pour 2027, dont viser un triplé historique en Ligue des champions, gagner la Coupe de France et choisir un nouveau stade."
+        },
+        {
+          "sport": "football américain",
+          "texte": "Les Bengals de Cincinnati ont battu les Ravens de Baltimore en prolongation, ce qui leur a permis de se qualifier pour les play‑offs de la NFL."
+        },
+        {
+          "sport": "rugby",
+          "texte": "À la mi‑saison du Top 14, la Section Paloise se distingue par son jeu offensif, Lyon possède deux redoutables grenades offensives, et la famille Willis se montre particulièrement unique."
+        },
+        {
+          "sport": "cyclisme",
+          "texte": "Pour le Tour de France 2027, Tadej Pogacar et Demi Vollering visent à réaliser des performances inédites."
+        },
+        {
+          "sport": "tennis",
+          "texte": "Arthur Fils espère briller à Roland‑Garros 2027 et devenir le premier Français à atteindre le dernier carré depuis 2016."
+        }
+      ],
+      "rien_a_signaler": false,
+      "prochains_matchs": [
+        {
+          "affiche": "Brest – Marseille",
+          "competition": "Ligue 1",
+          "date_iso": "2027-01-02T16:00:00+00:00",
+          "date_texte": "samedi 2 janvier à 17h00",
+          "sport": "football"
+        },
+        {
+          "affiche": "Denver Nuggets – New York Knicks",
+          "competition": "NBA",
+          "date_iso": "2027-01-02T22:00:00+00:00",
+          "date_texte": "samedi 2 janvier à 23h00",
+          "sport": "basketball"
+        }
+      ]
+    },
+    "science": {
+      "mode": "approfondi",
+      "titre": "Muscle strié squelettique",
+      "contenu_markdown": "Synthèse rédigée indisponible pour le moment (LLM hors service). Article source : https://fr.wikipedia.org/wiki/Muscle_squelettique"
+    },
+    "citation": {
+      "texte": "Il faut imaginer Sisyphe heureux.",
+      "auteur": "Albert Camus",
+      "source": "Le Mythe de Sisyphe",
+      "annee": 1942
+    },
+    "meteo": {
+      "villes_detail": [
+        {
+          "ville": "Antibes",
+          "temperature_actuelle": 10.7,
+          "temperature_max": 12.1,
+          "temperature_min": 7.6,
+          "precipitation_mm": 1.0,
+          "probabilite_pluie_pct": 93,
+          "vent_kmh": 17.1,
+          "vent_max_kmh": 28.0,
+          "rafales_max_kmh": 54.0,
+          "weather_code": 3,
+          "description": "couvert",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 7.6,
+              "temperature_max": 10.4,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 24,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.6,
+              "temperature_max": 11.9,
+              "probabilite_pluie_pct": 73,
+              "precipitation_mm": 0.4,
+              "vent_max_kmh": 28,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.2,
+              "temperature_max": 11.0,
+              "probabilite_pluie_pct": 93,
+              "precipitation_mm": 0.6,
+              "vent_max_kmh": 17,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Cannes",
+          "temperature_actuelle": 10.7,
+          "temperature_max": 12.2,
+          "temperature_min": 8.0,
+          "precipitation_mm": 1.2,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 19.8,
+          "vent_max_kmh": 36.3,
+          "rafales_max_kmh": 51.5,
+          "weather_code": 51,
+          "description": "bruine légère",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 8.0,
+              "temperature_max": 9.6,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 29,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 10.2,
+              "temperature_max": 11.5,
+              "probabilite_pluie_pct": 93,
+              "precipitation_mm": 0.4,
+              "vent_max_kmh": 29,
+              "weather_code": 3,
+              "description": "couvert"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 10.4,
+              "temperature_max": 11.7,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 0.8,
+              "vent_max_kmh": 22,
+              "weather_code": 3,
+              "description": "couvert"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Valbonne",
+          "temperature_actuelle": 8.4,
+          "temperature_max": 11.2,
+          "temperature_min": 5.1,
+          "precipitation_mm": 4.3,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 18.9,
+          "vent_max_kmh": 27.1,
+          "rafales_max_kmh": 50.0,
+          "weather_code": 61,
+          "description": "pluie légère",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 5.2,
+              "temperature_max": 8.9,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 16,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 8.3,
+              "temperature_max": 11.2,
+              "probabilite_pluie_pct": 93,
+              "precipitation_mm": 1.6,
+              "vent_max_kmh": 27,
+              "weather_code": 61,
+              "description": "pluie légère"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.8,
+              "temperature_max": 9.1,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 2.7,
+              "vent_max_kmh": 20,
+              "weather_code": 61,
+              "description": "pluie légère"
+            }
+          ],
+          "alertes": []
+        },
+        {
+          "ville": "Grasse",
+          "temperature_actuelle": 7.8,
+          "temperature_max": 10.2,
+          "temperature_min": 3.9,
+          "precipitation_mm": 7.1,
+          "probabilite_pluie_pct": 100,
+          "vent_kmh": 19.6,
+          "vent_max_kmh": 26.1,
+          "rafales_max_kmh": 49.3,
+          "weather_code": 61,
+          "description": "pluie légère",
+          "periodes": [
+            {
+              "label": "Matin",
+              "temperature_min": 3.9,
+              "temperature_max": 8.2,
+              "probabilite_pluie_pct": 0,
+              "precipitation_mm": 0.0,
+              "vent_max_kmh": 12,
+              "weather_code": 0,
+              "description": "ciel dégagé"
+            },
+            {
+              "label": "Après-midi",
+              "temperature_min": 7.7,
+              "temperature_max": 10.2,
+              "probabilite_pluie_pct": 98,
+              "precipitation_mm": 2.2,
+              "vent_max_kmh": 26,
+              "weather_code": 61,
+              "description": "pluie légère"
+            },
+            {
+              "label": "Soir",
+              "temperature_min": 7.2,
+              "temperature_max": 8.8,
+              "probabilite_pluie_pct": 100,
+              "precipitation_mm": 4.9,
+              "vent_max_kmh": 18,
+              "weather_code": 61,
+              "description": "pluie légère"
+            }
+          ],
+          "alertes": []
+        }
+      ],
+      "temperature_max_zone": 12.2,
+      "temperature_min_zone": 3.9,
+      "probabilite_pluie_max_pct": 100,
+      "vent_max_kmh": 36.3,
+      "description_dominante": "pluie légère",
+      "periodes": [
+        {
+          "label": "Matin",
+          "temperature_min": 3.9,
+          "temperature_max": 10.4,
+          "probabilite_pluie_pct": 0,
+          "precipitation_mm": 0.0,
+          "vent_max_kmh": 29,
+          "weather_code": 3,
+          "description": "couvert"
+        },
+        {
+          "label": "Après-midi",
+          "temperature_min": 7.7,
+          "temperature_max": 11.9,
+          "probabilite_pluie_pct": 98,
+          "precipitation_mm": 2.2,
+          "vent_max_kmh": 29,
+          "weather_code": 61,
+          "description": "pluie légère"
+        },
+        {
+          "label": "Soir",
+          "temperature_min": 7.2,
+          "temperature_max": 11.7,
+          "probabilite_pluie_pct": 100,
+          "precipitation_mm": 4.9,
+          "vent_max_kmh": 22,
+          "weather_code": 61,
+          "description": "pluie légère"
+        }
+      ],
+      "alertes": [],
+      "resume": "Couvert le matin, pluie légère l'après-midi, pluie légère le soir, de 4° à 12°."
+    },
+    "anglais": {
+      "mode": "litterature",
+      "oeuvre": "Moby-Dick",
+      "auteur": "Herman Melville",
+      "annee": 1851,
+      "segments": [
+        {
+          "t": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse",
+          "g": "la bourse, le porte-monnaie"
+        },
+        {
+          "t": ", and nothing particular to interest me on shore",
+          "g": "à terre"
+        },
+        {
+          "t": ", I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen",
+          "g": "la mauvaise humeur, le spleen"
+        },
+        {
+          "t": " and regulating the circulation. Whenever I find myself growing grim",
+          "g": "sombre, renfrogné"
+        },
+        {
+          "t": " about the mouth; whenever it is a damp, drizzly",
+          "g": "bruineux"
+        },
+        {
+          "t": " November in my soul; whenever I find myself involuntarily pausing before coffin warehouses",
+          "g": "entrepôts de cercueils"
+        },
+        {
+          "t": ", and bringing up the rear",
+          "g": "fermer la marche"
+        },
+        {
+          "t": " of every funeral I meet; and especially whenever my hypos",
+          "g": "idées noires"
+        },
+        {
+          "t": " get such an upper hand",
+          "g": "le dessus"
+        },
+        {
+          "t": " of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off",
+          "g": "faire voler le chapeau des passants"
+        },
+        {
+          "t": "—then, I account it high time",
+          "g": "juge qu'il est grand temps"
+        },
+        {
+          "t": " to get to sea as soon as I can.",
+          "g": null
+        }
+      ],
+      "texte_glose": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse (= la bourse, le porte-monnaie), and nothing particular to interest me on shore (= à terre), I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen (= la mauvaise humeur, le spleen) and regulating the circulation. Whenever I find myself growing grim (= sombre, renfrogné) about the mouth; whenever it is a damp, drizzly (= bruineux) November in my soul; whenever I find myself involuntarily pausing before coffin warehouses (= entrepôts de cercueils), and bringing up the rear (= fermer la marche) of every funeral I meet; and especially whenever my hypos (= idées noires) get such an upper hand (= le dessus) of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people's hats off (= faire voler le chapeau des passants)—then, I account it high time (= juge qu'il est grand temps) to get to sea as soon as I can."
+    },
+    "meta": {
+      "resume_1_phrase": "À la une : Plus de vingt personnes blessées, dont six grièvement, dans une explosion lors d'un feu de joie pour le Nouvel An dans l'Oise."
+    },
+    "_genere_par_llm": true,
+    "_provider": "groq",
+    "_erreur_llm": "marches[nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t`  | mistral: 402 Payment Required (provider=mistral): {\"object\":] | science_a[mistral: 402 Payment Required (provider=mistral): {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"pa | nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"m]",
+    "_parts": {
+      "actu_france": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "actu_monde": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 2
+      },
+      "marches": {
+        "genere_par_llm": false,
+        "provider": null,
+        "erreur": "nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t`  | mistral: 402 Payment Required (provider=mistral): {\"object\":",
+        "essais_echoues": 4
+      },
+      "science_a": {
+        "genere_par_llm": false,
+        "provider": null,
+        "erreur": "mistral: 402 Payment Required (provider=mistral): {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"pa | nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"m",
+        "essais_echoues": 4
+      },
+      "science_b": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 0
+      },
+      "sport": {
+        "genere_par_llm": true,
+        "provider": "groq",
+        "erreur": null,
+        "essais_echoues": 1
+      }
+    },
+    "_bloc": {
+      "genere_par_llm": true,
+      "provider": "groq",
+      "erreur": "marches[nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m1vh8sjfe61sn0e59wqaes1t`  | mistral: 402 Payment Required (provider=mistral): {\""
+    },
+    "_science": {
+      "genere_par_llm": true,
+      "provider": "groq",
+      "erreur": "science_a[mistral: 402 Payment Required (provider=mistral): {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"pa | nvidia: 410 Gone (provider=nvidia): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18 | groq: 429 Too Many Requests (provider=groq): {\""
+    },
+    "_anglais": {
+      "genere_par_llm": false,
+      "provider": null,
+      "erreur": null
+    }
+  },
+  "debut_run": "2027-01-01T16:37:14.849869+01:00"
+}
